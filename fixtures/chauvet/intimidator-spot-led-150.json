@@ -1,0 +1,16 @@
+{
+  "name": "Intimidator Spot LED 150",
+  "brand": "Chauvet",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "11 Channel",
+      "channels": 11
+    },
+    {
+      "name": "6 Channel",
+      "channels": 6
+    }
+  ],
+  "source": "qlcplus"
+}

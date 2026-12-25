@@ -1,0 +1,12 @@
+{
+  "name": "ProPAR 56RGB",
+  "brand": "American DJ",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "ParPRO 56RGB",
+      "channels": 7
+    }
+  ],
+  "source": "qlcplus"
+}

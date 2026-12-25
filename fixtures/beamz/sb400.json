@@ -1,0 +1,12 @@
+{
+  "name": "SB400",
+  "brand": "BeamZ",
+  "category": "Strobe",
+  "modes": [
+    {
+      "name": "8 Channel",
+      "channels": 8
+    }
+  ],
+  "source": "qlcplus"
+}

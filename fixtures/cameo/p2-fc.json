@@ -1,0 +1,56 @@
+{
+  "name": "P2 FC",
+  "brand": "cameo",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "2 Channel CCT",
+      "channels": 2
+    },
+    {
+      "name": "3 Channel RGB (calibrated)",
+      "channels": 3
+    },
+    {
+      "name": "5 Channel RGBAL",
+      "channels": 5
+    },
+    {
+      "name": "10 Channel RGBAL 16-bit",
+      "channels": 10
+    },
+    {
+      "name": "4 Channel CCT",
+      "channels": 4
+    },
+    {
+      "name": "6 Channel HSI CCT",
+      "channels": 6
+    },
+    {
+      "name": "7 Channel RGB CCT (calibrated)",
+      "channels": 7
+    },
+    {
+      "name": "1 Channel Dim",
+      "channels": 1
+    },
+    {
+      "name": "2 Channel Dim 16bit",
+      "channels": 2
+    },
+    {
+      "name": "11 Channel Direct CCT",
+      "channels": 11
+    },
+    {
+      "name": "10 Channel HSI CCT",
+      "channels": 10
+    },
+    {
+      "name": "18 Channel Full Access",
+      "channels": 18
+    }
+  ],
+  "source": "qlcplus"
+}

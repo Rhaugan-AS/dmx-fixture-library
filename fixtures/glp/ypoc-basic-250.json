@@ -1,0 +1,12 @@
+{
+  "name": "YPOC Basic 250",
+  "brand": "GLP",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Mode 1",
+      "channels": 12
+    }
+  ],
+  "source": "qlcplus"
+}

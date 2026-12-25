@@ -1,0 +1,32 @@
+{
+  "name": "Alien S",
+  "brand": "Alien Pro",
+  "category": "Pixel Bar",
+  "modes": [
+    {
+      "name": "d-P1",
+      "channels": 3
+    },
+    {
+      "name": "d-P2",
+      "channels": 4
+    },
+    {
+      "name": "d-P3",
+      "channels": 14
+    },
+    {
+      "name": "d-P4",
+      "channels": 26
+    },
+    {
+      "name": "d-P5",
+      "channels": 2
+    },
+    {
+      "name": "d-P6",
+      "channels": 7
+    }
+  ],
+  "source": "ofl"
+}

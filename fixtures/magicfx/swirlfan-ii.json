@@ -1,0 +1,12 @@
+{
+  "name": "SwirlFan II",
+  "brand": "MagicFX",
+  "category": "Fan",
+  "modes": [
+    {
+      "name": "DMX",
+      "channels": 2
+    }
+  ],
+  "source": "qlcplus"
+}

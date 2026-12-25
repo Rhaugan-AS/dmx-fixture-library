@@ -1,0 +1,12 @@
+{
+  "name": "NanoKolor",
+  "brand": "Starway",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "Stage 9 Channels",
+      "channels": 9
+    }
+  ],
+  "source": "qlcplus"
+}

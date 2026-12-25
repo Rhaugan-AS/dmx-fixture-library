@@ -1,0 +1,16 @@
+{
+  "name": "Vizi BSW 300",
+  "brand": "American DJ",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "17 Channel",
+      "channels": 17
+    },
+    {
+      "name": "20 Channel",
+      "channels": 20
+    }
+  ],
+  "source": "qlcplus"
+}

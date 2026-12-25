@@ -1,0 +1,16 @@
+{
+  "name": "MAC 2000 Profile II",
+  "brand": "Martin",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "24 Channel - 16 Bit",
+      "channels": 24
+    },
+    {
+      "name": "20 Channel - 8 Bit",
+      "channels": 20
+    }
+  ],
+  "source": "qlcplus"
+}

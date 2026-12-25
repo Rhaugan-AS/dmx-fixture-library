@@ -1,0 +1,12 @@
+{
+  "name": "Hurricane 1600",
+  "brand": "Chauvet DJ",
+  "category": "Smoke",
+  "modes": [
+    {
+      "name": "1ch",
+      "channels": 1
+    }
+  ],
+  "source": "ofl"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "ATMe",
+  "brand": "MDG",
+  "category": "Hazer",
+  "modes": [
+    {
+      "name": "3ch",
+      "channels": 3
+    }
+  ],
+  "source": "ofl"
+}

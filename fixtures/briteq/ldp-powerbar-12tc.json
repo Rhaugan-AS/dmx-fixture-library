@@ -1,0 +1,28 @@
+{
+  "name": "LDP Powerbar 12TC",
+  "brand": "Briteq",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "Mode 3",
+      "channels": 6
+    },
+    {
+      "name": "Mode 1",
+      "channels": 4
+    },
+    {
+      "name": "Mode 2",
+      "channels": 3
+    },
+    {
+      "name": "Mode 4",
+      "channels": 4
+    },
+    {
+      "name": "Mode 5",
+      "channels": 5
+    }
+  ],
+  "source": "qlcplus"
+}

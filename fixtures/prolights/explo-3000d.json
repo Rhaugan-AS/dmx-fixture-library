@@ -1,0 +1,20 @@
+{
+  "name": "Explo 3000D",
+  "brand": "Prolights",
+  "category": "Strobe",
+  "modes": [
+    {
+      "name": "Ch3 Mode",
+      "channels": 3
+    },
+    {
+      "name": "Ch4 Mode",
+      "channels": 4
+    },
+    {
+      "name": "Ch1 Mode",
+      "channels": 1
+    }
+  ],
+  "source": "qlcplus"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "LED DMX Pixel Tube 16 RGB IP20",
+  "brand": "Eurolite",
+  "category": "Pixel Bar",
+  "modes": [
+    {
+      "name": "48ch",
+      "channels": 48
+    }
+  ],
+  "source": "ofl"
+}

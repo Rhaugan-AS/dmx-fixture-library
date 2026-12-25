@@ -1,0 +1,20 @@
+{
+  "name": "Stage Par CZ200 3200K",
+  "brand": "LEDJ",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "2 channel",
+      "channels": 2
+    },
+    {
+      "name": "3 channel",
+      "channels": 3
+    },
+    {
+      "name": "5 channel",
+      "channels": 5
+    }
+  ],
+  "source": "qlcplus"
+}

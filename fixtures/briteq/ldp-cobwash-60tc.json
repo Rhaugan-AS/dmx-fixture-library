@@ -1,0 +1,24 @@
+{
+  "name": "LDP-COBWASH 60TC",
+  "brand": "Briteq",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "RGB",
+      "channels": 3
+    },
+    {
+      "name": "RGB + Dim/Strobe",
+      "channels": 4
+    },
+    {
+      "name": "RGB + Dim",
+      "channels": 4
+    },
+    {
+      "name": "RGB + Dim + Strobe",
+      "channels": 6
+    }
+  ],
+  "source": "qlcplus"
+}

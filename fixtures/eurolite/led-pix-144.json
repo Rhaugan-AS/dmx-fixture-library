@@ -1,0 +1,32 @@
+{
+  "name": "LED PIX-144",
+  "brand": "Eurolite",
+  "category": "Pixel Bar",
+  "modes": [
+    {
+      "name": "3ch",
+      "channels": 3
+    },
+    {
+      "name": "5ch",
+      "channels": 5
+    },
+    {
+      "name": "6ch",
+      "channels": 6
+    },
+    {
+      "name": "12ch",
+      "channels": 12
+    },
+    {
+      "name": "24ch",
+      "channels": 24
+    },
+    {
+      "name": "48ch",
+      "channels": 48
+    }
+  ],
+  "source": "ofl"
+}

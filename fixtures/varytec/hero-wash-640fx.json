@@ -1,0 +1,16 @@
+{
+  "name": "Hero Wash 640FX",
+  "brand": "Varytec",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "13ch",
+      "channels": 13
+    },
+    {
+      "name": "25ch",
+      "channels": 25
+    }
+  ],
+  "source": "ofl"
+}

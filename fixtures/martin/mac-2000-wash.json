@@ -1,0 +1,24 @@
+{
+  "name": "MAC 2000 Wash",
+  "brand": "Martin",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "8-bit with Color Wheel 2",
+      "channels": 19
+    },
+    {
+      "name": "8-bit with Dimmer Wheel",
+      "channels": 19
+    },
+    {
+      "name": "16-bit with Color Wheel 2",
+      "channels": 21
+    },
+    {
+      "name": "16-bit with Dimmer Wheel",
+      "channels": 21
+    }
+  ],
+  "source": "qlcplus"
+}

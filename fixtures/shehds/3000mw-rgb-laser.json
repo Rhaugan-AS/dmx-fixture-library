@@ -1,0 +1,16 @@
+{
+  "name": "3000mW RGB Laser",
+  "brand": "Shehds",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "25 Channel",
+      "channels": 25
+    },
+    {
+      "name": "25 Channel enhanced",
+      "channels": 25
+    }
+  ],
+  "source": "qlcplus"
+}

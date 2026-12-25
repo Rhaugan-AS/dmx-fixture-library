@@ -1,0 +1,12 @@
+{
+  "name": "ORCAN2",
+  "brand": "Orion Effects Lighting",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "7ch",
+      "channels": 7
+    }
+  ],
+  "source": "ofl"
+}

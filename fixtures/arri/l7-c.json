@@ -1,0 +1,68 @@
+{
+  "name": "L7-C",
+  "brand": "ARRI",
+  "category": "Dimmer",
+  "modes": [
+    {
+      "name": "P01",
+      "channels": 8
+    },
+    {
+      "name": "P02",
+      "channels": 3
+    },
+    {
+      "name": "P03",
+      "channels": 6
+    },
+    {
+      "name": "P04",
+      "channels": 5
+    },
+    {
+      "name": "P05",
+      "channels": 3
+    },
+    {
+      "name": "P06",
+      "channels": 16
+    },
+    {
+      "name": "P07",
+      "channels": 6
+    },
+    {
+      "name": "P08",
+      "channels": 12
+    },
+    {
+      "name": "P09",
+      "channels": 10
+    },
+    {
+      "name": "P10",
+      "channels": 6
+    },
+    {
+      "name": "P11",
+      "channels": 14
+    },
+    {
+      "name": "P12",
+      "channels": 5
+    },
+    {
+      "name": "P13",
+      "channels": 10
+    },
+    {
+      "name": "P14",
+      "channels": 10
+    },
+    {
+      "name": "P15",
+      "channels": 6
+    }
+  ],
+  "source": "ofl"
+}

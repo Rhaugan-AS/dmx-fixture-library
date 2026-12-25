@@ -1,0 +1,12 @@
+{
+  "name": "LED TMH FE-600",
+  "brand": "Eurolite",
+  "category": "Flower",
+  "modes": [
+    {
+      "name": "15-Channel",
+      "channels": 15
+    }
+  ],
+  "source": "qlcplus"
+}

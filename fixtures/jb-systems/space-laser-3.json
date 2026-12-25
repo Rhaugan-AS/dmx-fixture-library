@@ -1,0 +1,16 @@
+{
+  "name": "Space Laser 3",
+  "brand": "JB Systems",
+  "category": "Laser",
+  "modes": [
+    {
+      "name": "1 Channel",
+      "channels": 1
+    },
+    {
+      "name": "8 Channel",
+      "channels": 8
+    }
+  ],
+  "source": "qlcplus"
+}

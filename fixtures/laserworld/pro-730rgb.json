@@ -1,0 +1,12 @@
+{
+  "name": "PRO-730RGB",
+  "brand": "Laserworld",
+  "category": "Laser",
+  "modes": [
+    {
+      "name": "Normal",
+      "channels": 13
+    }
+  ],
+  "source": "qlcplus"
+}

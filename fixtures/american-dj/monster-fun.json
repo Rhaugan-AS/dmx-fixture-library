@@ -1,0 +1,12 @@
+{
+  "name": "Monster Fun",
+  "brand": "American DJ",
+  "category": "Flower",
+  "modes": [
+    {
+      "name": "1 channel",
+      "channels": 1
+    }
+  ],
+  "source": "qlcplus"
+}

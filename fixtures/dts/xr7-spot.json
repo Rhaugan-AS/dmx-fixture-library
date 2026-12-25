@@ -1,0 +1,20 @@
+{
+  "name": "XR7 Spot",
+  "brand": "DTS",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "8 channels",
+      "channels": 8
+    },
+    {
+      "name": "10 channels",
+      "channels": 10
+    },
+    {
+      "name": "16 channels",
+      "channels": 16
+    }
+  ],
+  "source": "qlcplus"
+}

@@ -1,0 +1,36 @@
+{
+  "name": "LED Pixel Bar 12 RGBW",
+  "brand": "Showtec",
+  "category": "Pixel Bar",
+  "modes": [
+    {
+      "name": "4 Channel",
+      "channels": 4
+    },
+    {
+      "name": "6 Channel",
+      "channels": 6
+    },
+    {
+      "name": "18 Channel",
+      "channels": 18
+    },
+    {
+      "name": "48 Channel",
+      "channels": 48
+    },
+    {
+      "name": "10 Channel",
+      "channels": 10
+    },
+    {
+      "name": "4 Channel RGBW",
+      "channels": 4
+    },
+    {
+      "name": "12 Channel",
+      "channels": 12
+    }
+  ],
+  "source": "qlcplus"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "LED TMH-6",
+  "brand": "Eurolite",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "13 DMX channel mode",
+      "channels": 13
+    },
+    {
+      "name": "5 DMX channel mode",
+      "channels": 5
+    }
+  ],
+  "source": "qlcplus"
+}

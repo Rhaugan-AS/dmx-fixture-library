@@ -1,0 +1,12 @@
+{
+  "name": "Thrill Mini Profile",
+  "brand": "Martin",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Default",
+      "channels": 10
+    }
+  ],
+  "source": "qlcplus"
+}

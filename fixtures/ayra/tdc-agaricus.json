@@ -1,0 +1,12 @@
+{
+  "name": "TDC Agaricus",
+  "brand": "Ayra",
+  "category": "Effect",
+  "modes": [
+    {
+      "name": "8 Channel",
+      "channels": 8
+    }
+  ],
+  "source": "qlcplus"
+}

@@ -1,0 +1,56 @@
+{
+  "name": "onAir Panel 1 IP",
+  "brand": "Chauvet Professional",
+  "category": "Strobe",
+  "modes": [
+    {
+      "name": "16 Channel",
+      "channels": 16
+    },
+    {
+      "name": "15 Channel 2",
+      "channels": 15
+    },
+    {
+      "name": "15 Channel 1",
+      "channels": 15
+    },
+    {
+      "name": "11 Channel",
+      "channels": 11
+    },
+    {
+      "name": "10 Channel",
+      "channels": 10
+    },
+    {
+      "name": "8 Channel 2",
+      "channels": 8
+    },
+    {
+      "name": "8 Channel 1",
+      "channels": 8
+    },
+    {
+      "name": "6 Channel",
+      "channels": 6
+    },
+    {
+      "name": "5 Channel",
+      "channels": 5
+    },
+    {
+      "name": "4 Channel",
+      "channels": 4
+    },
+    {
+      "name": "3 Channel",
+      "channels": 3
+    },
+    {
+      "name": "1 Channel",
+      "channels": 1
+    }
+  ],
+  "source": "qlcplus"
+}

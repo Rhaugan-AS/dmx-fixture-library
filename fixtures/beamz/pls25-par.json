@@ -1,0 +1,12 @@
+{
+  "name": "PLS25 Par",
+  "brand": "BeamZ",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "6ch",
+      "channels": 6
+    }
+  ],
+  "source": "ofl"
+}

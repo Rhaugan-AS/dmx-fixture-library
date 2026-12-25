@@ -1,0 +1,12 @@
+{
+  "name": "LED H2O Water Effect",
+  "brand": "Eurolite",
+  "category": "Effect",
+  "modes": [
+    {
+      "name": "5 Channel",
+      "channels": 5
+    }
+  ],
+  "source": "qlcplus"
+}

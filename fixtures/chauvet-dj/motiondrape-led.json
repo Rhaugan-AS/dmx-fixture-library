@@ -1,0 +1,12 @@
+{
+  "name": "MotionDrape LED",
+  "brand": "Chauvet DJ",
+  "category": "Effect",
+  "modes": [
+    {
+      "name": "8ch",
+      "channels": 8
+    }
+  ],
+  "source": "ofl"
+}

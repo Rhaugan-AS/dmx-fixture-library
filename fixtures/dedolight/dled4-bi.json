@@ -1,0 +1,12 @@
+{
+  "name": "DLED4-BI",
+  "brand": "Dedolight",
+  "category": "Dimmer",
+  "modes": [
+    {
+      "name": "DT4-BI-DMX",
+      "channels": 2
+    }
+  ],
+  "source": "ofl"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Q-Spot 40 CW",
+  "brand": "cameo",
+  "category": "Dimmer",
+  "modes": [
+    {
+      "name": "3ch",
+      "channels": 3
+    }
+  ],
+  "source": "ofl"
+}

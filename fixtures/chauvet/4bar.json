@@ -1,0 +1,16 @@
+{
+  "name": "4Bar",
+  "brand": "Chauvet",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "15 Channels Mode",
+      "channels": 15
+    },
+    {
+      "name": "3 Channels Mode",
+      "channels": 3
+    }
+  ],
+  "source": "qlcplus"
+}

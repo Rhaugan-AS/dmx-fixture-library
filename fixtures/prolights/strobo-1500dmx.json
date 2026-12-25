@@ -1,0 +1,12 @@
+{
+  "name": "Strobo 1500DMX",
+  "brand": "Prolights",
+  "category": "Strobe",
+  "modes": [
+    {
+      "name": "Default",
+      "channels": 2
+    }
+  ],
+  "source": "qlcplus"
+}

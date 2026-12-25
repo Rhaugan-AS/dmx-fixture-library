@@ -1,0 +1,16 @@
+{
+  "name": "SlimPAR TRI 12 IRC",
+  "brand": "Chauvet",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "7-CH",
+      "channels": 7
+    },
+    {
+      "name": "3-CH",
+      "channels": 3
+    }
+  ],
+  "source": "qlcplus"
+}

@@ -1,0 +1,28 @@
+{
+  "name": "Ra 2000Profile",
+  "brand": "Prolights",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "38 Channel",
+      "channels": 38
+    },
+    {
+      "name": "39 Channel",
+      "channels": 39
+    },
+    {
+      "name": "40 Channel",
+      "channels": 40
+    },
+    {
+      "name": "41 Channel",
+      "channels": 41
+    },
+    {
+      "name": "44 Channel",
+      "channels": 44
+    }
+  ],
+  "source": "qlcplus"
+}

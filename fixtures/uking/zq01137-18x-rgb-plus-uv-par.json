@@ -1,0 +1,16 @@
+{
+  "name": "ZQ01137 18x RGB+UV PAR",
+  "brand": "U`King",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "8 Channel",
+      "channels": 8
+    },
+    {
+      "name": "4 Channel",
+      "channels": 4
+    }
+  ],
+  "source": "qlcplus"
+}

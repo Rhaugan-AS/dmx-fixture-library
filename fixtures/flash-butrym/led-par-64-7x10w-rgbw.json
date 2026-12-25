@@ -1,0 +1,16 @@
+{
+  "name": "LED PAR 64 7x10W RGBW",
+  "brand": "Flash-Butrym",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "5 Channel",
+      "channels": 5
+    },
+    {
+      "name": "8 Channel",
+      "channels": 8
+    }
+  ],
+  "source": "qlcplus"
+}

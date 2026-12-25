@@ -1,0 +1,20 @@
+{
+  "name": "XR 230 Spot",
+  "brand": "PR LIGHTING",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Short Mode",
+      "channels": 20
+    },
+    {
+      "name": "Standard Mode",
+      "channels": 25
+    },
+    {
+      "name": "Extended Mode",
+      "channels": 31
+    }
+  ],
+  "source": "qlcplus"
+}

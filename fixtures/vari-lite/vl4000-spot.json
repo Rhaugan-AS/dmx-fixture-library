@@ -1,0 +1,16 @@
+{
+  "name": "VL4000 Spot",
+  "brand": "Vari-Lite",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Standard 16-Bit",
+      "channels": 52
+    },
+    {
+      "name": "Enhanced 16-Bit",
+      "channels": 57
+    }
+  ],
+  "source": "qlcplus"
+}

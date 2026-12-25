@@ -1,0 +1,12 @@
+{
+  "name": "Diamond PRO 2.8",
+  "brand": "LEP-LASER",
+  "category": "Laser",
+  "modes": [
+    {
+      "name": "12ch",
+      "channels": 12
+    }
+  ],
+  "source": "ofl"
+}

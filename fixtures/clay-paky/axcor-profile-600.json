@@ -1,0 +1,24 @@
+{
+  "name": "Axcor Profile 600",
+  "brand": "Clay Paky",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Standard (Animation Disc)",
+      "channels": 40
+    },
+    {
+      "name": "Standard (Static Gobo)",
+      "channels": 40
+    },
+    {
+      "name": "Vector (Animation Disc)",
+      "channels": 44
+    },
+    {
+      "name": "Vector (Static Gobo)",
+      "channels": 44
+    }
+  ],
+  "source": "qlcplus"
+}

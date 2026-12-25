@@ -1,0 +1,12 @@
+{
+  "name": "CY-250",
+  "brand": "Futurelight",
+  "category": "Scanner",
+  "modes": [
+    {
+      "name": "Mode 1",
+      "channels": 6
+    }
+  ],
+  "source": "qlcplus"
+}

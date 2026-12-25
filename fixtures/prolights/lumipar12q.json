@@ -1,0 +1,16 @@
+{
+  "name": "LumiPAR12Q",
+  "brand": "Prolights",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "8 Ch Mode",
+      "channels": 8
+    },
+    {
+      "name": "4 Ch Mode",
+      "channels": 4
+    }
+  ],
+  "source": "qlcplus"
+}

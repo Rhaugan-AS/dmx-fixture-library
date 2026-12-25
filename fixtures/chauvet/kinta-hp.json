@@ -1,0 +1,16 @@
+{
+  "name": "Kinta HP",
+  "brand": "Chauvet",
+  "category": "Flower",
+  "modes": [
+    {
+      "name": "12 Channel",
+      "channels": 12
+    },
+    {
+      "name": "3 Channel",
+      "channels": 3
+    }
+  ],
+  "source": "qlcplus"
+}

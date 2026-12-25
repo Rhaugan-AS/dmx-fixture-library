@@ -1,0 +1,16 @@
+{
+  "name": "ClubSpot 250 CT",
+  "brand": "Robe",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "16 Bit",
+      "channels": 10
+    },
+    {
+      "name": "8 Bit",
+      "channels": 8
+    }
+  ],
+  "source": "qlcplus"
+}

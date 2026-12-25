@@ -1,0 +1,32 @@
+{
+  "name": "Flat Pro Flood 600 IP65",
+  "brand": "cameo",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "2ch",
+      "channels": 2
+    },
+    {
+      "name": "3ch1",
+      "channels": 3
+    },
+    {
+      "name": "3ch2",
+      "channels": 3
+    },
+    {
+      "name": "6ch",
+      "channels": 6
+    },
+    {
+      "name": "9ch",
+      "channels": 9
+    },
+    {
+      "name": "11ch",
+      "channels": 11
+    }
+  ],
+  "source": "ofl"
+}

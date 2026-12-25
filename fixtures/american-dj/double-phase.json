@@ -1,0 +1,16 @@
+{
+  "name": "Double Phase",
+  "brand": "American DJ",
+  "category": "Scanner",
+  "modes": [
+    {
+      "name": "1-CH Mode",
+      "channels": 1
+    },
+    {
+      "name": "6-CH Mode",
+      "channels": 6
+    }
+  ],
+  "source": "qlcplus"
+}

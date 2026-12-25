@@ -1,0 +1,16 @@
+{
+  "name": "Legend 230SR Beam",
+  "brand": "Chauvet",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Mode 1",
+      "channels": 15
+    },
+    {
+      "name": "Mode 2",
+      "channels": 18
+    }
+  ],
+  "source": "qlcplus"
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Platinum Seven",
+  "brand": "Elation",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Basic",
+      "channels": 24
+    },
+    {
+      "name": "Standard",
+      "channels": 31
+    },
+    {
+      "name": "Extended",
+      "channels": 40
+    }
+  ],
+  "source": "ofl"
+}

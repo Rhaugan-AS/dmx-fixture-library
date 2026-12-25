@@ -1,0 +1,16 @@
+{
+  "name": "BEAM FURY-1",
+  "brand": "Briteq",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "12ch",
+      "channels": 12
+    },
+    {
+      "name": "14ch",
+      "channels": 14
+    }
+  ],
+  "source": "ofl"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Revo 3",
+  "brand": "American DJ",
+  "category": "Flower",
+  "modes": [
+    {
+      "name": "Standard",
+      "channels": 4
+    },
+    {
+      "name": "Pattern",
+      "channels": 4
+    }
+  ],
+  "source": "qlcplus"
+}

@@ -1,0 +1,28 @@
+{
+  "name": "FLAT PRO 7",
+  "brand": "cameo",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "2 Channel Macro",
+      "channels": 2
+    },
+    {
+      "name": "3 Channel Macro",
+      "channels": 3
+    },
+    {
+      "name": "3 Channel RGB",
+      "channels": 3
+    },
+    {
+      "name": "5 Channel RGBWA",
+      "channels": 5
+    },
+    {
+      "name": "8 Channel",
+      "channels": 8
+    }
+  ],
+  "source": "qlcplus"
+}

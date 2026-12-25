@@ -1,0 +1,12 @@
+{
+  "name": "FM3000 PRO",
+  "brand": "Involight",
+  "category": "Smoke",
+  "modes": [
+    {
+      "name": "Normal",
+      "channels": 1
+    }
+  ],
+  "source": "qlcplus"
+}

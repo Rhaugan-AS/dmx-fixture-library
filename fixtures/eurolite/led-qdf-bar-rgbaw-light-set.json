@@ -1,0 +1,20 @@
+{
+  "name": "LED QDF-Bar RGBAW Light Set",
+  "brand": "Eurolite",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "23 Channel",
+      "channels": 23
+    },
+    {
+      "name": "4 Channel",
+      "channels": 4
+    },
+    {
+      "name": "7 Channel",
+      "channels": 7
+    }
+  ],
+  "source": "qlcplus"
+}

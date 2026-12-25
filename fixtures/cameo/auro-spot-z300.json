@@ -1,0 +1,16 @@
+{
+  "name": "Auro Spot Z300",
+  "brand": "cameo",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "17ch",
+      "channels": 17
+    },
+    {
+      "name": "20ch",
+      "channels": 20
+    }
+  ],
+  "source": "ofl"
+}

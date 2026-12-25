@@ -1,0 +1,12 @@
+{
+  "name": "PL-E60D",
+  "brand": "Swit",
+  "category": "Other",
+  "modes": [
+    {
+      "name": "normal",
+      "channels": 2
+    }
+  ],
+  "source": "ofl"
+}

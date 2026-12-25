@@ -1,0 +1,12 @@
+{
+  "name": "Ultra Scan LED",
+  "brand": "Equinox",
+  "category": "Scanner",
+  "modes": [
+    {
+      "name": "Default",
+      "channels": 8
+    }
+  ],
+  "source": "qlcplus"
+}

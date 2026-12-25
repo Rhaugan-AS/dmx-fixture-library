@@ -1,0 +1,16 @@
+{
+  "name": "Intimidator Trio",
+  "brand": "Chauvet",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "30 Channel",
+      "channels": 30
+    },
+    {
+      "name": "15 Channel",
+      "channels": 15
+    }
+  ],
+  "source": "qlcplus"
+}

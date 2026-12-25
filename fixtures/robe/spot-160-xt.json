@@ -1,0 +1,24 @@
+{
+  "name": "Spot 160 XT",
+  "brand": "Robe",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "1st",
+      "channels": 9
+    },
+    {
+      "name": "2nd",
+      "channels": 9
+    },
+    {
+      "name": "3rd",
+      "channels": 7
+    },
+    {
+      "name": "4th",
+      "channels": 6
+    }
+  ],
+  "source": "ofl"
+}

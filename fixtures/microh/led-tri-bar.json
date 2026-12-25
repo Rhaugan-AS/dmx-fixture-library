@@ -1,0 +1,20 @@
+{
+  "name": "LED Tri Bar",
+  "brand": "Microh",
+  "category": "Pixel Bar",
+  "modes": [
+    {
+      "name": "A (3-channel)",
+      "channels": 3
+    },
+    {
+      "name": "F (6-channel)",
+      "channels": 6
+    },
+    {
+      "name": "P (54-channel)",
+      "channels": 54
+    }
+  ],
+  "source": "qlcplus"
+}

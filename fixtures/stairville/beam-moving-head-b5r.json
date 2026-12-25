@@ -1,0 +1,16 @@
+{
+  "name": "Beam Moving Head B5R",
+  "brand": "Stairville",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "17-channel",
+      "channels": 17
+    },
+    {
+      "name": "16-channel",
+      "channels": 16
+    }
+  ],
+  "source": "qlcplus"
+}

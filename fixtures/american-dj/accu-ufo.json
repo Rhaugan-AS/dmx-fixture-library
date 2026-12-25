@@ -1,0 +1,12 @@
+{
+  "name": "Accu UFO",
+  "brand": "American DJ",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "10-CH Mode",
+      "channels": 10
+    }
+  ],
+  "source": "qlcplus"
+}

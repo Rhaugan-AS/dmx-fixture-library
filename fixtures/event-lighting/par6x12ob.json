@@ -1,0 +1,16 @@
+{
+  "name": "PAR6x12OB",
+  "brand": "Event Lighting",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "6 Channel",
+      "channels": 6
+    },
+    {
+      "name": "10 Channel",
+      "channels": 10
+    }
+  ],
+  "source": "qlcplus"
+}

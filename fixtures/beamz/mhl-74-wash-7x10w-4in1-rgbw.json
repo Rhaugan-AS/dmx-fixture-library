@@ -1,0 +1,16 @@
+{
+  "name": "MHL-74 Wash 7x10W 4in1 RGBW",
+  "brand": "BeamZ",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "12 Channel",
+      "channels": 12
+    },
+    {
+      "name": "7 Channel",
+      "channels": 7
+    }
+  ],
+  "source": "qlcplus"
+}

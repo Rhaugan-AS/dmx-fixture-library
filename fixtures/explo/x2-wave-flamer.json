@@ -1,0 +1,12 @@
+{
+  "name": "X2 Wave Flamer",
+  "brand": "Explo",
+  "category": "Effect",
+  "modes": [
+    {
+      "name": "6ch",
+      "channels": 6
+    }
+  ],
+  "source": "ofl"
+}

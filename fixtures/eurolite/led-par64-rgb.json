@@ -1,0 +1,12 @@
+{
+  "name": "LED PAR64 RGB",
+  "brand": "Eurolite",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "Normal",
+      "channels": 5
+    }
+  ],
+  "source": "qlcplus"
+}

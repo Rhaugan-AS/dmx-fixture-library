@@ -1,0 +1,16 @@
+{
+  "name": "ThinTri64",
+  "brand": "Venue",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "8ch",
+      "channels": 8
+    },
+    {
+      "name": "3ch",
+      "channels": 3
+    }
+  ],
+  "source": "ofl"
+}

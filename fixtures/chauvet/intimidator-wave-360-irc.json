@@ -1,0 +1,16 @@
+{
+  "name": "Intimidator Wave 360 IRC",
+  "brand": "Chauvet",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "33 ch.",
+      "channels": 33
+    },
+    {
+      "name": "17 ch.",
+      "channels": 17
+    }
+  ],
+  "source": "qlcplus"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "LED Spot 100W",
+  "brand": "Shehds",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "14 Channel",
+      "channels": 14
+    }
+  ],
+  "source": "qlcplus"
+}

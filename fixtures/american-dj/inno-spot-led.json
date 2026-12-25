@@ -1,0 +1,12 @@
+{
+  "name": "Inno Spot LED",
+  "brand": "American DJ",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "10 channel mode",
+      "channels": 10
+    }
+  ],
+  "source": "qlcplus"
+}

@@ -1,0 +1,24 @@
+{
+  "name": "Onyx",
+  "brand": "Prolights",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "10 Channels - Basic 8 Bit",
+      "channels": 10
+    },
+    {
+      "name": "12 Channels - Basic 16 Bit",
+      "channels": 12
+    },
+    {
+      "name": "13 Channels - Standard",
+      "channels": 13
+    },
+    {
+      "name": "16 Channels - Extended",
+      "channels": 16
+    }
+  ],
+  "source": "qlcplus"
+}

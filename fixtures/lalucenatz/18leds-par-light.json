@@ -1,0 +1,16 @@
+{
+  "name": "18LEDs Par Light",
+  "brand": "LaluceNatz",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "4ch",
+      "channels": 4
+    },
+    {
+      "name": "7ch",
+      "channels": 7
+    }
+  ],
+  "source": "ofl"
+}

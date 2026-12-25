@@ -1,0 +1,16 @@
+{
+  "name": "SuperSharpy",
+  "brand": "Clay Paky",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Vector",
+      "channels": 28
+    },
+    {
+      "name": "Standard",
+      "channels": 24
+    }
+  ],
+  "source": "qlcplus"
+}

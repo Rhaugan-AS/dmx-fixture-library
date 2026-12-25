@@ -1,0 +1,16 @@
+{
+  "name": "Moving Wash 5X15 Speed",
+  "brand": "BoomToneDJ",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "5 Channel",
+      "channels": 5
+    },
+    {
+      "name": "14 Channel",
+      "channels": 14
+    }
+  ],
+  "source": "qlcplus"
+}

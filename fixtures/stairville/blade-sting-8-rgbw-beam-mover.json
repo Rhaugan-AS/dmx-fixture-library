@@ -1,0 +1,24 @@
+{
+  "name": "Blade Sting 8 RGBW Beam Mover",
+  "brand": "Stairville",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "44 channel",
+      "channels": 44
+    },
+    {
+      "name": "40 channel",
+      "channels": 40
+    },
+    {
+      "name": "16 channel",
+      "channels": 16
+    },
+    {
+      "name": "12 channel",
+      "channels": 12
+    }
+  ],
+  "source": "qlcplus"
+}

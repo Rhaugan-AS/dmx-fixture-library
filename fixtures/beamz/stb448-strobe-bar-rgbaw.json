@@ -1,0 +1,28 @@
+{
+  "name": "STB448 Strobe Bar RGBAW",
+  "brand": "BeamZ",
+  "category": "Pixel Bar",
+  "modes": [
+    {
+      "name": "7 Channel",
+      "channels": 7
+    },
+    {
+      "name": "13 Channel",
+      "channels": 13
+    },
+    {
+      "name": "82 Channel",
+      "channels": 82
+    },
+    {
+      "name": "130 Channel",
+      "channels": 130
+    },
+    {
+      "name": "135 Channel",
+      "channels": 135
+    }
+  ],
+  "source": "qlcplus"
+}

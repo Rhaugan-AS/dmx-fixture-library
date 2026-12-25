@@ -1,0 +1,12 @@
+{
+  "name": "Radical II",
+  "brand": "BeamZ",
+  "category": "Scanner",
+  "modes": [
+    {
+      "name": "Default",
+      "channels": 4
+    }
+  ],
+  "source": "qlcplus"
+}

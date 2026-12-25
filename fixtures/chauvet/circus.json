@@ -1,0 +1,12 @@
+{
+  "name": "Circus",
+  "brand": "Chauvet",
+  "category": "Flower",
+  "modes": [
+    {
+      "name": "Mode 1",
+      "channels": 3
+    }
+  ],
+  "source": "qlcplus"
+}

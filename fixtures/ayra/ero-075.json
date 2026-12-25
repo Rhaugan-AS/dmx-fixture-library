@@ -1,0 +1,12 @@
+{
+  "name": "ERO 075",
+  "brand": "Ayra",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Default",
+      "channels": 14
+    }
+  ],
+  "source": "qlcplus"
+}

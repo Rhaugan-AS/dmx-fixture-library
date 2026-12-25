@@ -1,0 +1,12 @@
+{
+  "name": "CX-10 Extreme",
+  "brand": "Martin",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "Standard",
+      "channels": 10
+    }
+  ],
+  "source": "qlcplus"
+}

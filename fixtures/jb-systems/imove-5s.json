@@ -1,0 +1,16 @@
+{
+  "name": "iMove 5S",
+  "brand": "JB Systems",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "no",
+      "channels": 5
+    },
+    {
+      "name": "SC",
+      "channels": 5
+    }
+  ],
+  "source": "ofl"
+}

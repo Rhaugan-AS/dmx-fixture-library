@@ -1,0 +1,32 @@
+{
+  "name": "IntenZ CB-150",
+  "brand": "Ayra",
+  "category": "Pixel Bar",
+  "modes": [
+    {
+      "name": "1 channel",
+      "channels": 1
+    },
+    {
+      "name": "3 channel",
+      "channels": 3
+    },
+    {
+      "name": "5 channel",
+      "channels": 5
+    },
+    {
+      "name": "7 channel",
+      "channels": 7
+    },
+    {
+      "name": "15 channel",
+      "channels": 15
+    },
+    {
+      "name": "18 channel",
+      "channels": 18
+    }
+  ],
+  "source": "qlcplus"
+}

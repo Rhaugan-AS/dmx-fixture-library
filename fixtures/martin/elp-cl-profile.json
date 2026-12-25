@@ -1,0 +1,20 @@
+{
+  "name": "ELP-CL Profile",
+  "brand": "Martin",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "1 Channel",
+      "channels": 1
+    },
+    {
+      "name": "10 Channel",
+      "channels": 10
+    },
+    {
+      "name": "17 Channel",
+      "channels": 17
+    }
+  ],
+  "source": "qlcplus"
+}

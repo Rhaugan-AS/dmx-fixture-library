@@ -1,0 +1,12 @@
+{
+  "name": "LedSpot 90 (SI-052)",
+  "brand": "Color Imagination",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "15 Channel",
+      "channels": 15
+    }
+  ],
+  "source": "qlcplus"
+}

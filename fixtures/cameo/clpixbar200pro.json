@@ -1,0 +1,36 @@
+{
+  "name": "CLPIXBAR200PRO",
+  "brand": "cameo",
+  "category": "Pixel Bar",
+  "modes": [
+    {
+      "name": "2-CH",
+      "channels": 2
+    },
+    {
+      "name": "3-CH 1",
+      "channels": 3
+    },
+    {
+      "name": "3-CH 2",
+      "channels": 3
+    },
+    {
+      "name": "5-CH",
+      "channels": 5
+    },
+    {
+      "name": "9-CH",
+      "channels": 9
+    },
+    {
+      "name": "38-CH",
+      "channels": 38
+    },
+    {
+      "name": "42-CH",
+      "channels": 42
+    }
+  ],
+  "source": "qlcplus"
+}

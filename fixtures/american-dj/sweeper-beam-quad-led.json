@@ -1,0 +1,24 @@
+{
+  "name": "Sweeper Beam Quad LED",
+  "brand": "American DJ",
+  "category": "Pixel Bar",
+  "modes": [
+    {
+      "name": "1 Channel",
+      "channels": 1
+    },
+    {
+      "name": "6 Channel",
+      "channels": 6
+    },
+    {
+      "name": "35 Channel",
+      "channels": 35
+    },
+    {
+      "name": "39 Channels mode",
+      "channels": 39
+    }
+  ],
+  "source": "qlcplus"
+}

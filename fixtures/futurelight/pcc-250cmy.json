@@ -1,0 +1,12 @@
+{
+  "name": "PCC-250CMY",
+  "brand": "Futurelight",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "Mode 1",
+      "channels": 12
+    }
+  ],
+  "source": "qlcplus"
+}

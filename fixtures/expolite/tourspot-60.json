@@ -1,0 +1,12 @@
+{
+  "name": "TourSpot 60",
+  "brand": "Expolite",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "12 Channel",
+      "channels": 12
+    }
+  ],
+  "source": "qlcplus"
+}

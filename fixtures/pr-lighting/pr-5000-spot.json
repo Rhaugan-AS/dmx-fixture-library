@@ -1,0 +1,20 @@
+{
+  "name": "PR 5000 Spot",
+  "brand": "PR LIGHTING",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Extented Mode",
+      "channels": 38
+    },
+    {
+      "name": "Standard Mode",
+      "channels": 31
+    },
+    {
+      "name": "Short Mode",
+      "channels": 25
+    }
+  ],
+  "source": "qlcplus"
+}

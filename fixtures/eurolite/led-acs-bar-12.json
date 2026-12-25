@@ -1,0 +1,16 @@
+{
+  "name": "LED ACS BAR-12",
+  "brand": "Eurolite",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "3 channel",
+      "channels": 3
+    },
+    {
+      "name": "5 channel",
+      "channels": 5
+    }
+  ],
+  "source": "qlcplus"
+}

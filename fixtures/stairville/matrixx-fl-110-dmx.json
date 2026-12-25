@@ -1,0 +1,12 @@
+{
+  "name": "Matrixx FL-110 DMX",
+  "brand": "Stairville",
+  "category": "Flower",
+  "modes": [
+    {
+      "name": "3 channel",
+      "channels": 3
+    }
+  ],
+  "source": "qlcplus"
+}

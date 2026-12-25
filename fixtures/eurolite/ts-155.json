@@ -1,0 +1,12 @@
+{
+  "name": "TS-155",
+  "brand": "Eurolite",
+  "category": "Scanner",
+  "modes": [
+    {
+      "name": "Normal",
+      "channels": 6
+    }
+  ],
+  "source": "qlcplus"
+}

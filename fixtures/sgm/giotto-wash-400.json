@@ -1,0 +1,12 @@
+{
+  "name": "Giotto Wash 400",
+  "brand": "SGM",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Mode 1",
+      "channels": 18
+    }
+  ],
+  "source": "qlcplus"
+}

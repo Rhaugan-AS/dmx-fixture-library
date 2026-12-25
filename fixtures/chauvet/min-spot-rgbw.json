@@ -1,0 +1,16 @@
+{
+  "name": "MiN Spot RGBW",
+  "brand": "Chauvet",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "14 Channel",
+      "channels": 14
+    },
+    {
+      "name": "6 Channel",
+      "channels": 6
+    }
+  ],
+  "source": "qlcplus"
+}

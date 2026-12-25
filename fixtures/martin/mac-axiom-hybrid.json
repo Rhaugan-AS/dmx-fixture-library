@@ -1,0 +1,12 @@
+{
+  "name": "MAC Axiom Hybrid",
+  "brand": "Martin",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "std",
+      "channels": 23
+    }
+  ],
+  "source": "ofl"
+}

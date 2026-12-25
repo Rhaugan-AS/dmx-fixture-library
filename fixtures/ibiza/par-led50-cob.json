@@ -1,0 +1,12 @@
+{
+  "name": "PAR LED50-COB",
+  "brand": "Ibiza",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "Default",
+      "channels": 9
+    }
+  ],
+  "source": "qlcplus"
+}

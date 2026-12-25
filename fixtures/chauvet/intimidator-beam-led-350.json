@@ -1,0 +1,16 @@
+{
+  "name": "Intimidator Beam LED 350",
+  "brand": "Chauvet",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Advanced",
+      "channels": 14
+    },
+    {
+      "name": "Basic",
+      "channels": 8
+    }
+  ],
+  "source": "qlcplus"
+}

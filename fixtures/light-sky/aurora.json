@@ -1,0 +1,12 @@
+{
+  "name": "Aurora",
+  "brand": "LIGHT SKY",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "33ch",
+      "channels": 33
+    }
+  ],
+  "source": "ofl"
+}

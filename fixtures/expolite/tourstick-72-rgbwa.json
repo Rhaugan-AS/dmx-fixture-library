@@ -1,0 +1,40 @@
+{
+  "name": "TourStick 72 RGBWA",
+  "brand": "Expolite",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "ARC2+S",
+      "channels": 7
+    },
+    {
+      "name": "ARC1+D",
+      "channels": 4
+    },
+    {
+      "name": "ARC2",
+      "channels": 5
+    },
+    {
+      "name": "ARC2+D",
+      "channels": 6
+    },
+    {
+      "name": "HSV",
+      "channels": 3
+    },
+    {
+      "name": "ARC1",
+      "channels": 3
+    },
+    {
+      "name": "Block1",
+      "channels": 9
+    },
+    {
+      "name": "Block2",
+      "channels": 15
+    }
+  ],
+  "source": "qlcplus"
+}

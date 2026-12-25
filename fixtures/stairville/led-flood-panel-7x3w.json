@@ -1,0 +1,20 @@
+{
+  "name": "LED Flood Panel 7x3W",
+  "brand": "Stairville",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "3-channel",
+      "channels": 3
+    },
+    {
+      "name": "4-channel",
+      "channels": 4
+    },
+    {
+      "name": "8-channel",
+      "channels": 8
+    }
+  ],
+  "source": "qlcplus"
+}

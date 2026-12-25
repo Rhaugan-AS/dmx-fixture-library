@@ -1,0 +1,20 @@
+{
+  "name": "Katana",
+  "brand": "DTS",
+  "category": "Pixel Bar",
+  "modes": [
+    {
+      "name": "Chase",
+      "channels": 24
+    },
+    {
+      "name": "Standard",
+      "channels": 16
+    },
+    {
+      "name": "Extended",
+      "channels": 64
+    }
+  ],
+  "source": "qlcplus"
+}

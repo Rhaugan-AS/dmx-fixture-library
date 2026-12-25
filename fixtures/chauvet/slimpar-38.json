@@ -1,0 +1,16 @@
+{
+  "name": "SlimPAR 38",
+  "brand": "Chauvet",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "3 channel",
+      "channels": 3
+    },
+    {
+      "name": "7 channel",
+      "channels": 7
+    }
+  ],
+  "source": "qlcplus"
+}

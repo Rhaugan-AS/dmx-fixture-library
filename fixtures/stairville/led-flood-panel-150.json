@@ -1,0 +1,20 @@
+{
+  "name": "LED Flood Panel 150",
+  "brand": "Stairville",
+  "category": "Blinder",
+  "modes": [
+    {
+      "name": "3ch",
+      "channels": 3
+    },
+    {
+      "name": "4ch",
+      "channels": 4
+    },
+    {
+      "name": "8ch",
+      "channels": 8
+    }
+  ],
+  "source": "ofl"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Rush MH3",
+  "brand": "Martin",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "1",
+      "channels": 19
+    }
+  ],
+  "source": "qlcplus"
+}

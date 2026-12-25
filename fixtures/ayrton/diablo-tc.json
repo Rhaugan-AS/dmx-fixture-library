@@ -1,0 +1,20 @@
+{
+  "name": "Diablo-TC",
+  "brand": "Ayrton",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "std",
+      "channels": 36
+    },
+    {
+      "name": "bas",
+      "channels": 34
+    },
+    {
+      "name": "ext",
+      "channels": 56
+    }
+  ],
+  "source": "ofl"
+}

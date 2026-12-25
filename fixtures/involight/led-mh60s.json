@@ -1,0 +1,16 @@
+{
+  "name": "LED MH60S",
+  "brand": "Involight",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Mode 14 ch",
+      "channels": 14
+    },
+    {
+      "name": "Mode 8 ch",
+      "channels": 8
+    }
+  ],
+  "source": "qlcplus"
+}

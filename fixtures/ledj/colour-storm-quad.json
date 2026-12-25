@@ -1,0 +1,48 @@
+{
+  "name": "Colour Storm Quad",
+  "brand": "LEDJ",
+  "category": "Pixel Bar",
+  "modes": [
+    {
+      "name": "4 channel",
+      "channels": 4
+    },
+    {
+      "name": "6 channel",
+      "channels": 6
+    },
+    {
+      "name": "7 channel",
+      "channels": 7
+    },
+    {
+      "name": "8 channel",
+      "channels": 8
+    },
+    {
+      "name": "11 channel",
+      "channels": 11
+    },
+    {
+      "name": "16 channel",
+      "channels": 16
+    },
+    {
+      "name": "19 channel",
+      "channels": 19
+    },
+    {
+      "name": "32 channel",
+      "channels": 32
+    },
+    {
+      "name": "64 channel",
+      "channels": 64
+    },
+    {
+      "name": "67 channel",
+      "channels": 67
+    }
+  ],
+  "source": "qlcplus"
+}

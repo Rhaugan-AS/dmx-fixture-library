@@ -1,0 +1,28 @@
+{
+  "name": "Hotbox 5 RGBAW",
+  "brand": "Blizzard Lighting",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "10 Channel Mode",
+      "channels": 10
+    },
+    {
+      "name": "9 Channel Mode",
+      "channels": 9
+    },
+    {
+      "name": "7 Channel Mode",
+      "channels": 7
+    },
+    {
+      "name": "5 Channel Mode",
+      "channels": 5
+    },
+    {
+      "name": "3 Channel Mode",
+      "channels": 3
+    }
+  ],
+  "source": "qlcplus"
+}

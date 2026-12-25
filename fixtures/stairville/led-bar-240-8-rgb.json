@@ -1,0 +1,20 @@
+{
+  "name": "LED Bar 240/8 RGB",
+  "brand": "Stairville",
+  "category": "Pixel Bar",
+  "modes": [
+    {
+      "name": "24-channel",
+      "channels": 24
+    },
+    {
+      "name": "2-channel",
+      "channels": 2
+    },
+    {
+      "name": "5-channel",
+      "channels": 5
+    }
+  ],
+  "source": "qlcplus"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Mini Par 12",
+  "brand": "Solena",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "5ch",
+      "channels": 5
+    },
+    {
+      "name": "8ch",
+      "channels": 8
+    }
+  ],
+  "source": "ofl"
+}

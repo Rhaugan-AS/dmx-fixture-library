@@ -1,0 +1,12 @@
+{
+  "name": "Starball LED DMX",
+  "brand": "American DJ",
+  "category": "Flower",
+  "modes": [
+    {
+      "name": "Standard",
+      "channels": 2
+    }
+  ],
+  "source": "qlcplus"
+}

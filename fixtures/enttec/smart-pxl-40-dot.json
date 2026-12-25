@@ -1,0 +1,16 @@
+{
+  "name": "SMART PXL 40 Dot",
+  "brand": "ENTTEC",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "8-bit - RGB",
+      "channels": 3
+    },
+    {
+      "name": "16-bit - RGB",
+      "channels": 6
+    }
+  ],
+  "source": "qlcplus"
+}

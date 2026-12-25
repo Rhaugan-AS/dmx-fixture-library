@@ -1,0 +1,40 @@
+{
+  "name": "Gesture Beam/Wash 102",
+  "brand": "MARQ",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "22 channel (Beam)",
+      "channels": 22
+    },
+    {
+      "name": "22 channel (Wash)",
+      "channels": 22
+    },
+    {
+      "name": "15 channel (Beam)",
+      "channels": 15
+    },
+    {
+      "name": "15 channel (Wash)",
+      "channels": 15
+    },
+    {
+      "name": "7 channel (Beam)",
+      "channels": 7
+    },
+    {
+      "name": "7 channel (Wash)",
+      "channels": 7
+    },
+    {
+      "name": "3 channel (Beam)",
+      "channels": 3
+    },
+    {
+      "name": "3 channel (Wash)",
+      "channels": 3
+    }
+  ],
+  "source": "qlcplus"
+}

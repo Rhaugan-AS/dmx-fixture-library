@@ -1,0 +1,20 @@
+{
+  "name": "LED 200W RGB FLASH",
+  "brand": "Shehds",
+  "category": "Pixel Bar",
+  "modes": [
+    {
+      "name": "9 channels",
+      "channels": 9
+    },
+    {
+      "name": "3 Channel",
+      "channels": 3
+    },
+    {
+      "name": "24 Channel",
+      "channels": 24
+    }
+  ],
+  "source": "qlcplus"
+}

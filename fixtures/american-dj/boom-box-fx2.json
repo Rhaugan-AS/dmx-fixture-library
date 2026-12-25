@@ -1,0 +1,16 @@
+{
+  "name": "Boom Box Fx2",
+  "brand": "American DJ",
+  "category": "Laser",
+  "modes": [
+    {
+      "name": "3ch",
+      "channels": 3
+    },
+    {
+      "name": "19ch",
+      "channels": 19
+    }
+  ],
+  "source": "ofl"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "LED PAR 64 Tri-C",
+  "brand": "Chauvet",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "7 Channels",
+      "channels": 7
+    },
+    {
+      "name": "3 Channels",
+      "channels": 3
+    }
+  ],
+  "source": "qlcplus"
+}

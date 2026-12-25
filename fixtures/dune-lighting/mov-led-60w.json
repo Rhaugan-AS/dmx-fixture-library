@@ -1,0 +1,12 @@
+{
+  "name": "MOV-LED/60W",
+  "brand": "Dune Lighting",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "12 channels",
+      "channels": 12
+    }
+  ],
+  "source": "qlcplus"
+}

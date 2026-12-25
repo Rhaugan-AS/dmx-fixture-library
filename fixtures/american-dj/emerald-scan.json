@@ -1,0 +1,12 @@
+{
+  "name": "Emerald Scan",
+  "brand": "American DJ",
+  "category": "Scanner",
+  "modes": [
+    {
+      "name": "4 Channel",
+      "channels": 4
+    }
+  ],
+  "source": "qlcplus"
+}

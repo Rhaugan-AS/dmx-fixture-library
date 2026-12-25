@@ -1,0 +1,16 @@
+{
+  "name": "Vizi Beam 5RX",
+  "brand": "American DJ",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "19 Channel",
+      "channels": 19
+    },
+    {
+      "name": "15 Channel",
+      "channels": 16
+    }
+  ],
+  "source": "qlcplus"
+}

@@ -1,0 +1,40 @@
+{
+  "name": "WLED",
+  "brand": "WLED",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "rgb",
+      "channels": 3
+    },
+    {
+      "name": "rgbw",
+      "channels": 4
+    },
+    {
+      "name": "drgb",
+      "channels": 4
+    },
+    {
+      "name": "drgbw",
+      "channels": 5
+    },
+    {
+      "name": "effect",
+      "channels": 15
+    },
+    {
+      "name": "effwht",
+      "channels": 18
+    },
+    {
+      "name": "effrgb",
+      "channels": 11
+    },
+    {
+      "name": "preset",
+      "channels": 2
+    }
+  ],
+  "source": "ofl"
+}

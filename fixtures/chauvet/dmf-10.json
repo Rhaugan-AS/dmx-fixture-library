@@ -1,0 +1,12 @@
+{
+  "name": "DMF-10",
+  "brand": "Chauvet",
+  "category": "Flower",
+  "modes": [
+    {
+      "name": "Default",
+      "channels": 6
+    }
+  ],
+  "source": "qlcplus"
+}

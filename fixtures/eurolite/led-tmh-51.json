@@ -1,0 +1,20 @@
+{
+  "name": "LED TMH-51",
+  "brand": "Eurolite",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "16 Channel",
+      "channels": 16
+    },
+    {
+      "name": "21 Channel",
+      "channels": 21
+    },
+    {
+      "name": "23 Channel",
+      "channels": 23
+    }
+  ],
+  "source": "qlcplus"
+}

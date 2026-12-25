@@ -1,0 +1,36 @@
+{
+  "name": "SBL3000",
+  "brand": "Involight",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "15 channel (d-P.6)",
+      "channels": 15
+    },
+    {
+      "name": "14 channel (d-P.4)",
+      "channels": 14
+    },
+    {
+      "name": "8 channel (d-P.3)",
+      "channels": 8
+    },
+    {
+      "name": "7 channel (d-P.7)",
+      "channels": 7
+    },
+    {
+      "name": "4 channel (d-P.2)",
+      "channels": 4
+    },
+    {
+      "name": "3 channel (d-P.1)",
+      "channels": 3
+    },
+    {
+      "name": "2 channel (d-P.5)",
+      "channels": 2
+    }
+  ],
+  "source": "qlcplus"
+}

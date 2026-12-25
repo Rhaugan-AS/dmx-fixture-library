@@ -1,0 +1,12 @@
+{
+  "name": "Stryder SFB150",
+  "brand": "Ikan",
+  "category": "Other",
+  "modes": [
+    {
+      "name": "Default",
+      "channels": 2
+    }
+  ],
+  "source": "ofl"
+}

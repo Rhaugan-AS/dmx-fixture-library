@@ -1,0 +1,12 @@
+{
+  "name": "DMX Superstrobe 2700",
+  "brand": "Eurolite",
+  "category": "Strobe",
+  "modes": [
+    {
+      "name": "Normal",
+      "channels": 2
+    }
+  ],
+  "source": "qlcplus"
+}

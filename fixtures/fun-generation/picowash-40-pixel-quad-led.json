@@ -1,0 +1,24 @@
+{
+  "name": "PicoWash 40 Pixel Quad LED",
+  "brand": "Fun Generation",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "3ch",
+      "channels": 3
+    },
+    {
+      "name": "8ch",
+      "channels": 8
+    },
+    {
+      "name": "13ch",
+      "channels": 13
+    },
+    {
+      "name": "25ch",
+      "channels": 25
+    }
+  ],
+  "source": "ofl"
+}

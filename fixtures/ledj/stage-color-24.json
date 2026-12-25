@@ -1,0 +1,24 @@
+{
+  "name": "Stage Color 24",
+  "brand": "LEDJ",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "6 channel",
+      "channels": 6
+    },
+    {
+      "name": "9 channel",
+      "channels": 9
+    },
+    {
+      "name": "15 channel",
+      "channels": 15
+    },
+    {
+      "name": "27 channel",
+      "channels": 27
+    }
+  ],
+  "source": "qlcplus"
+}

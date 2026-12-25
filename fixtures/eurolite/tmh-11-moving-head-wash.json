@@ -1,0 +1,12 @@
+{
+  "name": "TMH-11 Moving-Head Wash",
+  "brand": "Eurolite",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Standard",
+      "channels": 12
+    }
+  ],
+  "source": "qlcplus"
+}

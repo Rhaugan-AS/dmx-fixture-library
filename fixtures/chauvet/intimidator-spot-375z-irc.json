@@ -1,0 +1,16 @@
+{
+  "name": "Intimidator Spot 375Z IRC",
+  "brand": "Chauvet",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "15 channel",
+      "channels": 15
+    },
+    {
+      "name": "9 channel",
+      "channels": 9
+    }
+  ],
+  "source": "qlcplus"
+}

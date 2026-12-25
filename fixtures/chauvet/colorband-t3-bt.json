@@ -1,0 +1,20 @@
+{
+  "name": "COLORband T3 BT",
+  "brand": "Chauvet",
+  "category": "Pixel Bar",
+  "modes": [
+    {
+      "name": "13 Channel",
+      "channels": 13
+    },
+    {
+      "name": "5 Channel",
+      "channels": 5
+    },
+    {
+      "name": "3 Channel",
+      "channels": 3
+    }
+  ],
+  "source": "qlcplus"
+}

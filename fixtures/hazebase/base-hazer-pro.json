@@ -1,0 +1,12 @@
+{
+  "name": "base*hazer*pro",
+  "brand": "Hazebase",
+  "category": "Hazer",
+  "modes": [
+    {
+      "name": "2ch",
+      "channels": 2
+    }
+  ],
+  "source": "ofl"
+}

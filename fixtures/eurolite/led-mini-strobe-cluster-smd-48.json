@@ -1,0 +1,12 @@
+{
+  "name": "LED Mini Strobe Cluster SMD 48",
+  "brand": "Eurolite",
+  "category": "Strobe",
+  "modes": [
+    {
+      "name": "Default",
+      "channels": 3
+    }
+  ],
+  "source": "qlcplus"
+}

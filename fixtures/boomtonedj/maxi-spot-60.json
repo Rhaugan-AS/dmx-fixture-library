@@ -1,0 +1,16 @@
+{
+  "name": "Maxi Spot 60",
+  "brand": "BoomToneDJ",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "8 Channel",
+      "channels": 8
+    },
+    {
+      "name": "10 Channel",
+      "channels": 10
+    }
+  ],
+  "source": "qlcplus"
+}

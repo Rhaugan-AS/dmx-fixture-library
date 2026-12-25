@@ -1,0 +1,16 @@
+{
+  "name": "LM70",
+  "brand": "Betopper",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "9 Channel",
+      "channels": 9
+    },
+    {
+      "name": "14 Channel",
+      "channels": 14
+    }
+  ],
+  "source": "qlcplus"
+}

@@ -1,0 +1,24 @@
+{
+  "name": "SPC029",
+  "brand": "Electroconcept",
+  "category": "Pixel Bar",
+  "modes": [
+    {
+      "name": "d-p1 (4 CHS)",
+      "channels": 4
+    },
+    {
+      "name": "d-p2 (13 CHS)",
+      "channels": 13
+    },
+    {
+      "name": "d-p3 (25 CHS)",
+      "channels": 25
+    },
+    {
+      "name": "d-p4 (2 CHS)",
+      "channels": 2
+    }
+  ],
+  "source": "qlcplus"
+}

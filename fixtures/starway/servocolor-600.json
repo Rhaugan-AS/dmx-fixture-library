@@ -1,0 +1,16 @@
+{
+  "name": "Servocolor 600",
+  "brand": "Starway",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Advanced",
+      "channels": 15
+    },
+    {
+      "name": "Basic",
+      "channels": 11
+    }
+  ],
+  "source": "qlcplus"
+}

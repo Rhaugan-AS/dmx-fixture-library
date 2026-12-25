@@ -1,0 +1,16 @@
+{
+  "name": "ACT Fresnel 150 WW",
+  "brand": "Showtec",
+  "category": "Dimmer",
+  "modes": [
+    {
+      "name": "1 channel",
+      "channels": 1
+    },
+    {
+      "name": "2 channels",
+      "channels": 2
+    }
+  ],
+  "source": "qlcplus"
+}

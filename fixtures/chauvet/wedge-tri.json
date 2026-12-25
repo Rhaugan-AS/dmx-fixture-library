@@ -1,0 +1,16 @@
+{
+  "name": "Wedge Tri",
+  "brand": "Chauvet",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "DMX 3 Channels",
+      "channels": 3
+    },
+    {
+      "name": "DMX 7 Channels",
+      "channels": 8
+    }
+  ],
+  "source": "qlcplus"
+}

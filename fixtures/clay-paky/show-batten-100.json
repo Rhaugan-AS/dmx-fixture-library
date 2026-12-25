@@ -1,0 +1,20 @@
+{
+  "name": "Show-Batten 100",
+  "brand": "Clay Paky",
+  "category": "Pixel Bar",
+  "modes": [
+    {
+      "name": "18ch",
+      "channels": 18
+    },
+    {
+      "name": "48ch",
+      "channels": 48
+    },
+    {
+      "name": "58ch",
+      "channels": 58
+    }
+  ],
+  "source": "ofl"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "HZ-3",
+  "brand": "QTX",
+  "category": "Hazer",
+  "modes": [
+    {
+      "name": "Default",
+      "channels": 2
+    }
+  ],
+  "source": "qlcplus"
+}

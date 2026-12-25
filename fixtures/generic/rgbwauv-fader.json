@@ -1,0 +1,16 @@
+{
+  "name": "RGBWAUV Fader",
+  "brand": "Generic",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "8bit",
+      "channels": 6
+    },
+    {
+      "name": "16bit",
+      "channels": 12
+    }
+  ],
+  "source": "ofl"
+}

@@ -1,0 +1,20 @@
+{
+  "name": "JMS WEBB LED Wash Big Bee Eye 19X40W",
+  "brand": "Shehds",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "23 Channel",
+      "channels": 23
+    },
+    {
+      "name": "25 Channel",
+      "channels": 25
+    },
+    {
+      "name": "101 Channel",
+      "channels": 101
+    }
+  ],
+  "source": "qlcplus"
+}

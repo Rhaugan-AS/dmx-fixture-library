@@ -1,0 +1,12 @@
+{
+  "name": "Hurricane Haze 2",
+  "brand": "Chauvet",
+  "category": "Hazer",
+  "modes": [
+    {
+      "name": "Generic",
+      "channels": 2
+    }
+  ],
+  "source": "qlcplus"
+}

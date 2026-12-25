@@ -1,0 +1,24 @@
+{
+  "name": "LED Wall Wash 18x18W RGBWA+UV",
+  "brand": "Shehds",
+  "category": "Pixel Bar",
+  "modes": [
+    {
+      "name": "11 Channel",
+      "channels": 11
+    },
+    {
+      "name": "29 Channel",
+      "channels": 29
+    },
+    {
+      "name": "108 Channel",
+      "channels": 108
+    },
+    {
+      "name": "119 Channel",
+      "channels": 119
+    }
+  ],
+  "source": "qlcplus"
+}

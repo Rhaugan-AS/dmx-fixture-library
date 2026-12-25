@@ -1,0 +1,12 @@
+{
+  "name": "Vector Haze 1.0",
+  "brand": "lightmaXX",
+  "category": "Hazer",
+  "modes": [
+    {
+      "name": "2ch",
+      "channels": 2
+    }
+  ],
+  "source": "ofl"
+}

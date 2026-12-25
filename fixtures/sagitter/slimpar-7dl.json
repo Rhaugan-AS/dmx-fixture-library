@@ -1,0 +1,24 @@
+{
+  "name": "Slimpar 7DL",
+  "brand": "Sagitter",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "1 Channel",
+      "channels": 1
+    },
+    {
+      "name": "6 Channels",
+      "channels": 6
+    },
+    {
+      "name": "7 Channels",
+      "channels": 7
+    },
+    {
+      "name": "10 Channels",
+      "channels": 10
+    }
+  ],
+  "source": "qlcplus"
+}

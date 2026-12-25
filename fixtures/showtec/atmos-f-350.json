@@ -1,0 +1,12 @@
+{
+  "name": "Atmos F-350",
+  "brand": "Showtec",
+  "category": "Hazer",
+  "modes": [
+    {
+      "name": "Default",
+      "channels": 1
+    }
+  ],
+  "source": "qlcplus"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "WSM02/WSM03 MKII",
+  "brand": "Ayra",
+  "category": "Smoke",
+  "modes": [
+    {
+      "name": "WSM02",
+      "channels": 1
+    },
+    {
+      "name": "WSM03",
+      "channels": 1
+    }
+  ],
+  "source": "qlcplus"
+}

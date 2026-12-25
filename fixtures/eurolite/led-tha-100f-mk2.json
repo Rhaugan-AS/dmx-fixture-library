@@ -1,0 +1,16 @@
+{
+  "name": "LED THA-100F MK2",
+  "brand": "Eurolite",
+  "category": "Dimmer",
+  "modes": [
+    {
+      "name": "3ch",
+      "channels": 3
+    },
+    {
+      "name": "1ch",
+      "channels": 1
+    }
+  ],
+  "source": "ofl"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Easy Move XS HP Wash 7x8W RGBW",
+  "brand": "Varytec",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "8ch",
+      "channels": 8
+    },
+    {
+      "name": "13ch",
+      "channels": 13
+    }
+  ],
+  "source": "ofl"
+}

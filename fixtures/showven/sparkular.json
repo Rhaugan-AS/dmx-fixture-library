@@ -1,0 +1,12 @@
+{
+  "name": "Sparkular (BT01)",
+  "brand": "Showven",
+  "category": "Effect",
+  "modes": [
+    {
+      "name": "Default",
+      "channels": 2
+    }
+  ],
+  "source": "ofl"
+}

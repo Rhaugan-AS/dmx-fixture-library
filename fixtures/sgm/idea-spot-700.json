@@ -1,0 +1,32 @@
+{
+  "name": "Idea Spot 700",
+  "brand": "SGM",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Standard v1.1",
+      "channels": 25
+    },
+    {
+      "name": "Base v1.1",
+      "channels": 23
+    },
+    {
+      "name": "Extended v1.1",
+      "channels": 35
+    },
+    {
+      "name": "Standard v1.0",
+      "channels": 24
+    },
+    {
+      "name": "Base v1.0",
+      "channels": 22
+    },
+    {
+      "name": "Extended v1.0",
+      "channels": 34
+    }
+  ],
+  "source": "qlcplus"
+}

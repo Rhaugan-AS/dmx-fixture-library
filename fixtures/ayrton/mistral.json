@@ -1,0 +1,20 @@
+{
+  "name": "Mistral",
+  "brand": "Ayrton",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Standard",
+      "channels": 28
+    },
+    {
+      "name": "Basic",
+      "channels": 26
+    },
+    {
+      "name": "Extended",
+      "channels": 39
+    }
+  ],
+  "source": "qlcplus"
+}

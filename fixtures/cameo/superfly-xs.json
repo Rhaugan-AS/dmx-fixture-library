@@ -1,0 +1,16 @@
+{
+  "name": "Superfly XS",
+  "brand": "cameo",
+  "category": "Flower",
+  "modes": [
+    {
+      "name": "1-Channel",
+      "channels": 1
+    },
+    {
+      "name": "5-Channel",
+      "channels": 5
+    }
+  ],
+  "source": "qlcplus"
+}

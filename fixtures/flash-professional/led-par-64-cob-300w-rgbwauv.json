@@ -1,0 +1,20 @@
+{
+  "name": "LED PAR 64 COB 300W RGBWAUV",
+  "brand": "Flash Professional",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "8ch",
+      "channels": 8
+    },
+    {
+      "name": "10ch1",
+      "channels": 10
+    },
+    {
+      "name": "10ch2",
+      "channels": 10
+    }
+  ],
+  "source": "ofl"
+}

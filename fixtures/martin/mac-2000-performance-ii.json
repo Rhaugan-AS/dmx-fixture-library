@@ -1,0 +1,16 @@
+{
+  "name": "MAC 2000 Performance II",
+  "brand": "Martin",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "31 Channel - 16 Bit",
+      "channels": 31
+    },
+    {
+      "name": "28 Channel - 8 Bit",
+      "channels": 28
+    }
+  ],
+  "source": "qlcplus"
+}

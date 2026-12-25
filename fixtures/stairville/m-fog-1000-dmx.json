@@ -1,0 +1,12 @@
+{
+  "name": "M-Fog 1000 DMX",
+  "brand": "Stairville",
+  "category": "Smoke",
+  "modes": [
+    {
+      "name": "Standard",
+      "channels": 3
+    }
+  ],
+  "source": "qlcplus"
+}

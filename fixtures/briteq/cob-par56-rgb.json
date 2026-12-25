@@ -1,0 +1,20 @@
+{
+  "name": "COB PAR56 RGB",
+  "brand": "Briteq",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "5-Channel",
+      "channels": 5
+    },
+    {
+      "name": "3-Channel",
+      "channels": 3
+    },
+    {
+      "name": "4-Channel",
+      "channels": 4
+    }
+  ],
+  "source": "qlcplus"
+}

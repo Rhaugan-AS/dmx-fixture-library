@@ -1,0 +1,24 @@
+{
+  "name": "COLORpalette",
+  "brand": "Chauvet",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "6 Ch",
+      "channels": 6
+    },
+    {
+      "name": "9 Ch",
+      "channels": 9
+    },
+    {
+      "name": "15 Ch",
+      "channels": 15
+    },
+    {
+      "name": "27 Ch",
+      "channels": 27
+    }
+  ],
+  "source": "qlcplus"
+}

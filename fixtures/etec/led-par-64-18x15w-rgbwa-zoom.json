@@ -1,0 +1,36 @@
+{
+  "name": "LED PAR 64 18x15W RGBWA Zoom",
+  "brand": "ETEC",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "STAGE",
+      "channels": 13
+    },
+    {
+      "name": "ARC.1",
+      "channels": 6
+    },
+    {
+      "name": "ARC1.D",
+      "channels": 7
+    },
+    {
+      "name": "ARC.2",
+      "channels": 7
+    },
+    {
+      "name": "ARC2.D",
+      "channels": 8
+    },
+    {
+      "name": "ARC2.S",
+      "channels": 8
+    },
+    {
+      "name": "HSV",
+      "channels": 5
+    }
+  ],
+  "source": "qlcplus"
+}

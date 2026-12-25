@@ -1,0 +1,12 @@
+{
+  "name": "LED PAR64",
+  "brand": "Venue",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "Venue LED PAR64",
+      "channels": 6
+    }
+  ],
+  "source": "qlcplus"
+}

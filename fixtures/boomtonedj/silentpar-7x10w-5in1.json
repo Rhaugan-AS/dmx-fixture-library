@@ -1,0 +1,16 @@
+{
+  "name": "SilentPAR 7x10W 5in1",
+  "brand": "BoomToneDJ",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "5ch",
+      "channels": 5
+    },
+    {
+      "name": "9ch",
+      "channels": 9
+    }
+  ],
+  "source": "ofl"
+}

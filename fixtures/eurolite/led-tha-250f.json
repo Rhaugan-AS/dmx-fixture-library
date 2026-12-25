@@ -1,0 +1,12 @@
+{
+  "name": "LED THA-250F",
+  "brand": "Eurolite",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "3 Channel",
+      "channels": 3
+    }
+  ],
+  "source": "qlcplus"
+}

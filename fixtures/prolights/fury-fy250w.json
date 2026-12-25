@@ -1,0 +1,16 @@
+{
+  "name": "Fury FY250W",
+  "brand": "Prolights",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Advanced",
+      "channels": 15
+    },
+    {
+      "name": "Basic",
+      "channels": 6
+    }
+  ],
+  "source": "qlcplus"
+}

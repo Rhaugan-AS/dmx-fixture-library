@@ -1,0 +1,12 @@
+{
+  "name": "UrbanKolor",
+  "brand": "Starway",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "Standard",
+      "channels": 8
+    }
+  ],
+  "source": "qlcplus"
+}

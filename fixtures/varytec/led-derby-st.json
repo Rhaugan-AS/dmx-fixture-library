@@ -1,0 +1,16 @@
+{
+  "name": "LED Derby ST",
+  "brand": "Varytec",
+  "category": "Effect",
+  "modes": [
+    {
+      "name": "1 Channel",
+      "channels": 1
+    },
+    {
+      "name": "4 Channel",
+      "channels": 4
+    }
+  ],
+  "source": "qlcplus"
+}

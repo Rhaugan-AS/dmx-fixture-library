@@ -1,0 +1,12 @@
+{
+  "name": "HF-900 Haze Fogger",
+  "brand": "Stairville",
+  "category": "Hazer",
+  "modes": [
+    {
+      "name": "3 Channel",
+      "channels": 3
+    }
+  ],
+  "source": "qlcplus"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "XL35",
+  "brand": "TSSS",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "d mode",
+      "channels": 7
+    },
+    {
+      "name": "A mode",
+      "channels": 3
+    }
+  ],
+  "source": "qlcplus"
+}

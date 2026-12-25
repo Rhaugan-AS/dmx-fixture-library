@@ -1,0 +1,16 @@
+{
+  "name": "Mini Gobo Moving Head",
+  "brand": "Lixada",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "11 Channel",
+      "channels": 11
+    },
+    {
+      "name": "9 Channel",
+      "channels": 9
+    }
+  ],
+  "source": "qlcplus"
+}

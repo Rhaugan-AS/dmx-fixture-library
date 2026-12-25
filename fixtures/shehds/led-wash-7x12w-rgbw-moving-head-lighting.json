@@ -1,0 +1,16 @@
+{
+  "name": "LED Wash 7x12W RGBW Moving Head Lighting",
+  "brand": "Shehds",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "10 Channel",
+      "channels": 10
+    },
+    {
+      "name": "15 Channel",
+      "channels": 15
+    }
+  ],
+  "source": "qlcplus"
+}

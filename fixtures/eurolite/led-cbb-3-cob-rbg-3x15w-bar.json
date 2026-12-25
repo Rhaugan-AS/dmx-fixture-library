@@ -1,0 +1,28 @@
+{
+  "name": "LED CBB-3 COB RBG 3x15W Bar",
+  "brand": "Eurolite",
+  "category": "Pixel Bar",
+  "modes": [
+    {
+      "name": "3-Channel",
+      "channels": 3
+    },
+    {
+      "name": "9-Channel",
+      "channels": 9
+    },
+    {
+      "name": "5-Channel",
+      "channels": 5
+    },
+    {
+      "name": "10-Channel",
+      "channels": 10
+    },
+    {
+      "name": "14-Channel",
+      "channels": 14
+    }
+  ],
+  "source": "qlcplus"
+}

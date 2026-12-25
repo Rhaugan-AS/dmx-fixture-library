@@ -1,0 +1,20 @@
+{
+  "name": "Stage Color 300 AE",
+  "brand": "Clay Paky",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Option Stnd",
+      "channels": 8
+    },
+    {
+      "name": "Option 16 b",
+      "channels": 10
+    },
+    {
+      "name": "Option Extn",
+      "channels": 10
+    }
+  ],
+  "source": "qlcplus"
+}

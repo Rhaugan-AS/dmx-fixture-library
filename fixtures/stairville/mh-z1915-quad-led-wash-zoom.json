@@ -1,0 +1,16 @@
+{
+  "name": "MH-z1915 Quad LED Wash Zoom",
+  "brand": "Stairville",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "34 Channel",
+      "channels": 34
+    },
+    {
+      "name": "14 Channel",
+      "channels": 14
+    }
+  ],
+  "source": "qlcplus"
+}

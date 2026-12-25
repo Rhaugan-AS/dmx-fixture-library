@@ -1,0 +1,16 @@
+{
+  "name": "ZW19",
+  "brand": "Elation",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "14ch",
+      "channels": 14
+    },
+    {
+      "name": "22ch",
+      "channels": 22
+    }
+  ],
+  "source": "ofl"
+}

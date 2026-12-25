@@ -1,0 +1,36 @@
+{
+  "name": "KNV Cube",
+  "brand": "GLP",
+  "category": "Matrix",
+  "modes": [
+    {
+      "name": "10ch",
+      "channels": 10
+    },
+    {
+      "name": "23ch",
+      "channels": 23
+    },
+    {
+      "name": "40ch",
+      "channels": 40
+    },
+    {
+      "name": "86ch",
+      "channels": 86
+    },
+    {
+      "name": "35ch",
+      "channels": 35
+    },
+    {
+      "name": "102ch",
+      "channels": 102
+    },
+    {
+      "name": "202ch",
+      "channels": 202
+    }
+  ],
+  "source": "ofl"
+}

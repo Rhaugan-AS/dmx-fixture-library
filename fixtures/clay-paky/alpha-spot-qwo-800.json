@@ -1,0 +1,16 @@
+{
+  "name": "Alpha Spot QWO 800",
+  "brand": "Clay Paky",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "32ch",
+      "channels": 32
+    },
+    {
+      "name": "36ch",
+      "channels": 36
+    }
+  ],
+  "source": "ofl"
+}

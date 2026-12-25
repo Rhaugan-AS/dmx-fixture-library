@@ -1,0 +1,24 @@
+{
+  "name": "Slimpar 18 RGB",
+  "brand": "Sagitter",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "7 Channel",
+      "channels": 7
+    },
+    {
+      "name": "3 Channel",
+      "channels": 3
+    },
+    {
+      "name": "4 Channel",
+      "channels": 4
+    },
+    {
+      "name": "1 Channel",
+      "channels": 1
+    }
+  ],
+  "source": "qlcplus"
+}

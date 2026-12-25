@@ -1,0 +1,12 @@
+{
+  "name": "PAR LED 64 (DUN-70655)",
+  "brand": "Dune Lighting",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "4 Channel",
+      "channels": 4
+    }
+  ],
+  "source": "qlcplus"
+}

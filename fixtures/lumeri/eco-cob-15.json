@@ -1,0 +1,16 @@
+{
+  "name": "Eco COB 15",
+  "brand": "Lumeri",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "7 Channel (A)",
+      "channels": 7
+    },
+    {
+      "name": "3 Channel (d)",
+      "channels": 3
+    }
+  ],
+  "source": "qlcplus"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Fog 1500 FT",
+  "brand": "Robe",
+  "category": "Smoke",
+  "modes": [
+    {
+      "name": "1 Channel",
+      "channels": 1
+    }
+  ],
+  "source": "qlcplus"
+}

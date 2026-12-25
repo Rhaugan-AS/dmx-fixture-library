@@ -1,0 +1,16 @@
+{
+  "name": "MiN Wash",
+  "brand": "Chauvet",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "13 Channel",
+      "channels": 13
+    },
+    {
+      "name": "5 Channel",
+      "channels": 5
+    }
+  ],
+  "source": "qlcplus"
+}

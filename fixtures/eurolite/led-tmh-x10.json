@@ -1,0 +1,12 @@
+{
+  "name": "LED TMH-X10",
+  "brand": "Eurolite",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "15 channel",
+      "channels": 15
+    }
+  ],
+  "source": "qlcplus"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "SoftLED 4 VW",
+  "brand": "Desisti",
+  "category": "Dimmer",
+  "modes": [
+    {
+      "name": "S4",
+      "channels": 3
+    }
+  ],
+  "source": "ofl"
+}

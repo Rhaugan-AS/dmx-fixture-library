@@ -1,0 +1,16 @@
+{
+  "name": "Sharpy",
+  "brand": "Clay Paky",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Standard",
+      "channels": 16
+    },
+    {
+      "name": "Vector",
+      "channels": 20
+    }
+  ],
+  "source": "ofl"
+}

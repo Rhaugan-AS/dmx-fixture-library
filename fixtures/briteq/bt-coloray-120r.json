@@ -1,0 +1,20 @@
+{
+  "name": "BT-COLORAY 120R",
+  "brand": "Briteq",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "4ch",
+      "channels": 4
+    },
+    {
+      "name": "6ch",
+      "channels": 6
+    },
+    {
+      "name": "7ch",
+      "channels": 7
+    }
+  ],
+  "source": "ofl"
+}

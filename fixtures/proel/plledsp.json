@@ -1,0 +1,12 @@
+{
+  "name": "PLLEDSP",
+  "brand": "Proel",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "RGB",
+      "channels": 4
+    }
+  ],
+  "source": "qlcplus"
+}

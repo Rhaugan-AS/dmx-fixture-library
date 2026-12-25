@@ -1,0 +1,16 @@
+{
+  "name": "Phantom 25 LED Wash",
+  "brand": "Showtec",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "6ch",
+      "channels": 6
+    },
+    {
+      "name": "15ch",
+      "channels": 15
+    }
+  ],
+  "source": "ofl"
+}

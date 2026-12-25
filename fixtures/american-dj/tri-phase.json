@@ -1,0 +1,12 @@
+{
+  "name": "Tri Phase",
+  "brand": "American DJ",
+  "category": "Flower",
+  "modes": [
+    {
+      "name": "4 Channel",
+      "channels": 4
+    }
+  ],
+  "source": "qlcplus"
+}

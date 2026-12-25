@@ -1,0 +1,12 @@
+{
+  "name": "Hz-200 DMX",
+  "brand": "Stairville",
+  "category": "Hazer",
+  "modes": [
+    {
+      "name": "Default",
+      "channels": 2
+    }
+  ],
+  "source": "qlcplus"
+}

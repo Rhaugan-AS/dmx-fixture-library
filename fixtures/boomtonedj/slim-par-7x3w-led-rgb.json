@@ -1,0 +1,20 @@
+{
+  "name": "Slim PAR 7x3W LED RGB",
+  "brand": "BoomToneDJ",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "3 Ch Mode",
+      "channels": 3
+    },
+    {
+      "name": "5 Ch Mode",
+      "channels": 5
+    },
+    {
+      "name": "7 Ch Mode",
+      "channels": 7
+    }
+  ],
+  "source": "qlcplus"
+}

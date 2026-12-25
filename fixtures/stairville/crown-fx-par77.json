@@ -1,0 +1,24 @@
+{
+  "name": "Crown FX PAR77",
+  "brand": "Stairville",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "2 Channel",
+      "channels": 2
+    },
+    {
+      "name": "6 Channel",
+      "channels": 6
+    },
+    {
+      "name": "9 Channel",
+      "channels": 9
+    },
+    {
+      "name": "22 Channel",
+      "channels": 22
+    }
+  ],
+  "source": "qlcplus"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Quatro",
+  "brand": "Showtec",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "Default",
+      "channels": 4
+    },
+    {
+      "name": "Parallel",
+      "channels": 1
+    }
+  ],
+  "source": "qlcplus"
+}

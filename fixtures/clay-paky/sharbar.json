@@ -1,0 +1,32 @@
+{
+  "name": "SharBar",
+  "brand": "Clay Paky",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "std",
+      "channels": 24
+    },
+    {
+      "name": "shp",
+      "channels": 30
+    },
+    {
+      "name": "rgb-std",
+      "channels": 42
+    },
+    {
+      "name": "rgb-shp",
+      "channels": 48
+    },
+    {
+      "name": "rgbw-std",
+      "channels": 48
+    },
+    {
+      "name": "rgbw-shp",
+      "channels": 54
+    }
+  ],
+  "source": "ofl"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "GoboTracer",
+  "brand": "KAM",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "9ch",
+      "channels": 9
+    },
+    {
+      "name": "11ch",
+      "channels": 11
+    }
+  ],
+  "source": "ofl"
+}

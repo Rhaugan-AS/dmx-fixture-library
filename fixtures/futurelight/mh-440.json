@@ -1,0 +1,12 @@
+{
+  "name": "MH-440",
+  "brand": "Futurelight",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Mode 1",
+      "channels": 8
+    }
+  ],
+  "source": "qlcplus"
+}

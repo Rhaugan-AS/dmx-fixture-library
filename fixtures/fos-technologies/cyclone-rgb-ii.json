@@ -1,0 +1,20 @@
+{
+  "name": "Cyclone RGB II",
+  "brand": "FOS Technologies",
+  "category": "Strobe",
+  "modes": [
+    {
+      "name": "3ch",
+      "channels": 3
+    },
+    {
+      "name": "9ch",
+      "channels": 9
+    },
+    {
+      "name": "24ch",
+      "channels": 24
+    }
+  ],
+  "source": "ofl"
+}

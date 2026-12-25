@@ -1,0 +1,20 @@
+{
+  "name": "COLORdash Accent RGBW",
+  "brand": "Chauvet",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "STAGE 1",
+      "channels": 9
+    },
+    {
+      "name": "ARC 1",
+      "channels": 3
+    },
+    {
+      "name": "ARC 2",
+      "channels": 4
+    }
+  ],
+  "source": "qlcplus"
+}

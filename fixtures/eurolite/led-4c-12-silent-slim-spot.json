@@ -1,0 +1,12 @@
+{
+  "name": "LED 4C-12 Silent Slim Spot",
+  "brand": "Eurolite",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "9 Channel",
+      "channels": 9
+    }
+  ],
+  "source": "qlcplus"
+}

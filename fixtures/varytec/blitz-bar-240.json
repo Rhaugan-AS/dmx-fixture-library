@@ -1,0 +1,20 @@
+{
+  "name": "Blitz Bar 240",
+  "brand": "Varytec",
+  "category": "Pixel Bar",
+  "modes": [
+    {
+      "name": "232 Channel",
+      "channels": 232
+    },
+    {
+      "name": "8 Channel",
+      "channels": 8
+    },
+    {
+      "name": "14 Channel",
+      "channels": 14
+    }
+  ],
+  "source": "qlcplus"
+}

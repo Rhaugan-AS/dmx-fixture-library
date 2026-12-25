@@ -1,0 +1,24 @@
+{
+  "name": "TourLED MC180",
+  "brand": "Expolite",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "HSIC",
+      "channels": 9
+    },
+    {
+      "name": "SSP",
+      "channels": 9
+    },
+    {
+      "name": "Tour",
+      "channels": 12
+    },
+    {
+      "name": "TR16",
+      "channels": 17
+    }
+  ],
+  "source": "qlcplus"
+}

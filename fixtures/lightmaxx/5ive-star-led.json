@@ -1,0 +1,12 @@
+{
+  "name": "5ive STAR LED",
+  "brand": "lightmaXX",
+  "category": "Flower",
+  "modes": [
+    {
+      "name": "4 Channel",
+      "channels": 4
+    }
+  ],
+  "source": "qlcplus"
+}

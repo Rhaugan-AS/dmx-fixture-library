@@ -1,0 +1,12 @@
+{
+  "name": "Omega I DMX-155",
+  "brand": "Chauvet",
+  "category": "Scanner",
+  "modes": [
+    {
+      "name": "Default",
+      "channels": 4
+    }
+  ],
+  "source": "qlcplus"
+}

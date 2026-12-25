@@ -1,0 +1,12 @@
+{
+  "name": "DJ Lase 25+25-G MK-II",
+  "brand": "Stairville",
+  "category": "Laser",
+  "modes": [
+    {
+      "name": "8 Channel",
+      "channels": 8
+    }
+  ],
+  "source": "qlcplus"
+}

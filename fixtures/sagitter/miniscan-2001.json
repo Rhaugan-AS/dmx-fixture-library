@@ -1,0 +1,12 @@
+{
+  "name": "Miniscan 2001",
+  "brand": "Sagitter",
+  "category": "Scanner",
+  "modes": [
+    {
+      "name": "Normal",
+      "channels": 6
+    }
+  ],
+  "source": "qlcplus"
+}

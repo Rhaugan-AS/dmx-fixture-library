@@ -1,0 +1,12 @@
+{
+  "name": "TC-300",
+  "brand": "Eurolite",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "Normal",
+      "channels": 3
+    }
+  ],
+  "source": "qlcplus"
+}

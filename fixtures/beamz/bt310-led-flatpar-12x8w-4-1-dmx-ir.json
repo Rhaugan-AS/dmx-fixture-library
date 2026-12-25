@@ -1,0 +1,16 @@
+{
+  "name": "BT310 LED FlatPAR 12x8W 4-1 DMX IR",
+  "brand": "BeamZ",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "8 Channel",
+      "channels": 8
+    },
+    {
+      "name": "4 Channel",
+      "channels": 4
+    }
+  ],
+  "source": "qlcplus"
+}

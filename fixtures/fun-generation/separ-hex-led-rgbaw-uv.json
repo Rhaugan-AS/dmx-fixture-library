@@ -1,0 +1,20 @@
+{
+  "name": "SePar Hex LED RGBAW UV",
+  "brand": "Fun Generation",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "6ch",
+      "channels": 6
+    },
+    {
+      "name": "8ch",
+      "channels": 8
+    },
+    {
+      "name": "10ch",
+      "channels": 10
+    }
+  ],
+  "source": "ofl"
+}

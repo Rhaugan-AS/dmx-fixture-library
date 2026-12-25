@@ -1,0 +1,16 @@
+{
+  "name": "PAR LED 7x9W",
+  "brand": "Fractal Lights",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "7ch",
+      "channels": 7
+    },
+    {
+      "name": "RGB",
+      "channels": 3
+    }
+  ],
+  "source": "ofl"
+}

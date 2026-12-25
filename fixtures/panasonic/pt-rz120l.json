@@ -1,0 +1,20 @@
+{
+  "name": "PT-RZ120L",
+  "brand": "Panasonic",
+  "category": "Other",
+  "modes": [
+    {
+      "name": "1",
+      "channels": 11
+    },
+    {
+      "name": "2",
+      "channels": 11
+    },
+    {
+      "name": "Additional user channels",
+      "channels": 4
+    }
+  ],
+  "source": "ofl"
+}

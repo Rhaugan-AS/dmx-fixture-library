@@ -1,0 +1,28 @@
+{
+  "name": "Apollo",
+  "brand": "ShowPRO",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "HSV",
+      "channels": 3
+    },
+    {
+      "name": "HSI",
+      "channels": 3
+    },
+    {
+      "name": "4ch",
+      "channels": 4
+    },
+    {
+      "name": "6ch",
+      "channels": 6
+    },
+    {
+      "name": "10ch",
+      "channels": 10
+    }
+  ],
+  "source": "ofl"
+}

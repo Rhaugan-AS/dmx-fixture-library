@@ -1,0 +1,16 @@
+{
+  "name": "Infinity iB-5R",
+  "brand": "Showtec",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "15 Channel (Basic)",
+      "channels": 15
+    },
+    {
+      "name": "18 Channel (Advanced)",
+      "channels": 18
+    }
+  ],
+  "source": "qlcplus"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Super Solar RGBW",
+  "brand": "JB Systems",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "1-Channel",
+      "channels": 1
+    },
+    {
+      "name": "3-Channel",
+      "channels": 3
+    }
+  ],
+  "source": "qlcplus"
+}

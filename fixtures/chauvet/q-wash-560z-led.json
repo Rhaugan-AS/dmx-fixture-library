@@ -1,0 +1,16 @@
+{
+  "name": "Q-Wash 560Z-LED",
+  "brand": "Chauvet",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Basic (12 channel)",
+      "channels": 12
+    },
+    {
+      "name": "Advanced (15 channel)",
+      "channels": 15
+    }
+  ],
+  "source": "qlcplus"
+}

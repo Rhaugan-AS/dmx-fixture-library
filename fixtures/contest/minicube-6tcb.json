@@ -1,0 +1,28 @@
+{
+  "name": "MiniCube-6TCb",
+  "brand": "Contest",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "2-channel mode",
+      "channels": 2
+    },
+    {
+      "name": "3-channel mode",
+      "channels": 3
+    },
+    {
+      "name": "4-channel mode",
+      "channels": 4
+    },
+    {
+      "name": "5-channel mode",
+      "channels": 5
+    },
+    {
+      "name": "6-channel mode (channel 6 overrides 1-4)",
+      "channels": 6
+    }
+  ],
+  "source": "qlcplus"
+}

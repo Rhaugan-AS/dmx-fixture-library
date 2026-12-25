@@ -1,0 +1,24 @@
+{
+  "name": "Legend 412Z",
+  "brand": "Chauvet",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "15-channel",
+      "channels": 15
+    },
+    {
+      "name": "27-channel",
+      "channels": 27
+    },
+    {
+      "name": "31-channel",
+      "channels": 31
+    },
+    {
+      "name": "34-channel",
+      "channels": 34
+    }
+  ],
+  "source": "qlcplus"
+}

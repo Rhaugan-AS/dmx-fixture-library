@@ -1,0 +1,32 @@
+{
+  "name": "CW/WW Fader",
+  "brand": "Generic",
+  "category": "Dimmer",
+  "modes": [
+    {
+      "name": "8bit-wc",
+      "channels": 2
+    },
+    {
+      "name": "8bit-cw",
+      "channels": 2
+    },
+    {
+      "name": "16bit-wc",
+      "channels": 4
+    },
+    {
+      "name": "16bit-cw",
+      "channels": 4
+    },
+    {
+      "name": "24bit-wc",
+      "channels": 6
+    },
+    {
+      "name": "24bit-cw",
+      "channels": 6
+    }
+  ],
+  "source": "ofl"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Max FAR",
+  "brand": "DTS",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "33ch",
+      "channels": 33
+    },
+    {
+      "name": "24ch",
+      "channels": 24
+    }
+  ],
+  "source": "qlcplus"
+}

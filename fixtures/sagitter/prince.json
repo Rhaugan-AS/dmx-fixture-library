@@ -1,0 +1,16 @@
+{
+  "name": "Prince",
+  "brand": "Sagitter",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "16 Channel",
+      "channels": 16
+    },
+    {
+      "name": "20 Channel",
+      "channels": 20
+    }
+  ],
+  "source": "qlcplus"
+}

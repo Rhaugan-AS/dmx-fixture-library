@@ -1,0 +1,20 @@
+{
+  "name": "Pointe",
+  "brand": "Robe",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Main",
+      "channels": 24
+    },
+    {
+      "name": "16 channel",
+      "channels": 16
+    },
+    {
+      "name": "30 channel",
+      "channels": 30
+    }
+  ],
+  "source": "qlcplus"
+}

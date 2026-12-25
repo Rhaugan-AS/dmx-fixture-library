@@ -1,0 +1,20 @@
+{
+  "name": "Movo Beam 100",
+  "brand": "cameo",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "4 Channel",
+      "channels": 4
+    },
+    {
+      "name": "15 Channel",
+      "channels": 15
+    },
+    {
+      "name": "35 Channel",
+      "channels": 35
+    }
+  ],
+  "source": "qlcplus"
+}

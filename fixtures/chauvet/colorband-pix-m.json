@@ -1,0 +1,44 @@
+{
+  "name": "ColorBand Pix-M",
+  "brand": "Chauvet",
+  "category": "Pixel Bar",
+  "modes": [
+    {
+      "name": "5 Channel",
+      "channels": 5
+    },
+    {
+      "name": "6 Channel",
+      "channels": 6
+    },
+    {
+      "name": "8 Channel",
+      "channels": 8
+    },
+    {
+      "name": "10 Channel",
+      "channels": 10
+    },
+    {
+      "name": "11 Channel",
+      "channels": 11
+    },
+    {
+      "name": "14 Channel",
+      "channels": 14
+    },
+    {
+      "name": "20 Channel",
+      "channels": 20
+    },
+    {
+      "name": "38 Channel",
+      "channels": 38
+    },
+    {
+      "name": "42 Channel",
+      "channels": 42
+    }
+  ],
+  "source": "qlcplus"
+}

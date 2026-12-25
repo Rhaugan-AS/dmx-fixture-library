@@ -1,0 +1,40 @@
+{
+  "name": "WiFly PAR QA5",
+  "brand": "American DJ",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "1 channel",
+      "channels": 1
+    },
+    {
+      "name": "2 channel",
+      "channels": 2
+    },
+    {
+      "name": "3 channel",
+      "channels": 3
+    },
+    {
+      "name": "4 channel",
+      "channels": 4
+    },
+    {
+      "name": "5 channel",
+      "channels": 5
+    },
+    {
+      "name": "6 channel",
+      "channels": 6
+    },
+    {
+      "name": "7 channel",
+      "channels": 7
+    },
+    {
+      "name": "8 channel",
+      "channels": 8
+    }
+  ],
+  "source": "qlcplus"
+}

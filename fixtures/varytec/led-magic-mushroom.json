@@ -1,0 +1,12 @@
+{
+  "name": "LED Magic Mushroom",
+  "brand": "Varytec",
+  "category": "Effect",
+  "modes": [
+    {
+      "name": "4-Channel Mode",
+      "channels": 4
+    }
+  ],
+  "source": "qlcplus"
+}

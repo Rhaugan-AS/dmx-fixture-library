@@ -1,0 +1,16 @@
+{
+  "name": "Rush PAR 2 RGBW Zoom",
+  "brand": "Martin",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "5ch",
+      "channels": 5
+    },
+    {
+      "name": "9ch",
+      "channels": 9
+    }
+  ],
+  "source": "ofl"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "LED T-36 RGB Pinspot",
+  "brand": "Eurolite",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "Default",
+      "channels": 6
+    }
+  ],
+  "source": "qlcplus"
+}

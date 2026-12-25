@@ -1,0 +1,36 @@
+{
+  "name": "Chameleon QBar Pro",
+  "brand": "American DJ",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "4-Channel",
+      "channels": 4
+    },
+    {
+      "name": "5-Channel",
+      "channels": 5
+    },
+    {
+      "name": "7-Channel",
+      "channels": 7
+    },
+    {
+      "name": "9-Channel",
+      "channels": 9
+    },
+    {
+      "name": "10-Channel",
+      "channels": 10
+    },
+    {
+      "name": "12-Channel",
+      "channels": 12
+    },
+    {
+      "name": "14-Channel",
+      "channels": 14
+    }
+  ],
+  "source": "qlcplus"
+}

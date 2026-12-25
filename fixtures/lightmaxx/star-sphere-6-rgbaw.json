@@ -1,0 +1,12 @@
+{
+  "name": "Star Sphere 6 RGBAW",
+  "brand": "lightmaXX",
+  "category": "Effect",
+  "modes": [
+    {
+      "name": "6 channel mode",
+      "channels": 6
+    }
+  ],
+  "source": "qlcplus"
+}

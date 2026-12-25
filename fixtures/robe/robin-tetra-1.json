@@ -1,0 +1,32 @@
+{
+  "name": "Robin Tetra 1",
+  "brand": "Robe",
+  "category": "Other",
+  "modes": [
+    {
+      "name": "1-Wash",
+      "channels": 25
+    },
+    {
+      "name": "2-Pattern",
+      "channels": 45
+    },
+    {
+      "name": "3-Pixel RGB",
+      "channels": 59
+    },
+    {
+      "name": "4-Pixel RGBW",
+      "channels": 68
+    },
+    {
+      "name": "5-Pattern full RGB",
+      "channels": 72
+    },
+    {
+      "name": "6-Pattern full RGBW",
+      "channels": 81
+    }
+  ],
+  "source": "qlcplus"
+}

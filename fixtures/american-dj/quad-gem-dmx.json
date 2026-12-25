@@ -1,0 +1,32 @@
+{
+  "name": "Quad Gem DMX",
+  "brand": "American DJ",
+  "category": "Flower",
+  "modes": [
+    {
+      "name": "Standard",
+      "channels": 4
+    },
+    {
+      "name": "Extended",
+      "channels": 7
+    },
+    {
+      "name": "Standard Pattern",
+      "channels": 4
+    },
+    {
+      "name": "Standard Chase",
+      "channels": 4
+    },
+    {
+      "name": "Extended Pattern",
+      "channels": 7
+    },
+    {
+      "name": "Extended Chase",
+      "channels": 7
+    }
+  ],
+  "source": "qlcplus"
+}

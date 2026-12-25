@@ -1,0 +1,12 @@
+{
+  "name": "Starburst",
+  "brand": "American DJ",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "DMX Values & Traits",
+      "channels": 12
+    }
+  ],
+  "source": "qlcplus"
+}

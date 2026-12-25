@@ -1,0 +1,32 @@
+{
+  "name": "LED Pixel Track Pro",
+  "brand": "Showtec",
+  "category": "Pixel Bar",
+  "modes": [
+    {
+      "name": "4 Channels",
+      "channels": 4
+    },
+    {
+      "name": "7 Channels",
+      "channels": 7
+    },
+    {
+      "name": "8 Channels",
+      "channels": 8
+    },
+    {
+      "name": "20 Channels",
+      "channels": 20
+    },
+    {
+      "name": "40 Channels",
+      "channels": 40
+    },
+    {
+      "name": "160 Channels",
+      "channels": 160
+    }
+  ],
+  "source": "qlcplus"
+}

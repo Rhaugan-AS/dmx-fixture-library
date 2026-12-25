@@ -1,0 +1,80 @@
+{
+  "name": "Epos 300",
+  "brand": "Kelvin",
+  "category": "Dimmer",
+  "modes": [
+    {
+      "name": "CCT 8bit",
+      "channels": 4
+    },
+    {
+      "name": "CCT 16bit",
+      "channels": 7
+    },
+    {
+      "name": "HSI 8bit",
+      "channels": 7
+    },
+    {
+      "name": "HSI 16bit",
+      "channels": 12
+    },
+    {
+      "name": "RGB 8bit",
+      "channels": 7
+    },
+    {
+      "name": "RGB 16bit",
+      "channels": 12
+    },
+    {
+      "name": "XY 8bit",
+      "channels": 4
+    },
+    {
+      "name": "XY 16bit",
+      "channels": 7
+    },
+    {
+      "name": "Gel 8bit",
+      "channels": 5
+    },
+    {
+      "name": "Gel 16bit",
+      "channels": 7
+    },
+    {
+      "name": "CCT and HSI 8bit",
+      "channels": 10
+    },
+    {
+      "name": "CCT and HSI 16bit",
+      "channels": 18
+    },
+    {
+      "name": "CCT and RGB 8bit",
+      "channels": 10
+    },
+    {
+      "name": "CCT and RGB 16bit",
+      "channels": 18
+    },
+    {
+      "name": "RGBACL 8bit",
+      "channels": 8
+    },
+    {
+      "name": "RGBACL 16bit",
+      "channels": 15
+    },
+    {
+      "name": "Effect 8bit",
+      "channels": 17
+    },
+    {
+      "name": "Effect 16bit",
+      "channels": 31
+    }
+  ],
+  "source": "ofl"
+}

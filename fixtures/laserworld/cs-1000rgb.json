@@ -1,0 +1,12 @@
+{
+  "name": "CS-1000RGB",
+  "brand": "Laserworld",
+  "category": "Laser",
+  "modes": [
+    {
+      "name": "11ch",
+      "channels": 11
+    }
+  ],
+  "source": "ofl"
+}

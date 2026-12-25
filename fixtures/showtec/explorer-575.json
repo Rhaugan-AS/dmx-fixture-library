@@ -1,0 +1,12 @@
+{
+  "name": "Explorer 575",
+  "brand": "Showtec",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Default",
+      "channels": 16
+    }
+  ],
+  "source": "qlcplus"
+}

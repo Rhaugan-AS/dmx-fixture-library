@@ -1,0 +1,12 @@
+{
+  "name": "Eclipse RGB",
+  "brand": "Chauvet",
+  "category": "Laser",
+  "modes": [
+    {
+      "name": "12 Ch",
+      "channels": 12
+    }
+  ],
+  "source": "qlcplus"
+}

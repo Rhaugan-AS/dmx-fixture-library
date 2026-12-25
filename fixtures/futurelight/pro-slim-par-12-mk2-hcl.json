@@ -1,0 +1,16 @@
+{
+  "name": "PRO Slim PAR-12 MK2 HCL",
+  "brand": "Futurelight",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "6 channel",
+      "channels": 6
+    },
+    {
+      "name": "10 channel",
+      "channels": 10
+    }
+  ],
+  "source": "qlcplus"
+}

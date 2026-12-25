@@ -1,0 +1,16 @@
+{
+  "name": "MAC Encore Performance",
+  "brand": "Martin",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "CLD",
+      "channels": 38
+    },
+    {
+      "name": "WRM",
+      "channels": 38
+    }
+  ],
+  "source": "ofl"
+}

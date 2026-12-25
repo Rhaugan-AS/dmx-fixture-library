@@ -1,0 +1,20 @@
+{
+  "name": "Inno Pocket Beam Q4",
+  "brand": "American DJ",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "10ch",
+      "channels": 10
+    },
+    {
+      "name": "11ch",
+      "channels": 11
+    },
+    {
+      "name": "13ch",
+      "channels": 13
+    }
+  ],
+  "source": "ofl"
+}

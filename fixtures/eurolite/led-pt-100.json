@@ -1,0 +1,12 @@
+{
+  "name": "LED PT-100",
+  "brand": "Eurolite",
+  "category": "Pixel Bar",
+  "modes": [
+    {
+      "name": "48-Channel",
+      "channels": 48
+    }
+  ],
+  "source": "qlcplus"
+}

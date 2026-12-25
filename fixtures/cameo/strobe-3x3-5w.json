@@ -1,0 +1,12 @@
+{
+  "name": "Strobe 3x3.5W",
+  "brand": "cameo",
+  "category": "Strobe",
+  "modes": [
+    {
+      "name": "2-Channel Mode",
+      "channels": 2
+    }
+  ],
+  "source": "qlcplus"
+}

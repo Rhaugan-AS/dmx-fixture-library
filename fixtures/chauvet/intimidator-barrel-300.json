@@ -1,0 +1,16 @@
+{
+  "name": "Intimidator Barrel 300",
+  "brand": "Chauvet",
+  "category": "Scanner",
+  "modes": [
+    {
+      "name": "11 Channel",
+      "channels": 11
+    },
+    {
+      "name": "8 Channel",
+      "channels": 8
+    }
+  ],
+  "source": "qlcplus"
+}

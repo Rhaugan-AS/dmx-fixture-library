@@ -1,0 +1,36 @@
+{
+  "name": "Tribar Spot",
+  "brand": "American DJ",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "3 Channel DMX Mode",
+      "channels": 3
+    },
+    {
+      "name": "5 Channel DMX Mode",
+      "channels": 5
+    },
+    {
+      "name": "6 Channel DMX Mode",
+      "channels": 6
+    },
+    {
+      "name": "8 Channel DMX Mode",
+      "channels": 8
+    },
+    {
+      "name": "8 Channek DMX Mode 2",
+      "channels": 8
+    },
+    {
+      "name": "11 Channel DMX Mode",
+      "channels": 11
+    },
+    {
+      "name": "20 Channel DMX Mode",
+      "channels": 20
+    }
+  ],
+  "source": "qlcplus"
+}

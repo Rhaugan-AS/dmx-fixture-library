@@ -1,0 +1,16 @@
+{
+  "name": "LM108 Wash Moving Head",
+  "brand": "Betopper",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "9 Channel",
+      "channels": 9
+    },
+    {
+      "name": "16 Channel",
+      "channels": 16
+    }
+  ],
+  "source": "qlcplus"
+}

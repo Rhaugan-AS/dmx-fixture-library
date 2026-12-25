@@ -1,0 +1,12 @@
+{
+  "name": "LED Blinder",
+  "brand": "Electroconcept",
+  "category": "Strobe",
+  "modes": [
+    {
+      "name": "2 Channel",
+      "channels": 2
+    }
+  ],
+  "source": "qlcplus"
+}

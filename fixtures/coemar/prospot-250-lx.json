@@ -1,0 +1,16 @@
+{
+  "name": "ProSpot 250 LX",
+  "brand": "Coemar",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "strd",
+      "channels": 16
+    },
+    {
+      "name": "emul",
+      "channels": 16
+    }
+  ],
+  "source": "ofl"
+}

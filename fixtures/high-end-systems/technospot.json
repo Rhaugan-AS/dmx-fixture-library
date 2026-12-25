@@ -1,0 +1,12 @@
+{
+  "name": "TechnoSpot",
+  "brand": "High End Systems",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "37Channel",
+      "channels": 37
+    }
+  ],
+  "source": "qlcplus"
+}

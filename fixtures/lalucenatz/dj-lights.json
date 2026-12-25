@@ -1,0 +1,12 @@
+{
+  "name": "DJ Lights",
+  "brand": "LaluceNatz",
+  "category": "Flower",
+  "modes": [
+    {
+      "name": "8ch",
+      "channels": 8
+    }
+  ],
+  "source": "ofl"
+}

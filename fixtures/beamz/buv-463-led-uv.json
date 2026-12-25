@@ -1,0 +1,12 @@
+{
+  "name": "BUV 463 LED UV",
+  "brand": "BeamZ",
+  "category": "Other",
+  "modes": [
+    {
+      "name": "Default",
+      "channels": 8
+    }
+  ],
+  "source": "qlcplus"
+}

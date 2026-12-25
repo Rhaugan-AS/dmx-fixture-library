@@ -1,0 +1,16 @@
+{
+  "name": "Phantom 65",
+  "brand": "Showtec",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Advanced",
+      "channels": 13
+    },
+    {
+      "name": "Basic",
+      "channels": 8
+    }
+  ],
+  "source": "qlcplus"
+}

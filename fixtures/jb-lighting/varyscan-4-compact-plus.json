@@ -1,0 +1,20 @@
+{
+  "name": "Varyscan 4 Compact Plus",
+  "brand": "JB-Lighting",
+  "category": "Scanner",
+  "modes": [
+    {
+      "name": "Advanced",
+      "channels": 8
+    },
+    {
+      "name": "Simple",
+      "channels": 6
+    },
+    {
+      "name": "Clay Paky GS3",
+      "channels": 6
+    }
+  ],
+  "source": "qlcplus"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "iColor 4",
+  "brand": "iSolution",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "4 Channel",
+      "channels": 4
+    }
+  ],
+  "source": "qlcplus"
+}

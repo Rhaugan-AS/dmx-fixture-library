@@ -1,0 +1,12 @@
+{
+  "name": "OBY 600",
+  "brand": "Geni",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Pan/Tilt 16 bit mode",
+      "channels": 15
+    }
+  ],
+  "source": "qlcplus"
+}

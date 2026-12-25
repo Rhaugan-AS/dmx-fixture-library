@@ -1,0 +1,16 @@
+{
+  "name": "Crazy Spot 30",
+  "brand": "BoomToneDJ",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "8ch",
+      "channels": 8
+    },
+    {
+      "name": "10ch",
+      "channels": 10
+    }
+  ],
+  "source": "ofl"
+}

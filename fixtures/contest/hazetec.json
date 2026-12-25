@@ -1,0 +1,12 @@
+{
+  "name": "HazeTEC",
+  "brand": "Contest",
+  "category": "Hazer",
+  "modes": [
+    {
+      "name": "2 Channel",
+      "channels": 2
+    }
+  ],
+  "source": "qlcplus"
+}

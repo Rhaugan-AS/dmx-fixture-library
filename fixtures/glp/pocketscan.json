@@ -1,0 +1,12 @@
+{
+  "name": "PocketScan",
+  "brand": "GLP",
+  "category": "Scanner",
+  "modes": [
+    {
+      "name": "Mode 1",
+      "channels": 7
+    }
+  ],
+  "source": "qlcplus"
+}

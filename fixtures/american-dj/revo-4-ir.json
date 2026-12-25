@@ -1,0 +1,16 @@
+{
+  "name": "Revo 4 IR",
+  "brand": "American DJ",
+  "category": "Flower",
+  "modes": [
+    {
+      "name": "4ch",
+      "channels": 4
+    },
+    {
+      "name": "256ch",
+      "channels": 256
+    }
+  ],
+  "source": "ofl"
+}

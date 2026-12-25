@@ -1,0 +1,16 @@
+{
+  "name": "Dominator",
+  "brand": "Showtec",
+  "category": "Laser",
+  "modes": [
+    {
+      "name": "9ch-V1",
+      "channels": 9
+    },
+    {
+      "name": "9ch-V2",
+      "channels": 9
+    }
+  ],
+  "source": "ofl"
+}

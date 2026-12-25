@@ -1,0 +1,36 @@
+{
+  "name": "LED Accu PAR",
+  "brand": "Ignition",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "1-1ch",
+      "channels": 1
+    },
+    {
+      "name": "2-2ch",
+      "channels": 2
+    },
+    {
+      "name": "3-3ch",
+      "channels": 3
+    },
+    {
+      "name": "4-4ch",
+      "channels": 4
+    },
+    {
+      "name": "5-6ch",
+      "channels": 6
+    },
+    {
+      "name": "6-8ch1",
+      "channels": 8
+    },
+    {
+      "name": "7-8ch2",
+      "channels": 8
+    }
+  ],
+  "source": "ofl"
+}

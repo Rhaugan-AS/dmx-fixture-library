@@ -1,0 +1,20 @@
+{
+  "name": "Fusion 140",
+  "brand": "Equinox",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "2 Channel",
+      "channels": 2
+    },
+    {
+      "name": "10 Channel",
+      "channels": 10
+    },
+    {
+      "name": "16 Channel",
+      "channels": 16
+    }
+  ],
+  "source": "qlcplus"
+}

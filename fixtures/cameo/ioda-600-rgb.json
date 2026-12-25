@@ -1,0 +1,16 @@
+{
+  "name": "IODA 600 RGB",
+  "brand": "cameo",
+  "category": "Laser",
+  "modes": [
+    {
+      "name": "4ch",
+      "channels": 4
+    },
+    {
+      "name": "11ch",
+      "channels": 11
+    }
+  ],
+  "source": "ofl"
+}

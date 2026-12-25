@@ -1,0 +1,12 @@
+{
+  "name": "Delirium",
+  "brand": "Contest",
+  "category": "Flower",
+  "modes": [
+    {
+      "name": "4 Channel",
+      "channels": 4
+    }
+  ],
+  "source": "qlcplus"
+}

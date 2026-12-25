@@ -1,0 +1,16 @@
+{
+  "name": "xBrick Full-Colour 16X3W",
+  "brand": "Stairville",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "5 channel",
+      "channels": 5
+    },
+    {
+      "name": "13 channel",
+      "channels": 13
+    }
+  ],
+  "source": "qlcplus"
+}

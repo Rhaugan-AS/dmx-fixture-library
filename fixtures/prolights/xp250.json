@@ -1,0 +1,12 @@
+{
+  "name": "XP250",
+  "brand": "Prolights",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "XP250 Scanner",
+      "channels": 13
+    }
+  ],
+  "source": "qlcplus"
+}

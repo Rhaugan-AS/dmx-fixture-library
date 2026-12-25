@@ -1,0 +1,12 @@
+{
+  "name": "LS90",
+  "brand": "Big Dipper",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "16ch",
+      "channels": 16
+    }
+  ],
+  "source": "ofl"
+}

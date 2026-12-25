@@ -1,0 +1,12 @@
+{
+  "name": "Atlas",
+  "brand": "Clay Paky",
+  "category": "Flower",
+  "modes": [
+    {
+      "name": "Default",
+      "channels": 1
+    }
+  ],
+  "source": "qlcplus"
+}

@@ -1,0 +1,28 @@
+{
+  "name": "Generic RGB",
+  "brand": "Generic",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "RGB",
+      "channels": 3
+    },
+    {
+      "name": "GRB",
+      "channels": 3
+    },
+    {
+      "name": "BGR",
+      "channels": 3
+    },
+    {
+      "name": "RGB Dimmer",
+      "channels": 4
+    },
+    {
+      "name": "Dimmer RGB",
+      "channels": 4
+    }
+  ],
+  "source": "qlcplus"
+}

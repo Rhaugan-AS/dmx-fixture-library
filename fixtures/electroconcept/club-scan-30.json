@@ -1,0 +1,16 @@
+{
+  "name": "Club Scan 30",
+  "brand": "Electroconcept",
+  "category": "Scanner",
+  "modes": [
+    {
+      "name": "9 Channel",
+      "channels": 9
+    },
+    {
+      "name": "11 Channel",
+      "channels": 11
+    }
+  ],
+  "source": "qlcplus"
+}

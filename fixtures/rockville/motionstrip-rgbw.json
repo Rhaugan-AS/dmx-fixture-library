@@ -1,0 +1,16 @@
+{
+  "name": "Motionstrip RGBW",
+  "brand": "Rockville",
+  "category": "Pixel Bar",
+  "modes": [
+    {
+      "name": "38 Channel",
+      "channels": 38
+    },
+    {
+      "name": "9 Channel",
+      "channels": 9
+    }
+  ],
+  "source": "qlcplus"
+}

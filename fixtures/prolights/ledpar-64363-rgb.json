@@ -1,0 +1,16 @@
+{
+  "name": "LedPar 64363 RGB",
+  "brand": "Prolights",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "Mode 2 (5ch)",
+      "channels": 5
+    },
+    {
+      "name": "Mode 1 (3ch)",
+      "channels": 3
+    }
+  ],
+  "source": "qlcplus"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "3D RGB Laser",
+  "brand": "KOOLlight",
+  "category": "Laser",
+  "modes": [
+    {
+      "name": "13 Channel",
+      "channels": 13
+    }
+  ],
+  "source": "qlcplus"
+}

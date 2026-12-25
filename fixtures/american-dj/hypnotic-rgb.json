@@ -1,0 +1,12 @@
+{
+  "name": "Hypnotic RGB",
+  "brand": "American DJ",
+  "category": "Laser",
+  "modes": [
+    {
+      "name": "DMX",
+      "channels": 2
+    }
+  ],
+  "source": "qlcplus"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Explorer 250 Pro MKII",
+  "brand": "Showtec",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "16 Channels",
+      "channels": 16
+    }
+  ],
+  "source": "qlcplus"
+}

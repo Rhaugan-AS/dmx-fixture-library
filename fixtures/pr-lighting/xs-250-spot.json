@@ -1,0 +1,20 @@
+{
+  "name": "XS 250 Spot",
+  "brand": "PR LIGHTING",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "STd",
+      "channels": 16
+    },
+    {
+      "name": "EXT",
+      "channels": 18
+    },
+    {
+      "name": "SHRT",
+      "channels": 12
+    }
+  ],
+  "source": "ofl"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "PRO-COB 200",
+  "brand": "Lumeri",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "A",
+      "channels": 8
+    },
+    {
+      "name": "d",
+      "channels": 8
+    }
+  ],
+  "source": "qlcplus"
+}

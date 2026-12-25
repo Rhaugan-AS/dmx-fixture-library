@@ -1,0 +1,16 @@
+{
+  "name": "SP-1500",
+  "brand": "Botex",
+  "category": "Strobe",
+  "modes": [
+    {
+      "name": "Default",
+      "channels": 2
+    },
+    {
+      "name": "Henne's Mod",
+      "channels": 3
+    }
+  ],
+  "source": "qlcplus"
+}

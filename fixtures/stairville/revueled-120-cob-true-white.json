@@ -1,0 +1,28 @@
+{
+  "name": "RevueLED 120 COB True White",
+  "brand": "Stairville",
+  "category": "Dimmer",
+  "modes": [
+    {
+      "name": "1ch",
+      "channels": 1
+    },
+    {
+      "name": "2ch-1",
+      "channels": 2
+    },
+    {
+      "name": "2ch-2",
+      "channels": 2
+    },
+    {
+      "name": "3ch",
+      "channels": 3
+    },
+    {
+      "name": "4ch",
+      "channels": 4
+    }
+  ],
+  "source": "ofl"
+}

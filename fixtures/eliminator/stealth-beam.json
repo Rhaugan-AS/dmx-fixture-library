@@ -1,0 +1,16 @@
+{
+  "name": "Stealth Beam",
+  "brand": "Eliminator Lighting",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "5ch",
+      "channels": 5
+    },
+    {
+      "name": "17ch",
+      "channels": 17
+    }
+  ],
+  "source": "ofl"
+}

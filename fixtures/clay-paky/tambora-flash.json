@@ -1,0 +1,40 @@
+{
+  "name": "Tambora Flash",
+  "brand": "Clay Paky",
+  "category": "Pixel Bar",
+  "modes": [
+    {
+      "name": "Standard RGBW",
+      "channels": 16
+    },
+    {
+      "name": "Standard RGBW 16bit",
+      "channels": 20
+    },
+    {
+      "name": "Shape RGBW",
+      "channels": 34
+    },
+    {
+      "name": "Shape RGBW 16bit",
+      "channels": 42
+    },
+    {
+      "name": "Advance",
+      "channels": 36
+    },
+    {
+      "name": "Pixels RGB",
+      "channels": 12
+    },
+    {
+      "name": "Pixels RGBW",
+      "channels": 16
+    },
+    {
+      "name": "Pixels Strobe",
+      "channels": 16
+    }
+  ],
+  "source": "qlcplus"
+}

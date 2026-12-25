@@ -1,0 +1,12 @@
+{
+  "name": "TS-2 DMX-Scanner",
+  "brand": "Eurolite",
+  "category": "Scanner",
+  "modes": [
+    {
+      "name": "5ch",
+      "channels": 5
+    }
+  ],
+  "source": "ofl"
+}

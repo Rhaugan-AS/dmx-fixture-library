@@ -1,0 +1,44 @@
+{
+  "name": "Cuepix Batten",
+  "brand": "Elation",
+  "category": "Pixel Bar",
+  "modes": [
+    {
+      "name": "3 CH",
+      "channels": 3
+    },
+    {
+      "name": "4 CH",
+      "channels": 4
+    },
+    {
+      "name": "6 CH",
+      "channels": 6
+    },
+    {
+      "name": "6H CH",
+      "channels": 6
+    },
+    {
+      "name": "9 CH",
+      "channels": 9
+    },
+    {
+      "name": "30 CH",
+      "channels": 30
+    },
+    {
+      "name": "33 CH",
+      "channels": 33
+    },
+    {
+      "name": "36 CH",
+      "channels": 36
+    },
+    {
+      "name": "60 CH",
+      "channels": 60
+    }
+  ],
+  "source": "qlcplus"
+}

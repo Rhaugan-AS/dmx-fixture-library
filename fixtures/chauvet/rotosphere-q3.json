@@ -1,0 +1,20 @@
+{
+  "name": "Rotosphere Q3",
+  "brand": "Chauvet",
+  "category": "Flower",
+  "modes": [
+    {
+      "name": "19 channel",
+      "channels": 19
+    },
+    {
+      "name": "9 channel",
+      "channels": 9
+    },
+    {
+      "name": "3 channel",
+      "channels": 3
+    }
+  ],
+  "source": "qlcplus"
+}

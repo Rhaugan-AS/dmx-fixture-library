@@ -1,0 +1,52 @@
+{
+  "name": "Pixel Line IP",
+  "brand": "Acme",
+  "category": "Pixel Bar",
+  "modes": [
+    {
+      "name": "7 Channel (M1)",
+      "channels": 7
+    },
+    {
+      "name": "15 Channel (M2)",
+      "channels": 15
+    },
+    {
+      "name": "21 Channel (M3)",
+      "channels": 21
+    },
+    {
+      "name": "39 Channel (M4)",
+      "channels": 39
+    },
+    {
+      "name": "112 Channel (M5)",
+      "channels": 112
+    },
+    {
+      "name": "17 Channel (M6)",
+      "channels": 17
+    },
+    {
+      "name": "33 Channel (M7)",
+      "channels": 33
+    },
+    {
+      "name": "65 Channel (M8)",
+      "channels": 65
+    },
+    {
+      "name": "68 Channel (M9)",
+      "channels": 68
+    },
+    {
+      "name": "117 Channel (M10)",
+      "channels": 117
+    },
+    {
+      "name": "70 Channel (M11)",
+      "channels": 70
+    }
+  ],
+  "source": "qlcplus"
+}

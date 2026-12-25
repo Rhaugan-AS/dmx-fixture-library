@@ -1,0 +1,12 @@
+{
+  "name": "Newton 1200",
+  "brand": "SGM",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "Default",
+      "channels": 5
+    }
+  ],
+  "source": "qlcplus"
+}

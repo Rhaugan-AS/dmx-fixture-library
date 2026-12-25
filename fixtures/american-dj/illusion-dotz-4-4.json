@@ -1,0 +1,20 @@
+{
+  "name": "Illusion Dotz 4.4",
+  "brand": "American DJ",
+  "category": "Matrix",
+  "modes": [
+    {
+      "name": "14ch",
+      "channels": 14
+    },
+    {
+      "name": "12ch",
+      "channels": 12
+    },
+    {
+      "name": "59ch",
+      "channels": 59
+    }
+  ],
+  "source": "ofl"
+}

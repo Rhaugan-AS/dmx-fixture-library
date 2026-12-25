@@ -1,0 +1,40 @@
+{
+  "name": "CLPIXBAR450PRO, CLPIXBAR650PRO",
+  "brand": "cameo",
+  "category": "Pixel Bar",
+  "modes": [
+    {
+      "name": "2-CH",
+      "channels": 2
+    },
+    {
+      "name": "3-CH Mode 1",
+      "channels": 3
+    },
+    {
+      "name": "3-CH Mode 2",
+      "channels": 3
+    },
+    {
+      "name": "9-CH",
+      "channels": 9
+    },
+    {
+      "name": "14-CH (450CPRO)",
+      "channels": 14
+    },
+    {
+      "name": "18-CH (450CPRO)",
+      "channels": 18
+    },
+    {
+      "name": "26-CH (650CPRO)",
+      "channels": 26
+    },
+    {
+      "name": "30-CH (650 CPRO)",
+      "channels": 30
+    }
+  ],
+  "source": "qlcplus"
+}

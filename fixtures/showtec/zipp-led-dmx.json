@@ -1,0 +1,12 @@
+{
+  "name": "ZIPP LED DMX",
+  "brand": "Showtec",
+  "category": "Flower",
+  "modes": [
+    {
+      "name": "Mode1",
+      "channels": 3
+    }
+  ],
+  "source": "qlcplus"
+}

@@ -1,0 +1,32 @@
+{
+  "name": "KL PAR FC",
+  "brand": "Elation",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "Dimmer 1CH",
+      "channels": 1
+    },
+    {
+      "name": "Dimmer Colour 6CH",
+      "channels": 6
+    },
+    {
+      "name": "Extended 18 CH",
+      "channels": 18
+    },
+    {
+      "name": "Standard 11 CH",
+      "channels": 11
+    },
+    {
+      "name": "CMY Extended 14 CH",
+      "channels": 14
+    },
+    {
+      "name": "CMY 9 CH",
+      "channels": 9
+    }
+  ],
+  "source": "qlcplus"
+}

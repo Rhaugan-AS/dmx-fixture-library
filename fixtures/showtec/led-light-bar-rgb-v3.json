@@ -1,0 +1,36 @@
+{
+  "name": "LED Light Bar RGB V3",
+  "brand": "Showtec",
+  "category": "Pixel Bar",
+  "modes": [
+    {
+      "name": "P1",
+      "channels": 3
+    },
+    {
+      "name": "P2",
+      "channels": 4
+    },
+    {
+      "name": "P3",
+      "channels": 8
+    },
+    {
+      "name": "P4",
+      "channels": 14
+    },
+    {
+      "name": "P5",
+      "channels": 2
+    },
+    {
+      "name": "P6",
+      "channels": 15
+    },
+    {
+      "name": "P7",
+      "channels": 7
+    }
+  ],
+  "source": "ofl"
+}

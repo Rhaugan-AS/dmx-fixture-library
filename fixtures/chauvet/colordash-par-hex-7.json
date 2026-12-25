@@ -1,0 +1,32 @@
+{
+  "name": "COLORdash Par-Hex 7",
+  "brand": "Chauvet",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "HSV",
+      "channels": 3
+    },
+    {
+      "name": "HSI",
+      "channels": 3
+    },
+    {
+      "name": "6 Channel",
+      "channels": 6
+    },
+    {
+      "name": "8 Channel",
+      "channels": 8
+    },
+    {
+      "name": "12 Channel",
+      "channels": 12
+    },
+    {
+      "name": "13 Channel",
+      "channels": 13
+    }
+  ],
+  "source": "qlcplus"
+}

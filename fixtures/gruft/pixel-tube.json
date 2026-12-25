@@ -1,0 +1,12 @@
+{
+  "name": "Pixel Tube",
+  "brand": "Gruft",
+  "category": "Pixel Bar",
+  "modes": [
+    {
+      "name": "Pixel",
+      "channels": 125
+    }
+  ],
+  "source": "ofl"
+}

@@ -1,0 +1,32 @@
+{
+  "name": "LED PAR-64 QCL12x8W",
+  "brand": "Eurolite",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "2 channel",
+      "channels": 2
+    },
+    {
+      "name": "3 channel",
+      "channels": 3
+    },
+    {
+      "name": "4 channel",
+      "channels": 4
+    },
+    {
+      "name": "5 channel",
+      "channels": 5
+    },
+    {
+      "name": "6 channel",
+      "channels": 6
+    },
+    {
+      "name": "9 channel",
+      "channels": 9
+    }
+  ],
+  "source": "qlcplus"
+}

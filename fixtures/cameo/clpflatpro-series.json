@@ -1,0 +1,28 @@
+{
+  "name": "CLPFLATPRO Series",
+  "brand": "cameo",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "2-Channel",
+      "channels": 2
+    },
+    {
+      "name": "3-Channel M1",
+      "channels": 3
+    },
+    {
+      "name": "3-Channel M2",
+      "channels": 3
+    },
+    {
+      "name": "5-Channel",
+      "channels": 5
+    },
+    {
+      "name": "8-Channel",
+      "channels": 8
+    }
+  ],
+  "source": "qlcplus"
+}

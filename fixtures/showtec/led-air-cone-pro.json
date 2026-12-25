@@ -1,0 +1,24 @@
+{
+  "name": "Led Air Cone Pro",
+  "brand": "Showtec",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "Mode 4",
+      "channels": 7
+    },
+    {
+      "name": "Mode 1",
+      "channels": 1
+    },
+    {
+      "name": "Mode 2",
+      "channels": 2
+    },
+    {
+      "name": "Mode 3",
+      "channels": 3
+    }
+  ],
+  "source": "qlcplus"
+}

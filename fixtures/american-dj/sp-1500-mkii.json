@@ -1,0 +1,12 @@
+{
+  "name": "SP-1500 MKII",
+  "brand": "American DJ",
+  "category": "Strobe",
+  "modes": [
+    {
+      "name": "Default",
+      "channels": 2
+    }
+  ],
+  "source": "qlcplus"
+}

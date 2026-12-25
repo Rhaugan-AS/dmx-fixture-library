@@ -1,0 +1,12 @@
+{
+  "name": "LED TMH-W36",
+  "brand": "Eurolite",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "15ch",
+      "channels": 15
+    }
+  ],
+  "source": "ofl"
+}

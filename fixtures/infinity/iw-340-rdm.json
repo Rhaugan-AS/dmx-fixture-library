@@ -1,0 +1,28 @@
+{
+  "name": "iW-340 RDM",
+  "brand": "Infinity",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "21ch",
+      "channels": 21
+    },
+    {
+      "name": "28ch",
+      "channels": 28
+    },
+    {
+      "name": "27ch",
+      "channels": 27
+    },
+    {
+      "name": "15ch",
+      "channels": 15
+    },
+    {
+      "name": "12ch",
+      "channels": 12
+    }
+  ],
+  "source": "ofl"
+}

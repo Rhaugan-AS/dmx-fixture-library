@@ -1,0 +1,12 @@
+{
+  "name": "ProWash 250 LX",
+  "brand": "Coemar",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Standard",
+      "channels": 14
+    }
+  ],
+  "source": "qlcplus"
+}

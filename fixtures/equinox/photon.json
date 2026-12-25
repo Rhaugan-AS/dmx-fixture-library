@@ -1,0 +1,28 @@
+{
+  "name": "Photon",
+  "brand": "Equinox",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "1 Channel",
+      "channels": 1
+    },
+    {
+      "name": "6 Channel",
+      "channels": 6
+    },
+    {
+      "name": "14 Channel",
+      "channels": 14
+    },
+    {
+      "name": "16 Channel",
+      "channels": 16
+    },
+    {
+      "name": "30 Channel",
+      "channels": 30
+    }
+  ],
+  "source": "qlcplus"
+}

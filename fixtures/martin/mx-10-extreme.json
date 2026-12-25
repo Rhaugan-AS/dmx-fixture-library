@@ -1,0 +1,12 @@
+{
+  "name": "MX-10 Extreme",
+  "brand": "Martin",
+  "category": "Scanner",
+  "modes": [
+    {
+      "name": "13ch",
+      "channels": 13
+    }
+  ],
+  "source": "ofl"
+}

@@ -1,0 +1,24 @@
+{
+  "name": "A.leda B-EYE K10 EASY",
+  "brand": "Clay Paky",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Extended RGBW",
+      "channels": 96
+    },
+    {
+      "name": "Extended RGB",
+      "channels": 77
+    },
+    {
+      "name": "Shapes",
+      "channels": 34
+    },
+    {
+      "name": "Standard",
+      "channels": 20
+    }
+  ],
+  "source": "qlcplus"
+}

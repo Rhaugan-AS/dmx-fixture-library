@@ -1,0 +1,12 @@
+{
+  "name": "TF-5",
+  "brand": "Eurolite",
+  "category": "Flower",
+  "modes": [
+    {
+      "name": "Normal",
+      "channels": 2
+    }
+  ],
+  "source": "qlcplus"
+}

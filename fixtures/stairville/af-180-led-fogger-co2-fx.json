@@ -1,0 +1,12 @@
+{
+  "name": "AF-180 LED Fogger Co2 FX",
+  "brand": "Stairville",
+  "category": "Smoke",
+  "modes": [
+    {
+      "name": "7 Channel",
+      "channels": 7
+    }
+  ],
+  "source": "qlcplus"
+}

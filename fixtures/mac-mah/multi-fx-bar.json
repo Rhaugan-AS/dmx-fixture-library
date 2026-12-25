@@ -1,0 +1,16 @@
+{
+  "name": "Multi-FX Bar",
+  "brand": "Mac Mah",
+  "category": "Other",
+  "modes": [
+    {
+      "name": "3 Channel",
+      "channels": 3
+    },
+    {
+      "name": "26 Channel",
+      "channels": 26
+    }
+  ],
+  "source": "qlcplus"
+}

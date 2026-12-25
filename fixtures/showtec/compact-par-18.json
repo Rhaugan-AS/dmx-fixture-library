@@ -1,0 +1,24 @@
+{
+  "name": "Compact Par 18",
+  "brand": "Showtec",
+  "category": "Dimmer",
+  "modes": [
+    {
+      "name": "1ch",
+      "channels": 1
+    },
+    {
+      "name": "3ch",
+      "channels": 3
+    },
+    {
+      "name": "4ch",
+      "channels": 4
+    },
+    {
+      "name": "6ch",
+      "channels": 6
+    }
+  ],
+  "source": "ofl"
+}

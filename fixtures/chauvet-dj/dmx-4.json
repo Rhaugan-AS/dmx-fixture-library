@@ -1,0 +1,20 @@
+{
+  "name": "DMX-4",
+  "brand": "Chauvet DJ",
+  "category": "Dimmer",
+  "modes": [
+    {
+      "name": "1ch",
+      "channels": 1
+    },
+    {
+      "name": "2ch",
+      "channels": 2
+    },
+    {
+      "name": "4ch",
+      "channels": 4
+    }
+  ],
+  "source": "ofl"
+}

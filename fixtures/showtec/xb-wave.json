@@ -1,0 +1,12 @@
+{
+  "name": "XB-Wave",
+  "brand": "Showtec",
+  "category": "Flower",
+  "modes": [
+    {
+      "name": "4 Channels",
+      "channels": 4
+    }
+  ],
+  "source": "qlcplus"
+}

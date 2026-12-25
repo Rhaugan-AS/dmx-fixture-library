@@ -1,0 +1,28 @@
+{
+  "name": "DRGB Fader",
+  "brand": "Generic",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "8bit",
+      "channels": 4
+    },
+    {
+      "name": "16bit-dimmer",
+      "channels": 5
+    },
+    {
+      "name": "16bit",
+      "channels": 8
+    },
+    {
+      "name": "24bit-dimmer",
+      "channels": 6
+    },
+    {
+      "name": "24bit",
+      "channels": 12
+    }
+  ],
+  "source": "ofl"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Triangle Spider Beam",
+  "brand": "Lixada",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "48 Channel",
+      "channels": 48
+    },
+    {
+      "name": "16 Channel",
+      "channels": 16
+    }
+  ],
+  "source": "qlcplus"
+}

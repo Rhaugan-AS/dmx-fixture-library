@@ -1,0 +1,20 @@
+{
+  "name": "Puck RGBAW",
+  "brand": "Blizzard",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "12ch",
+      "channels": 12
+    },
+    {
+      "name": "5ch",
+      "channels": 5
+    },
+    {
+      "name": "3ch",
+      "channels": 3
+    }
+  ],
+  "source": "ofl"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "PLLEDMLBG LED Moving Head",
+  "brand": "Proel",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "8-Bit Movement",
+      "channels": 8
+    },
+    {
+      "name": "16-Bit Movement",
+      "channels": 10
+    }
+  ],
+  "source": "qlcplus"
+}

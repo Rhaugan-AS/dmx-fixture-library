@@ -1,0 +1,32 @@
+{
+  "name": "OutLED AT60.zoom",
+  "brand": "Litecraft",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "5 Channel",
+      "channels": 5
+    },
+    {
+      "name": "7 Channel",
+      "channels": 7
+    },
+    {
+      "name": "10 Channel",
+      "channels": 10
+    },
+    {
+      "name": "11 Channel",
+      "channels": 11
+    },
+    {
+      "name": "13 Channel",
+      "channels": 13
+    },
+    {
+      "name": "17 Channel",
+      "channels": 17
+    }
+  ],
+  "source": "qlcplus"
+}

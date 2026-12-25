@@ -1,0 +1,28 @@
+{
+  "name": "Performer 2500",
+  "brand": "Showtec",
+  "category": "Dimmer",
+  "modes": [
+    {
+      "name": "UNO",
+      "channels": 1
+    },
+    {
+      "name": "DOS",
+      "channels": 2
+    },
+    {
+      "name": "VW.D",
+      "channels": 3
+    },
+    {
+      "name": "VW.F",
+      "channels": 6
+    },
+    {
+      "name": "STD.P",
+      "channels": 8
+    }
+  ],
+  "source": "ofl"
+}

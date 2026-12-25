@@ -1,0 +1,12 @@
+{
+  "name": "MHS-60",
+  "brand": "QTX",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "12 Channel",
+      "channels": 12
+    }
+  ],
+  "source": "qlcplus"
+}

@@ -1,0 +1,36 @@
+{
+  "name": "Tambora Batten",
+  "brand": "Clay Paky",
+  "category": "Pixel Bar",
+  "modes": [
+    {
+      "name": "Standard RGBW",
+      "channels": 13
+    },
+    {
+      "name": "Standard RGBW 16bit",
+      "channels": 17
+    },
+    {
+      "name": "Shape RGBW",
+      "channels": 27
+    },
+    {
+      "name": "Shape RGBW 16bit",
+      "channels": 35
+    },
+    {
+      "name": "Advanced",
+      "channels": 20
+    },
+    {
+      "name": "RGB",
+      "channels": 48
+    },
+    {
+      "name": "RGBW",
+      "channels": 64
+    }
+  ],
+  "source": "qlcplus"
+}

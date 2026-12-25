@@ -1,0 +1,44 @@
+{
+  "name": "NanoPix Cyc",
+  "brand": "LDDE",
+  "category": "Pixel Bar",
+  "modes": [
+    {
+      "name": "11 Channel",
+      "channels": 11
+    },
+    {
+      "name": "10 Channel",
+      "channels": 10
+    },
+    {
+      "name": "5 Channel",
+      "channels": 5
+    },
+    {
+      "name": "7 Channel",
+      "channels": 7
+    },
+    {
+      "name": "15 Channel",
+      "channels": 15
+    },
+    {
+      "name": "16 Channel",
+      "channels": 16
+    },
+    {
+      "name": "17 Channel",
+      "channels": 17
+    },
+    {
+      "name": "30 Channel",
+      "channels": 30
+    },
+    {
+      "name": "31 Channel",
+      "channels": 31
+    }
+  ],
+  "source": "qlcplus"
+}

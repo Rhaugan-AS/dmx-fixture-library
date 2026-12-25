@@ -1,0 +1,16 @@
+{
+  "name": "BB5 Pix",
+  "brand": "Prolights",
+  "category": "Pixel Bar",
+  "modes": [
+    {
+      "name": "4 Channel",
+      "channels": 4
+    },
+    {
+      "name": "5 Channel",
+      "channels": 5
+    }
+  ],
+  "source": "qlcplus"
+}

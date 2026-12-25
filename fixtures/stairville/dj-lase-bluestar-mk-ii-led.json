@@ -1,0 +1,12 @@
+{
+  "name": "DJ Lase BlueStar MK-II LED",
+  "brand": "Stairville",
+  "category": "Laser",
+  "modes": [
+    {
+      "name": "7 channel",
+      "channels": 7
+    }
+  ],
+  "source": "qlcplus"
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Colormax Par64",
+  "brand": "MARQ",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "8-Channel",
+      "channels": 8
+    },
+    {
+      "name": "5-Channel",
+      "channels": 5
+    },
+    {
+      "name": "3-Channel",
+      "channels": 3
+    }
+  ],
+  "source": "qlcplus"
+}

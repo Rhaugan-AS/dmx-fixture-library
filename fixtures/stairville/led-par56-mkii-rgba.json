@@ -1,0 +1,20 @@
+{
+  "name": "LED Par56 MKII RGBA",
+  "brand": "Stairville",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "RGBA",
+      "channels": 4
+    },
+    {
+      "name": "RGBA/Chase",
+      "channels": 6
+    },
+    {
+      "name": "Full",
+      "channels": 8
+    }
+  ],
+  "source": "qlcplus"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Stormy",
+  "brand": "Clay Paky",
+  "category": "Strobe",
+  "modes": [
+    {
+      "name": "Xenon",
+      "channels": 4
+    },
+    {
+      "name": "Standard",
+      "channels": 3
+    }
+  ],
+  "source": "qlcplus"
+}

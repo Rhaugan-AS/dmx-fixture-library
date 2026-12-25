@@ -1,0 +1,16 @@
+{
+  "name": "V200",
+  "brand": "Prolights",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "8 channels",
+      "channels": 8
+    },
+    {
+      "name": "13 channels",
+      "channels": 13
+    }
+  ],
+  "source": "qlcplus"
+}

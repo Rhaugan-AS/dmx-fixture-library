@@ -1,0 +1,28 @@
+{
+  "name": "HotBox EXA",
+  "brand": "Blizzard",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "11ch",
+      "channels": 11
+    },
+    {
+      "name": "10ch",
+      "channels": 10
+    },
+    {
+      "name": "8ch",
+      "channels": 8
+    },
+    {
+      "name": "6ch",
+      "channels": 6
+    },
+    {
+      "name": "3ch",
+      "channels": 3
+    }
+  ],
+  "source": "ofl"
+}

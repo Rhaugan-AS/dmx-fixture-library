@@ -1,0 +1,12 @@
+{
+  "name": "LB150",
+  "brand": "Betopper",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "12 Channel",
+      "channels": 12
+    }
+  ],
+  "source": "qlcplus"
+}

@@ -1,0 +1,36 @@
+{
+  "name": "Scena LED 150",
+  "brand": "DTS",
+  "category": "Dimmer",
+  "modes": [
+    {
+      "name": "5ch-pc",
+      "channels": 5
+    },
+    {
+      "name": "4ch-pc",
+      "channels": 4
+    },
+    {
+      "name": "2ch-pc",
+      "channels": 2
+    },
+    {
+      "name": "5ch-fres",
+      "channels": 5
+    },
+    {
+      "name": "4ch-fres",
+      "channels": 4
+    },
+    {
+      "name": "2ch-fres",
+      "channels": 2
+    },
+    {
+      "name": "1ch",
+      "channels": 1
+    }
+  ],
+  "source": "ofl"
+}

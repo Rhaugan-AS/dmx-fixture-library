@@ -1,0 +1,16 @@
+{
+  "name": "MX-Indigo 6000XE",
+  "brand": "Silver Star",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "15ch",
+      "channels": 15
+    },
+    {
+      "name": "12ch",
+      "channels": 12
+    }
+  ],
+  "source": "ofl"
+}

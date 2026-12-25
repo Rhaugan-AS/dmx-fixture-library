@@ -1,0 +1,56 @@
+{
+  "name": "Saber Spot RGBW",
+  "brand": "American DJ",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "hsi",
+      "channels": 3
+    },
+    {
+      "name": "rgbw",
+      "channels": 4
+    },
+    {
+      "name": "hsi-curve",
+      "channels": 4
+    },
+    {
+      "name": "rgbwd",
+      "channels": 5
+    },
+    {
+      "name": "rgbw-strb",
+      "channels": 6
+    },
+    {
+      "name": "rgbwd-fine",
+      "channels": 6
+    },
+    {
+      "name": "rgbwd-fine-strb",
+      "channels": 7
+    },
+    {
+      "name": "8ch",
+      "channels": 8
+    },
+    {
+      "name": "rgbw-fine",
+      "channels": 8
+    },
+    {
+      "name": "hsi-prg",
+      "channels": 9
+    },
+    {
+      "name": "rgbw-prg",
+      "channels": 11
+    },
+    {
+      "name": "rgbw-prg-fine",
+      "channels": 12
+    }
+  ],
+  "source": "ofl"
+}

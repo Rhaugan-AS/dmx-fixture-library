@@ -1,0 +1,28 @@
+{
+  "name": "ZQ01495 200W Three-in-one Four-eye COB Lamp",
+  "brand": "U`King",
+  "category": "Pixel Bar",
+  "modes": [
+    {
+      "name": "3 Channel",
+      "channels": 3
+    },
+    {
+      "name": "5 Channel",
+      "channels": 5
+    },
+    {
+      "name": "8 Channel",
+      "channels": 8
+    },
+    {
+      "name": "12 Channel",
+      "channels": 12
+    },
+    {
+      "name": "14 Channel",
+      "channels": 14
+    }
+  ],
+  "source": "qlcplus"
+}

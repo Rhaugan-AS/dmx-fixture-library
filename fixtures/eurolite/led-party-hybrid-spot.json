@@ -1,0 +1,12 @@
+{
+  "name": "LED PARty Hybrid Spot",
+  "brand": "Eurolite",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "Default",
+      "channels": 7
+    }
+  ],
+  "source": "qlcplus"
+}

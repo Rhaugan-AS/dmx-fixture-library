@@ -1,0 +1,12 @@
+{
+  "name": "Jem Compact Hazer Pro",
+  "brand": "Martin",
+  "category": "Smoke",
+  "modes": [
+    {
+      "name": "3 Channel",
+      "channels": 3
+    }
+  ],
+  "source": "qlcplus"
+}

@@ -1,0 +1,24 @@
+{
+  "name": "VL2202 Spot",
+  "brand": "Vari-Lite",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Standard 16bit",
+      "channels": 14
+    },
+    {
+      "name": "Standard 8bit",
+      "channels": 12
+    },
+    {
+      "name": "Enhanced 16bit",
+      "channels": 17
+    },
+    {
+      "name": "Enhanced 8bit",
+      "channels": 15
+    }
+  ],
+  "source": "qlcplus"
+}

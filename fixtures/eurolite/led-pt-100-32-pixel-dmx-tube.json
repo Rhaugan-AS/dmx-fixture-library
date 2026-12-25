@@ -1,0 +1,28 @@
+{
+  "name": "LED PT-100/32 Pixel DMX Tube",
+  "brand": "Eurolite",
+  "category": "Pixel Bar",
+  "modes": [
+    {
+      "name": "3 Channels",
+      "channels": 3
+    },
+    {
+      "name": "5 Channels",
+      "channels": 5
+    },
+    {
+      "name": "8 Channels",
+      "channels": 8
+    },
+    {
+      "name": "48 Channels",
+      "channels": 48
+    },
+    {
+      "name": "96 Channels",
+      "channels": 96
+    }
+  ],
+  "source": "qlcplus"
+}

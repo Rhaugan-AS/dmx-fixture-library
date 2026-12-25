@@ -1,0 +1,16 @@
+{
+  "name": "XR5 Wash",
+  "brand": "DTS",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Default",
+      "channels": 16
+    },
+    {
+      "name": "Same as XR 250 Wash",
+      "channels": 16
+    }
+  ],
+  "source": "qlcplus"
+}

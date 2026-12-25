@@ -1,0 +1,16 @@
+{
+  "name": "PARL-40SET",
+  "brand": "IMG Stageline",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "D",
+      "channels": 16
+    },
+    {
+      "name": "DR",
+      "channels": 16
+    }
+  ],
+  "source": "qlcplus"
+}

@@ -1,0 +1,24 @@
+{
+  "name": "SMART PXL 60 Dot",
+  "brand": "ENTTEC",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "8-bit - RGB",
+      "channels": 3
+    },
+    {
+      "name": "8-bit - RGBW",
+      "channels": 4
+    },
+    {
+      "name": "16-bit - RGB",
+      "channels": 6
+    },
+    {
+      "name": "16-bit - RGBW",
+      "channels": 8
+    }
+  ],
+  "source": "qlcplus"
+}

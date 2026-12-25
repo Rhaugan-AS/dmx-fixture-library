@@ -1,0 +1,12 @@
+{
+  "name": "Cubix 2.0",
+  "brand": "Chauvet",
+  "category": "Flower",
+  "modes": [
+    {
+      "name": "7 channels",
+      "channels": 7
+    }
+  ],
+  "source": "qlcplus"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "RS400G",
+  "brand": "Laserworld",
+  "category": "Laser",
+  "modes": [
+    {
+      "name": "Laserworld RS400G",
+      "channels": 14
+    }
+  ],
+  "source": "qlcplus"
+}

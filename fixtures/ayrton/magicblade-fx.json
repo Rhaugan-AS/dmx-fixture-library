@@ -1,0 +1,20 @@
+{
+  "name": "MagicBlade FX",
+  "brand": "Ayrton",
+  "category": "Pixel Bar",
+  "modes": [
+    {
+      "name": "std",
+      "channels": 22
+    },
+    {
+      "name": "bas",
+      "channels": 19
+    },
+    {
+      "name": "ext",
+      "channels": 46
+    }
+  ],
+  "source": "ofl"
+}

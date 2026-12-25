@@ -1,0 +1,28 @@
+{
+  "name": "COLORdash Batten-Quad 6",
+  "brand": "Chauvet Professional",
+  "category": "Pixel Bar",
+  "modes": [
+    {
+      "name": "4ch",
+      "channels": 4
+    },
+    {
+      "name": "6ch",
+      "channels": 6
+    },
+    {
+      "name": "10ch",
+      "channels": 10
+    },
+    {
+      "name": "24ch",
+      "channels": 24
+    },
+    {
+      "name": "28ch",
+      "channels": 28
+    }
+  ],
+  "source": "ofl"
+}

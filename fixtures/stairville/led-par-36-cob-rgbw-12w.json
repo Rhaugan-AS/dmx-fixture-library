@@ -1,0 +1,20 @@
+{
+  "name": "LED PAR 36 COB RGBW 12W",
+  "brand": "Stairville",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "4 channel",
+      "channels": 4
+    },
+    {
+      "name": "6 Channel",
+      "channels": 6
+    },
+    {
+      "name": "8 Channel",
+      "channels": 8
+    }
+  ],
+  "source": "qlcplus"
+}

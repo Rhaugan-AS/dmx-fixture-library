@@ -1,0 +1,28 @@
+{
+  "name": "Litebar H9",
+  "brand": "ShowPRO",
+  "category": "Pixel Bar",
+  "modes": [
+    {
+      "name": "6ch",
+      "channels": 6
+    },
+    {
+      "name": "9ch",
+      "channels": 9
+    },
+    {
+      "name": "11ch",
+      "channels": 11
+    },
+    {
+      "name": "18ch",
+      "channels": 18
+    },
+    {
+      "name": "23ch",
+      "channels": 23
+    }
+  ],
+  "source": "ofl"
+}

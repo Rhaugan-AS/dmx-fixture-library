@@ -1,0 +1,12 @@
+{
+  "name": "Blaze 1200",
+  "brand": "BeamZ",
+  "category": "Hazer",
+  "modes": [
+    {
+      "name": "8 ch",
+      "channels": 8
+    }
+  ],
+  "source": "qlcplus"
+}

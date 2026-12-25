@@ -1,0 +1,24 @@
+{
+  "name": "Moonstone",
+  "brand": "Prolights",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "14 Channel",
+      "channels": 14
+    },
+    {
+      "name": "16 Channel",
+      "channels": 16
+    },
+    {
+      "name": "21 Channel",
+      "channels": 21
+    },
+    {
+      "name": "24 Channel",
+      "channels": 24
+    }
+  ],
+  "source": "qlcplus"
+}

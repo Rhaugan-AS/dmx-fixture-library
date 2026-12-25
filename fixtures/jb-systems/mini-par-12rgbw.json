@@ -1,0 +1,16 @@
+{
+  "name": "MINI-PAR 12RGBW",
+  "brand": "JB Systems",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "4 Channel",
+      "channels": 4
+    },
+    {
+      "name": "6 Channel",
+      "channels": 6
+    }
+  ],
+  "source": "qlcplus"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Infinity iW-1915",
+  "brand": "Showtec",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "34 Channels (Advanced)",
+      "channels": 34
+    },
+    {
+      "name": "14 Channels (Basic)",
+      "channels": 14
+    }
+  ],
+  "source": "qlcplus"
+}

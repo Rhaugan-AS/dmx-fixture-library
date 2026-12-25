@@ -1,0 +1,12 @@
+{
+  "name": "Revo 4",
+  "brand": "American DJ",
+  "category": "Flower",
+  "modes": [
+    {
+      "name": "4-CH",
+      "channels": 4
+    }
+  ],
+  "source": "qlcplus"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "MCF-200",
+  "brand": "Futurelight",
+  "category": "Flower",
+  "modes": [
+    {
+      "name": "Mode 1",
+      "channels": 2
+    }
+  ],
+  "source": "qlcplus"
+}

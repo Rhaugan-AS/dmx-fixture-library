@@ -1,0 +1,16 @@
+{
+  "name": "Easy Move LED XS Spot",
+  "brand": "Varytec",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "13 channels",
+      "channels": 13
+    },
+    {
+      "name": "5 channels",
+      "channels": 5
+    }
+  ],
+  "source": "qlcplus"
+}

@@ -1,0 +1,48 @@
+{
+  "name": "COLORado Batten 72 Tour",
+  "brand": "Chauvet",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "TOUR",
+      "channels": 12
+    },
+    {
+      "name": "BLOCK1",
+      "channels": 9
+    },
+    {
+      "name": "BLOCK2",
+      "channels": 15
+    },
+    {
+      "name": "ARC1",
+      "channels": 3
+    },
+    {
+      "name": "ARC1+D",
+      "channels": 4
+    },
+    {
+      "name": "ARC2",
+      "channels": 5
+    },
+    {
+      "name": "ARC2+D",
+      "channels": 6
+    },
+    {
+      "name": "ARC2+S",
+      "channels": 7
+    },
+    {
+      "name": "HSV",
+      "channels": 3
+    },
+    {
+      "name": "TR16",
+      "channels": 18
+    }
+  ],
+  "source": "qlcplus"
+}

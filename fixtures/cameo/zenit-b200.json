@@ -1,0 +1,40 @@
+{
+  "name": "Zenit B200",
+  "brand": "cameo",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "15 Channel",
+      "channels": 15
+    },
+    {
+      "name": "10 Channel Full Access 8 Bit",
+      "channels": 10
+    },
+    {
+      "name": "8 Channel User-Calibrated 16 Bit",
+      "channels": 8
+    },
+    {
+      "name": "6 Channel Factory-Calibrated 16 Bit",
+      "channels": 6
+    },
+    {
+      "name": "4 Channel User-Calibrated 8 Bit",
+      "channels": 4
+    },
+    {
+      "name": "3 Channel Factory-Calibrated 8 Bit",
+      "channels": 3
+    },
+    {
+      "name": "3 Channel Color Macros",
+      "channels": 3
+    },
+    {
+      "name": "2 Channel CCT Factory-Calibrated",
+      "channels": 2
+    }
+  ],
+  "source": "qlcplus"
+}

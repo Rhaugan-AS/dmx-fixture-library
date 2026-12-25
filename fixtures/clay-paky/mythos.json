@@ -1,0 +1,16 @@
+{
+  "name": "Mythos",
+  "brand": "Clay Paky",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Standard",
+      "channels": 30
+    },
+    {
+      "name": "Vector",
+      "channels": 34
+    }
+  ],
+  "source": "qlcplus"
+}

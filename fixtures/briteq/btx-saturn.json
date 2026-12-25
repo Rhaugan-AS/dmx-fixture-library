@@ -1,0 +1,16 @@
+{
+  "name": "BTX-Saturn",
+  "brand": "Briteq",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "25 Channels",
+      "channels": 25
+    },
+    {
+      "name": "27 Channels",
+      "channels": 29
+    }
+  ],
+  "source": "qlcplus"
+}

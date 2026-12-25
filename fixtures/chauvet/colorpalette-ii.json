@@ -1,0 +1,24 @@
+{
+  "name": "Colorpalette II",
+  "brand": "Chauvet",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "27 Channel",
+      "channels": 27
+    },
+    {
+      "name": "15 Channel",
+      "channels": 15
+    },
+    {
+      "name": "9 Channel",
+      "channels": 9
+    },
+    {
+      "name": "6 Channel",
+      "channels": 6
+    }
+  ],
+  "source": "qlcplus"
+}

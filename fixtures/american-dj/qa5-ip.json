@@ -1,0 +1,28 @@
+{
+  "name": "QA5 IP",
+  "brand": "American DJ",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "4 Channel",
+      "channels": 4
+    },
+    {
+      "name": "5 Channel",
+      "channels": 5
+    },
+    {
+      "name": "6 Channel",
+      "channels": 6
+    },
+    {
+      "name": "10 Channel",
+      "channels": 10
+    },
+    {
+      "name": "11 Channel",
+      "channels": 11
+    }
+  ],
+  "source": "qlcplus"
+}

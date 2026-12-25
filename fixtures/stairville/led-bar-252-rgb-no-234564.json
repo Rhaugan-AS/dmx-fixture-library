@@ -1,0 +1,16 @@
+{
+  "name": "LED BAR 252 RGB (no. 234564)",
+  "brand": "Stairville",
+  "category": "Pixel Bar",
+  "modes": [
+    {
+      "name": "Mode 1",
+      "channels": 11
+    },
+    {
+      "name": "Mode 2",
+      "channels": 5
+    }
+  ],
+  "source": "qlcplus"
+}

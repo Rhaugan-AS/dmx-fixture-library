@@ -1,0 +1,12 @@
+{
+  "name": "120W Beam ZQ02367",
+  "brand": "U`King",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "14 Channel",
+      "channels": 14
+    }
+  ],
+  "source": "qlcplus"
+}

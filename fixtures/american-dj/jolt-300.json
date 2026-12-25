@@ -1,0 +1,40 @@
+{
+  "name": "Jolt 300",
+  "brand": "American DJ",
+  "category": "Pixel Bar",
+  "modes": [
+    {
+      "name": "4 Channel",
+      "channels": 4
+    },
+    {
+      "name": "8 Channel",
+      "channels": 8
+    },
+    {
+      "name": "A10 Channel",
+      "channels": 10
+    },
+    {
+      "name": "B10 Channel",
+      "channels": 10
+    },
+    {
+      "name": "12 Channel",
+      "channels": 12
+    },
+    {
+      "name": "15 Channel",
+      "channels": 15
+    },
+    {
+      "name": "A18 Channel",
+      "channels": 18
+    },
+    {
+      "name": "B18 Channel",
+      "channels": 18
+    }
+  ],
+  "source": "qlcplus"
+}

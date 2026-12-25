@@ -1,0 +1,48 @@
+{
+  "name": "LED KLS Scan Pro Next FX Light",
+  "brand": "Eurolite",
+  "category": "Other",
+  "modes": [
+    {
+      "name": "3 Channel",
+      "channels": 3
+    },
+    {
+      "name": "7 Channel",
+      "channels": 7
+    },
+    {
+      "name": "13 Channel",
+      "channels": 13
+    },
+    {
+      "name": "14 Channel",
+      "channels": 14
+    },
+    {
+      "name": "15 Channel",
+      "channels": 15
+    },
+    {
+      "name": "18 Channel",
+      "channels": 18
+    },
+    {
+      "name": "19 Channel",
+      "channels": 19
+    },
+    {
+      "name": "30 Channel",
+      "channels": 30
+    },
+    {
+      "name": "32 Channel",
+      "channels": 32
+    },
+    {
+      "name": "39 Channel",
+      "channels": 39
+    }
+  ],
+  "source": "qlcplus"
+}

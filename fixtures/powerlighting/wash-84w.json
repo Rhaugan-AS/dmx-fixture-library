@@ -1,0 +1,20 @@
+{
+  "name": "Wash 84W",
+  "brand": "Power Lighting",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "9ch",
+      "channels": 9
+    },
+    {
+      "name": "13ch",
+      "channels": 13
+    },
+    {
+      "name": "14ch",
+      "channels": 14
+    }
+  ],
+  "source": "ofl"
+}

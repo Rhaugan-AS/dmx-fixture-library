@@ -1,0 +1,28 @@
+{
+  "name": "Colormax Bat",
+  "brand": "MARQ",
+  "category": "Pixel Bar",
+  "modes": [
+    {
+      "name": "29 Channel",
+      "channels": 29
+    },
+    {
+      "name": "17 Channel",
+      "channels": 17
+    },
+    {
+      "name": "9 Channel",
+      "channels": 9
+    },
+    {
+      "name": "5 Channel",
+      "channels": 5
+    },
+    {
+      "name": "3 Channel",
+      "channels": 3
+    }
+  ],
+  "source": "qlcplus"
+}

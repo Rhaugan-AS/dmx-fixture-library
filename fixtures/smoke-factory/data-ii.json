@@ -1,0 +1,12 @@
+{
+  "name": "Data II",
+  "brand": "Smoke Factory",
+  "category": "Smoke",
+  "modes": [
+    {
+      "name": "2ch",
+      "channels": 2
+    }
+  ],
+  "source": "ofl"
+}

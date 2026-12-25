@@ -1,0 +1,20 @@
+{
+  "name": "Focus Spot 4Z",
+  "brand": "American DJ",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "16 Channel",
+      "channels": 16
+    },
+    {
+      "name": "18 Channel",
+      "channels": 18
+    },
+    {
+      "name": "22 Channel",
+      "channels": 22
+    }
+  ],
+  "source": "qlcplus"
+}

@@ -1,0 +1,732 @@
+{
+  "name": "Color Force II 72",
+  "brand": "Chroma-Q",
+  "category": "Pixel Bar",
+  "modes": [
+    {
+      "name": "Look",
+      "channels": 1
+    },
+    {
+      "name": "x24RGB",
+      "channels": 3
+    },
+    {
+      "name": "x12RGB",
+      "channels": 6
+    },
+    {
+      "name": "x8RGB",
+      "channels": 9
+    },
+    {
+      "name": "x6RGB",
+      "channels": 12
+    },
+    {
+      "name": "x4RGB",
+      "channels": 18
+    },
+    {
+      "name": "x3RGB",
+      "channels": 24
+    },
+    {
+      "name": "x2RGB",
+      "channels": 36
+    },
+    {
+      "name": "x1RGB",
+      "channels": 72
+    },
+    {
+      "name": "Od/EvRGB",
+      "channels": 6
+    },
+    {
+      "name": "Skp2RGB",
+      "channels": 9
+    },
+    {
+      "name": "Skp3RGB",
+      "channels": 12
+    },
+    {
+      "name": "Skp6RGB",
+      "channels": 18
+    },
+    {
+      "name": "x24RGBA",
+      "channels": 4
+    },
+    {
+      "name": "x12RGBA",
+      "channels": 8
+    },
+    {
+      "name": "x8RGBA",
+      "channels": 12
+    },
+    {
+      "name": "x6RGBA",
+      "channels": 16
+    },
+    {
+      "name": "x4RGBA",
+      "channels": 24
+    },
+    {
+      "name": "x3RGBA",
+      "channels": 32
+    },
+    {
+      "name": "x2RGBA",
+      "channels": 48
+    },
+    {
+      "name": "x1RGBA",
+      "channels": 96
+    },
+    {
+      "name": "Od/EvRGBA",
+      "channels": 8
+    },
+    {
+      "name": "Skp2RGBA",
+      "channels": 12
+    },
+    {
+      "name": "Skp3RGBA",
+      "channels": 16
+    },
+    {
+      "name": "Skp6RGBA",
+      "channels": 24
+    },
+    {
+      "name": "x24HSI",
+      "channels": 3
+    },
+    {
+      "name": "x12HSI",
+      "channels": 6
+    },
+    {
+      "name": "x8HSI",
+      "channels": 9
+    },
+    {
+      "name": "x6HSI",
+      "channels": 12
+    },
+    {
+      "name": "x4HSI",
+      "channels": 18
+    },
+    {
+      "name": "x3HSI",
+      "channels": 24
+    },
+    {
+      "name": "x2HSI",
+      "channels": 36
+    },
+    {
+      "name": "x1HSI",
+      "channels": 72
+    },
+    {
+      "name": "Od/EvHSI",
+      "channels": 6
+    },
+    {
+      "name": "Skp2HSI",
+      "channels": 9
+    },
+    {
+      "name": "Skp3HSI",
+      "channels": 12
+    },
+    {
+      "name": "Skp6HSI",
+      "channels": 18
+    },
+    {
+      "name": "x24RGBStrb",
+      "channels": 5
+    },
+    {
+      "name": "x12RGBStrb",
+      "channels": 8
+    },
+    {
+      "name": "x8RGBStrb",
+      "channels": 11
+    },
+    {
+      "name": "x6RGBStrb",
+      "channels": 14
+    },
+    {
+      "name": "x4RGBStrb",
+      "channels": 20
+    },
+    {
+      "name": "x3RGBStrb",
+      "channels": 26
+    },
+    {
+      "name": "x2RGBStrb",
+      "channels": 38
+    },
+    {
+      "name": "x1RGBStrb",
+      "channels": 74
+    },
+    {
+      "name": "Od/EvRGBStrb",
+      "channels": 8
+    },
+    {
+      "name": "Skp2RGBStrb",
+      "channels": 11
+    },
+    {
+      "name": "Skp3RGBStrb",
+      "channels": 14
+    },
+    {
+      "name": "Skp6RGBStrb",
+      "channels": 20
+    },
+    {
+      "name": "x24RGBAStrb",
+      "channels": 6
+    },
+    {
+      "name": "x12RGBAStrb",
+      "channels": 10
+    },
+    {
+      "name": "x8RGBAStrb",
+      "channels": 14
+    },
+    {
+      "name": "x6RGBAStrb",
+      "channels": 18
+    },
+    {
+      "name": "x4RGBAStrb",
+      "channels": 26
+    },
+    {
+      "name": "x3RGBAStrb",
+      "channels": 34
+    },
+    {
+      "name": "x2RGBAStrb",
+      "channels": 50
+    },
+    {
+      "name": "x1RGBAStrb",
+      "channels": 98
+    },
+    {
+      "name": "Od/EvRGBAStrb",
+      "channels": 10
+    },
+    {
+      "name": "Skp2RGBAStrb",
+      "channels": 14
+    },
+    {
+      "name": "Skp3RGBAStrb",
+      "channels": 18
+    },
+    {
+      "name": "Skp6RGBAStrb",
+      "channels": 26
+    },
+    {
+      "name": "x24HSIStrb",
+      "channels": 5
+    },
+    {
+      "name": "x12HSIStrb",
+      "channels": 8
+    },
+    {
+      "name": "x8HSIStrb",
+      "channels": 11
+    },
+    {
+      "name": "x6HSIStrb",
+      "channels": 14
+    },
+    {
+      "name": "x4HSIStrb",
+      "channels": 20
+    },
+    {
+      "name": "x3HSIStrb",
+      "channels": 26
+    },
+    {
+      "name": "x2HSIStrb",
+      "channels": 38
+    },
+    {
+      "name": "x1HSIStrb",
+      "channels": 74
+    },
+    {
+      "name": "Od/EvHSIStrb",
+      "channels": 8
+    },
+    {
+      "name": "Skp2HSIStrb",
+      "channels": 11
+    },
+    {
+      "name": "Skp3HSIStrb",
+      "channels": 14
+    },
+    {
+      "name": "Skp6HSIStrb",
+      "channels": 20
+    },
+    {
+      "name": "x24RGBRandom",
+      "channels": 6
+    },
+    {
+      "name": "x12RGBRandom",
+      "channels": 9
+    },
+    {
+      "name": "x8RGBRandom",
+      "channels": 12
+    },
+    {
+      "name": "x6RGBRandom",
+      "channels": 15
+    },
+    {
+      "name": "x4RGBRandom",
+      "channels": 21
+    },
+    {
+      "name": "x3RGBRandom",
+      "channels": 27
+    },
+    {
+      "name": "x2RGBRandom",
+      "channels": 39
+    },
+    {
+      "name": "x1RGBRandom",
+      "channels": 75
+    },
+    {
+      "name": "Od/EvRGBRandom",
+      "channels": 9
+    },
+    {
+      "name": "Skp2RGBRandom",
+      "channels": 12
+    },
+    {
+      "name": "Skp3RGBRandom",
+      "channels": 15
+    },
+    {
+      "name": "Skp6RGBRandom",
+      "channels": 21
+    },
+    {
+      "name": "x24RGBARandom",
+      "channels": 7
+    },
+    {
+      "name": "x12RGBARandom",
+      "channels": 11
+    },
+    {
+      "name": "x8RGBARandom",
+      "channels": 15
+    },
+    {
+      "name": "x6RGBARandom",
+      "channels": 19
+    },
+    {
+      "name": "x4RGBARandom",
+      "channels": 27
+    },
+    {
+      "name": "x3RGBARandom",
+      "channels": 35
+    },
+    {
+      "name": "x2RGBARandom",
+      "channels": 51
+    },
+    {
+      "name": "x1RGBARandom",
+      "channels": 99
+    },
+    {
+      "name": "Od/EvRGBARandom",
+      "channels": 11
+    },
+    {
+      "name": "Skp2RGBARandom",
+      "channels": 15
+    },
+    {
+      "name": "Skp3RGBARandom",
+      "channels": 19
+    },
+    {
+      "name": "Skp6RGBARandom",
+      "channels": 27
+    },
+    {
+      "name": "x24HSIRandom",
+      "channels": 6
+    },
+    {
+      "name": "x12HSIRandom",
+      "channels": 9
+    },
+    {
+      "name": "x8HSIRandom",
+      "channels": 12
+    },
+    {
+      "name": "x6HSIRandom",
+      "channels": 15
+    },
+    {
+      "name": "x4HSIRandom",
+      "channels": 21
+    },
+    {
+      "name": "x3HSIRandom",
+      "channels": 27
+    },
+    {
+      "name": "x2HSIRandom",
+      "channels": 39
+    },
+    {
+      "name": "x1HSIRandom",
+      "channels": 75
+    },
+    {
+      "name": "Od/EvHSIRandom",
+      "channels": 9
+    },
+    {
+      "name": "Skp2HSIRandom",
+      "channels": 12
+    },
+    {
+      "name": "Skp3HSIRandom",
+      "channels": 15
+    },
+    {
+      "name": "Skp6HSIRandom",
+      "channels": 21
+    },
+    {
+      "name": "x24RGBRandomOnTop",
+      "channels": 9
+    },
+    {
+      "name": "x12RGBRandomOnTop",
+      "channels": 12
+    },
+    {
+      "name": "x8RGBRandomOnTop",
+      "channels": 15
+    },
+    {
+      "name": "x6RGBRandomOnTop",
+      "channels": 18
+    },
+    {
+      "name": "x4RGBRandomOnTop",
+      "channels": 24
+    },
+    {
+      "name": "x3RGBRandomOnTop",
+      "channels": 30
+    },
+    {
+      "name": "x2RGBRandomOnTop",
+      "channels": 42
+    },
+    {
+      "name": "x1RGBRandomOnTop",
+      "channels": 78
+    },
+    {
+      "name": "Od/EvRGBRandomOnTop",
+      "channels": 12
+    },
+    {
+      "name": "Skp2RGBRandomOnTop",
+      "channels": 15
+    },
+    {
+      "name": "Skp3RGBRandomOnTop",
+      "channels": 18
+    },
+    {
+      "name": "Skp6RGBRandomOnTop",
+      "channels": 24
+    },
+    {
+      "name": "x24RGBARandomOnTop",
+      "channels": 7
+    },
+    {
+      "name": "x12RGBARandomOnTop",
+      "channels": 15
+    },
+    {
+      "name": "x8RGBARandomOnTop",
+      "channels": 19
+    },
+    {
+      "name": "x6RGBARandomOnTop",
+      "channels": 23
+    },
+    {
+      "name": "x4RGBARandomOnTop",
+      "channels": 31
+    },
+    {
+      "name": "x3RGBARandomOnTop",
+      "channels": 39
+    },
+    {
+      "name": "x2RGBARandomOnTop",
+      "channels": 55
+    },
+    {
+      "name": "x1RGBARandomOnTop",
+      "channels": 103
+    },
+    {
+      "name": "Od/EvRGBARandomOnTop",
+      "channels": 15
+    },
+    {
+      "name": "Skp2RGBARandomOnTop",
+      "channels": 19
+    },
+    {
+      "name": "Skp3RGBARandomOnTop",
+      "channels": 23
+    },
+    {
+      "name": "Skp6RGBARandomOnTop",
+      "channels": 31
+    },
+    {
+      "name": "x24HSIRandomOnTop",
+      "channels": 9
+    },
+    {
+      "name": "x12HSIRandomOnTop",
+      "channels": 12
+    },
+    {
+      "name": "x8HSIRandomOnTop",
+      "channels": 15
+    },
+    {
+      "name": "x6HSIRandomOnTop",
+      "channels": 18
+    },
+    {
+      "name": "x4HSIRandomOnTop",
+      "channels": 24
+    },
+    {
+      "name": "x3HSIRandomOnTop",
+      "channels": 30
+    },
+    {
+      "name": "x2HSIRandomOnTop",
+      "channels": 42
+    },
+    {
+      "name": "x1HSIRandomOnTop",
+      "channels": 78
+    },
+    {
+      "name": "Od/EvHSIRandomOnTop",
+      "channels": 12
+    },
+    {
+      "name": "Skp2HSIRandomOnTop",
+      "channels": 15
+    },
+    {
+      "name": "Skp3HSIRandomOnTop",
+      "channels": 18
+    },
+    {
+      "name": "Skp6HSIRandomOnTop",
+      "channels": 24
+    },
+    {
+      "name": "x24RGBOnTop",
+      "channels": 8
+    },
+    {
+      "name": "x12RGBOnTop",
+      "channels": 11
+    },
+    {
+      "name": "x8RGBOnTop",
+      "channels": 14
+    },
+    {
+      "name": "x6RGBOnTop",
+      "channels": 17
+    },
+    {
+      "name": "x4RGBOnTop",
+      "channels": 23
+    },
+    {
+      "name": "x3RGBOnTop",
+      "channels": 29
+    },
+    {
+      "name": "x2RGBOnTop",
+      "channels": 41
+    },
+    {
+      "name": "x1RGBOnTop",
+      "channels": 77
+    },
+    {
+      "name": "Od/EvRGBOnTop",
+      "channels": 11
+    },
+    {
+      "name": "Skp2RGBOnTop",
+      "channels": 14
+    },
+    {
+      "name": "Skp3RGBOnTop",
+      "channels": 17
+    },
+    {
+      "name": "Skp6RGBOnTop",
+      "channels": 23
+    },
+    {
+      "name": "x24RGBAOnTop",
+      "channels": 6
+    },
+    {
+      "name": "x12RGBAOnTop",
+      "channels": 14
+    },
+    {
+      "name": "x8RGBAOnTop",
+      "channels": 18
+    },
+    {
+      "name": "x6RGBAOnTop",
+      "channels": 22
+    },
+    {
+      "name": "x4RGBAOnTop",
+      "channels": 30
+    },
+    {
+      "name": "x3RGBAOnTop",
+      "channels": 38
+    },
+    {
+      "name": "x2RGBAOnTop",
+      "channels": 54
+    },
+    {
+      "name": "x1RGBAOnTop",
+      "channels": 102
+    },
+    {
+      "name": "Od/EvRGBAOnTop",
+      "channels": 14
+    },
+    {
+      "name": "Skp2RGBAOnTop",
+      "channels": 18
+    },
+    {
+      "name": "Skp3RGBAOnTop",
+      "channels": 22
+    },
+    {
+      "name": "Skp6RGBAOnTop",
+      "channels": 30
+    },
+    {
+      "name": "x24HSIOnTop",
+      "channels": 8
+    },
+    {
+      "name": "x12HSIOnTop",
+      "channels": 11
+    },
+    {
+      "name": "x8HSIOnTop",
+      "channels": 14
+    },
+    {
+      "name": "x6HSIOnTop",
+      "channels": 17
+    },
+    {
+      "name": "x4HSIOnTop",
+      "channels": 23
+    },
+    {
+      "name": "x3HSIOnTop",
+      "channels": 29
+    },
+    {
+      "name": "x2HSIOnTop",
+      "channels": 41
+    },
+    {
+      "name": "x1HSIOnTop",
+      "channels": 77
+    },
+    {
+      "name": "Od/EvHSIOnTop",
+      "channels": 11
+    },
+    {
+      "name": "Skp2HSIOnTop",
+      "channels": 14
+    },
+    {
+      "name": "Skp3HSIOnTop",
+      "channels": 17
+    },
+    {
+      "name": "Skp6HSIOnTop",
+      "channels": 23
+    }
+  ],
+  "source": "ofl"
+}

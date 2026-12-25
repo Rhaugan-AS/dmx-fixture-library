@@ -1,0 +1,16 @@
+{
+  "name": "Spectre",
+  "brand": "NJD",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "DMX 3-channel",
+      "channels": 3
+    },
+    {
+      "name": "MX90",
+      "channels": 7
+    }
+  ],
+  "source": "qlcplus"
+}

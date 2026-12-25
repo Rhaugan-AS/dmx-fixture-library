@@ -1,0 +1,44 @@
+{
+  "name": "Frost FX Bar W",
+  "brand": "Eliminator Lighting",
+  "category": "Pixel Bar",
+  "modes": [
+    {
+      "name": "69 Channel",
+      "channels": 69
+    },
+    {
+      "name": "60 Channel",
+      "channels": 60
+    },
+    {
+      "name": "56 Channel",
+      "channels": 56
+    },
+    {
+      "name": "66 Channel",
+      "channels": 66
+    },
+    {
+      "name": "17 Channel",
+      "channels": 17
+    },
+    {
+      "name": "14 Channel",
+      "channels": 14
+    },
+    {
+      "name": "14 Channel2",
+      "channels": 14
+    },
+    {
+      "name": "8 Channel",
+      "channels": 8
+    },
+    {
+      "name": "6 Channel",
+      "channels": 6
+    }
+  ],
+  "source": "qlcplus"
+}

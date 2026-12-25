@@ -1,0 +1,28 @@
+{
+  "name": "LB-4390",
+  "brand": "Showlite",
+  "category": "Stand",
+  "modes": [
+    {
+      "name": "3ch",
+      "channels": 3
+    },
+    {
+      "name": "5ch",
+      "channels": 5
+    },
+    {
+      "name": "12ch",
+      "channels": 12
+    },
+    {
+      "name": "12ch (LED on)",
+      "channels": 12
+    },
+    {
+      "name": "24ch",
+      "channels": 24
+    }
+  ],
+  "source": "ofl"
+}

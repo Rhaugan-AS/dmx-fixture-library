@@ -1,0 +1,16 @@
+{
+  "name": "Octopod DP-80",
+  "brand": "Alkalite",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "6 Channel Mode",
+      "channels": 6
+    },
+    {
+      "name": "3 Channel Mode",
+      "channels": 3
+    }
+  ],
+  "source": "qlcplus"
+}

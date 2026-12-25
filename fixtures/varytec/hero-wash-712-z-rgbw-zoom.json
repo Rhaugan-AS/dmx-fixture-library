@@ -1,0 +1,16 @@
+{
+  "name": "Hero Wash 712 Z RGBW Zoom",
+  "brand": "Varytec",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "8-channel",
+      "channels": 8
+    },
+    {
+      "name": "15-channel",
+      "channels": 15
+    }
+  ],
+  "source": "qlcplus"
+}

@@ -1,0 +1,28 @@
+{
+  "name": "A12 Tunable White",
+  "brand": "JB-Lighting",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "Standard 8 Bit (S8)",
+      "channels": 16
+    },
+    {
+      "name": "Standard 16 Bit (S16)",
+      "channels": 18
+    },
+    {
+      "name": "Compressed 8 Bit (C8)",
+      "channels": 13
+    },
+    {
+      "name": "Compressed 16 Bit (C16)",
+      "channels": 15
+    },
+    {
+      "name": "Extended 8 Bit (E8)",
+      "channels": 36
+    }
+  ],
+  "source": "qlcplus"
+}

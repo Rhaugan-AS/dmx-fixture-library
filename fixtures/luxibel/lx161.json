@@ -1,0 +1,12 @@
+{
+  "name": "LX161",
+  "brand": "Luxibel",
+  "category": "Strobe",
+  "modes": [
+    {
+      "name": "4 Channel",
+      "channels": 4
+    }
+  ],
+  "source": "qlcplus"
+}

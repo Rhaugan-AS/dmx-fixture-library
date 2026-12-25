@@ -1,0 +1,28 @@
+{
+  "name": "Hydrabeam 1000 RGBW",
+  "brand": "cameo",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "3-CH",
+      "channels": 3
+    },
+    {
+      "name": "6-CH",
+      "channels": 6
+    },
+    {
+      "name": "9-CH",
+      "channels": 9
+    },
+    {
+      "name": "12-CH",
+      "channels": 12
+    },
+    {
+      "name": "14-CH",
+      "channels": 14
+    }
+  ],
+  "source": "qlcplus"
+}

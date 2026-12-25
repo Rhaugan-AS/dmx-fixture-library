@@ -1,0 +1,24 @@
+{
+  "name": "CLS Nano COB",
+  "brand": "lightmaXX",
+  "category": "Stand",
+  "modes": [
+    {
+      "name": "4ch",
+      "channels": 4
+    },
+    {
+      "name": "7ch",
+      "channels": 7
+    },
+    {
+      "name": "12ch",
+      "channels": 12
+    },
+    {
+      "name": "16ch individual Spot RGB + effects",
+      "channels": 16
+    }
+  ],
+  "source": "ofl"
+}

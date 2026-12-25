@@ -1,0 +1,24 @@
+{
+  "name": "A.LEDA Wash K5",
+  "brand": "Clay Paky",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Standard",
+      "channels": 19
+    },
+    {
+      "name": "Shapes",
+      "channels": 30
+    },
+    {
+      "name": "Extended",
+      "channels": 40
+    },
+    {
+      "name": "Extended RGBW",
+      "channels": 47
+    }
+  ],
+  "source": "qlcplus"
+}

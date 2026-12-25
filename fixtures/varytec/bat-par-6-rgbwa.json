@@ -1,0 +1,24 @@
+{
+  "name": "BAT.PAR 6 RGBWA",
+  "brand": "Varytec",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "1ch",
+      "channels": 1
+    },
+    {
+      "name": "5ch",
+      "channels": 5
+    },
+    {
+      "name": "7ch",
+      "channels": 7
+    },
+    {
+      "name": "8ch",
+      "channels": 8
+    }
+  ],
+  "source": "ofl"
+}

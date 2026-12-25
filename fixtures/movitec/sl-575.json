@@ -1,0 +1,16 @@
+{
+  "name": "SL-575",
+  "brand": "Movitec",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "16bit",
+      "channels": 16
+    },
+    {
+      "name": "8bit",
+      "channels": 14
+    }
+  ],
+  "source": "qlcplus"
+}

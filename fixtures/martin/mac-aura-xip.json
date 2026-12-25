@@ -1,0 +1,28 @@
+{
+  "name": "MAC Aura XIP",
+  "brand": "Martin",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Compact",
+      "channels": 20
+    },
+    {
+      "name": "Compact Direct",
+      "channels": 20
+    },
+    {
+      "name": "Basic",
+      "channels": 36
+    },
+    {
+      "name": "Extended",
+      "channels": 57
+    },
+    {
+      "name": "Ludicrous",
+      "channels": 93
+    }
+  ],
+  "source": "qlcplus"
+}

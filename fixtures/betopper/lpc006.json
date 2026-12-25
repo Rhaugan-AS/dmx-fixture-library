@@ -1,0 +1,12 @@
+{
+  "name": "LPC006",
+  "brand": "Betopper",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "10 Channel",
+      "channels": 10
+    }
+  ],
+  "source": "qlcplus"
+}

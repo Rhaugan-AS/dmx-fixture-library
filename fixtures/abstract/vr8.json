@@ -1,0 +1,20 @@
+{
+  "name": "VR8",
+  "brand": "Abstract",
+  "category": "Scanner",
+  "modes": [
+    {
+      "name": "VR",
+      "channels": 4
+    },
+    {
+      "name": "CE on",
+      "channels": 4
+    },
+    {
+      "name": "CE  off",
+      "channels": 4
+    }
+  ],
+  "source": "qlcplus"
+}

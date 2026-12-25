@@ -1,0 +1,12 @@
+{
+  "name": "Axis 250",
+  "brand": "Starway",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Standard",
+      "channels": 10
+    }
+  ],
+  "source": "qlcplus"
+}

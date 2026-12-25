@@ -1,0 +1,16 @@
+{
+  "name": "Super Solar White",
+  "brand": "JB Systems",
+  "category": "Flower",
+  "modes": [
+    {
+      "name": "1 Channel",
+      "channels": 1
+    },
+    {
+      "name": "2 Channel",
+      "channels": 2
+    }
+  ],
+  "source": "qlcplus"
+}

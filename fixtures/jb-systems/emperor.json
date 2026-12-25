@@ -1,0 +1,12 @@
+{
+  "name": "Emperor",
+  "brand": "JB Systems",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Normal",
+      "channels": 16
+    }
+  ],
+  "source": "qlcplus"
+}

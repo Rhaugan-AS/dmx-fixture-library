@@ -1,0 +1,16 @@
+{
+  "name": "MAC 101",
+  "brand": "Martin",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "RAW, RGB",
+      "channels": 12
+    },
+    {
+      "name": "Basic",
+      "channels": 8
+    }
+  ],
+  "source": "qlcplus"
+}

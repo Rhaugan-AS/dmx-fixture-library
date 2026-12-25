@@ -1,0 +1,24 @@
+{
+  "name": "MiniMAC Profile",
+  "brand": "Martin",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Mode 1",
+      "channels": 6
+    },
+    {
+      "name": "Mode 2",
+      "channels": 8
+    },
+    {
+      "name": "Mode 4",
+      "channels": 10
+    },
+    {
+      "name": "Mode 3",
+      "channels": 8
+    }
+  ],
+  "source": "qlcplus"
+}

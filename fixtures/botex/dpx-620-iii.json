@@ -1,0 +1,12 @@
+{
+  "name": "DPX 620 III",
+  "brand": "Botex",
+  "category": "Dimmer",
+  "modes": [
+    {
+      "name": "Normal",
+      "channels": 6
+    }
+  ],
+  "source": "qlcplus"
+}

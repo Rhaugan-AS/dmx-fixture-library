@@ -1,0 +1,24 @@
+{
+  "name": "UB 12H",
+  "brand": "American DJ",
+  "category": "Pixel Bar",
+  "modes": [
+    {
+      "name": "6 Channel",
+      "channels": 6
+    },
+    {
+      "name": "10 Channel",
+      "channels": 10
+    },
+    {
+      "name": "12 Channel",
+      "channels": 12
+    },
+    {
+      "name": "36 Channel",
+      "channels": 36
+    }
+  ],
+  "source": "qlcplus"
+}

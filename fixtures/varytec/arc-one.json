@@ -1,0 +1,16 @@
+{
+  "name": "ARC One",
+  "brand": "Varytec",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "17 Channel",
+      "channels": 17
+    },
+    {
+      "name": "12 Channel",
+      "channels": 12
+    }
+  ],
+  "source": "qlcplus"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "VL2500 Wash",
+  "brand": "Vari-Lite",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Normal Mode",
+      "channels": 15
+    }
+  ],
+  "source": "qlcplus"
+}

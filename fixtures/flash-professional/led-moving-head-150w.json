@@ -1,0 +1,16 @@
+{
+  "name": "LED Moving Head 150W",
+  "brand": "Flash Professional",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "17ch",
+      "channels": 17
+    },
+    {
+      "name": "20ch",
+      "channels": 20
+    }
+  ],
+  "source": "ofl"
+}

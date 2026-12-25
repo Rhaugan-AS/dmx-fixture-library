@@ -1,0 +1,16 @@
+{
+  "name": "Light Deflector",
+  "brand": "Studio Due",
+  "category": "Scanner",
+  "modes": [
+    {
+      "name": "8bit",
+      "channels": 4
+    },
+    {
+      "name": "16bit",
+      "channels": 7
+    }
+  ],
+  "source": "ofl"
+}

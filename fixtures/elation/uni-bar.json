@@ -1,0 +1,12 @@
+{
+  "name": "UNI BAR",
+  "brand": "Elation",
+  "category": "Dimmer",
+  "modes": [
+    {
+      "name": "Dimmer",
+      "channels": 1
+    }
+  ],
+  "source": "ofl"
+}

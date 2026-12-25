@@ -1,0 +1,252 @@
+{
+  "name": "Color Force II 12",
+  "brand": "Chroma-Q",
+  "category": "Pixel Bar",
+  "modes": [
+    {
+      "name": "Look",
+      "channels": 1
+    },
+    {
+      "name": "x4RGB",
+      "channels": 3
+    },
+    {
+      "name": "x2RGB",
+      "channels": 6
+    },
+    {
+      "name": "x1RGB",
+      "channels": 12
+    },
+    {
+      "name": "Od/EvRGB",
+      "channels": 6
+    },
+    {
+      "name": "x4RGBA",
+      "channels": 4
+    },
+    {
+      "name": "x2RGBA",
+      "channels": 8
+    },
+    {
+      "name": "x1RGBA",
+      "channels": 16
+    },
+    {
+      "name": "Od/EvRGBA",
+      "channels": 8
+    },
+    {
+      "name": "x4HSI",
+      "channels": 3
+    },
+    {
+      "name": "x2HSI",
+      "channels": 6
+    },
+    {
+      "name": "x1HSI",
+      "channels": 12
+    },
+    {
+      "name": "Od/EvHSI",
+      "channels": 6
+    },
+    {
+      "name": "x4RGBStrb",
+      "channels": 5
+    },
+    {
+      "name": "x2RGBStrb",
+      "channels": 8
+    },
+    {
+      "name": "x1RGBStrb",
+      "channels": 14
+    },
+    {
+      "name": "Od/EvRGBStrb",
+      "channels": 8
+    },
+    {
+      "name": "x4RGBAStrb",
+      "channels": 6
+    },
+    {
+      "name": "x2RGBAStrb",
+      "channels": 10
+    },
+    {
+      "name": "x1RGBAStrb",
+      "channels": 18
+    },
+    {
+      "name": "Od/EvRGBAStrb",
+      "channels": 10
+    },
+    {
+      "name": "x4HSIStrb",
+      "channels": 5
+    },
+    {
+      "name": "x2HSIStrb",
+      "channels": 8
+    },
+    {
+      "name": "x1HSIStrb",
+      "channels": 14
+    },
+    {
+      "name": "Od/EvHSIStrb",
+      "channels": 8
+    },
+    {
+      "name": "x4RGBRandom",
+      "channels": 6
+    },
+    {
+      "name": "x2RGBRandom",
+      "channels": 9
+    },
+    {
+      "name": "x1RGBRandom",
+      "channels": 15
+    },
+    {
+      "name": "Od/EvRGBRandom",
+      "channels": 9
+    },
+    {
+      "name": "x4RGBARandom",
+      "channels": 7
+    },
+    {
+      "name": "x2RGBARandom",
+      "channels": 11
+    },
+    {
+      "name": "x1RGBARandom",
+      "channels": 19
+    },
+    {
+      "name": "Od/EvRGBARandom",
+      "channels": 11
+    },
+    {
+      "name": "x4HSIRandom",
+      "channels": 6
+    },
+    {
+      "name": "x2HSIRandom",
+      "channels": 9
+    },
+    {
+      "name": "x1HSIRandom",
+      "channels": 15
+    },
+    {
+      "name": "Od/EvHSIRandom",
+      "channels": 9
+    },
+    {
+      "name": "x4RGBRandomOnTop",
+      "channels": 9
+    },
+    {
+      "name": "x2RGBRandomOnTop",
+      "channels": 12
+    },
+    {
+      "name": "x1RGBRandomOnTop",
+      "channels": 18
+    },
+    {
+      "name": "Od/EvRGBRandomOnTop",
+      "channels": 12
+    },
+    {
+      "name": "x4RGBARandomOnTop",
+      "channels": 7
+    },
+    {
+      "name": "x2RGBARandomOnTop",
+      "channels": 15
+    },
+    {
+      "name": "x1RGBARandomOnTop",
+      "channels": 23
+    },
+    {
+      "name": "Od/EvRGBARandomOnTop",
+      "channels": 15
+    },
+    {
+      "name": "x4HSIRandomOnTop",
+      "channels": 9
+    },
+    {
+      "name": "x2HSIRandomOnTop",
+      "channels": 12
+    },
+    {
+      "name": "x1HSIRandomOnTop",
+      "channels": 18
+    },
+    {
+      "name": "Od/EvHSIRandomOnTop",
+      "channels": 12
+    },
+    {
+      "name": "x4RGBOnTop",
+      "channels": 8
+    },
+    {
+      "name": "x2RGBOnTop",
+      "channels": 11
+    },
+    {
+      "name": "x1RGBOnTop",
+      "channels": 17
+    },
+    {
+      "name": "Od/EvRGBOnTop",
+      "channels": 11
+    },
+    {
+      "name": "x4RGBAOnTop",
+      "channels": 6
+    },
+    {
+      "name": "x2RGBAOnTop",
+      "channels": 14
+    },
+    {
+      "name": "x1RGBAOnTop",
+      "channels": 22
+    },
+    {
+      "name": "Od/EvRGBAOnTop",
+      "channels": 14
+    },
+    {
+      "name": "x4HSIOnTop",
+      "channels": 8
+    },
+    {
+      "name": "x2HSIOnTop",
+      "channels": 11
+    },
+    {
+      "name": "x1HSIOnTop",
+      "channels": 17
+    },
+    {
+      "name": "Od/EvHSIOnTop",
+      "channels": 11
+    }
+  ],
+  "source": "ofl"
+}

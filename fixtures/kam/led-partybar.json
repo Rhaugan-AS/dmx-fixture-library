@@ -1,0 +1,12 @@
+{
+  "name": "LED PartyBar",
+  "brand": "KAM",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "Normal",
+      "channels": 15
+    }
+  ],
+  "source": "qlcplus"
+}

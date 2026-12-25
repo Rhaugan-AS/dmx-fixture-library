@@ -1,0 +1,20 @@
+{
+  "name": "ClubSpot 160 CT",
+  "brand": "Robe",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "16bit",
+      "channels": 9
+    },
+    {
+      "name": "8bit",
+      "channels": 7
+    },
+    {
+      "name": "8bit Tracking",
+      "channels": 6
+    }
+  ],
+  "source": "qlcplus"
+}

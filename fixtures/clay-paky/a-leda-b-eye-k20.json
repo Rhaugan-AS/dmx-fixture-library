@@ -1,0 +1,24 @@
+{
+  "name": "A.leda B-EYE K20",
+  "brand": "Clay Paky",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Standard",
+      "channels": 21
+    },
+    {
+      "name": "Shapes",
+      "channels": 35
+    },
+    {
+      "name": "Pixel RGB",
+      "channels": 111
+    },
+    {
+      "name": "Pixel RGBW",
+      "channels": 148
+    }
+  ],
+  "source": "ofl"
+}

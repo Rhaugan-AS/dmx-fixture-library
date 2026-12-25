@@ -1,0 +1,16 @@
+{
+  "name": "Laserscan 1000 3D",
+  "brand": "KAM",
+  "category": "Laser",
+  "modes": [
+    {
+      "name": "DMX channels with ILDA NOT connected",
+      "channels": 19
+    },
+    {
+      "name": "DMX channels with ILDA connected",
+      "channels": 2
+    }
+  ],
+  "source": "qlcplus"
+}

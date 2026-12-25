@@ -1,0 +1,16 @@
+{
+  "name": "XS 600",
+  "brand": "American DJ",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "25 Channel",
+      "channels": 25
+    },
+    {
+      "name": "31 Channel",
+      "channels": 31
+    }
+  ],
+  "source": "qlcplus"
+}

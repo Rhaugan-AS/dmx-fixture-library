@@ -1,0 +1,16 @@
+{
+  "name": "ELP PAR",
+  "brand": "Martin",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "Basic",
+      "channels": 14
+    },
+    {
+      "name": "Compact",
+      "channels": 9
+    }
+  ],
+  "source": "qlcplus"
+}

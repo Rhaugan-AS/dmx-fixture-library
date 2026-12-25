@@ -1,0 +1,12 @@
+{
+  "name": "Stage Zoom 1200",
+  "brand": "Clay Paky",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Default",
+      "channels": 19
+    }
+  ],
+  "source": "qlcplus"
+}

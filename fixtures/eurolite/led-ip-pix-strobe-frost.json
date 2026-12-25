@@ -1,0 +1,40 @@
+{
+  "name": "LED IP PIX Strobe Frost",
+  "brand": "Eurolite",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "35 Channel",
+      "channels": 35
+    },
+    {
+      "name": "33 Channel",
+      "channels": 33
+    },
+    {
+      "name": "32 Channel",
+      "channels": 32
+    },
+    {
+      "name": "26 Channel",
+      "channels": 26
+    },
+    {
+      "name": "25 Channel",
+      "channels": 25
+    },
+    {
+      "name": "19 Channel",
+      "channels": 19
+    },
+    {
+      "name": "11 Channel",
+      "channels": 11
+    },
+    {
+      "name": "7 Channel",
+      "channels": 7
+    }
+  ],
+  "source": "qlcplus"
+}

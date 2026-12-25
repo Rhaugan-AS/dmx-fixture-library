@@ -1,0 +1,32 @@
+{
+  "name": "ComPar 10",
+  "brand": "Ayra",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "2 Channel",
+      "channels": 2
+    },
+    {
+      "name": "3 Channel-1",
+      "channels": 3
+    },
+    {
+      "name": "3 Channel-2",
+      "channels": 3
+    },
+    {
+      "name": "4 Channel",
+      "channels": 4
+    },
+    {
+      "name": "5 Channel",
+      "channels": 5
+    },
+    {
+      "name": "8 Channel",
+      "channels": 8
+    }
+  ],
+  "source": "qlcplus"
+}

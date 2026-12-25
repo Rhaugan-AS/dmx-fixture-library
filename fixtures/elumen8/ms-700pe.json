@@ -1,0 +1,16 @@
+{
+  "name": "MS-700PE",
+  "brand": "Elumen8",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "16 Channel",
+      "channels": 16
+    },
+    {
+      "name": "17 Channel",
+      "channels": 17
+    }
+  ],
+  "source": "qlcplus"
+}

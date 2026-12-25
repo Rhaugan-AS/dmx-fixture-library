@@ -1,0 +1,16 @@
+{
+  "name": "2 Eyes 200W LED COB Cool Warm White",
+  "brand": "Shehds",
+  "category": "Strobe",
+  "modes": [
+    {
+      "name": "4 Channel (d001)",
+      "channels": 4
+    },
+    {
+      "name": "8 Channel (a001)",
+      "channels": 8
+    }
+  ],
+  "source": "qlcplus"
+}

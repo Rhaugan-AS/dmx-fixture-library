@@ -1,0 +1,12 @@
+{
+  "name": "Power Space 250",
+  "brand": "HQ Power",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Main mode",
+      "channels": 6
+    }
+  ],
+  "source": "qlcplus"
+}

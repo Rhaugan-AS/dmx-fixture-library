@@ -1,0 +1,12 @@
+{
+  "name": "Geyser RGB",
+  "brand": "Chauvet DJ",
+  "category": "Smoke",
+  "modes": [
+    {
+      "name": "8ch",
+      "channels": 8
+    }
+  ],
+  "source": "ofl"
+}

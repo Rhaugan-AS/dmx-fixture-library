@@ -1,0 +1,16 @@
+{
+  "name": "Scenius Unico",
+  "brand": "Clay Paky",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Standard",
+      "channels": 40
+    },
+    {
+      "name": "Vector",
+      "channels": 44
+    }
+  ],
+  "source": "qlcplus"
+}

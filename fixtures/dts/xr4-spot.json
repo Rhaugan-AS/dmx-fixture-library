@@ -1,0 +1,16 @@
+{
+  "name": "XR4 Spot",
+  "brand": "DTS",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "13ch",
+      "channels": 13
+    },
+    {
+      "name": "17ch",
+      "channels": 17
+    }
+  ],
+  "source": "ofl"
+}

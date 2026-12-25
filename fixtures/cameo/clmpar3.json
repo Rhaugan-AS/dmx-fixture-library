@@ -1,0 +1,36 @@
+{
+  "name": "CLMPAR3",
+  "brand": "cameo",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "4 Channel",
+      "channels": 4
+    },
+    {
+      "name": "6 Channel",
+      "channels": 6
+    },
+    {
+      "name": "8 Channel",
+      "channels": 8
+    },
+    {
+      "name": "9 Channel",
+      "channels": 9
+    },
+    {
+      "name": "21 Channel",
+      "channels": 21
+    },
+    {
+      "name": "16 Channel",
+      "channels": 16
+    },
+    {
+      "name": "4 Channel 2",
+      "channels": 4
+    }
+  ],
+  "source": "qlcplus"
+}

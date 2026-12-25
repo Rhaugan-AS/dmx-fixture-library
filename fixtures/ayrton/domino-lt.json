@@ -1,0 +1,20 @@
+{
+  "name": "Domino LT",
+  "brand": "Ayrton",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Standard",
+      "channels": 46
+    },
+    {
+      "name": "Basic",
+      "channels": 44
+    },
+    {
+      "name": "Extended",
+      "channels": 70
+    }
+  ],
+  "source": "qlcplus"
+}

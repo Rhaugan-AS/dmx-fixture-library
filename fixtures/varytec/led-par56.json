@@ -1,0 +1,12 @@
+{
+  "name": "LED PAR56",
+  "brand": "Varytec",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "6 DMX channels",
+      "channels": 6
+    }
+  ],
+  "source": "qlcplus"
+}

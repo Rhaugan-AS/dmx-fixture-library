@@ -1,0 +1,16 @@
+{
+  "name": "Hero Wash 300 FC",
+  "brand": "Varytec",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "15 Channel",
+      "channels": 15
+    },
+    {
+      "name": "26 Channel",
+      "channels": 26
+    }
+  ],
+  "source": "qlcplus"
+}

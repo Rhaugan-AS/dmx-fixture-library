@@ -1,0 +1,12 @@
+{
+  "name": "Companion v2.0",
+  "brand": "Bitfocus",
+  "category": "Other",
+  "modes": [
+    {
+      "name": "00",
+      "channels": 3
+    }
+  ],
+  "source": "ofl"
+}

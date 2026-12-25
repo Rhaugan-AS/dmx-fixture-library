@@ -1,0 +1,16 @@
+{
+  "name": "Aeron Wash 575",
+  "brand": "HQ Power",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "16 channel (16 bit)",
+      "channels": 16
+    },
+    {
+      "name": "14 channel (8 bit)",
+      "channels": 14
+    }
+  ],
+  "source": "qlcplus"
+}

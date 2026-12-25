@@ -1,0 +1,36 @@
+{
+  "name": "Multi FX Bar EZ",
+  "brand": "cameo",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "5 Channel 1",
+      "channels": 5
+    },
+    {
+      "name": "5 Channel 2",
+      "channels": 5
+    },
+    {
+      "name": "7 Channel",
+      "channels": 7
+    },
+    {
+      "name": "10 Channel",
+      "channels": 10
+    },
+    {
+      "name": "25 Channel",
+      "channels": 25
+    },
+    {
+      "name": "28 Channel",
+      "channels": 28
+    },
+    {
+      "name": "36 Channel",
+      "channels": 36
+    }
+  ],
+  "source": "qlcplus"
+}

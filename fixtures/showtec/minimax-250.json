@@ -1,0 +1,16 @@
+{
+  "name": "MiniMax 250",
+  "brand": "Showtec",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Standard",
+      "channels": 6
+    },
+    {
+      "name": "Extended",
+      "channels": 7
+    }
+  ],
+  "source": "qlcplus"
+}

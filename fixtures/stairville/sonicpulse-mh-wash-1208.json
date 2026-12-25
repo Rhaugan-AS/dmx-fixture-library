@@ -1,0 +1,16 @@
+{
+  "name": "SonicPulse MH Wash 1208",
+  "brand": "Stairville",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "10 channel",
+      "channels": 10
+    },
+    {
+      "name": "19 channel",
+      "channels": 19
+    }
+  ],
+  "source": "qlcplus"
+}

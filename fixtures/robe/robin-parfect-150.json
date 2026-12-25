@@ -1,0 +1,16 @@
+{
+  "name": "Robin ParFect 150",
+  "brand": "Robe",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "16bit",
+      "channels": 17
+    },
+    {
+      "name": "8bit",
+      "channels": 11
+    }
+  ],
+  "source": "ofl"
+}

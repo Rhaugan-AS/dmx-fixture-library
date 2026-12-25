@@ -1,0 +1,40 @@
+{
+  "name": "Rogue R2 Wash",
+  "brand": "Chauvet Professional",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "56ch",
+      "channels": 56
+    },
+    {
+      "name": "54ch",
+      "channels": 54
+    },
+    {
+      "name": "54ch-MS",
+      "channels": 54
+    },
+    {
+      "name": "33ch",
+      "channels": 33
+    },
+    {
+      "name": "33ch-MS",
+      "channels": 33
+    },
+    {
+      "name": "22ch",
+      "channels": 22
+    },
+    {
+      "name": "17ch",
+      "channels": 17
+    },
+    {
+      "name": "15ch",
+      "channels": 15
+    }
+  ],
+  "source": "ofl"
+}

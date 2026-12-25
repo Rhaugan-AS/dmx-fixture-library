@@ -1,0 +1,44 @@
+{
+  "name": "LCB1215IP",
+  "brand": "BeamZ",
+  "category": "Pixel Bar",
+  "modes": [
+    {
+      "name": "2 Channel",
+      "channels": 2
+    },
+    {
+      "name": "6 Channel 2",
+      "channels": 6
+    },
+    {
+      "name": "8 Channel",
+      "channels": 8
+    },
+    {
+      "name": "6 Channel 1",
+      "channels": 6
+    },
+    {
+      "name": "9 Channel",
+      "channels": 11
+    },
+    {
+      "name": "38 Channel",
+      "channels": 38
+    },
+    {
+      "name": "41 Channel",
+      "channels": 41
+    },
+    {
+      "name": "74 Channel",
+      "channels": 74
+    },
+    {
+      "name": "77 Channel",
+      "channels": 77
+    }
+  ],
+  "source": "qlcplus"
+}

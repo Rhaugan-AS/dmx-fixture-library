@@ -1,0 +1,12 @@
+{
+  "name": "LED PARty TCL Spot",
+  "brand": "Eurolite",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "5ch",
+      "channels": 5
+    }
+  ],
+  "source": "ofl"
+}

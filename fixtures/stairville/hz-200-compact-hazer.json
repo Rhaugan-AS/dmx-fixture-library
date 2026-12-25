@@ -1,0 +1,12 @@
+{
+  "name": "Hz-200 Compact Hazer",
+  "brand": "Stairville",
+  "category": "Hazer",
+  "modes": [
+    {
+      "name": "2ch",
+      "channels": 2
+    }
+  ],
+  "source": "ofl"
+}

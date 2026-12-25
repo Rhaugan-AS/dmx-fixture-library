@@ -1,0 +1,12 @@
+{
+  "name": "Gobo Zoom LED 2.0",
+  "brand": "Chauvet",
+  "category": "Other",
+  "modes": [
+    {
+      "name": "DMX 2-Channel",
+      "channels": 2
+    }
+  ],
+  "source": "qlcplus"
+}

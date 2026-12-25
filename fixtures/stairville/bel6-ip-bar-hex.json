@@ -1,0 +1,16 @@
+{
+  "name": "BEL6 IP Bar HEX",
+  "brand": "Stairville",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "6ch",
+      "channels": 6
+    },
+    {
+      "name": "10ch",
+      "channels": 10
+    }
+  ],
+  "source": "ofl"
+}

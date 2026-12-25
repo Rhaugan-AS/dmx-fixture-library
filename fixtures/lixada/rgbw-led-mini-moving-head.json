@@ -1,0 +1,16 @@
+{
+  "name": "RGBW LED Mini Moving Head",
+  "brand": "Lixada",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "14 Channels",
+      "channels": 14
+    },
+    {
+      "name": "9 Channels",
+      "channels": 9
+    }
+  ],
+  "source": "qlcplus"
+}

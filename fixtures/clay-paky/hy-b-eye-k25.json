@@ -1,0 +1,24 @@
+{
+  "name": "HY B-EYE K25",
+  "brand": "Clay Paky",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Standard",
+      "channels": 21
+    },
+    {
+      "name": "Shapes",
+      "channels": 35
+    },
+    {
+      "name": "RGB",
+      "channels": 111
+    },
+    {
+      "name": "RGBW",
+      "channels": 148
+    }
+  ],
+  "source": "qlcplus"
+}

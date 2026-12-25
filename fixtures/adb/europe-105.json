@@ -1,0 +1,48 @@
+{
+  "name": "Europe 105",
+  "brand": "ADB",
+  "category": "Dimmer",
+  "modes": [
+    {
+      "name": "DW105-1k",
+      "channels": 1
+    },
+    {
+      "name": "DW105-1.2k",
+      "channels": 1
+    },
+    {
+      "name": "DVW105-1k",
+      "channels": 1
+    },
+    {
+      "name": "DVW105-1.2k",
+      "channels": 1
+    },
+    {
+      "name": "DS105-1k",
+      "channels": 1
+    },
+    {
+      "name": "DS105-1.2k",
+      "channels": 1
+    },
+    {
+      "name": "DSN105-1k",
+      "channels": 1
+    },
+    {
+      "name": "DSN105-1.2k",
+      "channels": 1
+    },
+    {
+      "name": "DN105-1k",
+      "channels": 1
+    },
+    {
+      "name": "DN105-1.2k",
+      "channels": 1
+    }
+  ],
+  "source": "ofl"
+}

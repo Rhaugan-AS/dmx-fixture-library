@@ -1,0 +1,24 @@
+{
+  "name": "ActionpanelPRO Dual Color",
+  "brand": "Lupo",
+  "category": "Dimmer",
+  "modes": [
+    {
+      "name": "CCT 8bit",
+      "channels": 2
+    },
+    {
+      "name": "CCT + Strobe 8bit",
+      "channels": 3
+    },
+    {
+      "name": "CCT 16bit",
+      "channels": 4
+    },
+    {
+      "name": "CCT + Strobe 16bit",
+      "channels": 6
+    }
+  ],
+  "source": "ofl"
+}

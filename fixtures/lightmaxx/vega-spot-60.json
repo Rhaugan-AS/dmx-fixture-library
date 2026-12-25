@@ -1,0 +1,16 @@
+{
+  "name": "Vega Spot 60",
+  "brand": "lightmaXX",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "15 Channel",
+      "channels": 15
+    },
+    {
+      "name": "5 Channel",
+      "channels": 5
+    }
+  ],
+  "source": "qlcplus"
+}

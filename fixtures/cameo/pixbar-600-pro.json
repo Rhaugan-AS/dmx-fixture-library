@@ -1,0 +1,44 @@
+{
+  "name": "Pixbar 600 PRO",
+  "brand": "cameo",
+  "category": "Pixel Bar",
+  "modes": [
+    {
+      "name": "2-CH",
+      "channels": 2
+    },
+    {
+      "name": "6-CH Mode 1",
+      "channels": 6
+    },
+    {
+      "name": "6-CH Mode 2",
+      "channels": 6
+    },
+    {
+      "name": "8-CH",
+      "channels": 8
+    },
+    {
+      "name": "12-CH",
+      "channels": 12
+    },
+    {
+      "name": "38-CH",
+      "channels": 38
+    },
+    {
+      "name": "42-CH",
+      "channels": 42
+    },
+    {
+      "name": "74-CH",
+      "channels": 74
+    },
+    {
+      "name": "78-CH",
+      "channels": 78
+    }
+  ],
+  "source": "qlcplus"
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Octafly XS",
+  "brand": "cameo",
+  "category": "Flower",
+  "modes": [
+    {
+      "name": "10 Channel",
+      "channels": 10
+    },
+    {
+      "name": "4 Channel",
+      "channels": 4
+    },
+    {
+      "name": "17 Channel",
+      "channels": 17
+    }
+  ],
+  "source": "qlcplus"
+}

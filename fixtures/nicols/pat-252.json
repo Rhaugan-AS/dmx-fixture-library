@@ -1,0 +1,12 @@
+{
+  "name": "PAT 252",
+  "brand": "Nicols",
+  "category": "Scanner",
+  "modes": [
+    {
+      "name": "Default",
+      "channels": 5
+    }
+  ],
+  "source": "ofl"
+}

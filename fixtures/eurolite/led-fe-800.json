@@ -1,0 +1,12 @@
+{
+  "name": "LED FE-800",
+  "brand": "Eurolite",
+  "category": "Flower",
+  "modes": [
+    {
+      "name": "4 Channel",
+      "channels": 4
+    }
+  ],
+  "source": "qlcplus"
+}

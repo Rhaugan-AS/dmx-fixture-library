@@ -1,0 +1,20 @@
+{
+  "name": "Platinum Spot 5R",
+  "brand": "Elation",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Basic",
+      "channels": 15
+    },
+    {
+      "name": "Standard",
+      "channels": 17
+    },
+    {
+      "name": "Extended",
+      "channels": 24
+    }
+  ],
+  "source": "qlcplus"
+}

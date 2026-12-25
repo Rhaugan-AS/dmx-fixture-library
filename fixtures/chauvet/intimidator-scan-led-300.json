@@ -1,0 +1,16 @@
+{
+  "name": "Intimidator Scan LED 300",
+  "brand": "Chauvet",
+  "category": "Scanner",
+  "modes": [
+    {
+      "name": "DMX 11-channel",
+      "channels": 11
+    },
+    {
+      "name": "DMX 8-Channel",
+      "channels": 8
+    }
+  ],
+  "source": "qlcplus"
+}

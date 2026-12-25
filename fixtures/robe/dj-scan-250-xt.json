@@ -1,0 +1,12 @@
+{
+  "name": "DJ Scan 250 XT",
+  "brand": "Robe",
+  "category": "Scanner",
+  "modes": [
+    {
+      "name": "6ch",
+      "channels": 6
+    }
+  ],
+  "source": "ofl"
+}

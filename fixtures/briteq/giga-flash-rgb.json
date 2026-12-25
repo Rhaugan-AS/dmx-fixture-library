@@ -1,0 +1,48 @@
+{
+  "name": "Giga Flash RGB",
+  "brand": "Briteq",
+  "category": "Strobe",
+  "modes": [
+    {
+      "name": "1 Channel (White color)",
+      "channels": 1
+    },
+    {
+      "name": "3 Channel (White color)",
+      "channels": 3
+    },
+    {
+      "name": "4 Channel (White color)",
+      "channels": 4
+    },
+    {
+      "name": "4 Channel (Multi color)",
+      "channels": 4
+    },
+    {
+      "name": "6 Channel (Multi color)",
+      "channels": 6
+    },
+    {
+      "name": "7 Channel (Multi color)",
+      "channels": 7
+    },
+    {
+      "name": "13 Channel (Multi color)",
+      "channels": 13
+    },
+    {
+      "name": "1 Channel Pixel (White color)",
+      "channels": 1
+    },
+    {
+      "name": "3 Channel Pixel (Multi color)",
+      "channels": 3
+    },
+    {
+      "name": "9 Channel Pixel (Multi color)",
+      "channels": 9
+    }
+  ],
+  "source": "qlcplus"
+}

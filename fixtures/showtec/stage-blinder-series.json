@@ -1,0 +1,16 @@
+{
+  "name": "Stage Blinder Series",
+  "brand": "Showtec",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "4 DMX",
+      "channels": 2
+    },
+    {
+      "name": "2 DMX",
+      "channels": 1
+    }
+  ],
+  "source": "qlcplus"
+}

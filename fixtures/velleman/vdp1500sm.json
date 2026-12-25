@@ -1,0 +1,12 @@
+{
+  "name": "VDP1500SM",
+  "brand": "Velleman",
+  "category": "Smoke",
+  "modes": [
+    {
+      "name": "Standard",
+      "channels": 1
+    }
+  ],
+  "source": "qlcplus"
+}

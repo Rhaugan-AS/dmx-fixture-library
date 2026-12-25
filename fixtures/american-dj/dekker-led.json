@@ -1,0 +1,16 @@
+{
+  "name": "Dekker LED",
+  "brand": "American DJ",
+  "category": "Flower",
+  "modes": [
+    {
+      "name": "2ch",
+      "channels": 2
+    },
+    {
+      "name": "8ch",
+      "channels": 8
+    }
+  ],
+  "source": "ofl"
+}

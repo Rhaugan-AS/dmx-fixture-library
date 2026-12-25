@@ -1,0 +1,12 @@
+{
+  "name": "Snowball",
+  "brand": "Blizzard Lighting",
+  "category": "Flower",
+  "modes": [
+    {
+      "name": "DMX",
+      "channels": 9
+    }
+  ],
+  "source": "qlcplus"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Mini Double Sided Moving Head",
+  "brand": "U`King",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "15 Channel",
+      "channels": 15
+    }
+  ],
+  "source": "qlcplus"
+}

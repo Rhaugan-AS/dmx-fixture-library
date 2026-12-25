@@ -1,0 +1,16 @@
+{
+  "name": "Profile 120 Spot LED",
+  "brand": "Electroconcept",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "15 Channel",
+      "channels": 15
+    },
+    {
+      "name": "19 Channel",
+      "channels": 19
+    }
+  ],
+  "source": "qlcplus"
+}

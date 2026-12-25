@@ -1,0 +1,16 @@
+{
+  "name": "Punisher",
+  "brand": "Martin",
+  "category": "Flower",
+  "modes": [
+    {
+      "name": "Normal",
+      "channels": 6
+    },
+    {
+      "name": "Single",
+      "channels": 1
+    }
+  ],
+  "source": "qlcplus"
+}

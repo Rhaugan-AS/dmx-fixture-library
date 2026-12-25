@@ -1,0 +1,16 @@
+{
+  "name": "LED TMH-9",
+  "brand": "Eurolite",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "4ch",
+      "channels": 4
+    },
+    {
+      "name": "12ch",
+      "channels": 12
+    }
+  ],
+  "source": "ofl"
+}

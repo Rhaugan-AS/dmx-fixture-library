@@ -1,0 +1,12 @@
+{
+  "name": "HY-G60",
+  "brand": "Hong Yi",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "11ch",
+      "channels": 11
+    }
+  ],
+  "source": "ofl"
+}

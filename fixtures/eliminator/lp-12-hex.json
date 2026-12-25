@@ -1,0 +1,20 @@
+{
+  "name": "LP 12 HEX",
+  "brand": "Eliminator Lighting",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "6 channel",
+      "channels": 6
+    },
+    {
+      "name": "8 channel",
+      "channels": 8
+    },
+    {
+      "name": "10 channel",
+      "channels": 10
+    }
+  ],
+  "source": "qlcplus"
+}

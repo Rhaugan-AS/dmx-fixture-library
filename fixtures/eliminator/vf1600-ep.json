@@ -1,0 +1,12 @@
+{
+  "name": "VF1600 EP",
+  "brand": "Eliminator Lighting",
+  "category": "Smoke",
+  "modes": [
+    {
+      "name": "1ch",
+      "channels": 1
+    }
+  ],
+  "source": "ofl"
+}

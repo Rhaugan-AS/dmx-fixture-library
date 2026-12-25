@@ -1,0 +1,16 @@
+{
+  "name": "I-Cue",
+  "brand": "Rosco",
+  "category": "Scanner",
+  "modes": [
+    {
+      "name": "2 channel",
+      "channels": 2
+    },
+    {
+      "name": "4 channel",
+      "channels": 4
+    }
+  ],
+  "source": "qlcplus"
+}

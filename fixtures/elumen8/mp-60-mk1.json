@@ -1,0 +1,12 @@
+{
+  "name": "MP 60 Mk1",
+  "brand": "Elumen8",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "Standard",
+      "channels": 1
+    }
+  ],
+  "source": "qlcplus"
+}

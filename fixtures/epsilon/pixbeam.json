@@ -1,0 +1,16 @@
+{
+  "name": "PixBeam",
+  "brand": "Epsilon",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "8 Channel",
+      "channels": 8
+    },
+    {
+      "name": "38 Channel",
+      "channels": 38
+    }
+  ],
+  "source": "qlcplus"
+}

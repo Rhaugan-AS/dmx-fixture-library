@@ -1,0 +1,20 @@
+{
+  "name": "SparkleWall",
+  "brand": "BeamZ",
+  "category": "Effect",
+  "modes": [
+    {
+      "name": "LED96 RGBW 3x2m",
+      "channels": 8
+    },
+    {
+      "name": "LED96 Coolwhite 3x2mtr",
+      "channels": 8
+    },
+    {
+      "name": "LED36 RGBW 1x2m",
+      "channels": 8
+    }
+  ],
+  "source": "qlcplus"
+}

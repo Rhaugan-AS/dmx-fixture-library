@@ -1,0 +1,20 @@
+{
+  "name": "Desk Channel",
+  "brand": "Generic",
+  "category": "Dimmer",
+  "modes": [
+    {
+      "name": "8bit",
+      "channels": 1
+    },
+    {
+      "name": "16bit",
+      "channels": 2
+    },
+    {
+      "name": "24bit",
+      "channels": 3
+    }
+  ],
+  "source": "ofl"
+}

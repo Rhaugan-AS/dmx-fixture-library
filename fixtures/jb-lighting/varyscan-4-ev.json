@@ -1,0 +1,12 @@
+{
+  "name": "Varyscan 4 EV",
+  "brand": "JB-Lighting",
+  "category": "Scanner",
+  "modes": [
+    {
+      "name": "Normal",
+      "channels": 9
+    }
+  ],
+  "source": "qlcplus"
+}

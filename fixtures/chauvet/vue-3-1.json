@@ -1,0 +1,12 @@
+{
+  "name": "Vue 3.1",
+  "brand": "Chauvet",
+  "category": "Effect",
+  "modes": [
+    {
+      "name": "DMX Mode",
+      "channels": 9
+    }
+  ],
+  "source": "qlcplus"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "LED MH77S",
+  "brand": "Involight",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "15 Channel",
+      "channels": 15
+    },
+    {
+      "name": "19 Channel",
+      "channels": 19
+    }
+  ],
+  "source": "qlcplus"
+}

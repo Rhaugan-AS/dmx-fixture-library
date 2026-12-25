@@ -1,0 +1,24 @@
+{
+  "name": "MW1",
+  "brand": "MegaLite",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "11ch",
+      "channels": 11
+    },
+    {
+      "name": "14ch",
+      "channels": 14
+    },
+    {
+      "name": "18ch",
+      "channels": 18
+    },
+    {
+      "name": "38ch",
+      "channels": 38
+    }
+  ],
+  "source": "ofl"
+}

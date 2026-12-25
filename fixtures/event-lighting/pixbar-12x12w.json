@@ -1,0 +1,40 @@
+{
+  "name": "Pixbar 12x12W",
+  "brand": "Event Lighting",
+  "category": "Pixel Bar",
+  "modes": [
+    {
+      "name": "3 Channel",
+      "channels": 3
+    },
+    {
+      "name": "4 Channel",
+      "channels": 4
+    },
+    {
+      "name": "6 Channel",
+      "channels": 6
+    },
+    {
+      "name": "8 Channel",
+      "channels": 8
+    },
+    {
+      "name": "12 Channel",
+      "channels": 12
+    },
+    {
+      "name": "24 Channel",
+      "channels": 24
+    },
+    {
+      "name": "72 Channel",
+      "channels": 72
+    },
+    {
+      "name": "74 Channel",
+      "channels": 74
+    }
+  ],
+  "source": "qlcplus"
+}

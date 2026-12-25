@@ -1,0 +1,24 @@
+{
+  "name": "COB Slim 100-RGB",
+  "brand": "Briteq",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "RGB",
+      "channels": 3
+    },
+    {
+      "name": "4LC",
+      "channels": 4
+    },
+    {
+      "name": "4+",
+      "channels": 4
+    },
+    {
+      "name": "6ch",
+      "channels": 6
+    }
+  ],
+  "source": "ofl"
+}

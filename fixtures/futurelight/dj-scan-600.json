@@ -1,0 +1,12 @@
+{
+  "name": "DJ-Scan 600",
+  "brand": "Futurelight",
+  "category": "Scanner",
+  "modes": [
+    {
+      "name": "8 Channels",
+      "channels": 8
+    }
+  ],
+  "source": "qlcplus"
+}

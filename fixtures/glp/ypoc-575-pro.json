@@ -1,0 +1,12 @@
+{
+  "name": "YPOC 575 PRO",
+  "brand": "GLP",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Default",
+      "channels": 16
+    }
+  ],
+  "source": "qlcplus"
+}

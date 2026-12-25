@@ -1,0 +1,28 @@
+{
+  "name": "LCB-252",
+  "brand": "BeamZ",
+  "category": "Pixel Bar",
+  "modes": [
+    {
+      "name": "3 Ch.",
+      "channels": 3
+    },
+    {
+      "name": "6 Ch.",
+      "channels": 6
+    },
+    {
+      "name": "12 Ch.",
+      "channels": 12
+    },
+    {
+      "name": "24 Ch.",
+      "channels": 24
+    },
+    {
+      "name": "48 Ch.",
+      "channels": 48
+    }
+  ],
+  "source": "qlcplus"
+}

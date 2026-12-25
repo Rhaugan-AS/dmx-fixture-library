@@ -1,0 +1,20 @@
+{
+  "name": "Vizi Hex Wash7",
+  "brand": "American DJ",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "19 Channel",
+      "channels": 19
+    },
+    {
+      "name": "21 Channel",
+      "channels": 21
+    },
+    {
+      "name": "27 Channel",
+      "channels": 27
+    }
+  ],
+  "source": "qlcplus"
+}

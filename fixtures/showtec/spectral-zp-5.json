@@ -1,0 +1,60 @@
+{
+  "name": "Spectral ZP-5",
+  "brand": "Showtec",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "35 Channels (FULL) (Special Strobe)",
+      "channels": 35
+    },
+    {
+      "name": "14 Channels (TOUR) (Classic Strobe)",
+      "channels": 14
+    },
+    {
+      "name": "14 Channels (TOUR) (Special Strobe)",
+      "channels": 14
+    },
+    {
+      "name": "35 Channels (FULL) (Classic Strobe)",
+      "channels": 35
+    },
+    {
+      "name": "5 Channels (ARC.2)",
+      "channels": 5
+    },
+    {
+      "name": "6 Channels (AR2.D)",
+      "channels": 6
+    },
+    {
+      "name": "7 Channels (AR2.S)",
+      "channels": 7
+    },
+    {
+      "name": "4 Channels (HSV)",
+      "channels": 4
+    },
+    {
+      "name": "19 Channels (TR16) (Classic Strobe)",
+      "channels": 16
+    },
+    {
+      "name": "19 Channels (TR16) (Special Strobe)",
+      "channels": 16
+    },
+    {
+      "name": "8 Channels (AR2.Z)",
+      "channels": 8
+    },
+    {
+      "name": "13 Channels (PIX1)",
+      "channels": 13
+    },
+    {
+      "name": "19 Channels (PIX2)",
+      "channels": 19
+    }
+  ],
+  "source": "qlcplus"
+}

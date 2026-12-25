@@ -1,0 +1,12 @@
+{
+  "name": "LED B-40 Beam",
+  "brand": "Eurolite",
+  "category": "Flower",
+  "modes": [
+    {
+      "name": "4 channel",
+      "channels": 4
+    }
+  ],
+  "source": "qlcplus"
+}

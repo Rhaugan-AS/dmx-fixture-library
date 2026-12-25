@@ -1,0 +1,12 @@
+{
+  "name": "ERA 150 Wash",
+  "brand": "Martin",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "18 Channel",
+      "channels": 18
+    }
+  ],
+  "source": "qlcplus"
+}

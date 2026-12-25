@@ -1,0 +1,16 @@
+{
+  "name": "Robin 150 LEDBeam",
+  "brand": "Robe",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Standard 16-Bit",
+      "channels": 22
+    },
+    {
+      "name": "Reduced 8-Bit",
+      "channels": 16
+    }
+  ],
+  "source": "qlcplus"
+}

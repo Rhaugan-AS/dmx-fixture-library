@@ -1,0 +1,16 @@
+{
+  "name": "CromoSpot150",
+  "brand": "Prolights",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Basic Mode (9 ch)",
+      "channels": 9
+    },
+    {
+      "name": "Advanced Mode (12 ch)",
+      "channels": 12
+    }
+  ],
+  "source": "qlcplus"
+}

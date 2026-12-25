@@ -1,0 +1,20 @@
+{
+  "name": "LED KLS-120 FX",
+  "brand": "Eurolite",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "2 Channel",
+      "channels": 2
+    },
+    {
+      "name": "9 Channel",
+      "channels": 9
+    },
+    {
+      "name": "21 Channel",
+      "channels": 21
+    }
+  ],
+  "source": "qlcplus"
+}

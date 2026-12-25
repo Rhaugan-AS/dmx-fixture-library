@@ -1,0 +1,32 @@
+{
+  "name": "Mega Bar LED",
+  "brand": "American DJ",
+  "category": "Pixel Bar",
+  "modes": [
+    {
+      "name": "3 Channel",
+      "channels": 3
+    },
+    {
+      "name": "4 Channels",
+      "channels": 4
+    },
+    {
+      "name": "11 Channels",
+      "channels": 11
+    },
+    {
+      "name": "2 Channels",
+      "channels": 2
+    },
+    {
+      "name": "6 Channels",
+      "channels": 6
+    },
+    {
+      "name": "7 Channels",
+      "channels": 7
+    }
+  ],
+  "source": "qlcplus"
+}

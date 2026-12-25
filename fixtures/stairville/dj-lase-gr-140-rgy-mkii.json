@@ -1,0 +1,16 @@
+{
+  "name": "DJ Lase GR-140 RGY MKII",
+  "brand": "Stairville",
+  "category": "Laser",
+  "modes": [
+    {
+      "name": "DMX 1 mode",
+      "channels": 5
+    },
+    {
+      "name": "DMX 2 mode",
+      "channels": 5
+    }
+  ],
+  "source": "qlcplus"
+}

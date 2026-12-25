@@ -1,0 +1,12 @@
+{
+  "name": "Vue 1.1",
+  "brand": "Chauvet",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "Default",
+      "channels": 6
+    }
+  ],
+  "source": "qlcplus"
+}

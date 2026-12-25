@@ -1,0 +1,24 @@
+{
+  "name": "iLink - All Colour Models",
+  "brand": "KAM",
+  "category": "Laser",
+  "modes": [
+    {
+      "name": "Single colour",
+      "channels": 8
+    },
+    {
+      "name": "Multi-colour - red, blue, purple (RBP)",
+      "channels": 10
+    },
+    {
+      "name": "Multi-colour - green, blue, cyan (GBC)",
+      "channels": 10
+    },
+    {
+      "name": "Multi-colour - red, green, yellow (RGY)",
+      "channels": 10
+    }
+  ],
+  "source": "qlcplus"
+}

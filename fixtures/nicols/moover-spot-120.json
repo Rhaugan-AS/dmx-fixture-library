@@ -1,0 +1,12 @@
+{
+  "name": "Moover Spot 120",
+  "brand": "Nicols",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "20 Channel",
+      "channels": 20
+    }
+  ],
+  "source": "qlcplus"
+}

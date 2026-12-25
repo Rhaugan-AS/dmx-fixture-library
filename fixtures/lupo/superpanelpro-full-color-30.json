@@ -1,0 +1,56 @@
+{
+  "name": "SuperpanelPRO Full Color 30",
+  "brand": "Lupo",
+  "category": "Dimmer",
+  "modes": [
+    {
+      "name": "CCT 8bit",
+      "channels": 3
+    },
+    {
+      "name": "CCT + Strobe 8bit",
+      "channels": 4
+    },
+    {
+      "name": "CCT 16bit",
+      "channels": 6
+    },
+    {
+      "name": "CCT + Strobe 16bit",
+      "channels": 8
+    },
+    {
+      "name": "HSI 8bit",
+      "channels": 3
+    },
+    {
+      "name": "HSI + Strobe 8bit",
+      "channels": 4
+    },
+    {
+      "name": "HSI 16bit",
+      "channels": 6
+    },
+    {
+      "name": "HSI + Strobe 16bit",
+      "channels": 8
+    },
+    {
+      "name": "RGBW 8bit",
+      "channels": 7
+    },
+    {
+      "name": "RGBW + Strobe 8bit",
+      "channels": 8
+    },
+    {
+      "name": "RGBW 16bit",
+      "channels": 14
+    },
+    {
+      "name": "RGBW + Strobe 16bit",
+      "channels": 16
+    }
+  ],
+  "source": "ofl"
+}

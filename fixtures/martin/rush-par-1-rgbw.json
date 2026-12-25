@@ -1,0 +1,20 @@
+{
+  "name": "RUSH Par 1 RGBW",
+  "brand": "Martin",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "4-Channel",
+      "channels": 4
+    },
+    {
+      "name": "5-Channel",
+      "channels": 5
+    },
+    {
+      "name": "7-Channel",
+      "channels": 7
+    }
+  ],
+  "source": "qlcplus"
+}

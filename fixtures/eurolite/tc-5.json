@@ -1,0 +1,12 @@
+{
+  "name": "TC-5",
+  "brand": "Eurolite",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "Normal",
+      "channels": 2
+    }
+  ],
+  "source": "qlcplus"
+}

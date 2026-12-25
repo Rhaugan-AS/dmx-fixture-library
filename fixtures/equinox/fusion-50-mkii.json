@@ -1,0 +1,16 @@
+{
+  "name": "Fusion 50 MkII",
+  "brand": "Equinox",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "9 Channel",
+      "channels": 9
+    },
+    {
+      "name": "14 Channel",
+      "channels": 14
+    }
+  ],
+  "source": "qlcplus"
+}

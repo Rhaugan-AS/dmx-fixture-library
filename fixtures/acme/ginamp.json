@@ -1,0 +1,32 @@
+{
+  "name": "Ginamp",
+  "brand": "Acme",
+  "category": "Strobe",
+  "modes": [
+    {
+      "name": "6 Channel",
+      "channels": 6
+    },
+    {
+      "name": "13 Channel",
+      "channels": 13
+    },
+    {
+      "name": "18 Channel",
+      "channels": 18
+    },
+    {
+      "name": "36 Channel",
+      "channels": 36
+    },
+    {
+      "name": "126 Channel",
+      "channels": 126
+    },
+    {
+      "name": "131 Channel",
+      "channels": 131
+    }
+  ],
+  "source": "qlcplus"
+}

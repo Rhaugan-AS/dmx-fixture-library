@@ -1,0 +1,20 @@
+{
+  "name": "DW Fresnel",
+  "brand": "Elation",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "2 Channel",
+      "channels": 2
+    },
+    {
+      "name": "3 Channel",
+      "channels": 3
+    },
+    {
+      "name": "8 Channel",
+      "channels": 8
+    }
+  ],
+  "source": "qlcplus"
+}

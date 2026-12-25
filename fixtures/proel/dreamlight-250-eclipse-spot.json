@@ -1,0 +1,12 @@
+{
+  "name": "Dreamlight 250 Eclipse Spot",
+  "brand": "Proel",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Default",
+      "channels": 14
+    }
+  ],
+  "source": "qlcplus"
+}

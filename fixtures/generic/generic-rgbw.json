@@ -1,0 +1,32 @@
+{
+  "name": "Generic RGBW",
+  "brand": "Generic",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "RGBW",
+      "channels": 4
+    },
+    {
+      "name": "WRGB",
+      "channels": 4
+    },
+    {
+      "name": "RGBW Dimmer",
+      "channels": 5
+    },
+    {
+      "name": "WRGB Dimmer",
+      "channels": 5
+    },
+    {
+      "name": "Dimmer RGBW",
+      "channels": 5
+    },
+    {
+      "name": "Dimmer WRGB",
+      "channels": 5
+    }
+  ],
+  "source": "qlcplus"
+}

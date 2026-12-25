@@ -1,0 +1,12 @@
+{
+  "name": "Mini-B Spot",
+  "brand": "Clay Paky",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Default",
+      "channels": 18
+    }
+  ],
+  "source": "qlcplus"
+}

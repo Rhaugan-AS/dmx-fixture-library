@@ -1,0 +1,20 @@
+{
+  "name": "Gobozap",
+  "brand": "Chauvet",
+  "category": "Effect",
+  "modes": [
+    {
+      "name": "2 Channel",
+      "channels": 2
+    },
+    {
+      "name": "7 Channel",
+      "channels": 7
+    },
+    {
+      "name": "11 Channel",
+      "channels": 11
+    }
+  ],
+  "source": "qlcplus"
+}

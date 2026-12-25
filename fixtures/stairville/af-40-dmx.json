@@ -1,0 +1,12 @@
+{
+  "name": "AF-40 DMX",
+  "brand": "Stairville",
+  "category": "Hazer",
+  "modes": [
+    {
+      "name": "Normal",
+      "channels": 1
+    }
+  ],
+  "source": "qlcplus"
+}

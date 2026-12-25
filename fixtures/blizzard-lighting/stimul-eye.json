@@ -1,0 +1,16 @@
+{
+  "name": "Stimul-Eye",
+  "brand": "Blizzard Lighting",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "19 Channel Mode",
+      "channels": 19
+    },
+    {
+      "name": "12 Channel Mode",
+      "channels": 12
+    }
+  ],
+  "source": "qlcplus"
+}

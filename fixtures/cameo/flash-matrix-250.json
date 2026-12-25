@@ -1,0 +1,36 @@
+{
+  "name": "Flash Matrix 250",
+  "brand": "cameo",
+  "category": "Matrix",
+  "modes": [
+    {
+      "name": "1ch",
+      "channels": 1
+    },
+    {
+      "name": "2ch",
+      "channels": 2
+    },
+    {
+      "name": "3ch",
+      "channels": 3
+    },
+    {
+      "name": "5ch",
+      "channels": 5
+    },
+    {
+      "name": "9ch",
+      "channels": 9
+    },
+    {
+      "name": "25ch",
+      "channels": 25
+    },
+    {
+      "name": "30ch",
+      "channels": 30
+    }
+  ],
+  "source": "ofl"
+}

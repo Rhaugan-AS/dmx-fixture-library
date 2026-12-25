@@ -1,0 +1,28 @@
+{
+  "name": "Robin T1 Profile",
+  "brand": "Robe",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "M1-CMY",
+      "channels": 49
+    },
+    {
+      "name": "M1-RGB",
+      "channels": 49
+    },
+    {
+      "name": "M2-CMY",
+      "channels": 33
+    },
+    {
+      "name": "M2-RGB",
+      "channels": 33
+    },
+    {
+      "name": "M3",
+      "channels": 53
+    }
+  ],
+  "source": "ofl"
+}

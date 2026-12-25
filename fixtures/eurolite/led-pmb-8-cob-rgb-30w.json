@@ -1,0 +1,24 @@
+{
+  "name": "LED PMB-8 COB RGB 30W",
+  "brand": "Eurolite",
+  "category": "Pixel Bar",
+  "modes": [
+    {
+      "name": "3 Channel",
+      "channels": 3
+    },
+    {
+      "name": "5 Channel",
+      "channels": 5
+    },
+    {
+      "name": "24 Channel",
+      "channels": 24
+    },
+    {
+      "name": "27 Channel",
+      "channels": 27
+    }
+  ],
+  "source": "qlcplus"
+}

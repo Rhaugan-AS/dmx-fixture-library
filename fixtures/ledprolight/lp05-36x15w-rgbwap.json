@@ -1,0 +1,16 @@
+{
+  "name": "LP05 - 36x15W RGBWAP",
+  "brand": "LedProLight",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "11 Channel",
+      "channels": 10
+    },
+    {
+      "name": "17 Channel",
+      "channels": 17
+    }
+  ],
+  "source": "qlcplus"
+}

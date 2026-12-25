@@ -1,0 +1,16 @@
+{
+  "name": "Lite Beam 5R",
+  "brand": "Sagitter",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "13 Channel",
+      "channels": 13
+    },
+    {
+      "name": "15 Channel",
+      "channels": 15
+    }
+  ],
+  "source": "qlcplus"
+}

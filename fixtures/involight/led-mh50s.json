@@ -1,0 +1,16 @@
+{
+  "name": "LED MH50S",
+  "brand": "Involight",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "13 Channel",
+      "channels": 13
+    },
+    {
+      "name": "8 Channel",
+      "channels": 8
+    }
+  ],
+  "source": "qlcplus"
+}

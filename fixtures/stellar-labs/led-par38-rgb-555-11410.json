@@ -1,0 +1,16 @@
+{
+  "name": "LED PAR38 RGB (555-11410)",
+  "brand": "Stellar Labs",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "5 Channel - 4 way dip switch set to 011",
+      "channels": 5
+    },
+    {
+      "name": "3 Channel - 4 way dip switch set to 101",
+      "channels": 3
+    }
+  ],
+  "source": "qlcplus"
+}

@@ -1,0 +1,24 @@
+{
+  "name": "Fuze Wash Z350",
+  "brand": "Elation",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "15 RGBW",
+      "channels": 15
+    },
+    {
+      "name": "16 HSI",
+      "channels": 16
+    },
+    {
+      "name": "17 RGBI",
+      "channels": 17
+    },
+    {
+      "name": "19 RGBW",
+      "channels": 19
+    }
+  ],
+  "source": "qlcplus"
+}

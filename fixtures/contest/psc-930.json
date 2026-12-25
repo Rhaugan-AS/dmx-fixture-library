@@ -1,0 +1,16 @@
+{
+  "name": "PSC-930",
+  "brand": "Contest",
+  "category": "Scanner",
+  "modes": [
+    {
+      "name": "Movement 8 bits",
+      "channels": 10
+    },
+    {
+      "name": "Movement 16 bits",
+      "channels": 12
+    }
+  ],
+  "source": "qlcplus"
+}

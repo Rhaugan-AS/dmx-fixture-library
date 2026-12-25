@@ -1,0 +1,12 @@
+{
+  "name": "Colours SL3",
+  "brand": "Evolight",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "6 Channel",
+      "channels": 6
+    }
+  ],
+  "source": "qlcplus"
+}

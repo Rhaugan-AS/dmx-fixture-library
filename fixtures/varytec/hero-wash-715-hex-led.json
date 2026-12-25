@@ -1,0 +1,16 @@
+{
+  "name": "Hero Wash 715 HEX LED",
+  "brand": "Varytec",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "7 Channel",
+      "channels": 7
+    },
+    {
+      "name": "16 Channel",
+      "channels": 16
+    }
+  ],
+  "source": "qlcplus"
+}

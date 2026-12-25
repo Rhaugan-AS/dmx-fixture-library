@@ -1,0 +1,16 @@
+{
+  "name": "TMH XB-130",
+  "brand": "Eurolite",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "11ch",
+      "channels": 11
+    },
+    {
+      "name": "14ch",
+      "channels": 14
+    }
+  ],
+  "source": "ofl"
+}

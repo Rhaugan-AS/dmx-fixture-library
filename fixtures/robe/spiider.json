@@ -1,0 +1,88 @@
+{
+  "name": "Spiider",
+  "brand": "Robe",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "(1) 3-zones [RGBW]",
+      "channels": 49
+    },
+    {
+      "name": "(1) 3-zones [CMY]",
+      "channels": 49
+    },
+    {
+      "name": "(2) Basic [RGBW]",
+      "channels": 27
+    },
+    {
+      "name": "(2) Basic [CMY]",
+      "channels": 27
+    },
+    {
+      "name": "(3) Advanced [RGBW]",
+      "channels": 33
+    },
+    {
+      "name": "(3) Advanced [CMY]",
+      "channels": 33
+    },
+    {
+      "name": "(4) Full RGBW [RGBW]",
+      "channels": 90
+    },
+    {
+      "name": "(4) Full RGBW [CMY]",
+      "channels": 90
+    },
+    {
+      "name": "(5) Wash [RGBW]",
+      "channels": 27
+    },
+    {
+      "name": "(5) Wash [CMY]",
+      "channels": 27
+    },
+    {
+      "name": "(6) Pattern [RGBW]",
+      "channels": 47
+    },
+    {
+      "name": "(6) Pattern [CMY]",
+      "channels": 47
+    },
+    {
+      "name": "(7) Pixel RGB [RGBW]",
+      "channels": 91
+    },
+    {
+      "name": "(7) Pixel RGB [CMY]",
+      "channels": 91
+    },
+    {
+      "name": "(8) Pixel RGBW [RGBW]",
+      "channels": 110
+    },
+    {
+      "name": "(8) Pixel RGBW [CMY]",
+      "channels": 110
+    },
+    {
+      "name": "(9) Pattern Full RGB [RGBW]",
+      "channels": 104
+    },
+    {
+      "name": "(9) Pattern Full RGB [CMY]",
+      "channels": 104
+    },
+    {
+      "name": "(10) Pattern Full RGBW [RGBW]",
+      "channels": 123
+    },
+    {
+      "name": "(10) Pattern Full RGBW [CMY]",
+      "channels": 123
+    }
+  ],
+  "source": "qlcplus"
+}

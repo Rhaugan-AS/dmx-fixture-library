@@ -1,0 +1,16 @@
+{
+  "name": "LED TMH-X12",
+  "brand": "Eurolite",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "13ch",
+      "channels": 13
+    },
+    {
+      "name": "15ch",
+      "channels": 15
+    }
+  ],
+  "source": "ofl"
+}

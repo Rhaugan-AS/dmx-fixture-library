@@ -1,0 +1,12 @@
+{
+  "name": "Framebot 600",
+  "brand": "MegaLite",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "39ch",
+      "channels": 39
+    }
+  ],
+  "source": "ofl"
+}

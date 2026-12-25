@@ -1,0 +1,12 @@
+{
+  "name": "LED Strobe PRO DMX",
+  "brand": "Eurolite",
+  "category": "Strobe",
+  "modes": [
+    {
+      "name": "2 Channel",
+      "channels": 2
+    }
+  ],
+  "source": "qlcplus"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "LED SLS-603",
+  "brand": "Eurolite",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "4-Channel",
+      "channels": 4
+    },
+    {
+      "name": "8-Channel",
+      "channels": 8
+    }
+  ],
+  "source": "qlcplus"
+}

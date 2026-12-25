@@ -1,0 +1,32 @@
+{
+  "name": "Stage Quad LED Bundle RGB WW",
+  "brand": "Stairville",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "2 Channel",
+      "channels": 2
+    },
+    {
+      "name": "4 Channel",
+      "channels": 4
+    },
+    {
+      "name": "5 Channel",
+      "channels": 5
+    },
+    {
+      "name": "8 Channel",
+      "channels": 8
+    },
+    {
+      "name": "10 Channel",
+      "channels": 10
+    },
+    {
+      "name": "18 Channel",
+      "channels": 18
+    }
+  ],
+  "source": "qlcplus"
+}

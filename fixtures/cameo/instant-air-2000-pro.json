@@ -1,0 +1,12 @@
+{
+  "name": "Instant Air 2000 Pro",
+  "brand": "cameo",
+  "category": "Fan",
+  "modes": [
+    {
+      "name": "1ch",
+      "channels": 1
+    }
+  ],
+  "source": "ofl"
+}

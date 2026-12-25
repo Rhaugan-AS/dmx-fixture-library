@@ -1,0 +1,40 @@
+{
+  "name": "COLORband PiX",
+  "brand": "Chauvet DJ",
+  "category": "Pixel Bar",
+  "modes": [
+    {
+      "name": "7ch",
+      "channels": 7
+    },
+    {
+      "name": "3ch",
+      "channels": 3
+    },
+    {
+      "name": "4ch",
+      "channels": 4
+    },
+    {
+      "name": "6ch",
+      "channels": 6
+    },
+    {
+      "name": "9ch",
+      "channels": 9
+    },
+    {
+      "name": "12ch",
+      "channels": 12
+    },
+    {
+      "name": "18ch",
+      "channels": 18
+    },
+    {
+      "name": "36ch",
+      "channels": 36
+    }
+  ],
+  "source": "ofl"
+}

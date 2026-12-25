@@ -1,0 +1,12 @@
+{
+  "name": "Light Spotlight 12",
+  "brand": "N-Gear",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "Default",
+      "channels": 8
+    }
+  ],
+  "source": "qlcplus"
+}

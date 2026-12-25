@@ -1,0 +1,16 @@
+{
+  "name": "WL-250",
+  "brand": "Movitec",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "16bit",
+      "channels": 15
+    },
+    {
+      "name": "8bit",
+      "channels": 13
+    }
+  ],
+  "source": "qlcplus"
+}

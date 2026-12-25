@@ -1,0 +1,28 @@
+{
+  "name": "ColorWash 1200E AT",
+  "brand": "Robe",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "17-Channel",
+      "channels": 17
+    },
+    {
+      "name": "23-Channel",
+      "channels": 23
+    },
+    {
+      "name": "24-Channel",
+      "channels": 24
+    },
+    {
+      "name": "30-Channel",
+      "channels": 30
+    },
+    {
+      "name": "21-Channel",
+      "channels": 21
+    }
+  ],
+  "source": "qlcplus"
+}

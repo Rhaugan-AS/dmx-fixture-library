@@ -1,0 +1,12 @@
+{
+  "name": "Viper NT",
+  "brand": "Look Solutions",
+  "category": "Smoke",
+  "modes": [
+    {
+      "name": "2ch",
+      "channels": 2
+    }
+  ],
+  "source": "ofl"
+}

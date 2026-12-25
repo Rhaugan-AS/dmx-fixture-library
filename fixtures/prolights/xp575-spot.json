@@ -1,0 +1,12 @@
+{
+  "name": "XP575 Spot",
+  "brand": "Prolights",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "XP575-Spot",
+      "channels": 14
+    }
+  ],
+  "source": "qlcplus"
+}

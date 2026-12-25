@@ -1,0 +1,32 @@
+{
+  "name": "ALC4",
+  "brand": "ADB",
+  "category": "Blinder",
+  "modes": [
+    {
+      "name": "std-lin",
+      "channels": 5
+    },
+    {
+      "name": "matrix-lin",
+      "channels": 20
+    },
+    {
+      "name": "ext-lin",
+      "channels": 21
+    },
+    {
+      "name": "std-presets",
+      "channels": 5
+    },
+    {
+      "name": "matrix-presets",
+      "channels": 20
+    },
+    {
+      "name": "ext-presets",
+      "channels": 21
+    }
+  ],
+  "source": "ofl"
+}

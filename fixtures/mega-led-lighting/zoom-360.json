@@ -1,0 +1,16 @@
+{
+  "name": "ZOOM 360",
+  "brand": "Mega LED Lighting",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "16ch",
+      "channels": 16
+    },
+    {
+      "name": "12ch",
+      "channels": 12
+    }
+  ],
+  "source": "ofl"
+}

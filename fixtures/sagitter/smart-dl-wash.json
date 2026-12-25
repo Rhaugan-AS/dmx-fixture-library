@@ -1,0 +1,16 @@
+{
+  "name": "Smart DL Wash",
+  "brand": "Sagitter",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "15 Channel",
+      "channels": 15
+    },
+    {
+      "name": "6 Channel",
+      "channels": 6
+    }
+  ],
+  "source": "qlcplus"
+}

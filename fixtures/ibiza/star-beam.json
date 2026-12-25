@@ -1,0 +1,16 @@
+{
+  "name": "Star Beam",
+  "brand": "Ibiza",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "17 Channel",
+      "channels": 17
+    },
+    {
+      "name": "15 Channel",
+      "channels": 15
+    }
+  ],
+  "source": "qlcplus"
+}

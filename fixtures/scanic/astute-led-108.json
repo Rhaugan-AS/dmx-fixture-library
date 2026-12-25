@@ -1,0 +1,12 @@
+{
+  "name": "Astute LED 108",
+  "brand": "Scanic",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Mode 1",
+      "channels": 11
+    }
+  ],
+  "source": "qlcplus"
+}

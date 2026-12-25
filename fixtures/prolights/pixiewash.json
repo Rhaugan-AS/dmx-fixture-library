@@ -1,0 +1,16 @@
+{
+  "name": "PIXIEWASH",
+  "brand": "Prolights",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "13 Channel",
+      "channels": 13
+    },
+    {
+      "name": "16 Channel",
+      "channels": 16
+    }
+  ],
+  "source": "qlcplus"
+}

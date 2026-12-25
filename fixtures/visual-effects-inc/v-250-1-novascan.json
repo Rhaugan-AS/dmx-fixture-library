@@ -1,0 +1,12 @@
+{
+  "name": "V-250-1 NovaScan",
+  "brand": "Visual Effects Inc",
+  "category": "Scanner",
+  "modes": [
+    {
+      "name": "DMX",
+      "channels": 6
+    }
+  ],
+  "source": "ofl"
+}

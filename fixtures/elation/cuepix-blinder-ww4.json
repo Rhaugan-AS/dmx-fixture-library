@@ -1,0 +1,32 @@
+{
+  "name": "CUEPIX Blinder WW4",
+  "brand": "Elation",
+  "category": "Blinder",
+  "modes": [
+    {
+      "name": "1ch",
+      "channels": 1
+    },
+    {
+      "name": "2ch",
+      "channels": 2
+    },
+    {
+      "name": "4ch",
+      "channels": 4
+    },
+    {
+      "name": "5ch",
+      "channels": 5
+    },
+    {
+      "name": "7ch",
+      "channels": 7
+    },
+    {
+      "name": "9ch",
+      "channels": 9
+    }
+  ],
+  "source": "ofl"
+}

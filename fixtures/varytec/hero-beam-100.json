@@ -1,0 +1,16 @@
+{
+  "name": "Hero Beam 100",
+  "brand": "Varytec",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "19 Channel",
+      "channels": 19
+    },
+    {
+      "name": "6 Channel",
+      "channels": 6
+    }
+  ],
+  "source": "qlcplus"
+}

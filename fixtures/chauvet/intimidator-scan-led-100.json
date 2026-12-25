@@ -1,0 +1,12 @@
+{
+  "name": "Intimidator Scan LED 100",
+  "brand": "Chauvet",
+  "category": "Scanner",
+  "modes": [
+    {
+      "name": "6 Channel",
+      "channels": 6
+    }
+  ],
+  "source": "qlcplus"
+}

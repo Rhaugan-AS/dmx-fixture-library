@@ -1,0 +1,16 @@
+{
+  "name": "Phantom 140 LED Beam",
+  "brand": "Showtec",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "14ch",
+      "channels": 14
+    },
+    {
+      "name": "8ch",
+      "channels": 8
+    }
+  ],
+  "source": "ofl"
+}

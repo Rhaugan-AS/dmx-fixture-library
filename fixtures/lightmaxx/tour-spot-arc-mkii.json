@@ -1,0 +1,16 @@
+{
+  "name": "Tour Spot ARC MKII",
+  "brand": "lightmaXX",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "4-Channel (d001)",
+      "channels": 4
+    },
+    {
+      "name": "8-Channel (A001)",
+      "channels": 8
+    }
+  ],
+  "source": "qlcplus"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Kolorado 2500",
+  "brand": "Griven",
+  "category": "Other",
+  "modes": [
+    {
+      "name": "Mode 1",
+      "channels": 5
+    }
+  ],
+  "source": "qlcplus"
+}

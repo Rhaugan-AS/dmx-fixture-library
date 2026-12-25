@@ -1,0 +1,16 @@
+{
+  "name": "Scorpion Storm FX RGB",
+  "brand": "Chauvet",
+  "category": "Laser",
+  "modes": [
+    {
+      "name": "7 Channel (Ch. 1 = 000-050)",
+      "channels": 7
+    },
+    {
+      "name": "7 Channel (Ch. 1 = 051-200)",
+      "channels": 7
+    }
+  ],
+  "source": "qlcplus"
+}

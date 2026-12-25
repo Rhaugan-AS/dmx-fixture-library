@@ -1,0 +1,16 @@
+{
+  "name": "Fuze 75B Beam",
+  "brand": "BeamZ",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "10 Channel",
+      "channels": 10
+    },
+    {
+      "name": "12 Channel",
+      "channels": 12
+    }
+  ],
+  "source": "qlcplus"
+}

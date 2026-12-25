@@ -1,0 +1,20 @@
+{
+  "name": "Evora B2R",
+  "brand": "Contest",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Standard",
+      "channels": 12
+    },
+    {
+      "name": "Basic",
+      "channels": 10
+    },
+    {
+      "name": "Extended",
+      "channels": 16
+    }
+  ],
+  "source": "qlcplus"
+}

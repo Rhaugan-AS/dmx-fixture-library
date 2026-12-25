@@ -1,0 +1,20 @@
+{
+  "name": "MagicBlade R",
+  "brand": "Ayrton",
+  "category": "Pixel Bar",
+  "modes": [
+    {
+      "name": "St (20ch)",
+      "channels": 20
+    },
+    {
+      "name": "Ba (18ch)",
+      "channels": 18
+    },
+    {
+      "name": "Ex (44ch)",
+      "channels": 44
+    }
+  ],
+  "source": "qlcplus"
+}

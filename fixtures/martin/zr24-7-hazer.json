@@ -1,0 +1,12 @@
+{
+  "name": "ZR24/7 Hazer",
+  "brand": "Martin",
+  "category": "Smoke",
+  "modes": [
+    {
+      "name": "Main",
+      "channels": 2
+    }
+  ],
+  "source": "qlcplus"
+}

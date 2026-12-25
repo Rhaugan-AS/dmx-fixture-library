@@ -1,0 +1,24 @@
+{
+  "name": "Vizi LED Spot",
+  "brand": "American DJ",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Extended",
+      "channels": 12
+    },
+    {
+      "name": "Standard",
+      "channels": 10
+    },
+    {
+      "name": "Extended (630 degree Pan)",
+      "channels": 12
+    },
+    {
+      "name": "Standard (630 degree Pan)",
+      "channels": 10
+    }
+  ],
+  "source": "qlcplus"
+}

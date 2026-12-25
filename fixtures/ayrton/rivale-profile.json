@@ -1,0 +1,16 @@
+{
+  "name": "Rivale Profile",
+  "brand": "Ayrton",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Extended",
+      "channels": 65
+    },
+    {
+      "name": "Standard",
+      "channels": 42
+    }
+  ],
+  "source": "qlcplus"
+}

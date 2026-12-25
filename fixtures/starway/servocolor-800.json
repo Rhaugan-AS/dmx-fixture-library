@@ -1,0 +1,28 @@
+{
+  "name": "ServoColor 800",
+  "brand": "Starway",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Person1 8 Bits",
+      "channels": 10
+    },
+    {
+      "name": "Person2 16 Bits",
+      "channels": 16
+    },
+    {
+      "name": "Person3 16 Bits",
+      "channels": 21
+    },
+    {
+      "name": "Person4 8 Bits - HSV",
+      "channels": 8
+    },
+    {
+      "name": "Person5 16 Bits",
+      "channels": 21
+    }
+  ],
+  "source": "qlcplus"
+}

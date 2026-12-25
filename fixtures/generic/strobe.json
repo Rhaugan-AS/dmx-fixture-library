@@ -1,0 +1,16 @@
+{
+  "name": "Strobe",
+  "brand": "Generic",
+  "category": "Strobe",
+  "modes": [
+    {
+      "name": "Frequency + Dimmer",
+      "channels": 2
+    },
+    {
+      "name": "Dimmer + Frequency",
+      "channels": 2
+    }
+  ],
+  "source": "ofl"
+}

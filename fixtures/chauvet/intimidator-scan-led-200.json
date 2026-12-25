@@ -1,0 +1,16 @@
+{
+  "name": "Intimidator Scan LED 200",
+  "brand": "Chauvet",
+  "category": "Scanner",
+  "modes": [
+    {
+      "name": "8-Channel",
+      "channels": 8
+    },
+    {
+      "name": "5-Channel",
+      "channels": 5
+    }
+  ],
+  "source": "qlcplus"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Micro Spot 60 LED",
+  "brand": "Electroconcept",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "15 Channel",
+      "channels": 14
+    }
+  ],
+  "source": "qlcplus"
+}

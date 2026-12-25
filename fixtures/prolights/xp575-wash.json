@@ -1,0 +1,12 @@
+{
+  "name": "XP575 Wash",
+  "brand": "Prolights",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "XP575 Wash",
+      "channels": 13
+    }
+  ],
+  "source": "qlcplus"
+}

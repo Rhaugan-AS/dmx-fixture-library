@@ -1,0 +1,12 @@
+{
+  "name": "Gasprojector GX2",
+  "brand": "Explo",
+  "category": "Effect",
+  "modes": [
+    {
+      "name": "Standard",
+      "channels": 2
+    }
+  ],
+  "source": "ofl"
+}

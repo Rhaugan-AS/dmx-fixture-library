@@ -1,0 +1,36 @@
+{
+  "name": "Ultra Bar 9",
+  "brand": "American DJ",
+  "category": "Pixel Bar",
+  "modes": [
+    {
+      "name": "3 Channels mode",
+      "channels": 3
+    },
+    {
+      "name": "5 Channels mode",
+      "channels": 5
+    },
+    {
+      "name": "6 Channels mode",
+      "channels": 6
+    },
+    {
+      "name": "7 Channels mode",
+      "channels": 7
+    },
+    {
+      "name": "8 Channels mode",
+      "channels": 8
+    },
+    {
+      "name": "9 Channels mode",
+      "channels": 9
+    },
+    {
+      "name": "11 Channels mode",
+      "channels": 11
+    }
+  ],
+  "source": "qlcplus"
+}

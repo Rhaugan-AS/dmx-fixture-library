@@ -1,0 +1,16 @@
+{
+  "name": "Stormy CC",
+  "brand": "Clay Paky",
+  "category": "Strobe",
+  "modes": [
+    {
+      "name": "Independent",
+      "channels": 14
+    },
+    {
+      "name": "Standard",
+      "channels": 7
+    }
+  ],
+  "source": "qlcplus"
+}

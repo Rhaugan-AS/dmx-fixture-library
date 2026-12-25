@@ -1,0 +1,12 @@
+{
+  "name": "BTX-180LS",
+  "brand": "Briteq",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Normal",
+      "channels": 17
+    }
+  ],
+  "source": "qlcplus"
+}

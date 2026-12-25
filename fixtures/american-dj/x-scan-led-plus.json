@@ -1,0 +1,12 @@
+{
+  "name": "X-Scan LED Plus",
+  "brand": "American DJ",
+  "category": "Scanner",
+  "modes": [
+    {
+      "name": "8 Channel",
+      "channels": 8
+    }
+  ],
+  "source": "qlcplus"
+}

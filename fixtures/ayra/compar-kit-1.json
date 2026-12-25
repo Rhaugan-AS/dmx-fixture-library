@@ -1,0 +1,28 @@
+{
+  "name": "Compar Kit 1",
+  "brand": "Ayra",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "3 Channel",
+      "channels": 3
+    },
+    {
+      "name": "7 Channel",
+      "channels": 7
+    },
+    {
+      "name": "12 Channel",
+      "channels": 12
+    },
+    {
+      "name": "16 Channel",
+      "channels": 16
+    },
+    {
+      "name": "1 Channel ( shows )",
+      "channels": 1
+    }
+  ],
+  "source": "qlcplus"
+}

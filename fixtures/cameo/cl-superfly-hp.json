@@ -1,0 +1,16 @@
+{
+  "name": "CL Superfly HP",
+  "brand": "cameo",
+  "category": "Flower",
+  "modes": [
+    {
+      "name": "2 Channel",
+      "channels": 2
+    },
+    {
+      "name": "5 Channel",
+      "channels": 5
+    }
+  ],
+  "source": "qlcplus"
+}

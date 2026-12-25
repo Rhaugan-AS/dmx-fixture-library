@@ -1,0 +1,12 @@
+{
+  "name": "LED SLS-180 RGB",
+  "brand": "Eurolite",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "Normal",
+      "channels": 7
+    }
+  ],
+  "source": "qlcplus"
+}

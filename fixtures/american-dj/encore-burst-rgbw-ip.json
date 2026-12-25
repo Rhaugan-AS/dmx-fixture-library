@@ -1,0 +1,28 @@
+{
+  "name": "Encore Burst RGBW IP",
+  "brand": "American DJ",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "4 Channel",
+      "channels": 4
+    },
+    {
+      "name": "6 Channel",
+      "channels": 6
+    },
+    {
+      "name": "7 Channel",
+      "channels": 7
+    },
+    {
+      "name": "8 Channel",
+      "channels": 8
+    },
+    {
+      "name": "11 Channel",
+      "channels": 11
+    }
+  ],
+  "source": "qlcplus"
+}

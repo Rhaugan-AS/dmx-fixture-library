@@ -1,0 +1,20 @@
+{
+  "name": "Quattro Scan LED",
+  "brand": "BoomToneDJ",
+  "category": "Scanner",
+  "modes": [
+    {
+      "name": "Single channel mode",
+      "channels": 1
+    },
+    {
+      "name": "9 channel mode",
+      "channels": 9
+    },
+    {
+      "name": "15 channel mode",
+      "channels": 15
+    }
+  ],
+  "source": "qlcplus"
+}

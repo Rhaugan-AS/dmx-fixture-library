@@ -1,0 +1,20 @@
+{
+  "name": "Tri Flat PAR Profile 5x3W RGB",
+  "brand": "Stairville",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "3-channel",
+      "channels": 3
+    },
+    {
+      "name": "5-channel",
+      "channels": 5
+    },
+    {
+      "name": "7-channel",
+      "channels": 7
+    }
+  ],
+  "source": "qlcplus"
+}

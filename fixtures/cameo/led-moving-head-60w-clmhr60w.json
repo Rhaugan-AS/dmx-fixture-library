@@ -1,0 +1,16 @@
+{
+  "name": "LED Moving Head 60W CLMHR60W",
+  "brand": "cameo",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "8-Ch",
+      "channels": 8
+    },
+    {
+      "name": "13-Ch",
+      "channels": 13
+    }
+  ],
+  "source": "qlcplus"
+}

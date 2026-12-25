@@ -1,0 +1,32 @@
+{
+  "name": "Robin LEDWash 600",
+  "brand": "Robe",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "1st",
+      "channels": 37
+    },
+    {
+      "name": "2nd",
+      "channels": 21
+    },
+    {
+      "name": "3rd",
+      "channels": 15
+    },
+    {
+      "name": "4th",
+      "channels": 10
+    },
+    {
+      "name": "5th",
+      "channels": 37
+    },
+    {
+      "name": "6th",
+      "channels": 24
+    }
+  ],
+  "source": "ofl"
+}

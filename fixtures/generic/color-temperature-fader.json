@@ -1,0 +1,16 @@
+{
+  "name": "Color Temperature Fader",
+  "brand": "Generic",
+  "category": "Other",
+  "modes": [
+    {
+      "name": "8bit",
+      "channels": 2
+    },
+    {
+      "name": "16bit",
+      "channels": 4
+    }
+  ],
+  "source": "ofl"
+}

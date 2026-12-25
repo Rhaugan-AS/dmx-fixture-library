@@ -1,0 +1,12 @@
+{
+  "name": "Magnum 2500 HZ",
+  "brand": "Martin",
+  "category": "Hazer",
+  "modes": [
+    {
+      "name": "std",
+      "channels": 1
+    }
+  ],
+  "source": "ofl"
+}

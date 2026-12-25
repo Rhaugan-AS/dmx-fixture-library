@@ -1,0 +1,20 @@
+{
+  "name": "Bee 50-C",
+  "brand": "Hive Lighting",
+  "category": "Dimmer",
+  "modes": [
+    {
+      "name": "HSI",
+      "channels": 4
+    },
+    {
+      "name": "RGB+CCT",
+      "channels": 5
+    },
+    {
+      "name": "FX+",
+      "channels": 8
+    }
+  ],
+  "source": "ofl"
+}

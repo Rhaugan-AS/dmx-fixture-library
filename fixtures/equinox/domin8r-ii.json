@@ -1,0 +1,16 @@
+{
+  "name": "Domin8R II",
+  "brand": "Equinox",
+  "category": "Scanner",
+  "modes": [
+    {
+      "name": "8 Channel",
+      "channels": 8
+    },
+    {
+      "name": "16 Channel",
+      "channels": 16
+    }
+  ],
+  "source": "qlcplus"
+}

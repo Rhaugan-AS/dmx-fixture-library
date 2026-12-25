@@ -1,0 +1,36 @@
+{
+  "name": "Zenit B60",
+  "brand": "cameo",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "2 Channel",
+      "channels": 2
+    },
+    {
+      "name": "3 Channel",
+      "channels": 3
+    },
+    {
+      "name": "4 Channel",
+      "channels": 4
+    },
+    {
+      "name": "8 Channel Mode 1",
+      "channels": 8
+    },
+    {
+      "name": "8 Channel Mode 2",
+      "channels": 8
+    },
+    {
+      "name": "10 Channel",
+      "channels": 10
+    },
+    {
+      "name": "15 Channel",
+      "channels": 15
+    }
+  ],
+  "source": "qlcplus"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Moving Head 3Wx108 LED RGBW",
+  "brand": "Proel",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Default",
+      "channels": 15
+    }
+  ],
+  "source": "qlcplus"
+}

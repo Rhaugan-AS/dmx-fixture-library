@@ -1,0 +1,12 @@
+{
+  "name": "Phantom 250 Wash",
+  "brand": "Showtec",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Mode 1",
+      "channels": 13
+    }
+  ],
+  "source": "qlcplus"
+}

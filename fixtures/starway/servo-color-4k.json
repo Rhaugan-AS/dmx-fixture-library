@@ -1,0 +1,16 @@
+{
+  "name": "Servo Color 4K",
+  "brand": "Starway",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "15ch",
+      "channels": 15
+    },
+    {
+      "name": "20ch",
+      "channels": 20
+    }
+  ],
+  "source": "ofl"
+}

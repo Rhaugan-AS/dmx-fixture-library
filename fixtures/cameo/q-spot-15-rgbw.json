@@ -1,0 +1,28 @@
+{
+  "name": "Q-Spot 15 RGBW",
+  "brand": "cameo",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "2 Channel",
+      "channels": 2
+    },
+    {
+      "name": "3 Channel 1",
+      "channels": 3
+    },
+    {
+      "name": "3 Channel 2",
+      "channels": 3
+    },
+    {
+      "name": "4 Channel",
+      "channels": 4
+    },
+    {
+      "name": "9 Channel",
+      "channels": 9
+    }
+  ],
+  "source": "qlcplus"
+}

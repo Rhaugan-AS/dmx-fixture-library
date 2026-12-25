@@ -1,0 +1,12 @@
+{
+  "name": "Arolla Profile HP",
+  "brand": "Clay Paky",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Standard",
+      "channels": 39
+    }
+  ],
+  "source": "qlcplus"
+}

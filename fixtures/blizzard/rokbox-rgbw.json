@@ -1,0 +1,28 @@
+{
+  "name": "RokBox RGBW",
+  "brand": "Blizzard",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "9ch",
+      "channels": 9
+    },
+    {
+      "name": "8ch",
+      "channels": 8
+    },
+    {
+      "name": "HSV",
+      "channels": 3
+    },
+    {
+      "name": "5ch",
+      "channels": 5
+    },
+    {
+      "name": "4ch",
+      "channels": 4
+    }
+  ],
+  "source": "ofl"
+}

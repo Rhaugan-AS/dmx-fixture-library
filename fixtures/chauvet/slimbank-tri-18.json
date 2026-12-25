@@ -1,0 +1,24 @@
+{
+  "name": "SlimBANK TRI-18",
+  "brand": "Chauvet",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "3-Channel",
+      "channels": 3
+    },
+    {
+      "name": "5-Channel",
+      "channels": 5
+    },
+    {
+      "name": "9-Channel",
+      "channels": 9
+    },
+    {
+      "name": "13-Channel",
+      "channels": 13
+    }
+  ],
+  "source": "qlcplus"
+}

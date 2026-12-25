@@ -1,0 +1,12 @@
+{
+  "name": "ERA 300 Profile",
+  "brand": "Martin",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "21 Channel",
+      "channels": 21
+    }
+  ],
+  "source": "qlcplus"
+}

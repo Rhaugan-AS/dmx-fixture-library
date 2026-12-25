@@ -1,0 +1,32 @@
+{
+  "name": "LED PIX-16 QCL Bar",
+  "brand": "Eurolite",
+  "category": "Pixel Bar",
+  "modes": [
+    {
+      "name": "3 Channel",
+      "channels": 3
+    },
+    {
+      "name": "4 Channel",
+      "channels": 4
+    },
+    {
+      "name": "11 Channel",
+      "channels": 11
+    },
+    {
+      "name": "21-1 Channel",
+      "channels": 21
+    },
+    {
+      "name": "21-2 Channel",
+      "channels": 21
+    },
+    {
+      "name": "64 Channel",
+      "channels": 64
+    }
+  ],
+  "source": "qlcplus"
+}

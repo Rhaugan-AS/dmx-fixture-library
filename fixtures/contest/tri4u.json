@@ -1,0 +1,40 @@
+{
+  "name": "Tri4U",
+  "brand": "Contest",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "2 Ch Mode",
+      "channels": 2
+    },
+    {
+      "name": "3 Ch Mode",
+      "channels": 3
+    },
+    {
+      "name": "4 Ch mode",
+      "channels": 4
+    },
+    {
+      "name": "5 Ch mode",
+      "channels": 5
+    },
+    {
+      "name": "6 Ch mode",
+      "channels": 6
+    },
+    {
+      "name": "12 Ch mode",
+      "channels": 12
+    },
+    {
+      "name": "15 Ch mode",
+      "channels": 15
+    },
+    {
+      "name": "16 Ch mode",
+      "channels": 16
+    }
+  ],
+  "source": "qlcplus"
+}

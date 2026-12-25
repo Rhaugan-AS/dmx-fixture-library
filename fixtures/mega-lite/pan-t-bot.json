@@ -1,0 +1,16 @@
+{
+  "name": "Pan T Bot",
+  "brand": "MegaLite",
+  "category": "Strobe",
+  "modes": [
+    {
+      "name": "23ch",
+      "channels": 23
+    },
+    {
+      "name": "256ch",
+      "channels": 256
+    }
+  ],
+  "source": "ofl"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "LED 3W Mini Moving Head",
+  "brand": "Star-Lights",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "13 channels",
+      "channels": 13
+    }
+  ],
+  "source": "qlcplus"
+}

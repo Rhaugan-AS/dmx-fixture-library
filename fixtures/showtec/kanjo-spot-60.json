@@ -1,0 +1,16 @@
+{
+  "name": "Kanjo Spot 60",
+  "brand": "Showtec",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "8ch",
+      "channels": 8
+    },
+    {
+      "name": "10ch",
+      "channels": 10
+    }
+  ],
+  "source": "ofl"
+}

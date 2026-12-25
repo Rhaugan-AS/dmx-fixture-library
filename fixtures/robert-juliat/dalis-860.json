@@ -1,0 +1,32 @@
+{
+  "name": "Dalis 860",
+  "brand": "Robert Juliat",
+  "category": "Pixel Bar",
+  "modes": [
+    {
+      "name": "1 Full 4 Groups 16bit",
+      "channels": 70
+    },
+    {
+      "name": "2 Full 1 Group 16bit",
+      "channels": 22
+    },
+    {
+      "name": "3 Full 1 Group 8bit",
+      "channels": 13
+    },
+    {
+      "name": "4 Presets 16bit",
+      "channels": 8
+    },
+    {
+      "name": "5 Presets 8bit",
+      "channels": 7
+    },
+    {
+      "name": "6 Full 4 Groups Individual 16bit",
+      "channels": 72
+    }
+  ],
+  "source": "qlcplus"
+}

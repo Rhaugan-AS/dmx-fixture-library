@@ -1,0 +1,12 @@
+{
+  "name": "Mini Scan HPE",
+  "brand": "Clay Paky",
+  "category": "Scanner",
+  "modes": [
+    {
+      "name": "Default",
+      "channels": 7
+    }
+  ],
+  "source": "qlcplus"
+}

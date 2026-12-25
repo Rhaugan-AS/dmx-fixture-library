@@ -1,0 +1,16 @@
+{
+  "name": "RoboScan 812",
+  "brand": "Martin",
+  "category": "Scanner",
+  "modes": [
+    {
+      "name": "tracking",
+      "channels": 5
+    },
+    {
+      "name": "vector",
+      "channels": 7
+    }
+  ],
+  "source": "ofl"
+}

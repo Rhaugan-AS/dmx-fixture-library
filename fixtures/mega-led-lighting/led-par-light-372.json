@@ -1,0 +1,16 @@
+{
+  "name": "LED PAR Light-372",
+  "brand": "Mega LED Lighting",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "8ch",
+      "channels": 8
+    },
+    {
+      "name": "4ch",
+      "channels": 4
+    }
+  ],
+  "source": "ofl"
+}

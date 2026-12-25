@@ -1,0 +1,12 @@
+{
+  "name": "Green 30",
+  "brand": "Ghost",
+  "category": "Laser",
+  "modes": [
+    {
+      "name": "4 Channel",
+      "channels": 4
+    }
+  ],
+  "source": "qlcplus"
+}

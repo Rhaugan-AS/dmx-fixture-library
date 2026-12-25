@@ -1,0 +1,12 @@
+{
+  "name": "Pilot 575",
+  "brand": "PR LIGHTING",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "19 Channel",
+      "channels": 19
+    }
+  ],
+  "source": "qlcplus"
+}

@@ -1,0 +1,24 @@
+{
+  "name": "Sunstrip Active",
+  "brand": "Showtec",
+  "category": "Pixel Bar",
+  "modes": [
+    {
+      "name": "1 Channel Mode",
+      "channels": 1
+    },
+    {
+      "name": "2 Channels Mode",
+      "channels": 2
+    },
+    {
+      "name": "5 Channels Mode",
+      "channels": 5
+    },
+    {
+      "name": "10 Channels Mode",
+      "channels": 10
+    }
+  ],
+  "source": "qlcplus"
+}

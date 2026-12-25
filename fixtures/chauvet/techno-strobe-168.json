@@ -1,0 +1,12 @@
+{
+  "name": "Techno Strobe 168",
+  "brand": "Chauvet",
+  "category": "Strobe",
+  "modes": [
+    {
+      "name": "2-Channel Mode",
+      "channels": 2
+    }
+  ],
+  "source": "qlcplus"
+}

@@ -1,0 +1,24 @@
+{
+  "name": "LED Bar 240/8 CW/WW",
+  "brand": "Varytec",
+  "category": "Pixel Bar",
+  "modes": [
+    {
+      "name": "2 Channel",
+      "channels": 2
+    },
+    {
+      "name": "4 Channel",
+      "channels": 4
+    },
+    {
+      "name": "6 Channel",
+      "channels": 6
+    },
+    {
+      "name": "16 Channel",
+      "channels": 16
+    }
+  ],
+  "source": "qlcplus"
+}

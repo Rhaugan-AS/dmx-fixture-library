@@ -1,0 +1,12 @@
+{
+  "name": "Trackspot",
+  "brand": "High End Systems",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "High Resolution Mode",
+      "channels": 7
+    }
+  ],
+  "source": "qlcplus"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Inno Pocket Spot",
+  "brand": "American DJ",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "9ch",
+      "channels": 9
+    },
+    {
+      "name": "11ch",
+      "channels": 11
+    }
+  ],
+  "source": "ofl"
+}

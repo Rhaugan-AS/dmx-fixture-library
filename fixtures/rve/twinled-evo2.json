@@ -1,0 +1,16 @@
+{
+  "name": "Twinled EVO2",
+  "brand": "RVE",
+  "category": "Dimmer",
+  "modes": [
+    {
+      "name": "8 Bit",
+      "channels": 1
+    },
+    {
+      "name": "16 Bit",
+      "channels": 2
+    }
+  ],
+  "source": "qlcplus"
+}

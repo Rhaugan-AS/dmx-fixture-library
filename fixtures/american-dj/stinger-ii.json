@@ -1,0 +1,16 @@
+{
+  "name": "Stinger II",
+  "brand": "American DJ",
+  "category": "Laser",
+  "modes": [
+    {
+      "name": "2ch",
+      "channels": 2
+    },
+    {
+      "name": "9ch",
+      "channels": 9
+    }
+  ],
+  "source": "ofl"
+}

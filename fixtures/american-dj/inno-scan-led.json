@@ -1,0 +1,16 @@
+{
+  "name": "Inno Scan LED",
+  "brand": "American DJ",
+  "category": "Scanner",
+  "modes": [
+    {
+      "name": "8 Channel Mode",
+      "channels": 8
+    },
+    {
+      "name": "11 Channel Mode",
+      "channels": 11
+    }
+  ],
+  "source": "qlcplus"
+}

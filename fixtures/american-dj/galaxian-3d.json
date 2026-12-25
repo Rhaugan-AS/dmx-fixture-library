@@ -1,0 +1,12 @@
+{
+  "name": "Galaxian 3D",
+  "brand": "American DJ",
+  "category": "Laser",
+  "modes": [
+    {
+      "name": "5ch",
+      "channels": 5
+    }
+  ],
+  "source": "ofl"
+}

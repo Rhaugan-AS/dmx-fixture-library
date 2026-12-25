@@ -1,0 +1,28 @@
+{
+  "name": "Pan/Tilt Fader",
+  "brand": "Generic",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "8bit",
+      "channels": 2
+    },
+    {
+      "name": "16bit",
+      "channels": 4
+    },
+    {
+      "name": "16bit-alt",
+      "channels": 4
+    },
+    {
+      "name": "24bit",
+      "channels": 6
+    },
+    {
+      "name": "24bit-alt",
+      "channels": 6
+    }
+  ],
+  "source": "ofl"
+}

@@ -1,0 +1,28 @@
+{
+  "name": "Twin Effect Laser",
+  "brand": "JB Systems",
+  "category": "Laser",
+  "modes": [
+    {
+      "name": "1ch",
+      "channels": 1
+    },
+    {
+      "name": "10ch",
+      "channels": 10
+    },
+    {
+      "name": "10ch-A",
+      "channels": 10
+    },
+    {
+      "name": "10ch-B",
+      "channels": 10
+    },
+    {
+      "name": "10ch-C",
+      "channels": 10
+    }
+  ],
+  "source": "ofl"
+}

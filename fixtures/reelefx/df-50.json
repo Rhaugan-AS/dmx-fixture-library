@@ -1,0 +1,12 @@
+{
+  "name": "DF-50",
+  "brand": "ReelEfx",
+  "category": "Hazer",
+  "modes": [
+    {
+      "name": "1 channel",
+      "channels": 1
+    }
+  ],
+  "source": "qlcplus"
+}

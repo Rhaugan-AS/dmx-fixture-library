@@ -1,0 +1,12 @@
+{
+  "name": "Atmos 2000",
+  "brand": "Showtec",
+  "category": "Smoke",
+  "modes": [
+    {
+      "name": "1ch",
+      "channels": 1
+    }
+  ],
+  "source": "ofl"
+}

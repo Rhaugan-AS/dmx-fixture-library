@@ -1,0 +1,12 @@
+{
+  "name": "AF-180 LED Fogger",
+  "brand": "Stairville",
+  "category": "Smoke",
+  "modes": [
+    {
+      "name": "7ch",
+      "channels": 7
+    }
+  ],
+  "source": "ofl"
+}

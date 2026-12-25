@@ -1,0 +1,32 @@
+{
+  "name": "P2 T",
+  "brand": "cameo",
+  "category": "Dimmer",
+  "modes": [
+    {
+      "name": "1 Channel",
+      "channels": 1
+    },
+    {
+      "name": "2 Channel 16-bit",
+      "channels": 2
+    },
+    {
+      "name": "2 Channel Strobe",
+      "channels": 2
+    },
+    {
+      "name": "3 Channel Device",
+      "channels": 3
+    },
+    {
+      "name": "4 Channel",
+      "channels": 4
+    },
+    {
+      "name": "5 Channel",
+      "channels": 5
+    }
+  ],
+  "source": "qlcplus"
+}

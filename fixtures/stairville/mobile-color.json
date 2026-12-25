@@ -1,0 +1,12 @@
+{
+  "name": "Mobile Color",
+  "brand": "Stairville",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "Default",
+      "channels": 1
+    }
+  ],
+  "source": "qlcplus"
+}

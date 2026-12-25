@@ -1,0 +1,16 @@
+{
+  "name": "PAR-56-RGB-LED",
+  "brand": "BoomToneDJ",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "7ch",
+      "channels": 7
+    },
+    {
+      "name": "3ch",
+      "channels": 3
+    }
+  ],
+  "source": "ofl"
+}

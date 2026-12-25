@@ -1,0 +1,12 @@
+{
+  "name": "DJ Lase 150-RGY MkII",
+  "brand": "Stairville",
+  "category": "Laser",
+  "modes": [
+    {
+      "name": "DMX",
+      "channels": 10
+    }
+  ],
+  "source": "qlcplus"
+}

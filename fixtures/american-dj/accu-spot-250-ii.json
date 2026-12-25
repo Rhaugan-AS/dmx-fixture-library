@@ -1,0 +1,16 @@
+{
+  "name": "Accu Spot 250 II",
+  "brand": "American DJ",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "8 Channel Mode",
+      "channels": 8
+    },
+    {
+      "name": "9 Channel Mode",
+      "channels": 9
+    }
+  ],
+  "source": "qlcplus"
+}

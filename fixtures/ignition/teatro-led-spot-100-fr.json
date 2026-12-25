@@ -1,0 +1,16 @@
+{
+  "name": "Teatro LED Spot 100 FR",
+  "brand": "Ignition",
+  "category": "Dimmer",
+  "modes": [
+    {
+      "name": "2ch",
+      "channels": 2
+    },
+    {
+      "name": "6ch",
+      "channels": 6
+    }
+  ],
+  "source": "ofl"
+}

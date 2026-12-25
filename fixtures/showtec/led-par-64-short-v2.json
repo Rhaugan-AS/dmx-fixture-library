@@ -1,0 +1,24 @@
+{
+  "name": "LED Par 64 Short V2",
+  "brand": "Showtec",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "d-P1",
+      "channels": 5
+    },
+    {
+      "name": "d-P2",
+      "channels": 3
+    },
+    {
+      "name": "d-P3",
+      "channels": 3
+    },
+    {
+      "name": "d-P4",
+      "channels": 1
+    }
+  ],
+  "source": "qlcplus"
+}

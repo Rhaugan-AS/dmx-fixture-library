@@ -1,0 +1,28 @@
+{
+  "name": "Desire D40 Vivid",
+  "brand": "ETC",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "Mode 1 Direct",
+      "channels": 9
+    },
+    {
+      "name": "Mode 2 Stage",
+      "channels": 14
+    },
+    {
+      "name": "Mode 3 XT Arch",
+      "channels": 5
+    },
+    {
+      "name": "Mode 4 RGB",
+      "channels": 5
+    },
+    {
+      "name": "Mode 5 Studio",
+      "channels": 3
+    }
+  ],
+  "source": "qlcplus"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Pixel Panel 144 RGB",
+  "brand": "Stairville",
+  "category": "Pixel Bar",
+  "modes": [
+    {
+      "name": "432 channel",
+      "channels": 432
+    },
+    {
+      "name": "8 channel",
+      "channels": 8
+    }
+  ],
+  "source": "qlcplus"
+}

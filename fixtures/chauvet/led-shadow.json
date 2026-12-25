@@ -1,0 +1,12 @@
+{
+  "name": "LED Shadow",
+  "brand": "Chauvet",
+  "category": "Strobe",
+  "modes": [
+    {
+      "name": "Default",
+      "channels": 3
+    }
+  ],
+  "source": "qlcplus"
+}

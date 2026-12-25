@@ -1,0 +1,12 @@
+{
+  "name": "HZ-1500 Pro Touring Hazer DMX",
+  "brand": "Stairville",
+  "category": "Hazer",
+  "modes": [
+    {
+      "name": "2 Channel",
+      "channels": 2
+    }
+  ],
+  "source": "qlcplus"
+}

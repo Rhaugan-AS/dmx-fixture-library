@@ -1,0 +1,24 @@
+{
+  "name": "MAC 600 E",
+  "brand": "Martin",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Mode 1",
+      "channels": 10
+    },
+    {
+      "name": "Mode 2",
+      "channels": 12
+    },
+    {
+      "name": "Mode 3",
+      "channels": 12
+    },
+    {
+      "name": "Mode 4",
+      "channels": 14
+    }
+  ],
+  "source": "qlcplus"
+}

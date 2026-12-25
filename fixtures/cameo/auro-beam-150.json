@@ -1,0 +1,24 @@
+{
+  "name": "Auro Beam 150",
+  "brand": "cameo",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "5ch",
+      "channels": 5
+    },
+    {
+      "name": "11ch",
+      "channels": 11
+    },
+    {
+      "name": "19ch",
+      "channels": 19
+    },
+    {
+      "name": "41ch",
+      "channels": 41
+    }
+  ],
+  "source": "ofl"
+}

@@ -1,0 +1,32 @@
+{
+  "name": "Matrix Eye 4",
+  "brand": "GLP",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "Individual Generic",
+      "channels": 4
+    },
+    {
+      "name": "All Full (RGB)",
+      "channels": 19
+    },
+    {
+      "name": "All Full (RGBAL)",
+      "channels": 19
+    },
+    {
+      "name": "Individual Full (RGB)",
+      "channels": 49
+    },
+    {
+      "name": "Individual Full (RGBAL)",
+      "channels": 49
+    },
+    {
+      "name": "Pixelmap RGB",
+      "channels": 12
+    }
+  ],
+  "source": "qlcplus"
+}

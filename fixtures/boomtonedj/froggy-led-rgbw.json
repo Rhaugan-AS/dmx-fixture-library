@@ -1,0 +1,16 @@
+{
+  "name": "Froggy LED RGBW",
+  "brand": "BoomToneDJ",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "6 Ch Mode",
+      "channels": 6
+    },
+    {
+      "name": "11 Ch Mode",
+      "channels": 11
+    }
+  ],
+  "source": "qlcplus"
+}

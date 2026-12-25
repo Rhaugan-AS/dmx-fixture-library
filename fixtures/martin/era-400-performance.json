@@ -1,0 +1,16 @@
+{
+  "name": "ERA 400 Performance",
+  "brand": "Martin",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Std. 30 channel",
+      "channels": 30
+    },
+    {
+      "name": "EXT 32 channel",
+      "channels": 32
+    }
+  ],
+  "source": "qlcplus"
+}

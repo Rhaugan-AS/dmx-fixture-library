@@ -1,0 +1,16 @@
+{
+  "name": "Indigo 6500",
+  "brand": "Showtec",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Advanced",
+      "channels": 17
+    },
+    {
+      "name": "Basic",
+      "channels": 13
+    }
+  ],
+  "source": "qlcplus"
+}

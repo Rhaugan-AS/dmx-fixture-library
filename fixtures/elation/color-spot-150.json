@@ -1,0 +1,12 @@
+{
+  "name": "Color Spot 150",
+  "brand": "Elation",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Mode 1",
+      "channels": 9
+    }
+  ],
+  "source": "qlcplus"
+}

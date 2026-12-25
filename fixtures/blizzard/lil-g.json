@@ -1,0 +1,12 @@
+{
+  "name": "Lil' G",
+  "brand": "Blizzard",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "11ch",
+      "channels": 11
+    }
+  ],
+  "source": "ofl"
+}

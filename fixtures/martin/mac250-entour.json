@@ -1,0 +1,16 @@
+{
+  "name": "MAC250 Entour",
+  "brand": "Martin",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "16 Bt (16 Bit Mode)",
+      "channels": 15
+    },
+    {
+      "name": "16 Ex (16 Bit Extended)",
+      "channels": 18
+    }
+  ],
+  "source": "qlcplus"
+}

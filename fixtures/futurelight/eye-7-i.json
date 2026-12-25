@@ -1,0 +1,24 @@
+{
+  "name": "EYE-7.i",
+  "brand": "Futurelight",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Standard",
+      "channels": 15
+    },
+    {
+      "name": "Extend",
+      "channels": 22
+    },
+    {
+      "name": "Basic 8bit",
+      "channels": 14
+    },
+    {
+      "name": "Basic 16bit",
+      "channels": 16
+    }
+  ],
+  "source": "qlcplus"
+}

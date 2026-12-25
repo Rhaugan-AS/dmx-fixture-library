@@ -1,0 +1,24 @@
+{
+  "name": "ColorSource PAR Deep Blue",
+  "brand": "ETC",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "5ch",
+      "channels": 5
+    },
+    {
+      "name": "dir",
+      "channels": 6
+    },
+    {
+      "name": "1ch",
+      "channels": 1
+    },
+    {
+      "name": "rgb",
+      "channels": 3
+    }
+  ],
+  "source": "ofl"
+}

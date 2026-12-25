@@ -1,0 +1,16 @@
+{
+  "name": "EC-133DMX",
+  "brand": "Enterius",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "3 channel dimmer",
+      "channels": 3
+    },
+    {
+      "name": "RGB controller",
+      "channels": 3
+    }
+  ],
+  "source": "qlcplus"
+}

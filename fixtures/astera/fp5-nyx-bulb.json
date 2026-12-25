@@ -1,0 +1,88 @@
+{
+  "name": "FP5 NYX Bulb",
+  "brand": "Astera",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "1: RGB",
+      "channels": 3
+    },
+    {
+      "name": "2: RGBW",
+      "channels": 4
+    },
+    {
+      "name": "3: RGBAW",
+      "channels": 5
+    },
+    {
+      "name": "4: Dim RGB",
+      "channels": 4
+    },
+    {
+      "name": "5: Dim RGBW",
+      "channels": 5
+    },
+    {
+      "name": "6: Dim RGBAW",
+      "channels": 6
+    },
+    {
+      "name": "7: RGB CCT Dim Ind",
+      "channels": 6
+    },
+    {
+      "name": "8: RGBS",
+      "channels": 4
+    },
+    {
+      "name": "9: RGBWS",
+      "channels": 5
+    },
+    {
+      "name": "10: RGBAWS",
+      "channels": 6
+    },
+    {
+      "name": "11: Dim RGBS",
+      "channels": 5
+    },
+    {
+      "name": "12: Dim RGBWS",
+      "channels": 6
+    },
+    {
+      "name": "13: Dim RGBAWS",
+      "channels": 7
+    },
+    {
+      "name": "14: RGB CCT Dim Ind S",
+      "channels": 7
+    },
+    {
+      "name": "15: Effect Fix",
+      "channels": 13
+    },
+    {
+      "name": "16: Effect RGB",
+      "channels": 21
+    },
+    {
+      "name": "89: D CCT GM CRO RGB",
+      "channels": 7
+    },
+    {
+      "name": "90: D CCT GM HUE SAT",
+      "channels": 5
+    },
+    {
+      "name": "91: D16 CCT GM CRO RGB",
+      "channels": 8
+    },
+    {
+      "name": "92: D16 CCT GM H SAT",
+      "channels": 7
+    }
+  ],
+  "source": "ofl"
+}

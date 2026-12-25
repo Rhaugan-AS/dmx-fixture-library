@@ -1,0 +1,12 @@
+{
+  "name": "PARL-36DMX",
+  "brand": "IMG Stageline",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "5 Channel",
+      "channels": 5
+    }
+  ],
+  "source": "qlcplus"
+}

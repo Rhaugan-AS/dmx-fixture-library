@@ -1,0 +1,32 @@
+{
+  "name": "SpectraPix Batten",
+  "brand": "Equinox",
+  "category": "Pixel Bar",
+  "modes": [
+    {
+      "name": "3 Channel 1",
+      "channels": 3
+    },
+    {
+      "name": "3 Channel 2",
+      "channels": 3
+    },
+    {
+      "name": "5 Channel",
+      "channels": 5
+    },
+    {
+      "name": "24 Channel",
+      "channels": 24
+    },
+    {
+      "name": "48 Channelù",
+      "channels": 48
+    },
+    {
+      "name": "53 Channel",
+      "channels": 53
+    }
+  ],
+  "source": "qlcplus"
+}

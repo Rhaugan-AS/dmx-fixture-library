@@ -1,0 +1,44 @@
+{
+  "name": "Thunder Wash 600 RGB",
+  "brand": "cameo",
+  "category": "Strobe",
+  "modes": [
+    {
+      "name": "1ch",
+      "channels": 1
+    },
+    {
+      "name": "2ch1",
+      "channels": 2
+    },
+    {
+      "name": "2ch2",
+      "channels": 2
+    },
+    {
+      "name": "3ch1",
+      "channels": 3
+    },
+    {
+      "name": "3ch2",
+      "channels": 3
+    },
+    {
+      "name": "3ch3",
+      "channels": 3
+    },
+    {
+      "name": "4ch",
+      "channels": 4
+    },
+    {
+      "name": "6ch1",
+      "channels": 6
+    },
+    {
+      "name": "6ch2",
+      "channels": 6
+    }
+  ],
+  "source": "ofl"
+}

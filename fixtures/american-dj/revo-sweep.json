@@ -1,0 +1,16 @@
+{
+  "name": "Revo Sweep",
+  "brand": "American DJ",
+  "category": "Flower",
+  "modes": [
+    {
+      "name": "3ch",
+      "channels": 3
+    },
+    {
+      "name": "28ch",
+      "channels": 28
+    }
+  ],
+  "source": "ofl"
+}

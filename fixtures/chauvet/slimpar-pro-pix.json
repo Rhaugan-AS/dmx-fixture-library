@@ -1,0 +1,20 @@
+{
+  "name": "SlimPAR Pro Pix",
+  "brand": "Chauvet",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "12 Channel",
+      "channels": 12
+    },
+    {
+      "name": "26 Channel",
+      "channels": 26
+    },
+    {
+      "name": "48 Channel",
+      "channels": 48
+    }
+  ],
+  "source": "qlcplus"
+}

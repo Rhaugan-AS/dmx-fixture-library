@@ -1,0 +1,12 @@
+{
+  "name": "DMX Mega Strobe III",
+  "brand": "Chauvet",
+  "category": "Strobe",
+  "modes": [
+    {
+      "name": "Standard",
+      "channels": 2
+    }
+  ],
+  "source": "qlcplus"
+}

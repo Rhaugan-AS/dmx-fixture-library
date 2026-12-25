@@ -1,0 +1,16 @@
+{
+  "name": "Dotline180",
+  "brand": "Acme",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "32 Channel",
+      "channels": 32
+    },
+    {
+      "name": "14 Channel",
+      "channels": 14
+    }
+  ],
+  "source": "qlcplus"
+}

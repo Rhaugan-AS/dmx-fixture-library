@@ -1,0 +1,16 @@
+{
+  "name": "Scorpius",
+  "brand": "ColorKey",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "14 Channel",
+      "channels": 14
+    },
+    {
+      "name": "16 Channel",
+      "channels": 16
+    }
+  ],
+  "source": "qlcplus"
+}

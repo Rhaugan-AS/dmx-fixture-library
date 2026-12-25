@@ -1,0 +1,12 @@
+{
+  "name": "KUB 500 RGB",
+  "brand": "BoomToneDJ",
+  "category": "Laser",
+  "modes": [
+    {
+      "name": "12 Channel",
+      "channels": 12
+    }
+  ],
+  "source": "qlcplus"
+}

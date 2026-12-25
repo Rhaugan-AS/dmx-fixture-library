@@ -1,0 +1,12 @@
+{
+  "name": "UV Eco Bar",
+  "brand": "American DJ",
+  "category": "Other",
+  "modes": [
+    {
+      "name": "3ch",
+      "channels": 3
+    }
+  ],
+  "source": "ofl"
+}

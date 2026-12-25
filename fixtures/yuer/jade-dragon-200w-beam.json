@@ -1,0 +1,16 @@
+{
+  "name": "Jade Dragon 200W Beam",
+  "brand": "Yuer",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "11ch",
+      "channels": 11
+    },
+    {
+      "name": "13ch",
+      "channels": 13
+    }
+  ],
+  "source": "ofl"
+}

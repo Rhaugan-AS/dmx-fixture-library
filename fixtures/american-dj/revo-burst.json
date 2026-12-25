@@ -1,0 +1,16 @@
+{
+  "name": "Revo Burst",
+  "brand": "American DJ",
+  "category": "Flower",
+  "modes": [
+    {
+      "name": "4ch",
+      "channels": 4
+    },
+    {
+      "name": "10ch",
+      "channels": 10
+    }
+  ],
+  "source": "ofl"
+}

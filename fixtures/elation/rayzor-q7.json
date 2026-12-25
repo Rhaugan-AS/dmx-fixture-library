@@ -1,0 +1,20 @@
+{
+  "name": "Rayzor Q7",
+  "brand": "Elation",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Extended",
+      "channels": 29
+    },
+    {
+      "name": "Basic",
+      "channels": 15
+    },
+    {
+      "name": "Standard",
+      "channels": 17
+    }
+  ],
+  "source": "qlcplus"
+}

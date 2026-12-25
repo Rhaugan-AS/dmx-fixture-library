@@ -1,0 +1,16 @@
+{
+  "name": "Cobra Wash 200",
+  "brand": "AVE",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "5 Channel",
+      "channels": 5
+    },
+    {
+      "name": "13 Channel",
+      "channels": 13
+    }
+  ],
+  "source": "qlcplus"
+}

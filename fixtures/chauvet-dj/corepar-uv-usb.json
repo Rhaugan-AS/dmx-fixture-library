@@ -1,0 +1,16 @@
+{
+  "name": "COREpar UV USB",
+  "brand": "Chauvet DJ",
+  "category": "Other",
+  "modes": [
+    {
+      "name": "5ch",
+      "channels": 5
+    },
+    {
+      "name": "1ch",
+      "channels": 1
+    }
+  ],
+  "source": "ofl"
+}

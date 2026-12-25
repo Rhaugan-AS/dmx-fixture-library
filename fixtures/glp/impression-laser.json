@@ -1,0 +1,12 @@
+{
+  "name": "impression Laser",
+  "brand": "GLP",
+  "category": "Laser",
+  "modes": [
+    {
+      "name": "Normal",
+      "channels": 20
+    }
+  ],
+  "source": "ofl"
+}

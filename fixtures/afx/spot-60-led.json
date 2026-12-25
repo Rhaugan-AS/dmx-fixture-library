@@ -1,0 +1,12 @@
+{
+  "name": "Spot 60 LED",
+  "brand": "AFX",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "14 Channel",
+      "channels": 14
+    }
+  ],
+  "source": "qlcplus"
+}

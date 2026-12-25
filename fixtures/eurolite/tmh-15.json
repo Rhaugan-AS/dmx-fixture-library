@@ -1,0 +1,12 @@
+{
+  "name": "TMH-15",
+  "brand": "Eurolite",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "13 Channel",
+      "channels": 13
+    }
+  ],
+  "source": "qlcplus"
+}

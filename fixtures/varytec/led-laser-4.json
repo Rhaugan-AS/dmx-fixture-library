@@ -1,0 +1,12 @@
+{
+  "name": "LED Laser 4",
+  "brand": "Varytec",
+  "category": "Effect",
+  "modes": [
+    {
+      "name": "6-channel",
+      "channels": 6
+    }
+  ],
+  "source": "qlcplus"
+}

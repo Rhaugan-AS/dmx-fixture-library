@@ -1,0 +1,12 @@
+{
+  "name": "Pilot 150 (PR-2150)",
+  "brand": "PR LIGHTING",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Default",
+      "channels": 8
+    }
+  ],
+  "source": "qlcplus"
+}

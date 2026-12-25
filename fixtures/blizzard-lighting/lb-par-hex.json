@@ -1,0 +1,16 @@
+{
+  "name": "LB-Par Hex",
+  "brand": "Blizzard Lighting",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "6-Channel",
+      "channels": 6
+    },
+    {
+      "name": "11-Channel",
+      "channels": 11
+    }
+  ],
+  "source": "qlcplus"
+}

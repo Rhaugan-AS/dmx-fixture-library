@@ -1,0 +1,16 @@
+{
+  "name": "Constellaser 12W Waterproof Scan Laser",
+  "brand": "Shehds",
+  "category": "Laser",
+  "modes": [
+    {
+      "name": "18 Channel",
+      "channels": 18
+    },
+    {
+      "name": "10 Channel",
+      "channels": 10
+    }
+  ],
+  "source": "qlcplus"
+}

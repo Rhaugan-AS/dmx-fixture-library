@@ -1,0 +1,16 @@
+{
+  "name": "CLUB-MIX3 19x10W RGBW",
+  "brand": "AFX",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "10 Channel",
+      "channels": 10
+    },
+    {
+      "name": "22 Channel",
+      "channels": 22
+    }
+  ],
+  "source": "qlcplus"
+}

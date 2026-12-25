@@ -1,0 +1,12 @@
+{
+  "name": "Fusion FX Bar 1",
+  "brand": "American DJ",
+  "category": "Effect",
+  "modes": [
+    {
+      "name": "5 Channel (Default)",
+      "channels": 5
+    }
+  ],
+  "source": "qlcplus"
+}

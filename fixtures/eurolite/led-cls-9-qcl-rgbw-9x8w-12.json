@@ -1,0 +1,24 @@
+{
+  "name": "LED CLS-9 QCL RGBW 9x8W 12",
+  "brand": "Eurolite",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "4-Channel",
+      "channels": 4
+    },
+    {
+      "name": "6-Channel",
+      "channels": 6
+    },
+    {
+      "name": "12-Channel",
+      "channels": 12
+    },
+    {
+      "name": "15-Channel",
+      "channels": 15
+    }
+  ],
+  "source": "qlcplus"
+}

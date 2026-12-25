@@ -1,0 +1,36 @@
+{
+  "name": "Ovation F-915VW",
+  "brand": "Chauvet Professional",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "18ch",
+      "channels": 18
+    },
+    {
+      "name": "16ch",
+      "channels": 16
+    },
+    {
+      "name": "13ch",
+      "channels": 13
+    },
+    {
+      "name": "9ch",
+      "channels": 9
+    },
+    {
+      "name": "7ch",
+      "channels": 7
+    },
+    {
+      "name": "6ch",
+      "channels": 6
+    },
+    {
+      "name": "4ch",
+      "channels": 4
+    }
+  ],
+  "source": "ofl"
+}

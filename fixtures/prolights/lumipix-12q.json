@@ -1,0 +1,24 @@
+{
+  "name": "LumiPIX 12Q",
+  "brand": "Prolights",
+  "category": "Pixel Bar",
+  "modes": [
+    {
+      "name": "4 Channel",
+      "channels": 4
+    },
+    {
+      "name": "6 Channel",
+      "channels": 6
+    },
+    {
+      "name": "8 Channel",
+      "channels": 8
+    },
+    {
+      "name": "48 Channel",
+      "channels": 48
+    }
+  ],
+  "source": "qlcplus"
+}

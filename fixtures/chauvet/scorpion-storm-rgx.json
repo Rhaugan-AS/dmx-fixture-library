@@ -1,0 +1,12 @@
+{
+  "name": "Scorpion Storm RGX",
+  "brand": "Chauvet",
+  "category": "Laser",
+  "modes": [
+    {
+      "name": "4 Channel",
+      "channels": 4
+    }
+  ],
+  "source": "qlcplus"
+}

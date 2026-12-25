@@ -1,0 +1,16 @@
+{
+  "name": "Varyscan 3 Special",
+  "brand": "JB-Lighting",
+  "category": "Scanner",
+  "modes": [
+    {
+      "name": "Simple",
+      "channels": 5
+    },
+    {
+      "name": "Advanced",
+      "channels": 8
+    }
+  ],
+  "source": "qlcplus"
+}

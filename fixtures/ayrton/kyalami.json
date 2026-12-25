@@ -1,0 +1,12 @@
+{
+  "name": "Kyalami",
+  "brand": "Ayrton",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Extended",
+      "channels": 33
+    }
+  ],
+  "source": "qlcplus"
+}

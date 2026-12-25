@@ -1,0 +1,280 @@
+{
+  "name": "FP1 Titan Tube",
+  "brand": "Astera",
+  "category": "Pixel Bar",
+  "modes": [
+    {
+      "name": "1: RGB",
+      "channels": 3
+    },
+    {
+      "name": "2: RGBW",
+      "channels": 4
+    },
+    {
+      "name": "3: RGBAW",
+      "channels": 5
+    },
+    {
+      "name": "4: Dim RGB",
+      "channels": 4
+    },
+    {
+      "name": "5: Dim RGBW",
+      "channels": 5
+    },
+    {
+      "name": "6: Dim RGBAW",
+      "channels": 6
+    },
+    {
+      "name": "7: RGB CCT Dim Ind",
+      "channels": 6
+    },
+    {
+      "name": "8: RGBS",
+      "channels": 4
+    },
+    {
+      "name": "9: RGBWS",
+      "channels": 5
+    },
+    {
+      "name": "10: RGBAWS",
+      "channels": 6
+    },
+    {
+      "name": "11: Dim RGBS",
+      "channels": 5
+    },
+    {
+      "name": "12: Dim RGBWS",
+      "channels": 6
+    },
+    {
+      "name": "13: Dim RGBAWS",
+      "channels": 7
+    },
+    {
+      "name": "14: RGB CCT Dim Ind S",
+      "channels": 7
+    },
+    {
+      "name": "15: Effect Fix",
+      "channels": 13
+    },
+    {
+      "name": "16: Effect RGB",
+      "channels": 21
+    },
+    {
+      "name": "17: RGB.RGB. 4pix",
+      "channels": 15
+    },
+    {
+      "name": "18: RGB RGB 4pix",
+      "channels": 12
+    },
+    {
+      "name": "19: RGBW RGBW 4pix",
+      "channels": 16
+    },
+    {
+      "name": "20: RGBAW RGBAW 4pix",
+      "channels": 20
+    },
+    {
+      "name": "21: Dim RGB Dim RGB 4pix",
+      "channels": 16
+    },
+    {
+      "name": "22: Dim RGBW Dim RGBW 4pix",
+      "channels": 20
+    },
+    {
+      "name": "23: Dim RGBAW Dim RGBAW 4pix",
+      "channels": 24
+    },
+    {
+      "name": "24: RGB CCT Dim Ind 4pix",
+      "channels": 24
+    },
+    {
+      "name": "25: RGB.RGBS 4pix",
+      "channels": 15
+    },
+    {
+      "name": "26: RGB RGB .. S 4pix",
+      "channels": 13
+    },
+    {
+      "name": "27: RGBW RGBW .. S 4pix",
+      "channels": 17
+    },
+    {
+      "name": "28: RGBAW RGBAW .. S 4pix",
+      "channels": 21
+    },
+    {
+      "name": "29: Dim RGB Dim RGB .. S 4pix",
+      "channels": 17
+    },
+    {
+      "name": "30: Dim RGBW Dim RGBW .. S 4pix",
+      "channels": 21
+    },
+    {
+      "name": "31: Dim RGBAW Dim RGBAW .. S 4pix",
+      "channels": 25
+    },
+    {
+      "name": "32: RGB CCT Dim Ind S 4pix",
+      "channels": 25
+    },
+    {
+      "name": "33: RGBSRGBS 4pix",
+      "channels": 16
+    },
+    {
+      "name": "34: RGB RGB .. SS 4pix",
+      "channels": 16
+    },
+    {
+      "name": "35: RGBWS RGBWS 4pix",
+      "channels": 20
+    },
+    {
+      "name": "36: RGBAWS RGBAWS 4pix",
+      "channels": 24
+    },
+    {
+      "name": "37: Dim RGBS Dim RGBS 4pix",
+      "channels": 20
+    },
+    {
+      "name": "38: Dim RGBWS Dim RGBWS 4pix",
+      "channels": 24
+    },
+    {
+      "name": "39: Dim RGBAWS Dim RGBAWS 4pix",
+      "channels": 28
+    },
+    {
+      "name": "40: RGB CCT Dim Ind S 4pix",
+      "channels": 28
+    },
+    {
+      "name": "41: RGB.RGB. 16pix",
+      "channels": 63
+    },
+    {
+      "name": "42: RGB RGB 16pix",
+      "channels": 48
+    },
+    {
+      "name": "43: RGBW RGBW 16pix",
+      "channels": 64
+    },
+    {
+      "name": "44: RGBAW RGBAW 16pix",
+      "channels": 80
+    },
+    {
+      "name": "45: Dim RGB Dim RGB 16pix",
+      "channels": 64
+    },
+    {
+      "name": "46: Dim RGBW Dim RGBW 16pix",
+      "channels": 80
+    },
+    {
+      "name": "47: Dim RGBAW Dim RGBAW 16pix",
+      "channels": 96
+    },
+    {
+      "name": "48: RGB CCT Dim Ind 16pix",
+      "channels": 96
+    },
+    {
+      "name": "49: RGB.RGBS 16pix",
+      "channels": 63
+    },
+    {
+      "name": "50: RGB RGB .. S 16pix",
+      "channels": 49
+    },
+    {
+      "name": "51: RGBW RGBW .. S 16pix",
+      "channels": 65
+    },
+    {
+      "name": "52: RGBAW RGBAW .. S 16pix",
+      "channels": 81
+    },
+    {
+      "name": "53: Dim RGB Dim RGB .. S 16pix",
+      "channels": 65
+    },
+    {
+      "name": "54: Dim RGBW Dim RGBW .. S 16pix",
+      "channels": 81
+    },
+    {
+      "name": "55: Dim RGBAW Dim RGBAW .. S 16pix",
+      "channels": 97
+    },
+    {
+      "name": "56: RGB CCT Dim Ind S 16pix",
+      "channels": 97
+    },
+    {
+      "name": "57: RGBSRGBS 16pix",
+      "channels": 64
+    },
+    {
+      "name": "58: RGB RGB .. SS 16pix",
+      "channels": 64
+    },
+    {
+      "name": "59: RGBWS RGBWS 16pix",
+      "channels": 80
+    },
+    {
+      "name": "60: RGBAWS RGBAWS 16pix",
+      "channels": 96
+    },
+    {
+      "name": "61: Dim RGBS Dim RGBS 16pix",
+      "channels": 80
+    },
+    {
+      "name": "62: Dim RGBWS Dim RGBWS 16pix",
+      "channels": 96
+    },
+    {
+      "name": "63: Dim RGBAWS Dim RGBAWS 16pix",
+      "channels": 112
+    },
+    {
+      "name": "64: RGB CCT Dim Ind S 16pix",
+      "channels": 112
+    },
+    {
+      "name": "89: D CCT GM CRO RGB",
+      "channels": 7
+    },
+    {
+      "name": "90: D CCT GM HUE SAT",
+      "channels": 5
+    },
+    {
+      "name": "91: D16 CCT GM CRO RGB",
+      "channels": 8
+    },
+    {
+      "name": "92: D16 CCT GM H SAT",
+      "channels": 7
+    }
+  ],
+  "source": "ofl"
+}

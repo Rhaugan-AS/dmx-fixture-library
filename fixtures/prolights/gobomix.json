@@ -1,0 +1,12 @@
+{
+  "name": "GoboMix",
+  "brand": "Prolights",
+  "category": "Flower",
+  "modes": [
+    {
+      "name": "3-Channel",
+      "channels": 3
+    }
+  ],
+  "source": "qlcplus"
+}

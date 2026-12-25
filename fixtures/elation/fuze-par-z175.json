@@ -1,0 +1,56 @@
+{
+  "name": "Fuze PAR Z175",
+  "brand": "Elation",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "14Ch-RGBW",
+      "channels": 14
+    },
+    {
+      "name": "13Ch-sRGBWI",
+      "channels": 13
+    },
+    {
+      "name": "11Ch-HSI",
+      "channels": 11
+    },
+    {
+      "name": "11Ch-16bit",
+      "channels": 11
+    },
+    {
+      "name": "10Ch-RGBW",
+      "channels": 10
+    },
+    {
+      "name": "9Ch-RGBW",
+      "channels": 9
+    },
+    {
+      "name": "8Ch-RGBW",
+      "channels": 8
+    },
+    {
+      "name": "8Ch-sRGBWI",
+      "channels": 8
+    },
+    {
+      "name": "7Ch-RGBW",
+      "channels": 7
+    },
+    {
+      "name": "6Ch-HSI",
+      "channels": 6
+    },
+    {
+      "name": "5Ch-HSI",
+      "channels": 5
+    },
+    {
+      "name": "4Ch-RGBW",
+      "channels": 4
+    }
+  ],
+  "source": "qlcplus"
+}

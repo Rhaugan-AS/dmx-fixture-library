@@ -1,0 +1,12 @@
+{
+  "name": "B55 Par Can 12 LED RGBW 12W",
+  "brand": "U`King",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "8-Channel",
+      "channels": 8
+    }
+  ],
+  "source": "qlcplus"
+}

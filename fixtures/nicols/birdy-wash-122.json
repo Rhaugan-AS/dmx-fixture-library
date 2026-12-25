@@ -1,0 +1,20 @@
+{
+  "name": "Birdy Wash 122",
+  "brand": "Nicols",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "9 channel",
+      "channels": 9
+    },
+    {
+      "name": "12 channel",
+      "channels": 12
+    },
+    {
+      "name": "28 channel",
+      "channels": 28
+    }
+  ],
+  "source": "qlcplus"
+}

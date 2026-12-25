@@ -1,0 +1,20 @@
+{
+  "name": "ClubSpot 300 CT",
+  "brand": "Robe",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Mode 1",
+      "channels": 16
+    },
+    {
+      "name": "Mode 2",
+      "channels": 16
+    },
+    {
+      "name": "8 Bit",
+      "channels": 14
+    }
+  ],
+  "source": "qlcplus"
+}

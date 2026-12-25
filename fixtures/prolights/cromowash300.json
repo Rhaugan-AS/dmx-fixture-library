@@ -1,0 +1,16 @@
+{
+  "name": "CromoWash300",
+  "brand": "Prolights",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Basic",
+      "channels": 12
+    },
+    {
+      "name": "Advanced",
+      "channels": 15
+    }
+  ],
+  "source": "qlcplus"
+}

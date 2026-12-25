@@ -1,0 +1,20 @@
+{
+  "name": "TS 200 WW",
+  "brand": "cameo",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "5 Channel",
+      "channels": 5
+    },
+    {
+      "name": "3 Channel",
+      "channels": 3
+    },
+    {
+      "name": "1 Channel",
+      "channels": 1
+    }
+  ],
+  "source": "qlcplus"
+}

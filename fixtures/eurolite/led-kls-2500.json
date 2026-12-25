@@ -1,0 +1,36 @@
+{
+  "name": "LED KLS-2500",
+  "brand": "Eurolite",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "2 Channel",
+      "channels": 2
+    },
+    {
+      "name": "3 Channel",
+      "channels": 3
+    },
+    {
+      "name": "4 Channel",
+      "channels": 4
+    },
+    {
+      "name": "7 Channel",
+      "channels": 7
+    },
+    {
+      "name": "20 Channel",
+      "channels": 20
+    },
+    {
+      "name": "23 Channel",
+      "channels": 23
+    },
+    {
+      "name": "28 Channel",
+      "channels": 28
+    }
+  ],
+  "source": "qlcplus"
+}

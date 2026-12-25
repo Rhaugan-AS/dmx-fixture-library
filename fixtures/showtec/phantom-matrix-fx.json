@@ -1,0 +1,20 @@
+{
+  "name": "Phantom Matrix FX",
+  "brand": "Showtec",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "10ch",
+      "channels": 10
+    },
+    {
+      "name": "18ch",
+      "channels": 18
+    },
+    {
+      "name": "118ch",
+      "channels": 118
+    }
+  ],
+  "source": "ofl"
+}

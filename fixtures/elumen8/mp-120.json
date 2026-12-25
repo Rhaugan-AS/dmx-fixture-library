@@ -1,0 +1,12 @@
+{
+  "name": "MP 120",
+  "brand": "Elumen8",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "Standard",
+      "channels": 3
+    }
+  ],
+  "source": "qlcplus"
+}

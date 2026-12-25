@@ -1,0 +1,12 @@
+{
+  "name": "LED Strobe COB PRO 8x20W",
+  "brand": "Eurolite",
+  "category": "Strobe",
+  "modes": [
+    {
+      "name": "Default",
+      "channels": 5
+    }
+  ],
+  "source": "qlcplus"
+}

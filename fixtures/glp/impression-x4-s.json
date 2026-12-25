@@ -1,0 +1,20 @@
+{
+  "name": "Impression X4 S",
+  "brand": "GLP",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Normal",
+      "channels": 18
+    },
+    {
+      "name": "Compress",
+      "channels": 14
+    },
+    {
+      "name": "High-Resolution (Extended)",
+      "channels": 19
+    }
+  ],
+  "source": "qlcplus"
+}

@@ -1,0 +1,32 @@
+{
+  "name": "3-Color LED Light Bar",
+  "brand": "Stage Right",
+  "category": "Pixel Bar",
+  "modes": [
+    {
+      "name": "A",
+      "channels": 2
+    },
+    {
+      "name": "d",
+      "channels": 3
+    },
+    {
+      "name": "C",
+      "channels": 4
+    },
+    {
+      "name": "P",
+      "channels": 7
+    },
+    {
+      "name": "E",
+      "channels": 14
+    },
+    {
+      "name": "H",
+      "channels": 26
+    }
+  ],
+  "source": "qlcplus"
+}

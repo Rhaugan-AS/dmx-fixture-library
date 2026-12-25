@@ -1,0 +1,16 @@
+{
+  "name": "Eco2Jet",
+  "brand": "MagicFX",
+  "category": "Smoke",
+  "modes": [
+    {
+      "name": "Standard Personality",
+      "channels": 2
+    },
+    {
+      "name": "Extended Personality",
+      "channels": 3
+    }
+  ],
+  "source": "qlcplus"
+}

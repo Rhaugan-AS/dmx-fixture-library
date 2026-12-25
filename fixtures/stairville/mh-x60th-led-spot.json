@@ -1,0 +1,16 @@
+{
+  "name": "MH-X60th LED Spot",
+  "brand": "Stairville",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "14 ch mode",
+      "channels": 14
+    },
+    {
+      "name": "8 ch mode",
+      "channels": 8
+    }
+  ],
+  "source": "qlcplus"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Varyscan 2",
+  "brand": "JB-Lighting",
+  "category": "Scanner",
+  "modes": [
+    {
+      "name": "Mode 1",
+      "channels": 5
+    }
+  ],
+  "source": "qlcplus"
+}

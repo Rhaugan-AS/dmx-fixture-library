@@ -1,0 +1,12 @@
+{
+  "name": "Flare-1000",
+  "brand": "QTX",
+  "category": "Smoke",
+  "modes": [
+    {
+      "name": "7 Channel",
+      "channels": 7
+    }
+  ],
+  "source": "qlcplus"
+}

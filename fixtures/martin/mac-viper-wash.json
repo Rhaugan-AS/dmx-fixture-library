@@ -1,0 +1,16 @@
+{
+  "name": "MAC Viper Wash (DX)",
+  "brand": "Martin",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "basic",
+      "channels": 18
+    },
+    {
+      "name": "ext",
+      "channels": 24
+    }
+  ],
+  "source": "ofl"
+}

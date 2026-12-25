@@ -1,0 +1,32 @@
+{
+  "name": "COLORado 1 Tour",
+  "brand": "Chauvet",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "Tour [Default]",
+      "channels": 11
+    },
+    {
+      "name": "ARC1",
+      "channels": 3
+    },
+    {
+      "name": "ARC1 + D",
+      "channels": 4
+    },
+    {
+      "name": "ARC2",
+      "channels": 4
+    },
+    {
+      "name": "ARC2 + D",
+      "channels": 5
+    },
+    {
+      "name": "ARC2 + S",
+      "channels": 6
+    }
+  ],
+  "source": "qlcplus"
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Hero Spot Wash 140 2in1 RGBW+W",
+  "brand": "Varytec",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "12 Channel",
+      "channels": 12
+    },
+    {
+      "name": "16 Channel",
+      "channels": 16
+    },
+    {
+      "name": "23 Channel",
+      "channels": 23
+    }
+  ],
+  "source": "qlcplus"
+}

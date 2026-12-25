@@ -1,0 +1,36 @@
+{
+  "name": "Zenit W600",
+  "brand": "cameo",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "2ch",
+      "channels": 2
+    },
+    {
+      "name": "3ch",
+      "channels": 3
+    },
+    {
+      "name": "4ch",
+      "channels": 4
+    },
+    {
+      "name": "8ch1",
+      "channels": 8
+    },
+    {
+      "name": "8ch2",
+      "channels": 8
+    },
+    {
+      "name": "10ch",
+      "channels": 10
+    },
+    {
+      "name": "15ch",
+      "channels": 15
+    }
+  ],
+  "source": "ofl"
+}

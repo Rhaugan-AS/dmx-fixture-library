@@ -1,0 +1,40 @@
+{
+  "name": "Source Four LED Series 2 Tungsten HD",
+  "brand": "ETC",
+  "category": "Dimmer",
+  "modes": [
+    {
+      "name": "Studio",
+      "channels": 6
+    },
+    {
+      "name": "Direct",
+      "channels": 8
+    },
+    {
+      "name": "HSI",
+      "channels": 6
+    },
+    {
+      "name": "HSIC",
+      "channels": 7
+    },
+    {
+      "name": "RGB",
+      "channels": 6
+    },
+    {
+      "name": "HSI+7",
+      "channels": 15
+    },
+    {
+      "name": "HSIC+7",
+      "channels": 16
+    },
+    {
+      "name": "RGB+7",
+      "channels": 15
+    }
+  ],
+  "source": "ofl"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Tornado 7",
+  "brand": "Briteq",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Standard",
+      "channels": 17
+    },
+    {
+      "name": "Extended",
+      "channels": 34
+    }
+  ],
+  "source": "qlcplus"
+}

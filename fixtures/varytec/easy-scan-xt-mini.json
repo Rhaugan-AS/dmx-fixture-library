@@ -1,0 +1,12 @@
+{
+  "name": "Easy Scan XT Mini",
+  "brand": "Varytec",
+  "category": "Scanner",
+  "modes": [
+    {
+      "name": "Standard",
+      "channels": 5
+    }
+  ],
+  "source": "qlcplus"
+}

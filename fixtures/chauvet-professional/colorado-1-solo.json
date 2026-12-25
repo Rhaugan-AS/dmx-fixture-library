@@ -1,0 +1,28 @@
+{
+  "name": "COLORado 1 Solo",
+  "brand": "Chauvet Professional",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "Std. Y",
+      "channels": 17
+    },
+    {
+      "name": "TR16",
+      "channels": 17
+    },
+    {
+      "name": "TOUR",
+      "channels": 12
+    },
+    {
+      "name": "SSP",
+      "channels": 9
+    },
+    {
+      "name": "HSIC",
+      "channels": 9
+    }
+  ],
+  "source": "ofl"
+}

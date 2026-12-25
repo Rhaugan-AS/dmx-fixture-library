@@ -1,0 +1,36 @@
+{
+  "name": "Tambora Linear 100",
+  "brand": "Clay Paky",
+  "category": "Pixel Bar",
+  "modes": [
+    {
+      "name": "Standard",
+      "channels": 9
+    },
+    {
+      "name": "Standard RGBW 16bit",
+      "channels": 13
+    },
+    {
+      "name": "Shape RGBW",
+      "channels": 31
+    },
+    {
+      "name": "Shape RGBW16bit",
+      "channels": 39
+    },
+    {
+      "name": "Advanced",
+      "channels": 33
+    },
+    {
+      "name": "Pixels Engine",
+      "channels": 75
+    },
+    {
+      "name": "Strobe Engine",
+      "channels": 25
+    }
+  ],
+  "source": "qlcplus"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Xpression 2000W Wash Beam",
+  "brand": "Showtec",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "13 Channel",
+      "channels": 13
+    },
+    {
+      "name": "21 Channel",
+      "channels": 21
+    }
+  ],
+  "source": "qlcplus"
+}

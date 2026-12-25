@@ -1,0 +1,16 @@
+{
+  "name": "Vizi Beam RXONE",
+  "brand": "American DJ",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "15-Channel",
+      "channels": 15
+    },
+    {
+      "name": "17-Channel",
+      "channels": 17
+    }
+  ],
+  "source": "qlcplus"
+}

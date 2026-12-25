@@ -1,0 +1,12 @@
+{
+  "name": "Steam Wizard 1000",
+  "brand": "cameo",
+  "category": "Smoke",
+  "modes": [
+    {
+      "name": "4ch",
+      "channels": 4
+    }
+  ],
+  "source": "ofl"
+}

@@ -1,0 +1,48 @@
+{
+  "name": "Super Dotline",
+  "brand": "Acme",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "17 Channel",
+      "channels": 17
+    },
+    {
+      "name": "27 Channel",
+      "channels": 27
+    },
+    {
+      "name": "99 Channel",
+      "channels": 99
+    },
+    {
+      "name": "108 Channel",
+      "channels": 108
+    },
+    {
+      "name": "168 Channel",
+      "channels": 168
+    },
+    {
+      "name": "8+100 Channels (DMX)",
+      "channels": 8
+    },
+    {
+      "name": "8+100 Channels (Art-Net)",
+      "channels": 100
+    },
+    {
+      "name": "8+160 Channels (DMX)",
+      "channels": 8
+    },
+    {
+      "name": "8+160 Channels (Art-Net)",
+      "channels": 160
+    },
+    {
+      "name": "21 Channel",
+      "channels": 21
+    }
+  ],
+  "source": "qlcplus"
+}

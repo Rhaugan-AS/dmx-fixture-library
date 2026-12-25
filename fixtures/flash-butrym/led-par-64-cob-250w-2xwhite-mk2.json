@@ -1,0 +1,44 @@
+{
+  "name": "LED PAR 64 COB 250W 2xWhite Mk2",
+  "brand": "Flash-Butrym",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "01",
+      "channels": 2
+    },
+    {
+      "name": "02",
+      "channels": 3
+    },
+    {
+      "name": "03",
+      "channels": 4
+    },
+    {
+      "name": "04",
+      "channels": 5
+    },
+    {
+      "name": "05",
+      "channels": 7
+    },
+    {
+      "name": "06",
+      "channels": 3
+    },
+    {
+      "name": "07",
+      "channels": 4
+    },
+    {
+      "name": "08",
+      "channels": 2
+    },
+    {
+      "name": "09",
+      "channels": 4
+    }
+  ],
+  "source": "qlcplus"
+}

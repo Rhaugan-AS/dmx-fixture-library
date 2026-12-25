@@ -1,0 +1,24 @@
+{
+  "name": "ColorSpot 170 AT",
+  "brand": "Robe",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Mode 1 (16bit)",
+      "channels": 12
+    },
+    {
+      "name": "Mode 2 (16bit)",
+      "channels": 12
+    },
+    {
+      "name": "Mode 3 (8bit)",
+      "channels": 10
+    },
+    {
+      "name": "Mode 4 (16bit)",
+      "channels": 16
+    }
+  ],
+  "source": "qlcplus"
+}

@@ -1,0 +1,36 @@
+{
+  "name": "Alpha Beam 300",
+  "brand": "Clay Paky",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Option Stnd 1 - LinC Off, FulC Off, Rain On",
+      "channels": 14
+    },
+    {
+      "name": "Option Stnd 2 - LinC Off, FulC On, Rain On",
+      "channels": 14
+    },
+    {
+      "name": "Option Stnd 3 - LinC On, Rain On",
+      "channels": 14
+    },
+    {
+      "name": "Option Stnd 4 - LinC Off, FulC Off, Rain Off",
+      "channels": 14
+    },
+    {
+      "name": "Option Stnd 5 - LinC Off, FulC On, Rain Off",
+      "channels": 14
+    },
+    {
+      "name": "Option Stnd 6 - LinC On, Rain Off",
+      "channels": 14
+    },
+    {
+      "name": "Option Vect",
+      "channels": 18
+    }
+  ],
+  "source": "qlcplus"
+}

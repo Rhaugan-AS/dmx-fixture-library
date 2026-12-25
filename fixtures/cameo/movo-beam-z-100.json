@@ -1,0 +1,20 @@
+{
+  "name": "Movo Beam Z 100",
+  "brand": "cameo",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "5 Channel",
+      "channels": 5
+    },
+    {
+      "name": "16 Channel",
+      "channels": 16
+    },
+    {
+      "name": "36 Channel",
+      "channels": 36
+    }
+  ],
+  "source": "qlcplus"
+}

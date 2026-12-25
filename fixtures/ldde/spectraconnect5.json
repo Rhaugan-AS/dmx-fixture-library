@@ -1,0 +1,12 @@
+{
+  "name": "SpectraConnecT5",
+  "brand": "LDDE",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "Spectra",
+      "channels": 6
+    }
+  ],
+  "source": "qlcplus"
+}

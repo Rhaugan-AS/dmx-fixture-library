@@ -1,0 +1,12 @@
+{
+  "name": "Varionaut 400",
+  "brand": "Oase",
+  "category": "Other",
+  "modes": [
+    {
+      "name": "Standard",
+      "channels": 2
+    }
+  ],
+  "source": "ofl"
+}

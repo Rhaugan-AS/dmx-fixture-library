@@ -1,0 +1,12 @@
+{
+  "name": "Volkslicht",
+  "brand": "GLP",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Normal",
+      "channels": 13
+    }
+  ],
+  "source": "qlcplus"
+}

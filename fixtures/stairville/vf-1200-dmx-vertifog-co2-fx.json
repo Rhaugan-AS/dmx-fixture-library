@@ -1,0 +1,12 @@
+{
+  "name": "VF-1200 DMX VertiFog CO2 FX",
+  "brand": "Stairville",
+  "category": "Smoke",
+  "modes": [
+    {
+      "name": "1ch",
+      "channels": 1
+    }
+  ],
+  "source": "ofl"
+}

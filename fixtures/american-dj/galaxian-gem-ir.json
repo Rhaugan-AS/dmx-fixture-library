@@ -1,0 +1,12 @@
+{
+  "name": "Galaxian Gem IR",
+  "brand": "American DJ",
+  "category": "Laser",
+  "modes": [
+    {
+      "name": "Normal",
+      "channels": 5
+    }
+  ],
+  "source": "qlcplus"
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Vizi Roller Beam 2R",
+  "brand": "American DJ",
+  "category": "Scanner",
+  "modes": [
+    {
+      "name": "Advanced",
+      "channels": 18
+    },
+    {
+      "name": "Standard",
+      "channels": 13
+    },
+    {
+      "name": "Basic",
+      "channels": 11
+    }
+  ],
+  "source": "qlcplus"
+}

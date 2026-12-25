@@ -1,0 +1,12 @@
+{
+  "name": "Hurricane Haze 1DX",
+  "brand": "Chauvet DJ",
+  "category": "Hazer",
+  "modes": [
+    {
+      "name": "1ch",
+      "channels": 1
+    }
+  ],
+  "source": "ofl"
+}

@@ -1,0 +1,32 @@
+{
+  "name": "XBAR",
+  "brand": "Bright",
+  "category": "Pixel Bar",
+  "modes": [
+    {
+      "name": "2 Channel",
+      "channels": 2
+    },
+    {
+      "name": "3 Channel",
+      "channels": 3
+    },
+    {
+      "name": "12 Channel",
+      "channels": 12
+    },
+    {
+      "name": "32 Channel",
+      "channels": 32
+    },
+    {
+      "name": "60 Channel",
+      "channels": 60
+    },
+    {
+      "name": "96 Channel",
+      "channels": 96
+    }
+  ],
+  "source": "qlcplus"
+}

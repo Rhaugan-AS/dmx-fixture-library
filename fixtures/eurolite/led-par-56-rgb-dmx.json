@@ -1,0 +1,16 @@
+{
+  "name": "LED PAR 56 RGB DMX",
+  "brand": "Eurolite",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "3 Channels",
+      "channels": 3
+    },
+    {
+      "name": "5 Channels",
+      "channels": 5
+    }
+  ],
+  "source": "qlcplus"
+}

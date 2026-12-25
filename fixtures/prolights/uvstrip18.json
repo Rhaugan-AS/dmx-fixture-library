@@ -1,0 +1,12 @@
+{
+  "name": "UVStrip18",
+  "brand": "Prolights",
+  "category": "Strobe",
+  "modes": [
+    {
+      "name": "3 Ch",
+      "channels": 3
+    }
+  ],
+  "source": "qlcplus"
+}

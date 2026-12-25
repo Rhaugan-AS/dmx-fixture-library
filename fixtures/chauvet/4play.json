@@ -1,0 +1,12 @@
+{
+  "name": "4Play",
+  "brand": "Chauvet",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "Mode 1",
+      "channels": 6
+    }
+  ],
+  "source": "qlcplus"
+}

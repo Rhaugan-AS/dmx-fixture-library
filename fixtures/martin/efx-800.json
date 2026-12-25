@@ -1,0 +1,16 @@
+{
+  "name": "EFX-800",
+  "brand": "Martin",
+  "category": "Flower",
+  "modes": [
+    {
+      "name": "Normal",
+      "channels": 5
+    },
+    {
+      "name": "Extended",
+      "channels": 7
+    }
+  ],
+  "source": "qlcplus"
+}

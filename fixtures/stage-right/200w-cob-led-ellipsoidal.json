@@ -1,0 +1,12 @@
+{
+  "name": "200W COB LED Ellipsoidal",
+  "brand": "Stage Right",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "3 Channel",
+      "channels": 3
+    }
+  ],
+  "source": "qlcplus"
+}

@@ -1,0 +1,20 @@
+{
+  "name": "ShockCore 200B",
+  "brand": "Shehds",
+  "category": "Strobe",
+  "modes": [
+    {
+      "name": "6 Channel",
+      "channels": 6
+    },
+    {
+      "name": "19 Channel",
+      "channels": 19
+    },
+    {
+      "name": "302 Channel",
+      "channels": 302
+    }
+  ],
+  "source": "qlcplus"
+}

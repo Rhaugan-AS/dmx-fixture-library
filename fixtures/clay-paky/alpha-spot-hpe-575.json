@@ -1,0 +1,20 @@
+{
+  "name": "Alpha Spot HPE 575",
+  "brand": "Clay Paky",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Option 16b",
+      "channels": 32
+    },
+    {
+      "name": "Option Stnd",
+      "channels": 28
+    },
+    {
+      "name": "Option Extn",
+      "channels": 32
+    }
+  ],
+  "source": "qlcplus"
+}

@@ -1,0 +1,24 @@
+{
+  "name": "Rogue R1 Wash",
+  "brand": "Chauvet Professional",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "21ch",
+      "channels": 21
+    },
+    {
+      "name": "19ch",
+      "channels": 19
+    },
+    {
+      "name": "15ch",
+      "channels": 15
+    },
+    {
+      "name": "14ch",
+      "channels": 14
+    }
+  ],
+  "source": "ofl"
+}

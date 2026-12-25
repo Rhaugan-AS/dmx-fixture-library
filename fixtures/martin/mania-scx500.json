@@ -1,0 +1,16 @@
+{
+  "name": "Mania SCX500",
+  "brand": "Martin",
+  "category": "Scanner",
+  "modes": [
+    {
+      "name": "6ch",
+      "channels": 6
+    },
+    {
+      "name": "8ch",
+      "channels": 8
+    }
+  ],
+  "source": "ofl"
+}

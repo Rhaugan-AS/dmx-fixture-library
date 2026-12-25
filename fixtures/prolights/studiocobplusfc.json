@@ -1,0 +1,20 @@
+{
+  "name": "STUDIOCOBPLUSFC",
+  "brand": "Prolights",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "4 channels",
+      "channels": 4
+    },
+    {
+      "name": "6 channels",
+      "channels": 6
+    },
+    {
+      "name": "10 channels",
+      "channels": 10
+    }
+  ],
+  "source": "qlcplus"
+}

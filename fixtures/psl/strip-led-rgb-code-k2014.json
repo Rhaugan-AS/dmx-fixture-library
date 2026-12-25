@@ -1,0 +1,20 @@
+{
+  "name": "Strip Led RGB code K2014",
+  "brand": "PSL",
+  "category": "Pixel Bar",
+  "modes": [
+    {
+      "name": "5Ch F Mode",
+      "channels": 5
+    },
+    {
+      "name": "8Ch P Mode (2 Section)",
+      "channels": 8
+    },
+    {
+      "name": "14Ch A Mode (4 Section)",
+      "channels": 14
+    }
+  ],
+  "source": "qlcplus"
+}

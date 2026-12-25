@@ -1,0 +1,12 @@
+{
+  "name": "PRO-1600RGB",
+  "brand": "Laserworld",
+  "category": "Laser",
+  "modes": [
+    {
+      "name": "18 channel",
+      "channels": 18
+    }
+  ],
+  "source": "qlcplus"
+}

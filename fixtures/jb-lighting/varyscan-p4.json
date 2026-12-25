@@ -1,0 +1,20 @@
+{
+  "name": "Varyscan P4",
+  "brand": "JB-Lighting",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "22 Channel",
+      "channels": 22
+    },
+    {
+      "name": "25 Channel",
+      "channels": 25
+    },
+    {
+      "name": "20 Channel",
+      "channels": 20
+    }
+  ],
+  "source": "qlcplus"
+}

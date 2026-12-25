@@ -1,0 +1,16 @@
+{
+  "name": "ROBIN Viva CMY",
+  "brand": "Robe",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "std",
+      "channels": 32
+    },
+    {
+      "name": "Reduced 8 bit",
+      "channels": 26
+    }
+  ],
+  "source": "ofl"
+}

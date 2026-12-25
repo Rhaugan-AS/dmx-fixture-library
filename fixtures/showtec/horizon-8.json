@@ -1,0 +1,64 @@
+{
+  "name": "Horizon 8",
+  "brand": "Showtec",
+  "category": "Blinder",
+  "modes": [
+    {
+      "name": "Tour-Clas",
+      "channels": 11
+    },
+    {
+      "name": "Tour-Spec",
+      "channels": 11
+    },
+    {
+      "name": "TR16-Clas",
+      "channels": 17
+    },
+    {
+      "name": "TR16-Spec",
+      "channels": 17
+    },
+    {
+      "name": "ARC1",
+      "channels": 3
+    },
+    {
+      "name": "AR1.D",
+      "channels": 4
+    },
+    {
+      "name": "ARC2",
+      "channels": 4
+    },
+    {
+      "name": "ARC3",
+      "channels": 5
+    },
+    {
+      "name": "AR3.D",
+      "channels": 6
+    },
+    {
+      "name": "AR3.S-Clas",
+      "channels": 7
+    },
+    {
+      "name": "AR3.S-Spec",
+      "channels": 7
+    },
+    {
+      "name": "HSV",
+      "channels": 3
+    },
+    {
+      "name": "PIX1",
+      "channels": 6
+    },
+    {
+      "name": "PIX3",
+      "channels": 10
+    }
+  ],
+  "source": "ofl"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Maverick MK3 Profile CX",
+  "brand": "Chauvet",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "54 Channel",
+      "channels": 54
+    },
+    {
+      "name": "38 Channel",
+      "channels": 38
+    }
+  ],
+  "source": "qlcplus"
+}

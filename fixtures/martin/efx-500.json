@@ -1,0 +1,16 @@
+{
+  "name": "EFX-500",
+  "brand": "Martin",
+  "category": "Scanner",
+  "modes": [
+    {
+      "name": "Normal",
+      "channels": 7
+    },
+    {
+      "name": "Extended",
+      "channels": 9
+    }
+  ],
+  "source": "qlcplus"
+}

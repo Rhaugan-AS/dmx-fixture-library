@@ -1,0 +1,24 @@
+{
+  "name": "Quad Pix Batten",
+  "brand": "Equinox",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "3 Channel",
+      "channels": 3
+    },
+    {
+      "name": "4 Channel",
+      "channels": 4
+    },
+    {
+      "name": "6 Channel",
+      "channels": 6
+    },
+    {
+      "name": "48 Channel",
+      "channels": 48
+    }
+  ],
+  "source": "qlcplus"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "LED TSL-1000 Scan MK2",
+  "brand": "Eurolite",
+  "category": "Scanner",
+  "modes": [
+    {
+      "name": "10 Channel",
+      "channels": 10
+    },
+    {
+      "name": "15 Channel",
+      "channels": 15
+    }
+  ],
+  "source": "qlcplus"
+}

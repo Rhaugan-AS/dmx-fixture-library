@@ -1,0 +1,16 @@
+{
+  "name": "SlimPAR Q12 USB",
+  "brand": "Chauvet",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "4 Channel",
+      "channels": 4
+    },
+    {
+      "name": "9 Channel",
+      "channels": 9
+    }
+  ],
+  "source": "qlcplus"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "WP600Z",
+  "brand": "Nicols",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "16 Channel",
+      "channels": 16
+    }
+  ],
+  "source": "qlcplus"
+}

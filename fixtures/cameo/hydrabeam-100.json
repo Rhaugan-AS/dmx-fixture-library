@@ -1,0 +1,28 @@
+{
+  "name": "Hydrabeam 100",
+  "brand": "cameo",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "3ch",
+      "channels": 3
+    },
+    {
+      "name": "6ch",
+      "channels": 6
+    },
+    {
+      "name": "9ch",
+      "channels": 9
+    },
+    {
+      "name": "12ch",
+      "channels": 12
+    },
+    {
+      "name": "14ch",
+      "channels": 14
+    }
+  ],
+  "source": "ofl"
+}

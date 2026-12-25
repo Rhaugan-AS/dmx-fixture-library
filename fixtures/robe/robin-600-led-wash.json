@@ -1,0 +1,28 @@
+{
+  "name": "Robin 600 LED Wash",
+  "brand": "Robe",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Mode 1",
+      "channels": 37
+    },
+    {
+      "name": "Mode 2",
+      "channels": 21
+    },
+    {
+      "name": "Mode 3",
+      "channels": 15
+    },
+    {
+      "name": "Mode 4",
+      "channels": 10
+    },
+    {
+      "name": "Mode 5",
+      "channels": 37
+    }
+  ],
+  "source": "qlcplus"
+}

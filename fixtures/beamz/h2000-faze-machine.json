@@ -1,0 +1,12 @@
+{
+  "name": "H2000 Faze Machine",
+  "brand": "BeamZ",
+  "category": "Hazer",
+  "modes": [
+    {
+      "name": "2ch",
+      "channels": 2
+    }
+  ],
+  "source": "ofl"
+}

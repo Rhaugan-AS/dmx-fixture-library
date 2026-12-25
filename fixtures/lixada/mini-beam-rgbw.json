@@ -1,0 +1,16 @@
+{
+  "name": "Mini Beam RGBW",
+  "brand": "Lixada",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "11ch",
+      "channels": 11
+    },
+    {
+      "name": "13ch",
+      "channels": 13
+    }
+  ],
+  "source": "ofl"
+}

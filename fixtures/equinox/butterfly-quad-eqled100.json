@@ -1,0 +1,20 @@
+{
+  "name": "Butterfly Quad EQLED100",
+  "brand": "Equinox",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "36 Channel",
+      "channels": 36
+    },
+    {
+      "name": "1 Channel",
+      "channels": 1
+    },
+    {
+      "name": "10 Channel",
+      "channels": 10
+    }
+  ],
+  "source": "qlcplus"
+}

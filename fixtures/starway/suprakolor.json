@@ -1,0 +1,44 @@
+{
+  "name": "SupraKolor",
+  "brand": "Starway",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "AR2Z",
+      "channels": 7
+    },
+    {
+      "name": "HSV",
+      "channels": 3
+    },
+    {
+      "name": "AR2.S",
+      "channels": 6
+    },
+    {
+      "name": "AR2.D",
+      "channels": 5
+    },
+    {
+      "name": "ARC.2",
+      "channels": 4
+    },
+    {
+      "name": "AR1.D",
+      "channels": 4
+    },
+    {
+      "name": "ARC.1",
+      "channels": 3
+    },
+    {
+      "name": "Tour",
+      "channels": 12
+    },
+    {
+      "name": "TR16",
+      "channels": 17
+    }
+  ],
+  "source": "qlcplus"
+}

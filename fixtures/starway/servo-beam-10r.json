@@ -1,0 +1,16 @@
+{
+  "name": "Servo Beam 10R",
+  "brand": "Starway",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "16 Channel",
+      "channels": 16
+    },
+    {
+      "name": "24 Channel",
+      "channels": 24
+    }
+  ],
+  "source": "qlcplus"
+}

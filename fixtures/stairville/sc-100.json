@@ -1,0 +1,12 @@
+{
+  "name": "SC-100",
+  "brand": "Stairville",
+  "category": "Scanner",
+  "modes": [
+    {
+      "name": "Alm",
+      "channels": 4
+    }
+  ],
+  "source": "qlcplus"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Idea Spot 250",
+  "brand": "SGM",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "14 channels (16bit)",
+      "channels": 14
+    },
+    {
+      "name": "12 channels (8bit)",
+      "channels": 12
+    }
+  ],
+  "source": "qlcplus"
+}

@@ -1,0 +1,224 @@
+{
+  "name": "Titan Tube FP1",
+  "brand": "Astera",
+  "category": "Pixel Bar",
+  "modes": [
+    {
+      "name": "1: RGB (Pixel = 1, Strobe = off)",
+      "channels": 3
+    },
+    {
+      "name": "2: RGBW (Pixel = 1, Strobe = off)",
+      "channels": 4
+    },
+    {
+      "name": "3: RGBAW (Pixel = 1, Strobe = off)",
+      "channels": 5
+    },
+    {
+      "name": "4: DIM RGB (Pixel = 1, Strobe = off)",
+      "channels": 4
+    },
+    {
+      "name": "5: DIM RGBW (Pixel = 1, Strobe = off)",
+      "channels": 5
+    },
+    {
+      "name": "6: DIM RGBAW (Pixel = 1, Strobe = off)",
+      "channels": 6
+    },
+    {
+      "name": "8: RGBS (Pixel = 1, Strobe = on)",
+      "channels": 4
+    },
+    {
+      "name": "9: RGBWS (Pixel = 1, Strobe = on)",
+      "channels": 5
+    },
+    {
+      "name": "10: RGBAWS (Pixel = 1, Strobe = on)",
+      "channels": 6
+    },
+    {
+      "name": "11: DIM RGBS (Pixel = 1, Strobe = on)",
+      "channels": 5
+    },
+    {
+      "name": "12: DIM RGBWS (Pixel = 1, Strobe = on)",
+      "channels": 6
+    },
+    {
+      "name": "13: DIM RGBAWS (Pixel = 1, Strobe = on)",
+      "channels": 7
+    },
+    {
+      "name": "17: RGB.RGB. (Pixel = 4, Strobe = off)",
+      "channels": 15
+    },
+    {
+      "name": "18: RGB RGB (Pixel = 4, Strobe = off)",
+      "channels": 12
+    },
+    {
+      "name": "19: RGBW RGBW (Pixel = 4, Strobe = off)",
+      "channels": 16
+    },
+    {
+      "name": "20: RGBAW RGBAW (Pixel = 4, Strobe = off)",
+      "channels": 20
+    },
+    {
+      "name": "21: DIM RGB DIM RGB (Pixel = 4, Strobe = off)",
+      "channels": 16
+    },
+    {
+      "name": "22: DIM RGBW DIM RGBW (Pixel = 4, Strobe = off)",
+      "channels": 20
+    },
+    {
+      "name": "23: DIM RGBAW DIM RGBAW (Pixel = 4, Strobe = off)",
+      "channels": 24
+    },
+    {
+      "name": "25: RGB.RGBS (Pixel = 4, Strobe = single)",
+      "channels": 15
+    },
+    {
+      "name": "26: RGB RGB..S (Pixel = 4, Strobe = single)",
+      "channels": 13
+    },
+    {
+      "name": "27: RGBW RGBW..S (Pixel = 4, Strobe = single)",
+      "channels": 17
+    },
+    {
+      "name": "28: RGBAW RGBAW..S (Pixel = 4, Strobe = single)",
+      "channels": 21
+    },
+    {
+      "name": "29: DIM RGB DIM RGB..S (Pixel = 4, Strobe = single)",
+      "channels": 17
+    },
+    {
+      "name": "30: DIM RGBW DIM RGBW..S (Pixel = 4, Strobe = single)",
+      "channels": 21
+    },
+    {
+      "name": "31: DIM RGBAW DIM RGBAW..S (Pixel = 4, Strobe = single)",
+      "channels": 25
+    },
+    {
+      "name": "41: RGB.RGB. (Pixel = 16, Strobe = off)",
+      "channels": 63
+    },
+    {
+      "name": "42: RGB RGB (Pixel = 16, Strobe = off)",
+      "channels": 48
+    },
+    {
+      "name": "43: RGBW RGBW (Pixel = 16, Strobe = off)",
+      "channels": 64
+    },
+    {
+      "name": "44: RGBAW RGBAW (Pixel = 16, Strobe = off)",
+      "channels": 80
+    },
+    {
+      "name": "45: DIM RGB DIM RGB (Pixel = 16, Strobe = off)",
+      "channels": 64
+    },
+    {
+      "name": "46: DIM RGBW DIM RGBW (Pixel = 16, Strobe = off)",
+      "channels": 80
+    },
+    {
+      "name": "47: DIM RGBAW DIM RGBAW (Pixel = 16, Strobe = off)",
+      "channels": 96
+    },
+    {
+      "name": "49: RGB.RGBS (Pixel = 16, Strobe = single)",
+      "channels": 63
+    },
+    {
+      "name": "50: RGB RGB..S (Pixel = 16, Strobe = single)",
+      "channels": 49
+    },
+    {
+      "name": "51: RGBW RGBW..S (Pixel = 16, Strobe = single)",
+      "channels": 65
+    },
+    {
+      "name": "52: RGBAW RGBAW (Pixel = 16, Strobe = single)",
+      "channels": 81
+    },
+    {
+      "name": "53: DIM RGB DIM RGB..S (Pixel = 16, Strobe = single)",
+      "channels": 65
+    },
+    {
+      "name": "54: DIM RGBW DIM RGBW..S (Pixel = 16, Strobe = single)",
+      "channels": 81
+    },
+    {
+      "name": "55: DIM RGBAW DIM RGBAW..S (Pixel = 16, Strobe = single)",
+      "channels": 97
+    },
+    {
+      "name": "65: RGB.RGB. (Pixel = 8, Strobe = off)",
+      "channels": 31
+    },
+    {
+      "name": "66: RGB RGB (Pixel = 8, Strobe = off)",
+      "channels": 24
+    },
+    {
+      "name": "67: RGBW RGBW (Pixel = 8, Strobe = off)",
+      "channels": 32
+    },
+    {
+      "name": "68: RGBAW RGBAW (Pixel = 8, Strobe = off)",
+      "channels": 40
+    },
+    {
+      "name": "69: DIM RGB DIM RGB (Pixel = 8, Strobe = off)",
+      "channels": 32
+    },
+    {
+      "name": "70: DIM RGBW DIM RGBW (Pixel = 8, Strobe = off)",
+      "channels": 40
+    },
+    {
+      "name": "71: DIM RGBAW DIM RGBAW (Pixel = 8, Strobe = off)",
+      "channels": 48
+    },
+    {
+      "name": "73: RGB.RGBS (Pixel = 8, Strobe = single)",
+      "channels": 31
+    },
+    {
+      "name": "74: RGB RGB..S (Pixel = 8, Strobe = single)",
+      "channels": 25
+    },
+    {
+      "name": "75: RGBW RGBW..S (Pixel = 8, Strobe = single)",
+      "channels": 33
+    },
+    {
+      "name": "76: RGBAW RGBAW..S (Pixel = 8, Strobe = single)",
+      "channels": 41
+    },
+    {
+      "name": "77: DIM RGB DIM RGB..S (Pixel = 8, Strobe = single)",
+      "channels": 33
+    },
+    {
+      "name": "78: DIM RGBW DIM RGBW..S (Pixel = 8, Strobe = single)",
+      "channels": 41
+    },
+    {
+      "name": "79: DIM RGBAW DIM RGBAW..S (Pixel = 8, Strobe = single)",
+      "channels": 49
+    }
+  ],
+  "source": "qlcplus"
+}

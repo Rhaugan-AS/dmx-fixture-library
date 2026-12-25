@@ -1,0 +1,12 @@
+{
+  "name": "LED Mini PAR CAN RGB 7x3W",
+  "brand": "cameo",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "6-Channel",
+      "channels": 6
+    }
+  ],
+  "source": "qlcplus"
+}

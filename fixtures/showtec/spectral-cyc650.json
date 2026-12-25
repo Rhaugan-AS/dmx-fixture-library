@@ -1,0 +1,28 @@
+{
+  "name": "Spectral CYC650",
+  "brand": "Showtec",
+  "category": "Pixel Bar",
+  "modes": [
+    {
+      "name": "Pixel",
+      "channels": 24
+    },
+    {
+      "name": "Tour",
+      "channels": 10
+    },
+    {
+      "name": "ARC 1",
+      "channels": 3
+    },
+    {
+      "name": "ARC 1+D",
+      "channels": 4
+    },
+    {
+      "name": "HSV",
+      "channels": 3
+    }
+  ],
+  "source": "qlcplus"
+}

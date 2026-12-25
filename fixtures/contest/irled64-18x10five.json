@@ -1,0 +1,32 @@
+{
+  "name": "irLED64-18x10FIVE",
+  "brand": "Contest",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "5 Channel (CHA5)",
+      "channels": 5
+    },
+    {
+      "name": "6 Channel (CHB6)",
+      "channels": 6
+    },
+    {
+      "name": "2 Channel (CHC2)",
+      "channels": 2
+    },
+    {
+      "name": "8 Channel (CHD8)",
+      "channels": 8
+    },
+    {
+      "name": "4 Channel (CHE4)",
+      "channels": 4
+    },
+    {
+      "name": "5 Channel (CHF5)",
+      "channels": 5
+    }
+  ],
+  "source": "qlcplus"
+}

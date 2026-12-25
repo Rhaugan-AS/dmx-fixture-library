@@ -1,0 +1,20 @@
+{
+  "name": "Platinum Spot 15R Pro",
+  "brand": "Elation",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Basic",
+      "channels": 21
+    },
+    {
+      "name": "Standard",
+      "channels": 23
+    },
+    {
+      "name": "Extended",
+      "channels": 34
+    }
+  ],
+  "source": "ofl"
+}

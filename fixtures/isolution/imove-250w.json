@@ -1,0 +1,16 @@
+{
+  "name": "iMove 250W",
+  "brand": "iSolution",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "16 channels",
+      "channels": 16
+    },
+    {
+      "name": "8 channels",
+      "channels": 8
+    }
+  ],
+  "source": "qlcplus"
+}

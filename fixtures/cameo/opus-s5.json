@@ -1,0 +1,16 @@
+{
+  "name": "OPUS S5",
+  "brand": "cameo",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "33 Channel",
+      "channels": 33
+    },
+    {
+      "name": "27 Channel",
+      "channels": 27
+    }
+  ],
+  "source": "qlcplus"
+}

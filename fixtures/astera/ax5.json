@@ -1,0 +1,64 @@
+{
+  "name": "AX5",
+  "brand": "Astera",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "1: RGB (Pixel=1, Strobe=Off)",
+      "channels": 3
+    },
+    {
+      "name": "2: RGBW (Pixel=1, Strobe=Off)",
+      "channels": 4
+    },
+    {
+      "name": "3: RGBAW (Pixel=1, Strobe=Off)",
+      "channels": 5
+    },
+    {
+      "name": "4: DIM RGB (Pixel=1, Strobe=Off)",
+      "channels": 4
+    },
+    {
+      "name": "5: DIM RGBW (Pixel=1, Strobe=Off)",
+      "channels": 5
+    },
+    {
+      "name": "6: DIM RGBAW (Pixel=1, Strobe=Off)",
+      "channels": 6
+    },
+    {
+      "name": "7: RGB CCT DIM IND (Pixel=1, Strobe=Off)",
+      "channels": 6
+    },
+    {
+      "name": "8: RGB S (Pixel=1, Strobe=On)",
+      "channels": 4
+    },
+    {
+      "name": "9: RGBW S (Pixel=1, Strobe=On)",
+      "channels": 5
+    },
+    {
+      "name": "10: RGBAW S (Pixel=1, Strobe=On)",
+      "channels": 6
+    },
+    {
+      "name": "11: DIM RGB S (Pixel=1, Strobe=On)",
+      "channels": 5
+    },
+    {
+      "name": "12: DIM RGBW S (Pixel=1, Strobe=On)",
+      "channels": 6
+    },
+    {
+      "name": "13: DIM RGBAW S (Pixel=1, Strobe=On)",
+      "channels": 7
+    },
+    {
+      "name": "14: RGB CCT DIM IND S (Pixel=1, Strobe=On)",
+      "channels": 7
+    }
+  ],
+  "source": "qlcplus"
+}

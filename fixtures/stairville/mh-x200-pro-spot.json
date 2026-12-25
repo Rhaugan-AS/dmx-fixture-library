@@ -1,0 +1,16 @@
+{
+  "name": "MH-x200 Pro Spot",
+  "brand": "Stairville",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "11 Channels",
+      "channels": 11
+    },
+    {
+      "name": "16 Channels",
+      "channels": 16
+    }
+  ],
+  "source": "qlcplus"
+}

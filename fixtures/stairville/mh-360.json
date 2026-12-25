@@ -1,0 +1,12 @@
+{
+  "name": "MH-360",
+  "brand": "Stairville",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Default",
+      "channels": 13
+    }
+  ],
+  "source": "qlcplus"
+}

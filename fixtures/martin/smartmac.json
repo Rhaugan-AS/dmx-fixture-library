@@ -1,0 +1,16 @@
+{
+  "name": "smartMAC",
+  "brand": "Martin",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "16-bit",
+      "channels": 15
+    },
+    {
+      "name": "8-bit",
+      "channels": 12
+    }
+  ],
+  "source": "qlcplus"
+}

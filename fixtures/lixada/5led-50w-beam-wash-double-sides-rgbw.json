@@ -1,0 +1,16 @@
+{
+  "name": "5LED 50W Beam Wash Double Sides RGBW",
+  "brand": "Lixada",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "15 Channel",
+      "channels": 15
+    },
+    {
+      "name": "21 Channel",
+      "channels": 21
+    }
+  ],
+  "source": "qlcplus"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "LED SCY-100 RGBW DMX",
+  "brand": "Eurolite",
+  "category": "Effect",
+  "modes": [
+    {
+      "name": "Default",
+      "channels": 9
+    }
+  ],
+  "source": "qlcplus"
+}

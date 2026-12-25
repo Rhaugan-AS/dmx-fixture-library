@@ -1,0 +1,12 @@
+{
+  "name": "Mojo Color Moc",
+  "brand": "Geni",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "1 Channel",
+      "channels": 1
+    }
+  ],
+  "source": "qlcplus"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "MAC 700 Wash",
+  "brand": "Martin",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "basic16ch",
+      "channels": 16
+    },
+    {
+      "name": "ext23ch",
+      "channels": 23
+    }
+  ],
+  "source": "ofl"
+}

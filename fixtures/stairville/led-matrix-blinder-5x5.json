@@ -1,0 +1,24 @@
+{
+  "name": "LED Matrix Blinder 5x5",
+  "brand": "Stairville",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "1-Channel",
+      "channels": 1
+    },
+    {
+      "name": "26-Channel",
+      "channels": 26
+    },
+    {
+      "name": "28-Channel",
+      "channels": 28
+    },
+    {
+      "name": "4-Channel",
+      "channels": 4
+    }
+  ],
+  "source": "qlcplus"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "PLLED64RGB",
+  "brand": "Proel",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "Control Channels",
+      "channels": 6
+    }
+  ],
+  "source": "qlcplus"
+}

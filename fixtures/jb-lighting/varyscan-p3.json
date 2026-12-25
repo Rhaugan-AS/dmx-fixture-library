@@ -1,0 +1,12 @@
+{
+  "name": "Varyscan P3",
+  "brand": "JB-Lighting",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "22 Channel",
+      "channels": 22
+    }
+  ],
+  "source": "qlcplus"
+}

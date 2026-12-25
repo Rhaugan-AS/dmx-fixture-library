@@ -1,0 +1,80 @@
+{
+  "name": "COLORado Batten 72x",
+  "brand": "Chauvet",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "3 HSIC",
+      "channels": 22
+    },
+    {
+      "name": "3 RGBAW FUL",
+      "channels": 43
+    },
+    {
+      "name": "3 RGBAW FIN",
+      "channels": 30
+    },
+    {
+      "name": "3 RGBAW EXT",
+      "channels": 27
+    },
+    {
+      "name": "3 RGBAW",
+      "channels": 15
+    },
+    {
+      "name": "3 RGBA EXT",
+      "channels": 24
+    },
+    {
+      "name": "3 RGBA",
+      "channels": 12
+    },
+    {
+      "name": "3 RGB EXT",
+      "channels": 21
+    },
+    {
+      "name": "3 RGB",
+      "channels": 9
+    },
+    {
+      "name": "1 HSIC",
+      "channels": 8
+    },
+    {
+      "name": "1 RGBAW FUL",
+      "channels": 16
+    },
+    {
+      "name": "1 RGBAW FIN",
+      "channels": 10
+    },
+    {
+      "name": "1 RGBAW EXT",
+      "channels": 10
+    },
+    {
+      "name": "1 RGBAW",
+      "channels": 5
+    },
+    {
+      "name": "1 RGBA EXT",
+      "channels": 9
+    },
+    {
+      "name": "1 RGBA",
+      "channels": 4
+    },
+    {
+      "name": "1 RGB EXT",
+      "channels": 8
+    },
+    {
+      "name": "1 RGB",
+      "channels": 3
+    }
+  ],
+  "source": "qlcplus"
+}

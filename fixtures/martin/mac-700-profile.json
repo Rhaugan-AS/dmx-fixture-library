@@ -1,0 +1,16 @@
+{
+  "name": "MAC 700 Profile",
+  "brand": "Martin",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "16-bit Basic",
+      "channels": 23
+    },
+    {
+      "name": "16-bit Extended Mode",
+      "channels": 31
+    }
+  ],
+  "source": "qlcplus"
+}

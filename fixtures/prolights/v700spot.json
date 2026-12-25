@@ -1,0 +1,16 @@
+{
+  "name": "V700SPOT",
+  "brand": "Prolights",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "22ch",
+      "channels": 22
+    },
+    {
+      "name": "16ch",
+      "channels": 16
+    }
+  ],
+  "source": "ofl"
+}

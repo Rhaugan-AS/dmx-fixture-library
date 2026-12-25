@@ -1,0 +1,20 @@
+{
+  "name": "Mini Stage Par RGBW",
+  "brand": "Stairville",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "4 Channel",
+      "channels": 4
+    },
+    {
+      "name": "6 Channels",
+      "channels": 6
+    },
+    {
+      "name": "8 Channels",
+      "channels": 8
+    }
+  ],
+  "source": "qlcplus"
+}

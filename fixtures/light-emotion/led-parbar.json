@@ -1,0 +1,20 @@
+{
+  "name": "LED Parbar",
+  "brand": "Light Emotion",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "15Ch mode",
+      "channels": 15
+    },
+    {
+      "name": "9Ch mode",
+      "channels": 9
+    },
+    {
+      "name": "6Ch mode",
+      "channels": 6
+    }
+  ],
+  "source": "qlcplus"
+}

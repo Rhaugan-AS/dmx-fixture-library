@@ -1,0 +1,12 @@
+{
+  "name": "Studio Command 1200",
+  "brand": "High End Systems",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "16-Bit Mode",
+      "channels": 14
+    }
+  ],
+  "source": "qlcplus"
+}

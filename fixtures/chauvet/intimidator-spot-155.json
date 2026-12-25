@@ -1,0 +1,16 @@
+{
+  "name": "Intimidator Spot 155",
+  "brand": "Chauvet",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Advanced",
+      "channels": 11
+    },
+    {
+      "name": "Basic",
+      "channels": 6
+    }
+  ],
+  "source": "qlcplus"
+}

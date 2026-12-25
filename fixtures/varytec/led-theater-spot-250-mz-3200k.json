@@ -1,0 +1,12 @@
+{
+  "name": "LED Theater Spot 250 MZ 3200K",
+  "brand": "Varytec",
+  "category": "Dimmer",
+  "modes": [
+    {
+      "name": "3ch",
+      "channels": 3
+    }
+  ],
+  "source": "ofl"
+}

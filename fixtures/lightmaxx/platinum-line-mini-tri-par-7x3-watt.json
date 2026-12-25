@@ -1,0 +1,12 @@
+{
+  "name": "Platinum Line Mini TRI-PAR 7x3 Watt",
+  "brand": "lightmaXX",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "6 channel mode",
+      "channels": 6
+    }
+  ],
+  "source": "qlcplus"
+}

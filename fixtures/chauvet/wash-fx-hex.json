@@ -1,0 +1,24 @@
+{
+  "name": "Wash FX Hex",
+  "brand": "Chauvet",
+  "category": "Flower",
+  "modes": [
+    {
+      "name": "3 Channel",
+      "channels": 3
+    },
+    {
+      "name": "6 Channel",
+      "channels": 6
+    },
+    {
+      "name": "11 Channel",
+      "channels": 11
+    },
+    {
+      "name": "40 Channel",
+      "channels": 40
+    }
+  ],
+  "source": "qlcplus"
+}

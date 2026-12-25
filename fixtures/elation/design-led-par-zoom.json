@@ -1,0 +1,12 @@
+{
+  "name": "Design LED Par Zoom",
+  "brand": "Elation",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "8ch",
+      "channels": 8
+    }
+  ],
+  "source": "ofl"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "BT Theatre 100EC",
+  "brand": "Briteq",
+  "category": "Strobe",
+  "modes": [
+    {
+      "name": "Dimmer+Strobe",
+      "channels": 2
+    },
+    {
+      "name": "Dimmer",
+      "channels": 1
+    }
+  ],
+  "source": "qlcplus"
+}

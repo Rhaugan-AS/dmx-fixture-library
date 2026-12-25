@@ -1,0 +1,16 @@
+{
+  "name": "Stealth Wash Zoom",
+  "brand": "Eliminator Lighting",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "5ch",
+      "channels": 5
+    },
+    {
+      "name": "16ch",
+      "channels": 16
+    }
+  ],
+  "source": "ofl"
+}

@@ -1,0 +1,36 @@
+{
+  "name": "Wild Wash 132 RGB LED",
+  "brand": "Stairville",
+  "category": "Pixel Bar",
+  "modes": [
+    {
+      "name": "6 Channel",
+      "channels": 6
+    },
+    {
+      "name": "2 Channel 1",
+      "channels": 2
+    },
+    {
+      "name": "2 Channel 2",
+      "channels": 2
+    },
+    {
+      "name": "3 Channel 1",
+      "channels": 3
+    },
+    {
+      "name": "3 Channel 2",
+      "channels": 3
+    },
+    {
+      "name": "RGB",
+      "channels": 3
+    },
+    {
+      "name": "4 Channel",
+      "channels": 4
+    }
+  ],
+  "source": "qlcplus"
+}

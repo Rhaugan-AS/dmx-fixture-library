@@ -1,0 +1,12 @@
+{
+  "name": "Gyser RGB",
+  "brand": "Chauvet",
+  "category": "Smoke",
+  "modes": [
+    {
+      "name": "8 Channel",
+      "channels": 8
+    }
+  ],
+  "source": "qlcplus"
+}

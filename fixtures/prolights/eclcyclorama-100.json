@@ -1,0 +1,72 @@
+{
+  "name": "EclCyclorama 100",
+  "brand": "Prolights",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "1 Channel Theatre",
+      "channels": 1
+    },
+    {
+      "name": "2 Channel Theatre",
+      "channels": 2
+    },
+    {
+      "name": "4 Channel Theatre",
+      "channels": 4
+    },
+    {
+      "name": "5 Channel Theatre",
+      "channels": 5
+    },
+    {
+      "name": "6 Channel Theatre",
+      "channels": 6
+    },
+    {
+      "name": "10 Channel Theatre",
+      "channels": 10
+    },
+    {
+      "name": "15 Channel Theatre",
+      "channels": 15
+    },
+    {
+      "name": "17 Channel Theatre",
+      "channels": 17
+    },
+    {
+      "name": "21 Channel Theatre",
+      "channels": 21
+    },
+    {
+      "name": "4 Channel Tour",
+      "channels": 4
+    },
+    {
+      "name": "6 Channel Tour",
+      "channels": 6
+    },
+    {
+      "name": "10 Channel Tour",
+      "channels": 10
+    },
+    {
+      "name": "15 Channel Tour",
+      "channels": 15
+    },
+    {
+      "name": "12 Channel Film",
+      "channels": 12
+    },
+    {
+      "name": "20 Channel Film",
+      "channels": 20
+    },
+    {
+      "name": "XY Film",
+      "channels": 17
+    }
+  ],
+  "source": "qlcplus"
+}

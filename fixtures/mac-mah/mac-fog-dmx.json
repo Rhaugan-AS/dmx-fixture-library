@@ -1,0 +1,12 @@
+{
+  "name": "Mac FOG DMX",
+  "brand": "Mac Mah",
+  "category": "Smoke",
+  "modes": [
+    {
+      "name": "Full",
+      "channels": 1
+    }
+  ],
+  "source": "qlcplus"
+}

@@ -1,0 +1,24 @@
+{
+  "name": "Crazy Pocket 8",
+  "brand": "American DJ",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "1ch",
+      "channels": 1
+    },
+    {
+      "name": "9ch",
+      "channels": 9
+    },
+    {
+      "name": "17ch",
+      "channels": 17
+    },
+    {
+      "name": "21ch",
+      "channels": 21
+    }
+  ],
+  "source": "ofl"
+}

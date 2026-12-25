@@ -1,0 +1,12 @@
+{
+  "name": "Sunraise LED",
+  "brand": "Showtec",
+  "category": "Flower",
+  "modes": [
+    {
+      "name": "4ch",
+      "channels": 4
+    }
+  ],
+  "source": "ofl"
+}

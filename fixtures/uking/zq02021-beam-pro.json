@@ -1,0 +1,12 @@
+{
+  "name": "ZQ02021 Beam Pro",
+  "brand": "U`King",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "12 Channel",
+      "channels": 12
+    }
+  ],
+  "source": "qlcplus"
+}

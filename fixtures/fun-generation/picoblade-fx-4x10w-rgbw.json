@@ -1,0 +1,20 @@
+{
+  "name": "PicoBlade FX 4x10W RGBW",
+  "brand": "Fun Generation",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "7ch",
+      "channels": 7
+    },
+    {
+      "name": "11ch",
+      "channels": 11
+    },
+    {
+      "name": "14ch",
+      "channels": 14
+    }
+  ],
+  "source": "ofl"
+}

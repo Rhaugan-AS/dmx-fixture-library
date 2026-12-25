@@ -1,0 +1,32 @@
+{
+  "name": "Spectra CYC 100",
+  "brand": "Altman",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "4 Channels (601, 602)",
+      "channels": 4
+    },
+    {
+      "name": "5 Channels (603, 604)",
+      "channels": 5
+    },
+    {
+      "name": "8 Channels (605, 606)",
+      "channels": 8
+    },
+    {
+      "name": "10 Channel (607, 608)",
+      "channels": 10
+    },
+    {
+      "name": "1 Channel (601, 602)",
+      "channels": 1
+    },
+    {
+      "name": "2 Channel (603, 604)",
+      "channels": 2
+    }
+  ],
+  "source": "qlcplus"
+}

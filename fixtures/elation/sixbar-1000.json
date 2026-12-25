@@ -1,0 +1,40 @@
+{
+  "name": "Sixbar 1000",
+  "brand": "Elation",
+  "category": "Pixel Bar",
+  "modes": [
+    {
+      "name": "6ch",
+      "channels": 6
+    },
+    {
+      "name": "7ch",
+      "channels": 7
+    },
+    {
+      "name": "11ch",
+      "channels": 11
+    },
+    {
+      "name": "13ch",
+      "channels": 13
+    },
+    {
+      "name": "36ch",
+      "channels": 36
+    },
+    {
+      "name": "72ch",
+      "channels": 72
+    },
+    {
+      "name": "75ch",
+      "channels": 75
+    },
+    {
+      "name": "79ch",
+      "channels": 79
+    }
+  ],
+  "source": "ofl"
+}

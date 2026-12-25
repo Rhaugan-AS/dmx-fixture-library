@@ -1,0 +1,20 @@
+{
+  "name": "DSP-405",
+  "brand": "Botex",
+  "category": "Dimmer",
+  "modes": [
+    {
+      "name": "4 Channels",
+      "channels": 4
+    },
+    {
+      "name": "2 Channels",
+      "channels": 2
+    },
+    {
+      "name": "1 Channel",
+      "channels": 1
+    }
+  ],
+  "source": "qlcplus"
+}

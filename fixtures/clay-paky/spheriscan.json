@@ -1,0 +1,16 @@
+{
+  "name": "Spheriscan",
+  "brand": "Clay Paky",
+  "category": "Scanner",
+  "modes": [
+    {
+      "name": "std",
+      "channels": 29
+    },
+    {
+      "name": "vec",
+      "channels": 33
+    }
+  ],
+  "source": "ofl"
+}

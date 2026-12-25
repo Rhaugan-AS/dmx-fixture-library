@@ -1,0 +1,20 @@
+{
+  "name": "Nucleus PRO",
+  "brand": "American DJ",
+  "category": "Scanner",
+  "modes": [
+    {
+      "name": "4 Channel Mode",
+      "channels": 4
+    },
+    {
+      "name": "18 Channel Mode",
+      "channels": 18
+    },
+    {
+      "name": "22 Channel Mode",
+      "channels": 22
+    }
+  ],
+  "source": "qlcplus"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Club PAR 12/4 RGBW",
+  "brand": "Showtec",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "rgbw",
+      "channels": 4
+    },
+    {
+      "name": "drgbw-strb-prg",
+      "channels": 9
+    }
+  ],
+  "source": "ofl"
+}

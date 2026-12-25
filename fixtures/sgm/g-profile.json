@@ -1,0 +1,16 @@
+{
+  "name": "G-Profile",
+  "brand": "SGM",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Standard (31 Channels)",
+      "channels": 31
+    },
+    {
+      "name": "Extended (46 Channels)",
+      "channels": 46
+    }
+  ],
+  "source": "qlcplus"
+}

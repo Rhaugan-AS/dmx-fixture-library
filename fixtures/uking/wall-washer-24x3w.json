@@ -1,0 +1,32 @@
+{
+  "name": "Wall Washer 24x3W",
+  "brand": "U`King",
+  "category": "Pixel Bar",
+  "modes": [
+    {
+      "name": "7 Channel",
+      "channels": 7
+    },
+    {
+      "name": "3 Channel",
+      "channels": 3
+    },
+    {
+      "name": "24 Channel",
+      "channels": 24
+    },
+    {
+      "name": "4 Channel",
+      "channels": 4
+    },
+    {
+      "name": "12 Channel",
+      "channels": 12
+    },
+    {
+      "name": "6 Channel",
+      "channels": 6
+    }
+  ],
+  "source": "qlcplus"
+}

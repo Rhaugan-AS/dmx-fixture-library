@@ -1,0 +1,20 @@
+{
+  "name": "ERO Micro Spot",
+  "brand": "Ayra",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "8 Channel",
+      "channels": 8
+    },
+    {
+      "name": "1 Channel",
+      "channels": 1
+    },
+    {
+      "name": "10 Channel",
+      "channels": 10
+    }
+  ],
+  "source": "qlcplus"
+}

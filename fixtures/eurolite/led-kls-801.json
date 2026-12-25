@@ -1,0 +1,12 @@
+{
+  "name": "LED KLS-801",
+  "brand": "Eurolite",
+  "category": "Stand",
+  "modes": [
+    {
+      "name": "15ch",
+      "channels": 15
+    }
+  ],
+  "source": "ofl"
+}

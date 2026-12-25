@@ -1,0 +1,16 @@
+{
+  "name": "Infinity iW-720",
+  "brand": "Showtec",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "29 Channel",
+      "channels": 29
+    },
+    {
+      "name": "14 Channel",
+      "channels": 14
+    }
+  ],
+  "source": "qlcplus"
+}

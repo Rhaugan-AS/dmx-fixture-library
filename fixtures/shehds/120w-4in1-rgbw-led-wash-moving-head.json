@@ -1,0 +1,12 @@
+{
+  "name": "120W 4in1 RGBW LED Wash Moving Head",
+  "brand": "Shehds",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "23 Channel",
+      "channels": 23
+    }
+  ],
+  "source": "qlcplus"
+}

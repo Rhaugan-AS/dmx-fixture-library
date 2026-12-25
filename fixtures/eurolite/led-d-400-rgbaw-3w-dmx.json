@@ -1,0 +1,12 @@
+{
+  "name": "LED D-400 RGBAW 3W DMX",
+  "brand": "Eurolite",
+  "category": "Flower",
+  "modes": [
+    {
+      "name": "Default",
+      "channels": 3
+    }
+  ],
+  "source": "qlcplus"
+}

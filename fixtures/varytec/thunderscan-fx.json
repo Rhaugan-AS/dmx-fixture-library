@@ -1,0 +1,12 @@
+{
+  "name": "Thunderscan FX",
+  "brand": "Varytec",
+  "category": "Effect",
+  "modes": [
+    {
+      "name": "DMX 10-channel",
+      "channels": 10
+    }
+  ],
+  "source": "qlcplus"
+}

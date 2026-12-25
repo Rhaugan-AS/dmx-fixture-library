@@ -1,0 +1,12 @@
+{
+  "name": "Ventilator",
+  "brand": "Gruft",
+  "category": "Fan",
+  "modes": [
+    {
+      "name": "5ch",
+      "channels": 5
+    }
+  ],
+  "source": "ofl"
+}

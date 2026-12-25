@@ -1,0 +1,12 @@
+{
+  "name": "Aeron 250 II",
+  "brand": "Velleman",
+  "category": "Scanner",
+  "modes": [
+    {
+      "name": "8ch",
+      "channels": 8
+    }
+  ],
+  "source": "ofl"
+}

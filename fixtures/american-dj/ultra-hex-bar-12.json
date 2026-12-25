@@ -1,0 +1,28 @@
+{
+  "name": "Ultra Hex Bar 12",
+  "brand": "American DJ",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "6ch",
+      "channels": 6
+    },
+    {
+      "name": "7ch",
+      "channels": 7
+    },
+    {
+      "name": "8ch",
+      "channels": 8
+    },
+    {
+      "name": "12ch",
+      "channels": 12
+    },
+    {
+      "name": "36ch",
+      "channels": 36
+    }
+  ],
+  "source": "ofl"
+}

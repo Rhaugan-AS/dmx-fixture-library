@@ -1,0 +1,24 @@
+{
+  "name": "LiteMat Plus 4",
+  "brand": "LiteGear",
+  "category": "Dimmer",
+  "modes": [
+    {
+      "name": "1x8bit",
+      "channels": 2
+    },
+    {
+      "name": "1x16bit",
+      "channels": 4
+    },
+    {
+      "name": "2x8bit",
+      "channels": 4
+    },
+    {
+      "name": "2x16bit",
+      "channels": 8
+    }
+  ],
+  "source": "ofl"
+}

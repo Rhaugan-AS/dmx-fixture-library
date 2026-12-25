@@ -1,0 +1,12 @@
+{
+  "name": "Revo 4 - 256-CH",
+  "brand": "American DJ",
+  "category": "Flower",
+  "modes": [
+    {
+      "name": "256-CH",
+      "channels": 256
+    }
+  ],
+  "source": "qlcplus"
+}

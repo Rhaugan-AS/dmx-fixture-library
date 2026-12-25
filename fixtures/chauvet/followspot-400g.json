@@ -1,0 +1,12 @@
+{
+  "name": "Followspot 400G",
+  "brand": "Chauvet",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "DMX",
+      "channels": 2
+    }
+  ],
+  "source": "qlcplus"
+}

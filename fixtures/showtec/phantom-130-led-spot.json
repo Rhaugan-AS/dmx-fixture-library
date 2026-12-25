@@ -1,0 +1,16 @@
+{
+  "name": "Phantom 130 LED Spot",
+  "brand": "Showtec",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "16 channel",
+      "channels": 16
+    },
+    {
+      "name": "12 channel",
+      "channels": 12
+    }
+  ],
+  "source": "qlcplus"
+}

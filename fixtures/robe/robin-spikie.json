@@ -1,0 +1,24 @@
+{
+  "name": "Robin Spikie",
+  "brand": "Robe",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Standard 16-bit (RGB)",
+      "channels": 27
+    },
+    {
+      "name": "Reduced 8-bit (RGB)",
+      "channels": 21
+    },
+    {
+      "name": "Standard 16-bit (CMY)",
+      "channels": 27
+    },
+    {
+      "name": "Reduced 8-bit (CMY)",
+      "channels": 21
+    }
+  ],
+  "source": "qlcplus"
+}

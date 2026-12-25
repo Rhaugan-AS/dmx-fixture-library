@@ -1,0 +1,24 @@
+{
+  "name": "Vector Pixel BAR 18x 15W RGBWA",
+  "brand": "lightmaXX",
+  "category": "Pixel Bar",
+  "modes": [
+    {
+      "name": "10ch",
+      "channels": 10
+    },
+    {
+      "name": "28ch",
+      "channels": 28
+    },
+    {
+      "name": "90ch",
+      "channels": 90
+    },
+    {
+      "name": "100ch",
+      "channels": 100
+    }
+  ],
+  "source": "ofl"
+}

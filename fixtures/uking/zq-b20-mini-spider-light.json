@@ -1,0 +1,16 @@
+{
+  "name": "ZQ-B20 Mini Spider Light",
+  "brand": "U`King",
+  "category": "Effect",
+  "modes": [
+    {
+      "name": "7ch",
+      "channels": 7
+    },
+    {
+      "name": "15ch",
+      "channels": 15
+    }
+  ],
+  "source": "ofl"
+}

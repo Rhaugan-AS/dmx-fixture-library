@@ -1,0 +1,20 @@
+{
+  "name": "Robin 600E Spot (v1.1)",
+  "brand": "Robe",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Mode 1",
+      "channels": 32
+    },
+    {
+      "name": "Mode 2",
+      "channels": 25
+    },
+    {
+      "name": "Mode 3",
+      "channels": 23
+    }
+  ],
+  "source": "qlcplus"
+}

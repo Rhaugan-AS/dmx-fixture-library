@@ -1,0 +1,12 @@
+{
+  "name": "SC250H",
+  "brand": "Stairville",
+  "category": "Scanner",
+  "modes": [
+    {
+      "name": "7ch colour split",
+      "channels": 7
+    }
+  ],
+  "source": "qlcplus"
+}

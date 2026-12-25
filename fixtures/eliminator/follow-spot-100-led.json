@@ -1,0 +1,12 @@
+{
+  "name": "Follow Spot 100 LED",
+  "brand": "Eliminator Lighting",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "Default",
+      "channels": 2
+    }
+  ],
+  "source": "qlcplus"
+}

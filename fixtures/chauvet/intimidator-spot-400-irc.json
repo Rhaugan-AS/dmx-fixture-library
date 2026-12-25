@@ -1,0 +1,16 @@
+{
+  "name": "Intimidator Spot 400 IRC",
+  "brand": "Chauvet",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Advanced",
+      "channels": 14
+    },
+    {
+      "name": "Basic",
+      "channels": 8
+    }
+  ],
+  "source": "qlcplus"
+}

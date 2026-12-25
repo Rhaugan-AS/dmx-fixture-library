@@ -1,0 +1,20 @@
+{
+  "name": "Quad Par Profile RGBW 5x8W",
+  "brand": "Stairville",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "4ch",
+      "channels": 4
+    },
+    {
+      "name": "6ch",
+      "channels": 6
+    },
+    {
+      "name": "8ch",
+      "channels": 8
+    }
+  ],
+  "source": "qlcplus"
+}

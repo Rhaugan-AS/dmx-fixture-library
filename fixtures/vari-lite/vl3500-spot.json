@@ -1,0 +1,12 @@
+{
+  "name": "VL3500 Spot",
+  "brand": "Vari-Lite",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "16 bit Enhanced",
+      "channels": 31
+    }
+  ],
+  "source": "qlcplus"
+}

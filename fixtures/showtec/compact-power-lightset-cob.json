@@ -1,0 +1,36 @@
+{
+  "name": "Compact Power Lightset COB",
+  "brand": "Showtec",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "2 Channels",
+      "channels": 2
+    },
+    {
+      "name": "3 Channels",
+      "channels": 3
+    },
+    {
+      "name": "4 Channels",
+      "channels": 4
+    },
+    {
+      "name": "7 Channels",
+      "channels": 7
+    },
+    {
+      "name": "8 Channels",
+      "channels": 8
+    },
+    {
+      "name": "14 Channels",
+      "channels": 14
+    },
+    {
+      "name": "15 Channels",
+      "channels": 15
+    }
+  ],
+  "source": "qlcplus"
+}

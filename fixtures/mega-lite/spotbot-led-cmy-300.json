@@ -1,0 +1,16 @@
+{
+  "name": "Spotbot LED CMY 300",
+  "brand": "MegaLite",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "21ch",
+      "channels": 21
+    },
+    {
+      "name": "26ch",
+      "channels": 26
+    }
+  ],
+  "source": "ofl"
+}

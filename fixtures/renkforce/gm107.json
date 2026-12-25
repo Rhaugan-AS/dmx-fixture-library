@@ -1,0 +1,16 @@
+{
+  "name": "GM107",
+  "brand": "Renkforce",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "5ch",
+      "channels": 5
+    },
+    {
+      "name": "13ch",
+      "channels": 13
+    }
+  ],
+  "source": "ofl"
+}

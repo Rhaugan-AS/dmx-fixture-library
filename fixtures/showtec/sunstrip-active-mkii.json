@@ -1,0 +1,24 @@
+{
+  "name": "Sunstrip Active MKII",
+  "brand": "Showtec",
+  "category": "Pixel Bar",
+  "modes": [
+    {
+      "name": "1x10",
+      "channels": 1
+    },
+    {
+      "name": "2x5",
+      "channels": 2
+    },
+    {
+      "name": "5x2",
+      "channels": 5
+    },
+    {
+      "name": "10x1",
+      "channels": 10
+    }
+  ],
+  "source": "ofl"
+}

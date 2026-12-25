@@ -1,0 +1,20 @@
+{
+  "name": "LED MEGA PAR 64 RGBW 18x8 W",
+  "brand": "lightmaXX",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "3 channel",
+      "channels": 3
+    },
+    {
+      "name": "4 channel",
+      "channels": 4
+    },
+    {
+      "name": "7 channel full",
+      "channels": 7
+    }
+  ],
+  "source": "qlcplus"
+}

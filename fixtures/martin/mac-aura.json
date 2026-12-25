@@ -1,0 +1,16 @@
+{
+  "name": "MAC Aura",
+  "brand": "Martin",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "std",
+      "channels": 14
+    },
+    {
+      "name": "ext",
+      "channels": 25
+    }
+  ],
+  "source": "ofl"
+}

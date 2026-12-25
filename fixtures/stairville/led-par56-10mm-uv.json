@@ -1,0 +1,12 @@
+{
+  "name": "LED PAR56 10MM UV",
+  "brand": "Stairville",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "Default",
+      "channels": 2
+    }
+  ],
+  "source": "qlcplus"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Indigo 150 LED",
+  "brand": "Showtec",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Advanced",
+      "channels": 12
+    },
+    {
+      "name": "Basic",
+      "channels": 9
+    }
+  ],
+  "source": "qlcplus"
+}

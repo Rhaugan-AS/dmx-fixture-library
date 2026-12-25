@@ -1,0 +1,24 @@
+{
+  "name": "Force 120",
+  "brand": "GLP",
+  "category": "Fan",
+  "modes": [
+    {
+      "name": "ext",
+      "channels": 16
+    },
+    {
+      "name": "norm",
+      "channels": 8
+    },
+    {
+      "name": "extleg",
+      "channels": 16
+    },
+    {
+      "name": "normleg",
+      "channels": 8
+    }
+  ],
+  "source": "ofl"
+}

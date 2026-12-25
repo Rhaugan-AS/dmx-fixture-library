@@ -1,0 +1,12 @@
+{
+  "name": "LED PLL-480 CW/WW",
+  "brand": "Eurolite",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "Standard",
+      "channels": 5
+    }
+  ],
+  "source": "qlcplus"
+}

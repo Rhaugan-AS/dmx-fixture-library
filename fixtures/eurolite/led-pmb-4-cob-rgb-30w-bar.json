@@ -1,0 +1,20 @@
+{
+  "name": "LED PMB-4 COB RGB 30W Bar",
+  "brand": "Eurolite",
+  "category": "Pixel Bar",
+  "modes": [
+    {
+      "name": "3-Channel",
+      "channels": 3
+    },
+    {
+      "name": "5-Channel",
+      "channels": 5
+    },
+    {
+      "name": "12-Channel",
+      "channels": 12
+    }
+  ],
+  "source": "qlcplus"
+}

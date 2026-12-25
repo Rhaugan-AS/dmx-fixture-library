@@ -1,0 +1,16 @@
+{
+  "name": "LED PAR 64 18x10W RGBWA",
+  "brand": "ETEC",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "9 Channel",
+      "channels": 9
+    },
+    {
+      "name": "6 Channel",
+      "channels": 6
+    }
+  ],
+  "source": "qlcplus"
+}

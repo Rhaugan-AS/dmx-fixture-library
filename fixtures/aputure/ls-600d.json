@@ -1,0 +1,20 @@
+{
+  "name": "LS 600D",
+  "brand": "Aputure",
+  "category": "Dimmer",
+  "modes": [
+    {
+      "name": "P1",
+      "channels": 1
+    },
+    {
+      "name": "P2",
+      "channels": 5
+    },
+    {
+      "name": "P3",
+      "channels": 6
+    }
+  ],
+  "source": "ofl"
+}

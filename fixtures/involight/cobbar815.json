@@ -1,0 +1,32 @@
+{
+  "name": "COBBAR815",
+  "brand": "Involight",
+  "category": "Pixel Bar",
+  "modes": [
+    {
+      "name": "2 channel",
+      "channels": 2
+    },
+    {
+      "name": "3 channel",
+      "channels": 3
+    },
+    {
+      "name": "5 channel",
+      "channels": 5
+    },
+    {
+      "name": "6 channel",
+      "channels": 6
+    },
+    {
+      "name": "12 channel",
+      "channels": 12
+    },
+    {
+      "name": "24 channel",
+      "channels": 24
+    }
+  ],
+  "source": "qlcplus"
+}

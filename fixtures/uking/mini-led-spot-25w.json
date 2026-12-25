@@ -1,0 +1,16 @@
+{
+  "name": "Mini LED Spot 25W",
+  "brand": "U`King",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "10ch",
+      "channels": 10
+    },
+    {
+      "name": "7ch",
+      "channels": 7
+    }
+  ],
+  "source": "ofl"
+}

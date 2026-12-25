@@ -1,0 +1,28 @@
+{
+  "name": "DRGBW Fader",
+  "brand": "Generic",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "8bit",
+      "channels": 5
+    },
+    {
+      "name": "16bit-dimmer",
+      "channels": 6
+    },
+    {
+      "name": "16bit",
+      "channels": 10
+    },
+    {
+      "name": "24bit-dimmer",
+      "channels": 7
+    },
+    {
+      "name": "24bit",
+      "channels": 15
+    }
+  ],
+  "source": "ofl"
+}

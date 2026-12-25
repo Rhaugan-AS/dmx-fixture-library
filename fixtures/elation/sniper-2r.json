@@ -1,0 +1,24 @@
+{
+  "name": "Sniper 2R",
+  "brand": "Elation",
+  "category": "Scanner",
+  "modes": [
+    {
+      "name": "Mode 14 chanels",
+      "channels": 14
+    },
+    {
+      "name": "Mode 16 chanels",
+      "channels": 16
+    },
+    {
+      "name": "Mode 18 chanels",
+      "channels": 18
+    },
+    {
+      "name": "Mode 20 chanels",
+      "channels": 20
+    }
+  ],
+  "source": "qlcplus"
+}

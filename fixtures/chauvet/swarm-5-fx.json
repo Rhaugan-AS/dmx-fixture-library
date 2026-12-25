@@ -1,0 +1,12 @@
+{
+  "name": "Swarm 5 FX",
+  "brand": "Chauvet",
+  "category": "Laser",
+  "modes": [
+    {
+      "name": "Standard Mode",
+      "channels": 9
+    }
+  ],
+  "source": "qlcplus"
+}

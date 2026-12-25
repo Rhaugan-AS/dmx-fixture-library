@@ -1,0 +1,12 @@
+{
+  "name": "Wally MH-20",
+  "brand": "Triton Blue",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Default",
+      "channels": 12
+    }
+  ],
+  "source": "qlcplus"
+}

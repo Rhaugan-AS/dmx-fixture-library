@@ -1,0 +1,12 @@
+{
+  "name": "Starforce LED",
+  "brand": "Showtec",
+  "category": "Flower",
+  "modes": [
+    {
+      "name": "4 Channel",
+      "channels": 4
+    }
+  ],
+  "source": "qlcplus"
+}

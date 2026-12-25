@@ -1,0 +1,20 @@
+{
+  "name": "IQ Par",
+  "brand": "FOS Technologies",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "Standard 10",
+      "channels": 10
+    },
+    {
+      "name": "Standard 18",
+      "channels": 18
+    },
+    {
+      "name": "RGBW Cells",
+      "channels": 4
+    }
+  ],
+  "source": "qlcplus"
+}

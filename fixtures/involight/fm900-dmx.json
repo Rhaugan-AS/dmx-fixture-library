@@ -1,0 +1,12 @@
+{
+  "name": "FM900 DMX",
+  "brand": "Involight",
+  "category": "Smoke",
+  "modes": [
+    {
+      "name": "Normal",
+      "channels": 1
+    }
+  ],
+  "source": "qlcplus"
+}

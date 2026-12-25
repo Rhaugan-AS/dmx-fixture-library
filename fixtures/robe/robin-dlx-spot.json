@@ -1,0 +1,20 @@
+{
+  "name": "Robin DLX Spot",
+  "brand": "Robe",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "35-channel",
+      "channels": 35
+    },
+    {
+      "name": "25-channel",
+      "channels": 25
+    },
+    {
+      "name": "23-channel",
+      "channels": 23
+    }
+  ],
+  "source": "qlcplus"
+}

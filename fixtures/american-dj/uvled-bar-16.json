@@ -1,0 +1,12 @@
+{
+  "name": "UVLed Bar 16",
+  "brand": "American DJ",
+  "category": "Pixel Bar",
+  "modes": [
+    {
+      "name": "3 Channels",
+      "channels": 3
+    }
+  ],
+  "source": "qlcplus"
+}

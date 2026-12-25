@@ -1,0 +1,12 @@
+{
+  "name": "3 LED Par Light RGBUV",
+  "brand": "Tomshine",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "8ch",
+      "channels": 8
+    }
+  ],
+  "source": "ofl"
+}

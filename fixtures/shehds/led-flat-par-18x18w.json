@@ -1,0 +1,16 @@
+{
+  "name": "LED Flat Par 18x18W",
+  "brand": "Shehds",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "10ch",
+      "channels": 10
+    },
+    {
+      "name": "6ch",
+      "channels": 6
+    }
+  ],
+  "source": "ofl"
+}

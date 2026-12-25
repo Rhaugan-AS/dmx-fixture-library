@@ -1,0 +1,12 @@
+{
+  "name": "LED SLS-183/10 RGB",
+  "brand": "Eurolite",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "5 channel",
+      "channels": 5
+    }
+  ],
+  "source": "qlcplus"
+}

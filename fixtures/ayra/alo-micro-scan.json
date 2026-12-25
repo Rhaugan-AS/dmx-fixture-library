@@ -1,0 +1,20 @@
+{
+  "name": "ALO Micro Scan",
+  "brand": "Ayra",
+  "category": "Scanner",
+  "modes": [
+    {
+      "name": "8 Channel",
+      "channels": 8
+    },
+    {
+      "name": "10 Channel",
+      "channels": 10
+    },
+    {
+      "name": "1 Channel",
+      "channels": 1
+    }
+  ],
+  "source": "qlcplus"
+}

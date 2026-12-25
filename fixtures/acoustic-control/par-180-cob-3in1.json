@@ -1,0 +1,12 @@
+{
+  "name": "PAR 180 COB 3in1",
+  "brand": "Acoustic Control",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "7ch",
+      "channels": 7
+    }
+  ],
+  "source": "ofl"
+}

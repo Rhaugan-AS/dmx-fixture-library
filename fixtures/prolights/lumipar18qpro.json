@@ -1,0 +1,20 @@
+{
+  "name": "LumiPAR18QPRO",
+  "brand": "Prolights",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "10 Ch Mode",
+      "channels": 10
+    },
+    {
+      "name": "5 Ch Mode",
+      "channels": 5
+    },
+    {
+      "name": "4 Ch Mode",
+      "channels": 4
+    }
+  ],
+  "source": "qlcplus"
+}

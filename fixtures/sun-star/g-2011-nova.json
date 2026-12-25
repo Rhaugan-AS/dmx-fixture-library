@@ -1,0 +1,12 @@
+{
+  "name": "G-2011 / NOVA",
+  "brand": "Sun Star",
+  "category": "Laser",
+  "modes": [
+    {
+      "name": "Default",
+      "channels": 6
+    }
+  ],
+  "source": "ofl"
+}

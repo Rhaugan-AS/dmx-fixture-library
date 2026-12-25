@@ -1,0 +1,12 @@
+{
+  "name": "MHL75 Hybrid Moving Head",
+  "brand": "BeamZ",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "16 Channel",
+      "channels": 16
+    }
+  ],
+  "source": "qlcplus"
+}

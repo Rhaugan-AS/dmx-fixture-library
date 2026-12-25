@@ -1,0 +1,16 @@
+{
+  "name": "Swarm 4 FX",
+  "brand": "Chauvet",
+  "category": "Flower",
+  "modes": [
+    {
+      "name": "12 Channel",
+      "channels": 12
+    },
+    {
+      "name": "2 Channel",
+      "channels": 2
+    }
+  ],
+  "source": "qlcplus"
+}

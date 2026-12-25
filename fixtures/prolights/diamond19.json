@@ -1,0 +1,28 @@
+{
+  "name": "DIAMOND19",
+  "brand": "Prolights",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "std",
+      "channels": 19
+    },
+    {
+      "name": "bas8",
+      "channels": 18
+    },
+    {
+      "name": "bas16",
+      "channels": 20
+    },
+    {
+      "name": "ext1",
+      "channels": 32
+    },
+    {
+      "name": "ext2",
+      "channels": 98
+    }
+  ],
+  "source": "ofl"
+}

@@ -1,0 +1,32 @@
+{
+  "name": "Slimline 12Q5 Batten",
+  "brand": "LEDJ",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "2 Channel",
+      "channels": 2
+    },
+    {
+      "name": "3 Channel",
+      "channels": 3
+    },
+    {
+      "name": "4 Channel (RGBW)",
+      "channels": 4
+    },
+    {
+      "name": "4 Channel (RGBA)",
+      "channels": 4
+    },
+    {
+      "name": "7 Channel (RGBW)",
+      "channels": 7
+    },
+    {
+      "name": "7 Channel (RGBA)",
+      "channels": 7
+    }
+  ],
+  "source": "qlcplus"
+}

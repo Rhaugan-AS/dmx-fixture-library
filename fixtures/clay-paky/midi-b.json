@@ -1,0 +1,24 @@
+{
+  "name": "Midi-B",
+  "brand": "Clay Paky",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Extended RGBW",
+      "channels": 25
+    },
+    {
+      "name": "Basic RGBW",
+      "channels": 17
+    },
+    {
+      "name": "Basic RGBW 16bit",
+      "channels": 21
+    },
+    {
+      "name": "Extended RGBW 16bit",
+      "channels": 37
+    }
+  ],
+  "source": "qlcplus"
+}

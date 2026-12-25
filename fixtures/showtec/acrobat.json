@@ -1,0 +1,16 @@
+{
+  "name": "Acrobat",
+  "brand": "Showtec",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "16 Channel",
+      "channels": 16
+    },
+    {
+      "name": "11 Channel",
+      "channels": 11
+    }
+  ],
+  "source": "qlcplus"
+}

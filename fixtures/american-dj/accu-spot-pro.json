@@ -1,0 +1,16 @@
+{
+  "name": "ACCU Spot Pro",
+  "brand": "American DJ",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "14 Channel",
+      "channels": 14
+    },
+    {
+      "name": "14 Channel 540 deg",
+      "channels": 14
+    }
+  ],
+  "source": "qlcplus"
+}

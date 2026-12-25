@@ -1,0 +1,36 @@
+{
+  "name": "Complete PAR 56 9x12W RGBAW-UV",
+  "brand": "lightmaXX",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "9 ch",
+      "channels": 9
+    },
+    {
+      "name": "8 ch",
+      "channels": 8
+    },
+    {
+      "name": "7 ch",
+      "channels": 7
+    },
+    {
+      "name": "6 ch",
+      "channels": 6
+    },
+    {
+      "name": "5 ch",
+      "channels": 5
+    },
+    {
+      "name": "4 ch",
+      "channels": 4
+    },
+    {
+      "name": "3 ch",
+      "channels": 3
+    }
+  ],
+  "source": "qlcplus"
+}

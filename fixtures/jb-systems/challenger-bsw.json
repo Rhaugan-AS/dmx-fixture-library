@@ -1,0 +1,20 @@
+{
+  "name": "Challenger BSW",
+  "brand": "JB Systems",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "5 Channel",
+      "channels": 5
+    },
+    {
+      "name": "17 Channel",
+      "channels": 17
+    },
+    {
+      "name": "20 Channel",
+      "channels": 20
+    }
+  ],
+  "source": "qlcplus"
+}

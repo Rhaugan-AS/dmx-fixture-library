@@ -1,0 +1,60 @@
+{
+  "name": "EclProfile FS",
+  "brand": "Prolights",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "3200K",
+      "channels": 1
+    },
+    {
+      "name": "5400K",
+      "channels": 1
+    },
+    {
+      "name": "6500K",
+      "channels": 1
+    },
+    {
+      "name": "1 Channel",
+      "channels": 1
+    },
+    {
+      "name": "2 Channel",
+      "channels": 2
+    },
+    {
+      "name": "3 Channel",
+      "channels": 3
+    },
+    {
+      "name": "RGB",
+      "channels": 3
+    },
+    {
+      "name": "4 Channel RGBL",
+      "channels": 4
+    },
+    {
+      "name": "5 Channel",
+      "channels": 5
+    },
+    {
+      "name": "5 Channel RGBL",
+      "channels": 5
+    },
+    {
+      "name": "8 Channel",
+      "channels": 8
+    },
+    {
+      "name": "13 Channel",
+      "channels": 13
+    },
+    {
+      "name": "Theatre 20 Channel",
+      "channels": 20
+    }
+  ],
+  "source": "qlcplus"
+}

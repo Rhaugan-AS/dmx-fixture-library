@@ -1,0 +1,12 @@
+{
+  "name": "LEDSplash Jr",
+  "brand": "Chauvet",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "All",
+      "channels": 5
+    }
+  ],
+  "source": "qlcplus"
+}

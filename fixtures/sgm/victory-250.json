@@ -1,0 +1,12 @@
+{
+  "name": "Victory 250",
+  "brand": "SGM",
+  "category": "Scanner",
+  "modes": [
+    {
+      "name": "Standard",
+      "channels": 9
+    }
+  ],
+  "source": "qlcplus"
+}

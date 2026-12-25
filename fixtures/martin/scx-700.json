@@ -1,0 +1,16 @@
+{
+  "name": "SCX-700",
+  "brand": "Martin",
+  "category": "Scanner",
+  "modes": [
+    {
+      "name": "Normal",
+      "channels": 6
+    },
+    {
+      "name": "Extended",
+      "channels": 10
+    }
+  ],
+  "source": "qlcplus"
+}

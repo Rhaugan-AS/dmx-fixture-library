@@ -1,0 +1,12 @@
+{
+  "name": "JEM ZR44",
+  "brand": "Martin",
+  "category": "Smoke",
+  "modes": [
+    {
+      "name": "Mode 1",
+      "channels": 1
+    }
+  ],
+  "source": "qlcplus"
+}

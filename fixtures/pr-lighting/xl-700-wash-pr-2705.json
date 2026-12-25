@@ -1,0 +1,20 @@
+{
+  "name": "XL 700 Wash (PR-2705)",
+  "brand": "PR LIGHTING",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Short",
+      "channels": 14
+    },
+    {
+      "name": "Standard",
+      "channels": 17
+    },
+    {
+      "name": "Extended",
+      "channels": 23
+    }
+  ],
+  "source": "qlcplus"
+}

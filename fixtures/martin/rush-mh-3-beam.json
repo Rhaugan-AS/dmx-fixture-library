@@ -1,0 +1,12 @@
+{
+  "name": "Rush MH 3 Beam",
+  "brand": "Martin",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "std",
+      "channels": 19
+    }
+  ],
+  "source": "ofl"
+}

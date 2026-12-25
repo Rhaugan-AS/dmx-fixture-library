@@ -1,0 +1,16 @@
+{
+  "name": "Easy Wash Quad LED",
+  "brand": "lightmaXX",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "8ch",
+      "channels": 8
+    },
+    {
+      "name": "13ch",
+      "channels": 13
+    }
+  ],
+  "source": "ofl"
+}

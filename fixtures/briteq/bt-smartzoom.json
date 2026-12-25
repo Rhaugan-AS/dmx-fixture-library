@@ -1,0 +1,32 @@
+{
+  "name": "BT Smartzoom",
+  "brand": "Briteq",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "HSIC",
+      "channels": 9
+    },
+    {
+      "name": "SSP",
+      "channels": 9
+    },
+    {
+      "name": "TOUR",
+      "channels": 12
+    },
+    {
+      "name": "TR16",
+      "channels": 17
+    },
+    {
+      "name": "AR2.S",
+      "channels": 6
+    },
+    {
+      "name": "AR2.D",
+      "channels": 5
+    }
+  ],
+  "source": "qlcplus"
+}

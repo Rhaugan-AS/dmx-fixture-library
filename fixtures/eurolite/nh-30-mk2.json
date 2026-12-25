@@ -1,0 +1,12 @@
+{
+  "name": "NH-30 MK2",
+  "brand": "Eurolite",
+  "category": "Hazer",
+  "modes": [
+    {
+      "name": "1 Channel",
+      "channels": 1
+    }
+  ],
+  "source": "qlcplus"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Scorpion Storm RGBY",
+  "brand": "Chauvet",
+  "category": "Laser",
+  "modes": [
+    {
+      "name": "DMX",
+      "channels": 7
+    }
+  ],
+  "source": "qlcplus"
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Wash 575 XT",
+  "brand": "Robe",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Mode 1",
+      "channels": 16
+    },
+    {
+      "name": "Mode 2",
+      "channels": 16
+    },
+    {
+      "name": "8 Bits",
+      "channels": 14
+    }
+  ],
+  "source": "qlcplus"
+}

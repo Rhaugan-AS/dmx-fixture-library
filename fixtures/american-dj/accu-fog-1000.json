@@ -1,0 +1,16 @@
+{
+  "name": "Accu Fog 1000",
+  "brand": "American DJ",
+  "category": "Smoke",
+  "modes": [
+    {
+      "name": "5 Channel DMX Traits",
+      "channels": 5
+    },
+    {
+      "name": "7 Channel DMX Traits",
+      "channels": 7
+    }
+  ],
+  "source": "qlcplus"
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Focus Spot 5Z",
+  "brand": "American DJ",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Basic",
+      "channels": 19
+    },
+    {
+      "name": "Standard",
+      "channels": 22
+    },
+    {
+      "name": "Extended",
+      "channels": 26
+    }
+  ],
+  "source": "qlcplus"
+}

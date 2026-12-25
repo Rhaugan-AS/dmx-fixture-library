@@ -1,0 +1,52 @@
+{
+  "name": "Spectral M1000 Tour Q4 MKII",
+  "brand": "Showtec",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "10 Channels (TOUR)",
+      "channels": 10
+    },
+    {
+      "name": "3 Channels (ARC1)",
+      "channels": 3
+    },
+    {
+      "name": "4 Channels (ARH.D)",
+      "channels": 4
+    },
+    {
+      "name": "4 Channels (ARC.2)",
+      "channels": 4
+    },
+    {
+      "name": "5 Channels (AR2.D)",
+      "channels": 5
+    },
+    {
+      "name": "6 Channels (AR2.S)",
+      "channels": 6
+    },
+    {
+      "name": "3 Channels (HSV)",
+      "channels": 3
+    },
+    {
+      "name": "23 Channels (FULL)",
+      "channels": 23
+    },
+    {
+      "name": "15 Channels (TR 16)",
+      "channels": 15
+    },
+    {
+      "name": "6 Channels (PIX 1)",
+      "channels": 6
+    },
+    {
+      "name": "8 Channels (PIX 2)",
+      "channels": 8
+    }
+  ],
+  "source": "qlcplus"
+}

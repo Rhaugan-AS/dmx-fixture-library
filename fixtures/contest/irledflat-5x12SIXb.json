@@ -1,0 +1,36 @@
+{
+  "name": "IrLEDFLAT 5x12SIXb",
+  "brand": "Contest",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "D2",
+      "channels": 2
+    },
+    {
+      "name": "F4",
+      "channels": 4
+    },
+    {
+      "name": "G5",
+      "channels": 5
+    },
+    {
+      "name": "A6",
+      "channels": 6
+    },
+    {
+      "name": "B7",
+      "channels": 7
+    },
+    {
+      "name": "C8",
+      "channels": 8
+    },
+    {
+      "name": "E9",
+      "channels": 9
+    }
+  ],
+  "source": "ofl"
+}

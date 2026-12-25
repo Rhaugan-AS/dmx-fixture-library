@@ -1,0 +1,12 @@
+{
+  "name": "Flasher",
+  "brand": "VR Stage Lighting",
+  "category": "Blinder",
+  "modes": [
+    {
+      "name": "1ch",
+      "channels": 1
+    }
+  ],
+  "source": "ofl"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Inno Pocket Roll",
+  "brand": "American DJ",
+  "category": "Scanner",
+  "modes": [
+    {
+      "name": "6 Channel Mode",
+      "channels": 6
+    }
+  ],
+  "source": "qlcplus"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Genesis 575",
+  "brand": "Futurelight",
+  "category": "Scanner",
+  "modes": [
+    {
+      "name": "8 Channel DMX",
+      "channels": 8
+    }
+  ],
+  "source": "qlcplus"
+}

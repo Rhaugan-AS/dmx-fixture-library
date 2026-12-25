@@ -1,0 +1,16 @@
+{
+  "name": "Iridium 75W Spot",
+  "brand": "FOS Technologies",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "11 Channel",
+      "channels": 11
+    },
+    {
+      "name": "13 Channel",
+      "channels": 13
+    }
+  ],
+  "source": "qlcplus"
+}

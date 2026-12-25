@@ -1,0 +1,12 @@
+{
+  "name": "LP001",
+  "brand": "Big Dipper",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "8ch",
+      "channels": 8
+    }
+  ],
+  "source": "ofl"
+}

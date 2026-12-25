@@ -1,0 +1,20 @@
+{
+  "name": "GigBAR Move",
+  "brand": "Chauvet",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "35-channel",
+      "channels": 35
+    },
+    {
+      "name": "17-channel",
+      "channels": 17
+    },
+    {
+      "name": "3-channel",
+      "channels": 3
+    }
+  ],
+  "source": "qlcplus"
+}

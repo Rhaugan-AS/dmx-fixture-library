@@ -1,0 +1,16 @@
+{
+  "name": "Blade Runner",
+  "brand": "Showtec",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "2 Channels",
+      "channels": 2
+    },
+    {
+      "name": "3 Channels",
+      "channels": 3
+    }
+  ],
+  "source": "qlcplus"
+}

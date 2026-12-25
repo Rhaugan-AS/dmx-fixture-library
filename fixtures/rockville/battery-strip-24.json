@@ -1,0 +1,28 @@
+{
+  "name": "Battery Strip 24",
+  "brand": "Rockville",
+  "category": "Pixel Bar",
+  "modes": [
+    {
+      "name": "6 Channel",
+      "channels": 6
+    },
+    {
+      "name": "9 Channel",
+      "channels": 9
+    },
+    {
+      "name": "16 Channel",
+      "channels": 16
+    },
+    {
+      "name": "30 Channel",
+      "channels": 30
+    },
+    {
+      "name": "58 Channel",
+      "channels": 58
+    }
+  ],
+  "source": "qlcplus"
+}

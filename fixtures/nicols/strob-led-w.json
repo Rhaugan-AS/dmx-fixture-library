@@ -1,0 +1,12 @@
+{
+  "name": "Strob LED W",
+  "brand": "Nicols",
+  "category": "Effect",
+  "modes": [
+    {
+      "name": "DMX Mode",
+      "channels": 1
+    }
+  ],
+  "source": "qlcplus"
+}

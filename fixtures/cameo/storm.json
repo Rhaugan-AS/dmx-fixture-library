@@ -1,0 +1,12 @@
+{
+  "name": "STORM",
+  "brand": "cameo",
+  "category": "Flower",
+  "modes": [
+    {
+      "name": "10ch",
+      "channels": 10
+    }
+  ],
+  "source": "ofl"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "X-310 Pro Fazer",
+  "brand": "Antari",
+  "category": "Smoke",
+  "modes": [
+    {
+      "name": "2 Channel",
+      "channels": 2
+    }
+  ],
+  "source": "qlcplus"
+}

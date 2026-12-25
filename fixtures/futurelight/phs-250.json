@@ -1,0 +1,12 @@
+{
+  "name": "PHS-250",
+  "brand": "Futurelight",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Mode 1",
+      "channels": 14
+    }
+  ],
+  "source": "qlcplus"
+}

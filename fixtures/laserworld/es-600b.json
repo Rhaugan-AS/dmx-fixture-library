@@ -1,0 +1,12 @@
+{
+  "name": "ES-600B",
+  "brand": "Laserworld",
+  "category": "Laser",
+  "modes": [
+    {
+      "name": "std",
+      "channels": 12
+    }
+  ],
+  "source": "qlcplus"
+}

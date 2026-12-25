@@ -1,0 +1,20 @@
+{
+  "name": "Pixellicious",
+  "brand": "Blizzard Lighting",
+  "category": "Pixel Bar",
+  "modes": [
+    {
+      "name": "35 Channel",
+      "channels": 35
+    },
+    {
+      "name": "8 Channel",
+      "channels": 8
+    },
+    {
+      "name": "480 Channel",
+      "channels": 480
+    }
+  ],
+  "source": "qlcplus"
+}

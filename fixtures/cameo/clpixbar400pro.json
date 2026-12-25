@@ -1,0 +1,36 @@
+{
+  "name": "CLPIXBAR400PRO",
+  "brand": "cameo",
+  "category": "Pixel Bar",
+  "modes": [
+    {
+      "name": "2-CH",
+      "channels": 2
+    },
+    {
+      "name": "4-CH 1",
+      "channels": 4
+    },
+    {
+      "name": "4-CH 2",
+      "channels": 4
+    },
+    {
+      "name": "6-CH",
+      "channels": 6
+    },
+    {
+      "name": "10-CH",
+      "channels": 10
+    },
+    {
+      "name": "50-CH",
+      "channels": 50
+    },
+    {
+      "name": "54-CH",
+      "channels": 54
+    }
+  ],
+  "source": "qlcplus"
+}

@@ -1,0 +1,36 @@
+{
+  "name": "Mega Tri Bar",
+  "brand": "American DJ",
+  "category": "Pixel Bar",
+  "modes": [
+    {
+      "name": "2 Channel Mode",
+      "channels": 2
+    },
+    {
+      "name": "6 Channel Mode",
+      "channels": 6
+    },
+    {
+      "name": "3 Channel Mode",
+      "channels": 3
+    },
+    {
+      "name": "4 Channel Mode",
+      "channels": 4
+    },
+    {
+      "name": "7 Channel Mode",
+      "channels": 7
+    },
+    {
+      "name": "12 Channel Mode",
+      "channels": 12
+    },
+    {
+      "name": "54 Channel Mode",
+      "channels": 54
+    }
+  ],
+  "source": "qlcplus"
+}

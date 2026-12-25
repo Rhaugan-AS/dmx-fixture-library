@@ -1,0 +1,36 @@
+{
+  "name": "Zenit Z120",
+  "brand": "cameo",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "3ch",
+      "channels": 3
+    },
+    {
+      "name": "4ch",
+      "channels": 4
+    },
+    {
+      "name": "5ch",
+      "channels": 5
+    },
+    {
+      "name": "9ch",
+      "channels": 9
+    },
+    {
+      "name": "10ch",
+      "channels": 10
+    },
+    {
+      "name": "11ch",
+      "channels": 11
+    },
+    {
+      "name": "17ch",
+      "channels": 17
+    }
+  ],
+  "source": "ofl"
+}

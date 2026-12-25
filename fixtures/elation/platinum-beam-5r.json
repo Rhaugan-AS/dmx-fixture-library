@@ -1,0 +1,20 @@
+{
+  "name": "Platinum Beam 5R",
+  "brand": "Elation",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Basic",
+      "channels": 11
+    },
+    {
+      "name": "Standard",
+      "channels": 13
+    },
+    {
+      "name": "Extended",
+      "channels": 16
+    }
+  ],
+  "source": "qlcplus"
+}

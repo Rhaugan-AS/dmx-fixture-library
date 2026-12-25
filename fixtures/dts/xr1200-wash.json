@@ -1,0 +1,16 @@
+{
+  "name": "XR1200 WASH",
+  "brand": "DTS",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Fresnel",
+      "channels": 16
+    },
+    {
+      "name": "PC",
+      "channels": 16
+    }
+  ],
+  "source": "ofl"
+}

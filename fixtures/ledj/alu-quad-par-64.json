@@ -1,0 +1,24 @@
+{
+  "name": "Alu Quad Par 64",
+  "brand": "LEDJ",
+  "category": "Other",
+  "modes": [
+    {
+      "name": "3 channel",
+      "channels": 3
+    },
+    {
+      "name": "5 channel",
+      "channels": 5
+    },
+    {
+      "name": "7 channel",
+      "channels": 7
+    },
+    {
+      "name": "8 channel",
+      "channels": 8
+    }
+  ],
+  "source": "qlcplus"
+}

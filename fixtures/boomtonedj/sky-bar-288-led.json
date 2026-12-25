@@ -1,0 +1,36 @@
+{
+  "name": "Sky bar 288 LED",
+  "brand": "BoomToneDJ",
+  "category": "Pixel Bar",
+  "modes": [
+    {
+      "name": "3 channels",
+      "channels": 3
+    },
+    {
+      "name": "4 channels",
+      "channels": 4
+    },
+    {
+      "name": "7 channels",
+      "channels": 7
+    },
+    {
+      "name": "10 channels",
+      "channels": 10
+    },
+    {
+      "name": "16 channels",
+      "channels": 16
+    },
+    {
+      "name": "24 channels",
+      "channels": 24
+    },
+    {
+      "name": "28 channels",
+      "channels": 28
+    }
+  ],
+  "source": "qlcplus"
+}

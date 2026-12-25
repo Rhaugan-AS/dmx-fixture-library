@@ -1,0 +1,12 @@
+{
+  "name": "PAR 56",
+  "brand": "Stairville",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "5ch",
+      "channels": 5
+    }
+  ],
+  "source": "ofl"
+}

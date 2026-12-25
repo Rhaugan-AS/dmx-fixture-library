@@ -1,0 +1,12 @@
+{
+  "name": "HL-x9-18 DCL CW-WWFlood 9-18x6W",
+  "brand": "Stairville",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "5 Channel",
+      "channels": 5
+    }
+  ],
+  "source": "qlcplus"
+}

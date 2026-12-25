@@ -1,0 +1,12 @@
+{
+  "name": "TSL-100",
+  "brand": "Eurolite",
+  "category": "Scanner",
+  "modes": [
+    {
+      "name": "Standard",
+      "channels": 8
+    }
+  ],
+  "source": "qlcplus"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Hyper Gem LED",
+  "brand": "American DJ",
+  "category": "Flower",
+  "modes": [
+    {
+      "name": "4 Channel",
+      "channels": 4
+    },
+    {
+      "name": "256 Channel",
+      "channels": 256
+    }
+  ],
+  "source": "qlcplus"
+}

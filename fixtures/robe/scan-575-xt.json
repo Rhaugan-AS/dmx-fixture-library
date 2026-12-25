@@ -1,0 +1,20 @@
+{
+  "name": "Scan 575 XT",
+  "brand": "Robe",
+  "category": "Scanner",
+  "modes": [
+    {
+      "name": "Mode 1",
+      "channels": 16
+    },
+    {
+      "name": "Mode 2",
+      "channels": 16
+    },
+    {
+      "name": "8 bits",
+      "channels": 14
+    }
+  ],
+  "source": "qlcplus"
+}

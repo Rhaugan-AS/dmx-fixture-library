@@ -1,0 +1,12 @@
+{
+  "name": "LED Hellball 3 RGB",
+  "brand": "Varytec",
+  "category": "Flower",
+  "modes": [
+    {
+      "name": "default",
+      "channels": 6
+    }
+  ],
+  "source": "ofl"
+}

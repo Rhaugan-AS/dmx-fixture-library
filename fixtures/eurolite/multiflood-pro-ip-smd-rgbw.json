@@ -1,0 +1,32 @@
+{
+  "name": "Multiflood Pro IP SMD RGBW",
+  "brand": "Eurolite",
+  "category": "Blinder",
+  "modes": [
+    {
+      "name": "4ch",
+      "channels": 4
+    },
+    {
+      "name": "5ch",
+      "channels": 5
+    },
+    {
+      "name": "7ch",
+      "channels": 7
+    },
+    {
+      "name": "13ch",
+      "channels": 13
+    },
+    {
+      "name": "15ch",
+      "channels": 15
+    },
+    {
+      "name": "31ch",
+      "channels": 31
+    }
+  ],
+  "source": "ofl"
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Octagon Theater 20x6W CW/WW/A",
+  "brand": "Stairville",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "4ch",
+      "channels": 4
+    },
+    {
+      "name": "6ch",
+      "channels": 6
+    },
+    {
+      "name": "9ch",
+      "channels": 9
+    }
+  ],
+  "source": "ofl"
+}

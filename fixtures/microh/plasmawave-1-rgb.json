@@ -1,0 +1,16 @@
+{
+  "name": "Plasmawave 1 RGB",
+  "brand": "Microh",
+  "category": "Laser",
+  "modes": [
+    {
+      "name": "No ILDA",
+      "channels": 19
+    },
+    {
+      "name": "ILDA",
+      "channels": 2
+    }
+  ],
+  "source": "qlcplus"
+}

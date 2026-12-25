@@ -1,0 +1,12 @@
+{
+  "name": "GLS-4 LED Stage 4",
+  "brand": "GLX",
+  "category": "Stand",
+  "modes": [
+    {
+      "name": "15ch",
+      "channels": 15
+    }
+  ],
+  "source": "ofl"
+}

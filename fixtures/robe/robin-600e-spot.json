@@ -1,0 +1,20 @@
+{
+  "name": "Robin 600E Spot",
+  "brand": "Robe",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "32ch",
+      "channels": 32
+    },
+    {
+      "name": "25ch",
+      "channels": 25
+    },
+    {
+      "name": "23ch",
+      "channels": 23
+    }
+  ],
+  "source": "ofl"
+}

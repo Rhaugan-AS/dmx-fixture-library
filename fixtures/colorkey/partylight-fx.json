@@ -1,0 +1,12 @@
+{
+  "name": "PartyLight FX",
+  "brand": "ColorKey",
+  "category": "Effect",
+  "modes": [
+    {
+      "name": "8 Channel",
+      "channels": 8
+    }
+  ],
+  "source": "qlcplus"
+}

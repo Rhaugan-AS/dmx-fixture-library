@@ -1,0 +1,48 @@
+{
+  "name": "BB4",
+  "brand": "i-Pix",
+  "category": "Pixel Bar",
+  "modes": [
+    {
+      "name": "Mode 1",
+      "channels": 3
+    },
+    {
+      "name": "Mode 2",
+      "channels": 6
+    },
+    {
+      "name": "Mode 3",
+      "channels": 5
+    },
+    {
+      "name": "Mode 4",
+      "channels": 9
+    },
+    {
+      "name": "Mode 5",
+      "channels": 12
+    },
+    {
+      "name": "Mode 6",
+      "channels": 24
+    },
+    {
+      "name": "Mode 7",
+      "channels": 14
+    },
+    {
+      "name": "Mode 8",
+      "channels": 27
+    },
+    {
+      "name": "Mode 9",
+      "channels": 20
+    },
+    {
+      "name": "Mode 10",
+      "channels": 36
+    }
+  ],
+  "source": "qlcplus"
+}

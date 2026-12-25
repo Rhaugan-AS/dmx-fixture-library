@@ -1,0 +1,16 @@
+{
+  "name": "MH-100 Beam 36x3 LED",
+  "brand": "Stairville",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "9-Ch Mode",
+      "channels": 9
+    },
+    {
+      "name": "14-Ch Mode",
+      "channels": 14
+    }
+  ],
+  "source": "qlcplus"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "EASY Wash 5IVE LED",
+  "brand": "lightmaXX",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "9 channel",
+      "channels": 9
+    },
+    {
+      "name": "14 channel",
+      "channels": 14
+    }
+  ],
+  "source": "qlcplus"
+}

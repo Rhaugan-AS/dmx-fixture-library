@@ -1,0 +1,28 @@
+{
+  "name": "Hydrabeam 400 RGBW",
+  "brand": "cameo",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "6ch",
+      "channels": 6
+    },
+    {
+      "name": "10ch",
+      "channels": 10
+    },
+    {
+      "name": "19ch",
+      "channels": 19
+    },
+    {
+      "name": "32ch",
+      "channels": 32
+    },
+    {
+      "name": "56ch",
+      "channels": 56
+    }
+  ],
+  "source": "ofl"
+}

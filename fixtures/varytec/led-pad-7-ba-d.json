@@ -1,0 +1,12 @@
+{
+  "name": "LED Pad 7 BA-D",
+  "brand": "Varytec",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "6 Channel",
+      "channels": 6
+    }
+  ],
+  "source": "qlcplus"
+}

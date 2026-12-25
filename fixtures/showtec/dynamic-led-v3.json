@@ -1,0 +1,16 @@
+{
+  "name": "Dynamic LED v3",
+  "brand": "Showtec",
+  "category": "Effect",
+  "modes": [
+    {
+      "name": "d-P1 (FX Control Mode)",
+      "channels": 3
+    },
+    {
+      "name": "d-P2 (Color Control Mode)",
+      "channels": 2
+    }
+  ],
+  "source": "qlcplus"
+}

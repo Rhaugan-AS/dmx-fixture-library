@@ -1,0 +1,72 @@
+{
+  "name": "AX3 Lightdrop",
+  "brand": "Astera",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "1-rgb",
+      "channels": 3
+    },
+    {
+      "name": "2-rgbw",
+      "channels": 4
+    },
+    {
+      "name": "3-rgbaw",
+      "channels": 5
+    },
+    {
+      "name": "4-dim-rgb",
+      "channels": 4
+    },
+    {
+      "name": "5-dim-rgbw",
+      "channels": 5
+    },
+    {
+      "name": "6-dim-rgbaw",
+      "channels": 6
+    },
+    {
+      "name": "7-dim-rgb-cct-dim-ind",
+      "channels": 6
+    },
+    {
+      "name": "8-rgbs",
+      "channels": 4
+    },
+    {
+      "name": "9-rgbws",
+      "channels": 5
+    },
+    {
+      "name": "10-rgbaws",
+      "channels": 6
+    },
+    {
+      "name": "11-dim-rgbs",
+      "channels": 5
+    },
+    {
+      "name": "12-dim-rgbws",
+      "channels": 6
+    },
+    {
+      "name": "13-dim-rgbaws",
+      "channels": 7
+    },
+    {
+      "name": "14-rgb-cct-dim-ind-s",
+      "channels": 7
+    },
+    {
+      "name": "15-effect-fix",
+      "channels": 13
+    },
+    {
+      "name": "16-effect-rgb",
+      "channels": 21
+    }
+  ],
+  "source": "ofl"
+}

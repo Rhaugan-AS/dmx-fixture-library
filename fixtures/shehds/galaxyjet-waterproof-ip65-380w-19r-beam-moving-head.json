@@ -1,0 +1,12 @@
+{
+  "name": "GalaxyJet Waterproof IP65 380W 19R Beam Moving Head",
+  "brand": "Shehds",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "19 Channel",
+      "channels": 19
+    }
+  ],
+  "source": "qlcplus"
+}

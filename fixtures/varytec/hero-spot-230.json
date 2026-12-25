@@ -1,0 +1,16 @@
+{
+  "name": "Hero Spot 230",
+  "brand": "Varytec",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "6ch",
+      "channels": 6
+    },
+    {
+      "name": "18ch",
+      "channels": 18
+    }
+  ],
+  "source": "ofl"
+}

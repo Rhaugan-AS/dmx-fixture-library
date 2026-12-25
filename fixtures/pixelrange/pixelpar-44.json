@@ -1,0 +1,44 @@
+{
+  "name": "PixelPar 44",
+  "brand": "PixelRANGE",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "DMX (res=3Ch)",
+      "channels": 3
+    },
+    {
+      "name": "4+E",
+      "channels": 11
+    },
+    {
+      "name": "16bT (res=3Ch)",
+      "channels": 6
+    },
+    {
+      "name": "DMX (res=4Ch)",
+      "channels": 4
+    },
+    {
+      "name": "DMX (res=4Ch) MAST",
+      "channels": 5
+    },
+    {
+      "name": "DMX (res=3Ch) MAST",
+      "channels": 4
+    },
+    {
+      "name": "16bT (res=3Ch) MAST",
+      "channels": 7
+    },
+    {
+      "name": "16bT (res=4Ch)",
+      "channels": 8
+    },
+    {
+      "name": "16bT (res=4Ch) MAST",
+      "channels": 9
+    }
+  ],
+  "source": "qlcplus"
+}

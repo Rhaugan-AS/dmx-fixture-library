@@ -1,0 +1,16 @@
+{
+  "name": "XS-1W Mini Moving Beam",
+  "brand": "Showtec",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "5 Channel",
+      "channels": 5
+    },
+    {
+      "name": "10 channel",
+      "channels": 10
+    }
+  ],
+  "source": "qlcplus"
+}

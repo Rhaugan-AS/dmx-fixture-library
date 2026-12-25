@@ -1,0 +1,100 @@
+{
+  "name": "Solaris Flare",
+  "brand": "TMB",
+  "category": "Strobe",
+  "modes": [
+    {
+      "name": "RGB8bit",
+      "channels": 3
+    },
+    {
+      "name": "RGB16bit",
+      "channels": 6
+    },
+    {
+      "name": "RGBW8bit",
+      "channels": 4
+    },
+    {
+      "name": "RGBW16bit",
+      "channels": 8
+    },
+    {
+      "name": "strobe",
+      "channels": 4
+    },
+    {
+      "name": "RGBstrobe",
+      "channels": 7
+    },
+    {
+      "name": "RGBWstrobe",
+      "channels": 8
+    },
+    {
+      "name": "RGBstrobe1pix",
+      "channels": 10
+    },
+    {
+      "name": "RGBstrobe2pixV",
+      "channels": 13
+    },
+    {
+      "name": "RGBstrobe2pixH",
+      "channels": 13
+    },
+    {
+      "name": "RGBstrobe3pix",
+      "channels": 16
+    },
+    {
+      "name": "RGBstrobe4pix",
+      "channels": 19
+    },
+    {
+      "name": "RGBstrobe6pixV",
+      "channels": 25
+    },
+    {
+      "name": "RGBstrobe6pixH",
+      "channels": 25
+    },
+    {
+      "name": "RGBstrobe12pix",
+      "channels": 43
+    },
+    {
+      "name": "RGBWstrobe1pix",
+      "channels": 12
+    },
+    {
+      "name": "RGBWstrobe2pixV",
+      "channels": 16
+    },
+    {
+      "name": "RGBWstrobe2pixH",
+      "channels": 16
+    },
+    {
+      "name": "RGBWstrobe3pix",
+      "channels": 20
+    },
+    {
+      "name": "RGBWstrobe4pix",
+      "channels": 24
+    },
+    {
+      "name": "RGBWstrobe6pixV",
+      "channels": 32
+    },
+    {
+      "name": "RGBWstrobe6pixH",
+      "channels": 32
+    },
+    {
+      "name": "RGBWstrobe12pix",
+      "channels": 56
+    }
+  ],
+  "source": "ofl"
+}

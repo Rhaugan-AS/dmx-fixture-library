@@ -1,0 +1,28 @@
+{
+  "name": "LED PIX-12 HCL Bar",
+  "brand": "Eurolite",
+  "category": "Pixel Bar",
+  "modes": [
+    {
+      "name": "4 Channel",
+      "channels": 4
+    },
+    {
+      "name": "6 Channel",
+      "channels": 6
+    },
+    {
+      "name": "16 Channel",
+      "channels": 16
+    },
+    {
+      "name": "36 Channel",
+      "channels": 36
+    },
+    {
+      "name": "74 Channel",
+      "channels": 74
+    }
+  ],
+  "source": "qlcplus"
+}

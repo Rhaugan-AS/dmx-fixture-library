@@ -1,0 +1,12 @@
+{
+  "name": "Beam 230",
+  "brand": "Lite-Tek",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "16ch",
+      "channels": 16
+    }
+  ],
+  "source": "ofl"
+}

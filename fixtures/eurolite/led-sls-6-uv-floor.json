@@ -1,0 +1,16 @@
+{
+  "name": "LED SLS-6 UV Floor",
+  "brand": "Eurolite",
+  "category": "Dimmer",
+  "modes": [
+    {
+      "name": "2ch",
+      "channels": 2
+    },
+    {
+      "name": "4ch",
+      "channels": 4
+    }
+  ],
+  "source": "ofl"
+}

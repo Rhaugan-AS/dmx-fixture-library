@@ -1,0 +1,12 @@
+{
+  "name": "DJ-Scan 250",
+  "brand": "Futurelight",
+  "category": "Scanner",
+  "modes": [
+    {
+      "name": "Standard",
+      "channels": 6
+    }
+  ],
+  "source": "ofl"
+}

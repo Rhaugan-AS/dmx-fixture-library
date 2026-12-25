@@ -1,0 +1,12 @@
+{
+  "name": "MB DMX II",
+  "brand": "American DJ",
+  "category": "Other",
+  "modes": [
+    {
+      "name": "Default",
+      "channels": 2
+    }
+  ],
+  "source": "qlcplus"
+}

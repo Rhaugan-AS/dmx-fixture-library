@@ -1,0 +1,28 @@
+{
+  "name": "TDC Triple Burst",
+  "brand": "Ayra",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "1ch",
+      "channels": 1
+    },
+    {
+      "name": "3ch",
+      "channels": 3
+    },
+    {
+      "name": "9ch",
+      "channels": 9
+    },
+    {
+      "name": "15ch",
+      "channels": 15
+    },
+    {
+      "name": "19ch",
+      "channels": 19
+    }
+  ],
+  "source": "ofl"
+}

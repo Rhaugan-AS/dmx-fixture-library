@@ -1,0 +1,12 @@
+{
+  "name": "SMOKEJET",
+  "brand": "MagicFX",
+  "category": "Smoke",
+  "modes": [
+    {
+      "name": "9ch",
+      "channels": 9
+    }
+  ],
+  "source": "ofl"
+}

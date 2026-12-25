@@ -1,0 +1,28 @@
+{
+  "name": "Inno Pocket Fusion",
+  "brand": "American DJ",
+  "category": "Barrel Scanner",
+  "modes": [
+    {
+      "name": "11ch",
+      "channels": 11
+    },
+    {
+      "name": "9ch",
+      "channels": 9
+    },
+    {
+      "name": "8ch",
+      "channels": 8
+    },
+    {
+      "name": "6ch",
+      "channels": 6
+    },
+    {
+      "name": "2ch",
+      "channels": 2
+    }
+  ],
+  "source": "ofl"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "ZQ01513 100WCOB Cast Aluminum Park Light",
+  "brand": "U`King",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "2 Channel",
+      "channels": 2
+    },
+    {
+      "name": "3 Channel",
+      "channels": 3
+    }
+  ],
+  "source": "qlcplus"
+}

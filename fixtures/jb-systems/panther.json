@@ -1,0 +1,12 @@
+{
+  "name": "Panther",
+  "brand": "JB Systems",
+  "category": "Scanner",
+  "modes": [
+    {
+      "name": "Standard",
+      "channels": 4
+    }
+  ],
+  "source": "qlcplus"
+}

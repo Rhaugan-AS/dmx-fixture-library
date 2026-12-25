@@ -1,0 +1,24 @@
+{
+  "name": "Lux Ld01",
+  "brand": "QTX",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "13ch",
+      "channels": 13
+    },
+    {
+      "name": "12ch-wash",
+      "channels": 12
+    },
+    {
+      "name": "5ch-spot",
+      "channels": 5
+    },
+    {
+      "name": "4ch-wash",
+      "channels": 4
+    }
+  ],
+  "source": "ofl"
+}

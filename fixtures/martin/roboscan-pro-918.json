@@ -1,0 +1,24 @@
+{
+  "name": "Roboscan Pro 918",
+  "brand": "Martin",
+  "category": "Scanner",
+  "modes": [
+    {
+      "name": "DMX4",
+      "channels": 16
+    },
+    {
+      "name": "DMX3",
+      "channels": 14
+    },
+    {
+      "name": "DMX2",
+      "channels": 14
+    },
+    {
+      "name": "DMX1",
+      "channels": 12
+    }
+  ],
+  "source": "qlcplus"
+}

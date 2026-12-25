@@ -1,0 +1,16 @@
+{
+  "name": "Spica 250M",
+  "brand": "5Star Systems",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "16bit",
+      "channels": 16
+    },
+    {
+      "name": "8bit",
+      "channels": 14
+    }
+  ],
+  "source": "ofl"
+}

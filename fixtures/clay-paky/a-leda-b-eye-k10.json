@@ -1,0 +1,24 @@
+{
+  "name": "A.leda B-EYE K10",
+  "brand": "Clay Paky",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Standard",
+      "channels": 21
+    },
+    {
+      "name": "Shapes",
+      "channels": 35
+    },
+    {
+      "name": "Pixel RGB",
+      "channels": 57
+    },
+    {
+      "name": "Pixel RGBW",
+      "channels": 76
+    }
+  ],
+  "source": "ofl"
+}

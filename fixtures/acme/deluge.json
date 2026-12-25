@@ -1,0 +1,12 @@
+{
+  "name": "Deluge",
+  "brand": "Acme",
+  "category": "Effect",
+  "modes": [
+    {
+      "name": "3 Channel aaa",
+      "channels": 3
+    }
+  ],
+  "source": "qlcplus"
+}

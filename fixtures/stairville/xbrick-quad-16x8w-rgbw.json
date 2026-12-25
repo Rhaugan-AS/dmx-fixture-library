@@ -1,0 +1,28 @@
+{
+  "name": "xBrick Quad 16x8W RGBW",
+  "brand": "Stairville",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "4ch",
+      "channels": 4
+    },
+    {
+      "name": "6ch",
+      "channels": 6
+    },
+    {
+      "name": "8ch",
+      "channels": 8
+    },
+    {
+      "name": "16ch",
+      "channels": 16
+    },
+    {
+      "name": "18ch",
+      "channels": 18
+    }
+  ],
+  "source": "ofl"
+}

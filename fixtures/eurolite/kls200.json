@@ -1,0 +1,12 @@
+{
+  "name": "KLS200",
+  "brand": "Eurolite",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "Mode 1",
+      "channels": 15
+    }
+  ],
+  "source": "qlcplus"
+}

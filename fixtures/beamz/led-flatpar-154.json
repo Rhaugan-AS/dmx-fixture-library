@@ -1,0 +1,12 @@
+{
+  "name": "LED FlatPAR-154",
+  "brand": "BeamZ",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "8 channels",
+      "channels": 8
+    }
+  ],
+  "source": "qlcplus"
+}

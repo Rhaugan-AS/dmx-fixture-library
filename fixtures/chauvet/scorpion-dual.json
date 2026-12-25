@@ -1,0 +1,12 @@
+{
+  "name": "Scorpion Dual",
+  "brand": "Chauvet",
+  "category": "Laser",
+  "modes": [
+    {
+      "name": "10-Channel",
+      "channels": 10
+    }
+  ],
+  "source": "qlcplus"
+}

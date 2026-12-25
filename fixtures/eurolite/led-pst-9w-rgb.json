@@ -1,0 +1,12 @@
+{
+  "name": "LED PST-9W RGB",
+  "brand": "Eurolite",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "5 ch",
+      "channels": 5
+    }
+  ],
+  "source": "qlcplus"
+}

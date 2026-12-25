@@ -1,0 +1,28 @@
+{
+  "name": "COLORado 3P",
+  "brand": "Chauvet",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "Stage 1 (DMX mode 1)",
+      "channels": 12
+    },
+    {
+      "name": "Stage 2 (DMX mode 1)",
+      "channels": 10
+    },
+    {
+      "name": "Pixel",
+      "channels": 9
+    },
+    {
+      "name": "ARC 1",
+      "channels": 3
+    },
+    {
+      "name": "ARC 1 + D",
+      "channels": 4
+    }
+  ],
+  "source": "qlcplus"
+}

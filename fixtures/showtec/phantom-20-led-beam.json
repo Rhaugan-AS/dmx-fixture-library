@@ -1,0 +1,16 @@
+{
+  "name": "Phantom 20 LED Beam",
+  "brand": "Showtec",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "12 Channel (Advanced)",
+      "channels": 12
+    },
+    {
+      "name": "8 Channel (Basic)",
+      "channels": 9
+    }
+  ],
+  "source": "qlcplus"
+}

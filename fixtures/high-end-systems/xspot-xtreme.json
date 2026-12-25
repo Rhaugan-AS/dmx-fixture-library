@@ -1,0 +1,12 @@
+{
+  "name": "Xspot Xtreme",
+  "brand": "High End Systems",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "38 Channels",
+      "channels": 38
+    }
+  ],
+  "source": "qlcplus"
+}

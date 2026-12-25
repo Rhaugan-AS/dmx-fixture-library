@@ -1,0 +1,36 @@
+{
+  "name": "Impression X4 Bar 10",
+  "brand": "GLP",
+  "category": "Pixel Bar",
+  "modes": [
+    {
+      "name": "NORM",
+      "channels": 33
+    },
+    {
+      "name": "COMP",
+      "channels": 19
+    },
+    {
+      "name": "HIRES",
+      "channels": 34
+    },
+    {
+      "name": "DPIX",
+      "channels": 28
+    },
+    {
+      "name": "DPIXH",
+      "channels": 29
+    },
+    {
+      "name": "SPIX",
+      "channels": 48
+    },
+    {
+      "name": "SPIXH",
+      "channels": 49
+    }
+  ],
+  "source": "ofl"
+}

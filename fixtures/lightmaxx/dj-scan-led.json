@@ -1,0 +1,12 @@
+{
+  "name": "DJ Scan LED",
+  "brand": "lightmaXX",
+  "category": "Scanner",
+  "modes": [
+    {
+      "name": "Normal",
+      "channels": 7
+    }
+  ],
+  "source": "ofl"
+}

@@ -1,0 +1,44 @@
+{
+  "name": "Tetra Bar",
+  "brand": "Venue",
+  "category": "Pixel Bar",
+  "modes": [
+    {
+      "name": "3ch",
+      "channels": 3
+    },
+    {
+      "name": "4ch",
+      "channels": 4
+    },
+    {
+      "name": "5ch",
+      "channels": 5
+    },
+    {
+      "name": "6ch",
+      "channels": 6
+    },
+    {
+      "name": "12ch",
+      "channels": 12
+    },
+    {
+      "name": "16ch",
+      "channels": 16
+    },
+    {
+      "name": "20ch",
+      "channels": 20
+    },
+    {
+      "name": "24ch",
+      "channels": 24
+    },
+    {
+      "name": "tetra-control-28ch",
+      "channels": 28
+    }
+  ],
+  "source": "ofl"
+}

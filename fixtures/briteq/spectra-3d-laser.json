@@ -1,0 +1,24 @@
+{
+  "name": "Spectra 3D Laser",
+  "brand": "Briteq",
+  "category": "Laser",
+  "modes": [
+    {
+      "name": "1CH without ILDA",
+      "channels": 1
+    },
+    {
+      "name": "2CH without ILDA",
+      "channels": 2
+    },
+    {
+      "name": "19CH without ILDA",
+      "channels": 19
+    },
+    {
+      "name": "2CH with ILDA",
+      "channels": 2
+    }
+  ],
+  "source": "qlcplus"
+}

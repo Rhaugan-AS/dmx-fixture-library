@@ -1,0 +1,12 @@
+{
+  "name": "Omni Tri-9",
+  "brand": "Prolights",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "Mode 1",
+      "channels": 6
+    }
+  ],
+  "source": "qlcplus"
+}

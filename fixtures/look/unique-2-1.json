@@ -1,0 +1,12 @@
+{
+  "name": "Unique 2.1",
+  "brand": "Look Solutions",
+  "category": "Hazer",
+  "modes": [
+    {
+      "name": "Standard",
+      "channels": 2
+    }
+  ],
+  "source": "qlcplus"
+}

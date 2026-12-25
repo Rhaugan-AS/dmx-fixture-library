@@ -1,0 +1,16 @@
+{
+  "name": "Mac Quantum Profile",
+  "brand": "Martin",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Basic",
+      "channels": 19
+    },
+    {
+      "name": "Extended",
+      "channels": 27
+    }
+  ],
+  "source": "qlcplus"
+}

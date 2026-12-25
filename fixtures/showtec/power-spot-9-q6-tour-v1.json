@@ -1,0 +1,20 @@
+{
+  "name": "Power Spot 9 Q6 Tour V1",
+  "brand": "Showtec",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "6-Channel",
+      "channels": 6
+    },
+    {
+      "name": "8-Channel",
+      "channels": 8
+    },
+    {
+      "name": "10-Channel",
+      "channels": 10
+    }
+  ],
+  "source": "qlcplus"
+}

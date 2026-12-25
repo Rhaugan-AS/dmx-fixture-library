@@ -1,0 +1,12 @@
+{
+  "name": "Strob LED 18",
+  "brand": "BoomToneDJ",
+  "category": "Strobe",
+  "modes": [
+    {
+      "name": "2 channels",
+      "channels": 2
+    }
+  ],
+  "source": "qlcplus"
+}

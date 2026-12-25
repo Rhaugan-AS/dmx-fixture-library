@@ -1,0 +1,20 @@
+{
+  "name": "LED Flat Par 18x18W RGBWA+UV",
+  "brand": "Shehds",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "6 Channel",
+      "channels": 6
+    },
+    {
+      "name": "9 Channel",
+      "channels": 9
+    },
+    {
+      "name": "10 Channel",
+      "channels": 10
+    }
+  ],
+  "source": "qlcplus"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "LED Devil",
+  "brand": "JB Systems",
+  "category": "Flower",
+  "modes": [
+    {
+      "name": "3 Channel",
+      "channels": 3
+    },
+    {
+      "name": "1 Channel",
+      "channels": 1
+    }
+  ],
+  "source": "qlcplus"
+}

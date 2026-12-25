@@ -1,0 +1,32 @@
+{
+  "name": "BEAMSPOT1-DMX FC",
+  "brand": "Briteq",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "04CH RGB+DIM",
+      "channels": 4
+    },
+    {
+      "name": "04CH RGBW",
+      "channels": 4
+    },
+    {
+      "name": "05CH RGBW+DIM",
+      "channels": 5
+    },
+    {
+      "name": "06CH",
+      "channels": 6
+    },
+    {
+      "name": "06CH+",
+      "channels": 6
+    },
+    {
+      "name": "07CH",
+      "channels": 7
+    }
+  ],
+  "source": "ofl"
+}

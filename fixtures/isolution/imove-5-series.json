@@ -1,0 +1,16 @@
+{
+  "name": "iMove 5 Series",
+  "brand": "iSolution",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "iMove 5S",
+      "channels": 5
+    },
+    {
+      "name": "iMove 5W",
+      "channels": 7
+    }
+  ],
+  "source": "qlcplus"
+}

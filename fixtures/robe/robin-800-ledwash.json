@@ -1,0 +1,32 @@
+{
+  "name": "Robin 800 LEDWash",
+  "brand": "Robe",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "38 Channel",
+      "channels": 38
+    },
+    {
+      "name": "22 Channel",
+      "channels": 22
+    },
+    {
+      "name": "16 Channel",
+      "channels": 16
+    },
+    {
+      "name": "11 Channel",
+      "channels": 11
+    },
+    {
+      "name": "38 Channel #2",
+      "channels": 38
+    },
+    {
+      "name": "37 Channel",
+      "channels": 37
+    }
+  ],
+  "source": "qlcplus"
+}

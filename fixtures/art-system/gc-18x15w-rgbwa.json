@@ -1,0 +1,12 @@
+{
+  "name": "GC 18x15W RGBWA",
+  "brand": "Art System",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "9 Channel",
+      "channels": 9
+    }
+  ],
+  "source": "qlcplus"
+}

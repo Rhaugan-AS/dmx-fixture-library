@@ -1,0 +1,12 @@
+{
+  "name": "Robin MiniMe",
+  "brand": "Robe",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "24-channel",
+      "channels": 24
+    }
+  ],
+  "source": "qlcplus"
+}

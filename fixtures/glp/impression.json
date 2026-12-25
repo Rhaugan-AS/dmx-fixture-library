@@ -1,0 +1,20 @@
+{
+  "name": "Impression",
+  "brand": "GLP",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Normal",
+      "channels": 14
+    },
+    {
+      "name": "Compressed",
+      "channels": 10
+    },
+    {
+      "name": "Extended",
+      "channels": 13
+    }
+  ],
+  "source": "qlcplus"
+}

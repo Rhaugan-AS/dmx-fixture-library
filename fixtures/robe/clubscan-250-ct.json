@@ -1,0 +1,12 @@
+{
+  "name": "ClubScan 250 CT",
+  "brand": "Robe",
+  "category": "Scanner",
+  "modes": [
+    {
+      "name": "8bit",
+      "channels": 6
+    }
+  ],
+  "source": "qlcplus"
+}

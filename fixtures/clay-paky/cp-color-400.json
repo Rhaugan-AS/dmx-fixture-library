@@ -1,0 +1,24 @@
+{
+  "name": "CP Color 400",
+  "brand": "Clay Paky",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "4 DMX, CMY",
+      "channels": 4
+    },
+    {
+      "name": "4 DMX, RGB",
+      "channels": 4
+    },
+    {
+      "name": "5 DMX, CMY",
+      "channels": 5
+    },
+    {
+      "name": "5 DMX, RGB",
+      "channels": 5
+    }
+  ],
+  "source": "qlcplus"
+}

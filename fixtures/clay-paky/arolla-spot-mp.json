@@ -1,0 +1,12 @@
+{
+  "name": "Arolla Spot MP",
+  "brand": "Clay Paky",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Standard",
+      "channels": 29
+    }
+  ],
+  "source": "qlcplus"
+}

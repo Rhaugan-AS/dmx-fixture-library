@@ -1,0 +1,12 @@
+{
+  "name": "Z-1000 MKII",
+  "brand": "Antari",
+  "category": "Smoke",
+  "modes": [
+    {
+      "name": "1 Channel",
+      "channels": 1
+    }
+  ],
+  "source": "qlcplus"
+}

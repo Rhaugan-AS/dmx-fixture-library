@@ -1,0 +1,28 @@
+{
+  "name": "Source Four LED Series 3 Daylight HDR",
+  "brand": "ETC",
+  "category": "Dimmer",
+  "modes": [
+    {
+      "name": "Direct",
+      "channels": 10
+    },
+    {
+      "name": "Expanded",
+      "channels": 11
+    },
+    {
+      "name": "Studio",
+      "channels": 7
+    },
+    {
+      "name": "3 Ch RGB",
+      "channels": 3
+    },
+    {
+      "name": "Intensity",
+      "channels": 1
+    }
+  ],
+  "source": "ofl"
+}

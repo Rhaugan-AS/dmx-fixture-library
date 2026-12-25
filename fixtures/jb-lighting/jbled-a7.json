@@ -1,0 +1,24 @@
+{
+  "name": "JBLED A7",
+  "brand": "JB-Lighting",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "S8",
+      "channels": 16
+    },
+    {
+      "name": "S16",
+      "channels": 19
+    },
+    {
+      "name": "C8",
+      "channels": 12
+    },
+    {
+      "name": "C16",
+      "channels": 15
+    }
+  ],
+  "source": "ofl"
+}

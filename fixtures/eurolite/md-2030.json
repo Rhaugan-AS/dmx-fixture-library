@@ -1,0 +1,12 @@
+{
+  "name": "MD-2030",
+  "brand": "Eurolite",
+  "category": "Other",
+  "modes": [
+    {
+      "name": "1ch",
+      "channels": 1
+    }
+  ],
+  "source": "ofl"
+}

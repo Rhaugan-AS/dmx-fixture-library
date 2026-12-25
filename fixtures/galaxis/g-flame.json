@@ -1,0 +1,16 @@
+{
+  "name": "G-Flame",
+  "brand": "Galaxis",
+  "category": "Effect",
+  "modes": [
+    {
+      "name": "flame",
+      "channels": 1
+    },
+    {
+      "name": "safety",
+      "channels": 1
+    }
+  ],
+  "source": "ofl"
+}

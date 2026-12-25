@@ -1,0 +1,36 @@
+{
+  "name": "Event Bar Q4",
+  "brand": "American DJ",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "37 Channel Mode (v2.0)",
+      "channels": 37
+    },
+    {
+      "name": "12 Channel Mode",
+      "channels": 12
+    },
+    {
+      "name": "14 Channel Mode",
+      "channels": 14
+    },
+    {
+      "name": "32 Channel Mode (v2.0)",
+      "channels": 32
+    },
+    {
+      "name": "34 Channel Mode (v2.0)",
+      "channels": 34
+    },
+    {
+      "name": "1 Channel",
+      "channels": 1
+    },
+    {
+      "name": "2 Channel (v2.0)",
+      "channels": 2
+    }
+  ],
+  "source": "qlcplus"
+}

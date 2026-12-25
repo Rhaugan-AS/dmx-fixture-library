@@ -1,0 +1,12 @@
+{
+  "name": "LUX-LD30W",
+  "brand": "QTX",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "10ch",
+      "channels": 10
+    }
+  ],
+  "source": "ofl"
+}

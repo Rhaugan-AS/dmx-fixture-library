@@ -1,0 +1,12 @@
+{
+  "name": "Pinspot LED Quad DMX",
+  "brand": "American DJ",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "6 Channel",
+      "channels": 6
+    }
+  ],
+  "source": "qlcplus"
+}

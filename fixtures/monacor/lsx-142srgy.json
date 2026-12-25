@@ -1,0 +1,12 @@
+{
+  "name": "LSX-142SRGY",
+  "brand": "Monacor",
+  "category": "Laser",
+  "modes": [
+    {
+      "name": "Default",
+      "channels": 17
+    }
+  ],
+  "source": "qlcplus"
+}

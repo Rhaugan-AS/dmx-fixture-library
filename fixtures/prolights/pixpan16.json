@@ -1,0 +1,24 @@
+{
+  "name": "PIXPAN16",
+  "brand": "Prolights",
+  "category": "Matrix",
+  "modes": [
+    {
+      "name": "3ch",
+      "channels": 3
+    },
+    {
+      "name": "5ch",
+      "channels": 5
+    },
+    {
+      "name": "7ch",
+      "channels": 7
+    },
+    {
+      "name": "48ch",
+      "channels": 48
+    }
+  ],
+  "source": "ofl"
+}

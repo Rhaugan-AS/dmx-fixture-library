@@ -1,0 +1,28 @@
+{
+  "name": "Q-Spot 40 RGBW",
+  "brand": "cameo",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "2ch",
+      "channels": 2
+    },
+    {
+      "name": "3ch 1",
+      "channels": 3
+    },
+    {
+      "name": "3ch 2",
+      "channels": 3
+    },
+    {
+      "name": "4ch",
+      "channels": 4
+    },
+    {
+      "name": "9ch",
+      "channels": 9
+    }
+  ],
+  "source": "ofl"
+}

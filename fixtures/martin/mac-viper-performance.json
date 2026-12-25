@@ -1,0 +1,16 @@
+{
+  "name": "MAC Viper Performance",
+  "brand": "Martin",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "bas",
+      "channels": 32
+    },
+    {
+      "name": "ext",
+      "channels": 40
+    }
+  ],
+  "source": "ofl"
+}

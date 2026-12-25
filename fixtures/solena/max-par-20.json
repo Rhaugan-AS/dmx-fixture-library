@@ -1,0 +1,12 @@
+{
+  "name": "Max Par 20",
+  "brand": "Solena",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "7ch",
+      "channels": 7
+    }
+  ],
+  "source": "ofl"
+}

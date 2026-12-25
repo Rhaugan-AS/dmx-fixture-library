@@ -1,0 +1,52 @@
+{
+  "name": "Robin LEDBeam 100",
+  "brand": "Robe",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "1-rgbw",
+      "channels": 35
+    },
+    {
+      "name": "1-cmy",
+      "channels": 35
+    },
+    {
+      "name": "2-rgbw",
+      "channels": 19
+    },
+    {
+      "name": "2-cmy",
+      "channels": 19
+    },
+    {
+      "name": "3-rgbw",
+      "channels": 14
+    },
+    {
+      "name": "3-cmy",
+      "channels": 14
+    },
+    {
+      "name": "4",
+      "channels": 9
+    },
+    {
+      "name": "5-rgbw",
+      "channels": 35
+    },
+    {
+      "name": "5-cmy",
+      "channels": 35
+    },
+    {
+      "name": "6-rgbw",
+      "channels": 37
+    },
+    {
+      "name": "6-cmy",
+      "channels": 37
+    }
+  ],
+  "source": "ofl"
+}

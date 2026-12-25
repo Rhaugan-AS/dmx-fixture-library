@@ -1,0 +1,12 @@
+{
+  "name": "Beam Driver 250",
+  "brand": "Velleman",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "VDP250MH7",
+      "channels": 7
+    }
+  ],
+  "source": "qlcplus"
+}

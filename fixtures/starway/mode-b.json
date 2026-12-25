@@ -1,0 +1,16 @@
+{
+  "name": "Mode B",
+  "brand": "Starway",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Mode 16 Bits",
+      "channels": 16
+    },
+    {
+      "name": "Mode 8 Bits",
+      "channels": 12
+    }
+  ],
+  "source": "qlcplus"
+}

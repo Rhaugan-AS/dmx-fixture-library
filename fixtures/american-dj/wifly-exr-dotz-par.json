@@ -1,0 +1,28 @@
+{
+  "name": "WiFly EXR Dotz Par",
+  "brand": "American DJ",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "3 Channel",
+      "channels": 3
+    },
+    {
+      "name": "4 Channel",
+      "channels": 4
+    },
+    {
+      "name": "5(d) Channel",
+      "channels": 5
+    },
+    {
+      "name": "5(s) Channel",
+      "channels": 5
+    },
+    {
+      "name": "9 Channel",
+      "channels": 9
+    }
+  ],
+  "source": "qlcplus"
+}

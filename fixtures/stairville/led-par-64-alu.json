@@ -1,0 +1,12 @@
+{
+  "name": "LED PAR 64 Alu",
+  "brand": "Stairville",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "Default",
+      "channels": 5
+    }
+  ],
+  "source": "qlcplus"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "PRO-800RGB",
+  "brand": "Laserworld",
+  "category": "Laser",
+  "modes": [
+    {
+      "name": "16 channel",
+      "channels": 16
+    }
+  ],
+  "source": "qlcplus"
+}

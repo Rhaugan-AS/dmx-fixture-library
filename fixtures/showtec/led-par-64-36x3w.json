@@ -1,0 +1,24 @@
+{
+  "name": "LED Par 64 36x3W",
+  "brand": "Showtec",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "1-Channel",
+      "channels": 1
+    },
+    {
+      "name": "2-Channel",
+      "channels": 2
+    },
+    {
+      "name": "3-Channel",
+      "channels": 3
+    },
+    {
+      "name": "7-Channel",
+      "channels": 7
+    }
+  ],
+  "source": "qlcplus"
+}

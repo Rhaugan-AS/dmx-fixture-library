@@ -1,0 +1,24 @@
+{
+  "name": "Performer 2000 RGBAL",
+  "brand": "Showtec",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "8 Channel",
+      "channels": 8
+    },
+    {
+      "name": "10 Channel",
+      "channels": 10
+    },
+    {
+      "name": "13 Channel",
+      "channels": 13
+    },
+    {
+      "name": "19 Channel",
+      "channels": 19
+    }
+  ],
+  "source": "qlcplus"
+}

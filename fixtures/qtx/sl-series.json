@@ -1,0 +1,32 @@
+{
+  "name": "SL Series",
+  "brand": "QTX",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "SL-36",
+      "channels": 6
+    },
+    {
+      "name": "SL-64",
+      "channels": 6
+    },
+    {
+      "name": "SL-SW",
+      "channels": 6
+    },
+    {
+      "name": "SL-Q8",
+      "channels": 6
+    },
+    {
+      "name": "SL-Q12",
+      "channels": 6
+    },
+    {
+      "name": "SL-[153.778]",
+      "channels": 4
+    }
+  ],
+  "source": "qlcplus"
+}

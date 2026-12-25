@@ -1,0 +1,16 @@
+{
+  "name": "FullKolor",
+  "brand": "Starway",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "Tour 10 Chanels",
+      "channels": 10
+    },
+    {
+      "name": "Ar1.S 5 Chanels",
+      "channels": 5
+    }
+  ],
+  "source": "qlcplus"
+}

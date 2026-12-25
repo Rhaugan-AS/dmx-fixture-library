@@ -1,0 +1,16 @@
+{
+  "name": "Mac 250 Krypton",
+  "brand": "Martin",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "16BT",
+      "channels": 14
+    },
+    {
+      "name": "16EX",
+      "channels": 17
+    }
+  ],
+  "source": "ofl"
+}

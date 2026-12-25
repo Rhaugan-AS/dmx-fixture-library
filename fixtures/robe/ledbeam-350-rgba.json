@@ -1,0 +1,20 @@
+{
+  "name": "LEDBeam 350 RGBA",
+  "brand": "Robe",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Standard 16-bit",
+      "channels": 22
+    },
+    {
+      "name": "Reduced 8-bit",
+      "channels": 16
+    },
+    {
+      "name": "Cpulse (LED frequency)",
+      "channels": 24
+    }
+  ],
+  "source": "qlcplus"
+}

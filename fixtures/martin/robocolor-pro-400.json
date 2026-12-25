@@ -1,0 +1,16 @@
+{
+  "name": "Robocolor Pro 400",
+  "brand": "Martin",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "Mode 1 (Tracking)",
+      "channels": 5
+    },
+    {
+      "name": "Mode 2 (Vector)",
+      "channels": 7
+    }
+  ],
+  "source": "qlcplus"
+}

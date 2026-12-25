@@ -1,0 +1,20 @@
+{
+  "name": "CMY Fader",
+  "brand": "Generic",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "8bit",
+      "channels": 3
+    },
+    {
+      "name": "16bit",
+      "channels": 6
+    },
+    {
+      "name": "24bit",
+      "channels": 9
+    }
+  ],
+  "source": "ofl"
+}

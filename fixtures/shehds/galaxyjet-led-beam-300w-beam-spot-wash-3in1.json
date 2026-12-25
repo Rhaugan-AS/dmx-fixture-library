@@ -1,0 +1,12 @@
+{
+  "name": "GalaxyJet LED Beam 300W Beam&Spot&Wash 3in1",
+  "brand": "Shehds",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "16 channel",
+      "channels": 19
+    }
+  ],
+  "source": "qlcplus"
+}

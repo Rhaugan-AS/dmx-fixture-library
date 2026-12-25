@@ -1,0 +1,12 @@
+{
+  "name": "Lightbrick",
+  "brand": "Showtec",
+  "category": "Dimmer",
+  "modes": [
+    {
+      "name": "4 channel",
+      "channels": 4
+    }
+  ],
+  "source": "qlcplus"
+}

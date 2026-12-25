@@ -1,0 +1,12 @@
+{
+  "name": "Hurricane 1800 Flex",
+  "brand": "Chauvet",
+  "category": "Smoke",
+  "modes": [
+    {
+      "name": "DMX Mode",
+      "channels": 1
+    }
+  ],
+  "source": "qlcplus"
+}

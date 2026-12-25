@@ -1,0 +1,16 @@
+{
+  "name": "Phantom 95 LED Spot",
+  "brand": "Showtec",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "15 Channels",
+      "channels": 15
+    },
+    {
+      "name": "9 Channels",
+      "channels": 9
+    }
+  ],
+  "source": "qlcplus"
+}

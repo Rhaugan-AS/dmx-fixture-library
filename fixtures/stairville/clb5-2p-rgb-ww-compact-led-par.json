@@ -1,0 +1,24 @@
+{
+  "name": "CLB5 2P RGB WW Compact LED Bar",
+  "brand": "Stairville",
+  "category": "Stand",
+  "modes": [
+    {
+      "name": "4ch",
+      "channels": 4
+    },
+    {
+      "name": "8ch",
+      "channels": 8
+    },
+    {
+      "name": "10ch",
+      "channels": 10
+    },
+    {
+      "name": "12ch",
+      "channels": 12
+    }
+  ],
+  "source": "ofl"
+}

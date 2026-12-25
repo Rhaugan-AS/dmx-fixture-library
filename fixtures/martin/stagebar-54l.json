@@ -1,0 +1,72 @@
+{
+  "name": "Stagebar 54L",
+  "brand": "Martin",
+  "category": "Pixel Bar",
+  "modes": [
+    {
+      "name": "RGB All",
+      "channels": 3
+    },
+    {
+      "name": "RGBAW All",
+      "channels": 5
+    },
+    {
+      "name": "HSI All",
+      "channels": 3
+    },
+    {
+      "name": "HSIC All",
+      "channels": 4
+    },
+    {
+      "name": "RGB Halves",
+      "channels": 6
+    },
+    {
+      "name": "RGBAW Halves",
+      "channels": 10
+    },
+    {
+      "name": "HSI Halves",
+      "channels": 6
+    },
+    {
+      "name": "HSIC Halves",
+      "channels": 8
+    },
+    {
+      "name": "RGB Thirds",
+      "channels": 9
+    },
+    {
+      "name": "RGBAW Thirds",
+      "channels": 15
+    },
+    {
+      "name": "HSI Thirds",
+      "channels": 9
+    },
+    {
+      "name": "HSIC Thirds",
+      "channels": 12
+    },
+    {
+      "name": "RGB Individual",
+      "channels": 18
+    },
+    {
+      "name": "RGBAW Individual",
+      "channels": 30
+    },
+    {
+      "name": "HSI Individual",
+      "channels": 18
+    },
+    {
+      "name": "HSIC Individual",
+      "channels": 24
+    }
+  ],
+  "source": "ofl"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Diapro Spot LED 300",
+  "brand": "Dia Lighting",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "22 Channel",
+      "channels": 22
+    },
+    {
+      "name": "19 Channel",
+      "channels": 19
+    }
+  ],
+  "source": "qlcplus"
+}

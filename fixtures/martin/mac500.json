@@ -1,0 +1,24 @@
+{
+  "name": "MAC500",
+  "brand": "Martin",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "DMX1",
+      "channels": 12
+    },
+    {
+      "name": "DMX2",
+      "channels": 14
+    },
+    {
+      "name": "DMX3",
+      "channels": 14
+    },
+    {
+      "name": "DMX4",
+      "channels": 16
+    }
+  ],
+  "source": "qlcplus"
+}

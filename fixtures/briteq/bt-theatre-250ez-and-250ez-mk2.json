@@ -1,0 +1,32 @@
+{
+  "name": "BT Theatre 250EZ (and 250EZ Mk2)",
+  "brand": "Briteq",
+  "category": "Dimmer",
+  "modes": [
+    {
+      "name": "1 Channel Dimmer",
+      "channels": 1
+    },
+    {
+      "name": "2 Channel Dimmer + Strobe",
+      "channels": 2
+    },
+    {
+      "name": "3 Channel Dimmer + Strobe + Focus",
+      "channels": 3
+    },
+    {
+      "name": "2 Channel Dimmer 16 bit",
+      "channels": 2
+    },
+    {
+      "name": "3 Channel Dimmer 16 bit + Strobe",
+      "channels": 3
+    },
+    {
+      "name": "4 Channel Dimmer 16 bit + Strobe + Focus",
+      "channels": 4
+    }
+  ],
+  "source": "qlcplus"
+}

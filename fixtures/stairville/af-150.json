@@ -1,0 +1,12 @@
+{
+  "name": "AF-150",
+  "brand": "Stairville",
+  "category": "Smoke",
+  "modes": [
+    {
+      "name": "1ch",
+      "channels": 1
+    }
+  ],
+  "source": "qlcplus"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Fog Storm (with FS-DMXT Timer Remote)",
+  "brand": "American DJ",
+  "category": "Smoke",
+  "modes": [
+    {
+      "name": "Fog Storm 1200HD",
+      "channels": 2
+    },
+    {
+      "name": "Fog Storm 1700HD",
+      "channels": 2
+    }
+  ],
+  "source": "qlcplus"
+}

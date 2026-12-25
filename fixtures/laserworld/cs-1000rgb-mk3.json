@@ -1,0 +1,12 @@
+{
+  "name": "CS-1000RGB Mk3",
+  "brand": "Laserworld",
+  "category": "Laser",
+  "modes": [
+    {
+      "name": "13 channel",
+      "channels": 13
+    }
+  ],
+  "source": "qlcplus"
+}

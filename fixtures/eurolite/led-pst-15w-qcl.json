@@ -1,0 +1,16 @@
+{
+  "name": "LED PST-15W QCL",
+  "brand": "Eurolite",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "6 ch",
+      "channels": 6
+    },
+    {
+      "name": "8 ch",
+      "channels": 8
+    }
+  ],
+  "source": "qlcplus"
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Robin T.5 Profile",
+  "brand": "Robe",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "CMY/RGB",
+      "channels": 49
+    },
+    {
+      "name": "Reduced CMY/RGB",
+      "channels": 33
+    },
+    {
+      "name": "R-G-B-A-Lime",
+      "channels": 53
+    }
+  ],
+  "source": "qlcplus"
+}

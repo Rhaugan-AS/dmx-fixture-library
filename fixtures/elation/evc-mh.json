@@ -1,0 +1,12 @@
+{
+  "name": "EVC MH",
+  "brand": "Elation",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "12-CH",
+      "channels": 12
+    }
+  ],
+  "source": "qlcplus"
+}

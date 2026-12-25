@@ -1,0 +1,12 @@
+{
+  "name": "ZQ-B370",
+  "brand": "U`King",
+  "category": "Laser",
+  "modes": [
+    {
+      "name": "Standard",
+      "channels": 7
+    }
+  ],
+  "source": "qlcplus"
+}

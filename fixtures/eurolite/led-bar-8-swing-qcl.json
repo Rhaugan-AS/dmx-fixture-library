@@ -1,0 +1,28 @@
+{
+  "name": "LED Bar 8 Swing QCL",
+  "brand": "Eurolite",
+  "category": "Pixel Bar",
+  "modes": [
+    {
+      "name": "49 Channel",
+      "channels": 49
+    },
+    {
+      "name": "27 Channel",
+      "channels": 27
+    },
+    {
+      "name": "23 Channel",
+      "channels": 23
+    },
+    {
+      "name": "12 Channel",
+      "channels": 12
+    },
+    {
+      "name": "8 Channel",
+      "channels": 8
+    }
+  ],
+  "source": "qlcplus"
+}

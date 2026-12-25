@@ -1,0 +1,12 @@
+{
+  "name": "Celeb LED 201 DMX",
+  "brand": "Kino Flo",
+  "category": "Dimmer",
+  "modes": [
+    {
+      "name": "DIM+CCT",
+      "channels": 2
+    }
+  ],
+  "source": "ofl"
+}

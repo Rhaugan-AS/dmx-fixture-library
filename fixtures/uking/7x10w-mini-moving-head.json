@@ -1,0 +1,16 @@
+{
+  "name": "7x10W Mini Moving Head",
+  "brand": "U`King",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "9 channel",
+      "channels": 9
+    },
+    {
+      "name": "14 channel",
+      "channels": 14
+    }
+  ],
+  "source": "qlcplus"
+}

@@ -1,0 +1,20 @@
+{
+  "name": "impression Spot One",
+  "brand": "GLP",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "normal-24ch",
+      "channels": 24
+    },
+    {
+      "name": "compress-20ch",
+      "channels": 20
+    },
+    {
+      "name": "extended-31ch",
+      "channels": 31
+    }
+  ],
+  "source": "ofl"
+}

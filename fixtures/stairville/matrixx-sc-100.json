@@ -1,0 +1,12 @@
+{
+  "name": "maTrixx SC-100",
+  "brand": "Stairville",
+  "category": "Scanner",
+  "modes": [
+    {
+      "name": "DMX",
+      "channels": 4
+    }
+  ],
+  "source": "ofl"
+}

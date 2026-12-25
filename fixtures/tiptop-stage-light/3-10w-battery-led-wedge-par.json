@@ -1,0 +1,12 @@
+{
+  "name": "3*10W Battery LED WEDGE PAR",
+  "brand": "TIPTOP Stage Light",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "7ch",
+      "channels": 7
+    }
+  ],
+  "source": "ofl"
+}

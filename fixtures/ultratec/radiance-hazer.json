@@ -1,0 +1,12 @@
+{
+  "name": "Radiance Hazer",
+  "brand": "Ultratec",
+  "category": "Hazer",
+  "modes": [
+    {
+      "name": "2ch",
+      "channels": 2
+    }
+  ],
+  "source": "ofl"
+}

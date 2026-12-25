@@ -1,0 +1,24 @@
+{
+  "name": "MAC 600",
+  "brand": "Martin",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "DMX1",
+      "channels": 10
+    },
+    {
+      "name": "DMX2",
+      "channels": 12
+    },
+    {
+      "name": "DMX3",
+      "channels": 12
+    },
+    {
+      "name": "DMX4",
+      "channels": 14
+    }
+  ],
+  "source": "ofl"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Nick NRG1201",
+  "brand": "DTS",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "20ch",
+      "channels": 20
+    }
+  ],
+  "source": "qlcplus"
+}

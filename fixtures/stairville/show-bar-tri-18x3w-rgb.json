@@ -1,0 +1,36 @@
+{
+  "name": "Show Bar Tri 18x3W RGB",
+  "brand": "Stairville",
+  "category": "Pixel Bar",
+  "modes": [
+    {
+      "name": "7-channel",
+      "channels": 7
+    },
+    {
+      "name": "2-channel",
+      "channels": 2
+    },
+    {
+      "name": "3-channel",
+      "channels": 3
+    },
+    {
+      "name": "5-channel",
+      "channels": 5
+    },
+    {
+      "name": "18-channel",
+      "channels": 18
+    },
+    {
+      "name": "27-channel",
+      "channels": 27
+    },
+    {
+      "name": "54-channel",
+      "channels": 54
+    }
+  ],
+  "source": "qlcplus"
+}

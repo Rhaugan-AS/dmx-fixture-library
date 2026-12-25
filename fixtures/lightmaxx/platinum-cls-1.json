@@ -1,0 +1,20 @@
+{
+  "name": "Platinum CLS-1",
+  "brand": "lightmaXX",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "6 channel",
+      "channels": 6
+    },
+    {
+      "name": "9 channel",
+      "channels": 9
+    },
+    {
+      "name": "15 channel",
+      "channels": 15
+    }
+  ],
+  "source": "qlcplus"
+}

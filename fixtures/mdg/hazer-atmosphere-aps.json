@@ -1,0 +1,12 @@
+{
+  "name": "Hazer ATMOSPHERE APS",
+  "brand": "MDG",
+  "category": "Hazer",
+  "modes": [
+    {
+      "name": "std",
+      "channels": 2
+    }
+  ],
+  "source": "ofl"
+}

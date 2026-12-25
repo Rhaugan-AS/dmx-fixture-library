@@ -1,0 +1,12 @@
+{
+  "name": "Spot 180 LED",
+  "brand": "AFX",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "16 channels",
+      "channels": 16
+    }
+  ],
+  "source": "qlcplus"
+}

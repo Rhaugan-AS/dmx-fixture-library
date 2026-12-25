@@ -1,0 +1,28 @@
+{
+  "name": "Mega TRIPAR Profile Plus",
+  "brand": "American DJ",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "Ch04",
+      "channels": 4
+    },
+    {
+      "name": "Ch05",
+      "channels": 5
+    },
+    {
+      "name": "Ch06",
+      "channels": 6
+    },
+    {
+      "name": "Ch09",
+      "channels": 9
+    },
+    {
+      "name": "Ch10",
+      "channels": 10
+    }
+  ],
+  "source": "ofl"
+}

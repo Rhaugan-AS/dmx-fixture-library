@@ -1,0 +1,20 @@
+{
+  "name": "MiniKolor",
+  "brand": "Starway",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "Stage 1",
+      "channels": 9
+    },
+    {
+      "name": "ARC 1",
+      "channels": 3
+    },
+    {
+      "name": "ARC 1+D",
+      "channels": 4
+    }
+  ],
+  "source": "qlcplus"
+}

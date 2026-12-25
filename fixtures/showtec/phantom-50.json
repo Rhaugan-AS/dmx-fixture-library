@@ -1,0 +1,16 @@
+{
+  "name": "Phantom 50",
+  "brand": "Showtec",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "13ch - Advanced",
+      "channels": 13
+    },
+    {
+      "name": "8ch - Basic",
+      "channels": 8
+    }
+  ],
+  "source": "qlcplus"
+}

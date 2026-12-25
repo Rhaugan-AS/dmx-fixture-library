@@ -1,0 +1,16 @@
+{
+  "name": "Shark Wash One",
+  "brand": "Showtec",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "7 Channel",
+      "channels": 7
+    },
+    {
+      "name": "16 Channel",
+      "channels": 16
+    }
+  ],
+  "source": "qlcplus"
+}

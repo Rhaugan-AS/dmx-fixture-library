@@ -1,0 +1,12 @@
+{
+  "name": "SF-1500",
+  "brand": "Stairville",
+  "category": "Smoke",
+  "modes": [
+    {
+      "name": "Normal",
+      "channels": 4
+    }
+  ],
+  "source": "qlcplus"
+}

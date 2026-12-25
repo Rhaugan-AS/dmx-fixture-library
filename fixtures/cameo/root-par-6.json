@@ -1,0 +1,64 @@
+{
+  "name": "ROOT PAR 6",
+  "brand": "cameo",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "2ch",
+      "channels": 2
+    },
+    {
+      "name": "4ch1",
+      "channels": 4
+    },
+    {
+      "name": "4ch2",
+      "channels": 4
+    },
+    {
+      "name": "5ch",
+      "channels": 5
+    },
+    {
+      "name": "6ch",
+      "channels": 6
+    },
+    {
+      "name": "8ch",
+      "channels": 8
+    },
+    {
+      "name": "11ch",
+      "channels": 11
+    },
+    {
+      "name": "D3ch",
+      "channels": 3
+    },
+    {
+      "name": "D5ch1",
+      "channels": 5
+    },
+    {
+      "name": "D5ch2",
+      "channels": 5
+    },
+    {
+      "name": "D6ch",
+      "channels": 6
+    },
+    {
+      "name": "D7ch",
+      "channels": 7
+    },
+    {
+      "name": "D9ch",
+      "channels": 9
+    },
+    {
+      "name": "D12ch",
+      "channels": 12
+    }
+  ],
+  "source": "ofl"
+}

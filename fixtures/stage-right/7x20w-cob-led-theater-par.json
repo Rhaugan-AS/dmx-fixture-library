@@ -1,0 +1,12 @@
+{
+  "name": "7x20W COB LED Theater PAR",
+  "brand": "Stage Right",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "Default",
+      "channels": 4
+    }
+  ],
+  "source": "qlcplus"
+}

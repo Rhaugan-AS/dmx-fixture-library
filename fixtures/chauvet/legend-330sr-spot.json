@@ -1,0 +1,16 @@
+{
+  "name": "Legend 330SR Spot",
+  "brand": "Chauvet",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "21 channel",
+      "channels": 21
+    },
+    {
+      "name": "27 channel",
+      "channels": 27
+    }
+  ],
+  "source": "qlcplus"
+}

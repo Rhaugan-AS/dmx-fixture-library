@@ -1,0 +1,16 @@
+{
+  "name": "Panther 70",
+  "brand": "BeamZ",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "16 Bits",
+      "channels": 11
+    },
+    {
+      "name": "8 Bits",
+      "channels": 9
+    }
+  ],
+  "source": "qlcplus"
+}

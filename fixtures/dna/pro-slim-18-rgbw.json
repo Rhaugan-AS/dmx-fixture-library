@@ -1,0 +1,20 @@
+{
+  "name": "PRO SLIM 18 RGBW",
+  "brand": "DNA",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "7 Channels",
+      "channels": 6
+    },
+    {
+      "name": "5 Channels",
+      "channels": 5
+    },
+    {
+      "name": "4 Channels",
+      "channels": 4
+    }
+  ],
+  "source": "qlcplus"
+}

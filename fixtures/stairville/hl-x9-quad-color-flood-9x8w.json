@@ -1,0 +1,20 @@
+{
+  "name": "HL-x9 Quad Color Flood 9x8W",
+  "brand": "Stairville",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "4 Channels",
+      "channels": 4
+    },
+    {
+      "name": "6 channels",
+      "channels": 6
+    },
+    {
+      "name": "8 channels",
+      "channels": 8
+    }
+  ],
+  "source": "qlcplus"
+}

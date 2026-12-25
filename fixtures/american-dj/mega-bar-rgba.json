@@ -1,0 +1,36 @@
+{
+  "name": "Mega Bar RGBA",
+  "brand": "American DJ",
+  "category": "Pixel Bar",
+  "modes": [
+    {
+      "name": "4ch",
+      "channels": 4
+    },
+    {
+      "name": "6ch",
+      "channels": 6
+    },
+    {
+      "name": "7ch",
+      "channels": 7
+    },
+    {
+      "name": "9ch",
+      "channels": 9
+    },
+    {
+      "name": "10ch",
+      "channels": 10
+    },
+    {
+      "name": "18ch",
+      "channels": 18
+    },
+    {
+      "name": "34ch",
+      "channels": 34
+    }
+  ],
+  "source": "ofl"
+}

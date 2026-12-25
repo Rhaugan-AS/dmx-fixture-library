@@ -1,0 +1,16 @@
+{
+  "name": "StadiumBlower",
+  "brand": "MagicFX",
+  "category": "Effect",
+  "modes": [
+    {
+      "name": "Standard",
+      "channels": 3
+    },
+    {
+      "name": "Extended",
+      "channels": 4
+    }
+  ],
+  "source": "qlcplus"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "SUPERBAT LED 72",
+  "brand": "Mark",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "6ch",
+      "channels": 6
+    },
+    {
+      "name": "10ch",
+      "channels": 10
+    }
+  ],
+  "source": "ofl"
+}

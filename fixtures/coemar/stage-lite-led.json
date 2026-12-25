@@ -1,0 +1,24 @@
+{
+  "name": "Stage Lite LED",
+  "brand": "Coemar",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "Global",
+      "channels": 12
+    },
+    {
+      "name": "Zone",
+      "channels": 16
+    },
+    {
+      "name": "Line",
+      "channels": 20
+    },
+    {
+      "name": "Frames",
+      "channels": 32
+    }
+  ],
+  "source": "qlcplus"
+}

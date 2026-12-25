@@ -1,0 +1,12 @@
+{
+  "name": "SlimSTRIP UV-18 IRC",
+  "brand": "Chauvet",
+  "category": "Pixel Bar",
+  "modes": [
+    {
+      "name": "3 channel",
+      "channels": 3
+    }
+  ],
+  "source": "qlcplus"
+}

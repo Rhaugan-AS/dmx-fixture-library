@@ -1,0 +1,20 @@
+{
+  "name": "Moving-FX Bar",
+  "brand": "Mac Mah",
+  "category": "Other",
+  "modes": [
+    {
+      "name": "4 Channel",
+      "channels": 4
+    },
+    {
+      "name": "26 Channel",
+      "channels": 26
+    },
+    {
+      "name": "46 Channel",
+      "channels": 46
+    }
+  ],
+  "source": "qlcplus"
+}

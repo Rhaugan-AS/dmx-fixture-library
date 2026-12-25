@@ -1,0 +1,24 @@
+{
+  "name": "OBY 5",
+  "brand": "Geni",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "14 Channe (CH1 On / 16bit Off)",
+      "channels": 14
+    },
+    {
+      "name": "16 Channel (CH1 On / 16bit On)",
+      "channels": 16
+    },
+    {
+      "name": "16 Channel (CH1 Off / 16bit On)",
+      "channels": 16
+    },
+    {
+      "name": "14 Channel (CH1 Off / 16bit Off)",
+      "channels": 14
+    }
+  ],
+  "source": "qlcplus"
+}

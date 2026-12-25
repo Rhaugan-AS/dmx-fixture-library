@@ -1,0 +1,16 @@
+{
+  "name": "Oxygen",
+  "brand": "Acme",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "17 Channel",
+      "channels": 17
+    },
+    {
+      "name": "37 Channel",
+      "channels": 37
+    }
+  ],
+  "source": "qlcplus"
+}

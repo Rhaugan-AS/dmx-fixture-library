@@ -1,0 +1,20 @@
+{
+  "name": "MagicPanel 602",
+  "brand": "Ayrton",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "20ch",
+      "channels": 20
+    },
+    {
+      "name": "18ch",
+      "channels": 18
+    },
+    {
+      "name": "160ch",
+      "channels": 160
+    }
+  ],
+  "source": "qlcplus"
+}

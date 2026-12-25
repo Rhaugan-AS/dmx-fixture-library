@@ -1,0 +1,12 @@
+{
+  "name": "Galaxian Sky",
+  "brand": "American DJ",
+  "category": "Laser",
+  "modes": [
+    {
+      "name": "DMX Mode",
+      "channels": 5
+    }
+  ],
+  "source": "qlcplus"
+}

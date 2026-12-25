@@ -1,0 +1,12 @@
+{
+  "name": "MH-660",
+  "brand": "Futurelight",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Default",
+      "channels": 16
+    }
+  ],
+  "source": "qlcplus"
+}

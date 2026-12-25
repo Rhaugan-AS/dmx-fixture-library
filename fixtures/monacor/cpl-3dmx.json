@@ -1,0 +1,12 @@
+{
+  "name": "CPL-3DMX",
+  "brand": "Monacor",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "Default mode",
+      "channels": 4
+    }
+  ],
+  "source": "qlcplus"
+}

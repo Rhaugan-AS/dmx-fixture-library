@@ -1,0 +1,16 @@
+{
+  "name": "Gobo Scanner 80",
+  "brand": "cameo",
+  "category": "Scanner",
+  "modes": [
+    {
+      "name": "12ch",
+      "channels": 12
+    },
+    {
+      "name": "9ch",
+      "channels": 9
+    }
+  ],
+  "source": "ofl"
+}

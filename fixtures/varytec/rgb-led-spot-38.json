@@ -1,0 +1,12 @@
+{
+  "name": "RGB LED Spot 38",
+  "brand": "Varytec",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "Default",
+      "channels": 4
+    }
+  ],
+  "source": "qlcplus"
+}

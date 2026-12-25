@@ -1,0 +1,28 @@
+{
+  "name": "Microbar Quad System",
+  "brand": "Equinox",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "4 channel",
+      "channels": 4
+    },
+    {
+      "name": "6 channel",
+      "channels": 6
+    },
+    {
+      "name": "10 channel",
+      "channels": 10
+    },
+    {
+      "name": "16 channel",
+      "channels": 16
+    },
+    {
+      "name": "18 channel",
+      "channels": 18
+    }
+  ],
+  "source": "qlcplus"
+}

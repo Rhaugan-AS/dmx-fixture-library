@@ -1,0 +1,16 @@
+{
+  "name": "Precision DMX",
+  "brand": "Gantom",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "3ch",
+      "channels": 3
+    },
+    {
+      "name": "7ch",
+      "channels": 7
+    }
+  ],
+  "source": "ofl"
+}

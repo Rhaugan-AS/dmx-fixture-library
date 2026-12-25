@@ -1,0 +1,24 @@
+{
+  "name": "18P HEX IP",
+  "brand": "American DJ",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "6ch",
+      "channels": 6
+    },
+    {
+      "name": "7ch",
+      "channels": 7
+    },
+    {
+      "name": "8ch",
+      "channels": 8
+    },
+    {
+      "name": "13ch",
+      "channels": 13
+    }
+  ],
+  "source": "ofl"
+}

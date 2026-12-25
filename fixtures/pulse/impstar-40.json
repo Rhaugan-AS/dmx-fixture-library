@@ -1,0 +1,16 @@
+{
+  "name": "Impstar 40",
+  "brand": "Pulse",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "16 Channel",
+      "channels": 16
+    },
+    {
+      "name": "21 Channel",
+      "channels": 21
+    }
+  ],
+  "source": "qlcplus"
+}

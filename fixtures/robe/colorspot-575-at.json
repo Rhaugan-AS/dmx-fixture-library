@@ -1,0 +1,24 @@
+{
+  "name": "ColorSpot 575 AT",
+  "brand": "Robe",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "1 - 27-Channel",
+      "channels": 27
+    },
+    {
+      "name": "2 - 19-Channel",
+      "channels": 19
+    },
+    {
+      "name": "3 - 29-Channel",
+      "channels": 29
+    },
+    {
+      "name": "4 - 21-Channel",
+      "channels": 21
+    }
+  ],
+  "source": "qlcplus"
+}

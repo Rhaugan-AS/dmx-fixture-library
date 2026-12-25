@@ -1,0 +1,12 @@
+{
+  "name": "Explorer 250 Wash",
+  "brand": "Showtec",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "16ch",
+      "channels": 16
+    }
+  ],
+  "source": "ofl"
+}

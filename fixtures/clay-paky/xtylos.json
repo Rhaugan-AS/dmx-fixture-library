@@ -1,0 +1,12 @@
+{
+  "name": "Xtylos",
+  "brand": "Clay Paky",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Standard",
+      "channels": 31
+    }
+  ],
+  "source": "qlcplus"
+}

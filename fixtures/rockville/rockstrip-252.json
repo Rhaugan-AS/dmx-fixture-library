@@ -1,0 +1,28 @@
+{
+  "name": "Rockstrip 252",
+  "brand": "Rockville",
+  "category": "Pixel Bar",
+  "modes": [
+    {
+      "name": "3 Channel",
+      "channels": 3
+    },
+    {
+      "name": "4 Channel",
+      "channels": 4
+    },
+    {
+      "name": "7 Channel",
+      "channels": 7
+    },
+    {
+      "name": "24 Channel",
+      "channels": 24
+    },
+    {
+      "name": "28 Channel",
+      "channels": 28
+    }
+  ],
+  "source": "qlcplus"
+}

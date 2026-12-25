@@ -1,0 +1,44 @@
+{
+  "name": "Nova P300c",
+  "brand": "Aputure",
+  "category": "Dimmer",
+  "modes": [
+    {
+      "name": "CCT&RGB",
+      "channels": 7
+    },
+    {
+      "name": "CCT",
+      "channels": 3
+    },
+    {
+      "name": "CCT&HSI",
+      "channels": 6
+    },
+    {
+      "name": "GEL",
+      "channels": 5
+    },
+    {
+      "name": "HSI",
+      "channels": 3
+    },
+    {
+      "name": "Source",
+      "channels": 2
+    },
+    {
+      "name": "RGB",
+      "channels": 4
+    },
+    {
+      "name": "X-Y",
+      "channels": 3
+    },
+    {
+      "name": "Effect",
+      "channels": 10
+    }
+  ],
+  "source": "ofl"
+}

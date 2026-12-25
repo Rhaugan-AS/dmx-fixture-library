@@ -1,0 +1,20 @@
+{
+  "name": "LEDko FullSpectrum 6",
+  "brand": "Coemar",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "16 Channel",
+      "channels": 16
+    },
+    {
+      "name": "7 Channel",
+      "channels": 7
+    },
+    {
+      "name": "1 Channel",
+      "channels": 1
+    }
+  ],
+  "source": "qlcplus"
+}

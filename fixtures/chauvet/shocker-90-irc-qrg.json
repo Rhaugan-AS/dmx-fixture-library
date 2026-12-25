@@ -1,0 +1,20 @@
+{
+  "name": "Shocker 90 IRC QRG",
+  "brand": "Chauvet",
+  "category": "Strobe",
+  "modes": [
+    {
+      "name": "8 Channel mode",
+      "channels": 8
+    },
+    {
+      "name": "5 Channel mode",
+      "channels": 5
+    },
+    {
+      "name": "2 Channel mode",
+      "channels": 2
+    }
+  ],
+  "source": "qlcplus"
+}

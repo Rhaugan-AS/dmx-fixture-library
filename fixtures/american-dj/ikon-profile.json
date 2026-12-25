@@ -1,0 +1,12 @@
+{
+  "name": "Ikon Profile",
+  "brand": "American DJ",
+  "category": "Other",
+  "modes": [
+    {
+      "name": "Default",
+      "channels": 3
+    }
+  ],
+  "source": "qlcplus"
+}

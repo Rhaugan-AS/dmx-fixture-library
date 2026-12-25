@@ -1,0 +1,16 @@
+{
+  "name": "Max Bar 28 RGB",
+  "brand": "Solena",
+  "category": "Pixel Bar",
+  "modes": [
+    {
+      "name": "6 Channel",
+      "channels": 6
+    },
+    {
+      "name": "24 Channel",
+      "channels": 24
+    }
+  ],
+  "source": "qlcplus"
+}

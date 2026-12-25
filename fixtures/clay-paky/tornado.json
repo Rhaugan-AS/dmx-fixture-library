@@ -1,0 +1,12 @@
+{
+  "name": "Tornado",
+  "brand": "Clay Paky",
+  "category": "Scanner",
+  "modes": [
+    {
+      "name": "Standard",
+      "channels": 8
+    }
+  ],
+  "source": "qlcplus"
+}

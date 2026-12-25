@@ -1,0 +1,40 @@
+{
+  "name": "Gigabar",
+  "brand": "Equinox",
+  "category": "Stand",
+  "modes": [
+    {
+      "name": "3ch",
+      "channels": 3
+    },
+    {
+      "name": "4ch",
+      "channels": 4
+    },
+    {
+      "name": "5ch",
+      "channels": 5
+    },
+    {
+      "name": "6ch",
+      "channels": 6
+    },
+    {
+      "name": "7ch",
+      "channels": 7
+    },
+    {
+      "name": "8ch",
+      "channels": 8
+    },
+    {
+      "name": "12ch",
+      "channels": 12
+    },
+    {
+      "name": "17ch",
+      "channels": 17
+    }
+  ],
+  "source": "ofl"
+}

@@ -1,0 +1,28 @@
+{
+  "name": "Lo-Pro CSI",
+  "brand": "Blizzard Lighting",
+  "category": "Effect",
+  "modes": [
+    {
+      "name": "5 Channel",
+      "channels": 5
+    },
+    {
+      "name": "4 Channel",
+      "channels": 4
+    },
+    {
+      "name": "3 Channel",
+      "channels": 3
+    },
+    {
+      "name": "2 Channel",
+      "channels": 2
+    },
+    {
+      "name": "1 Channel",
+      "channels": 1
+    }
+  ],
+  "source": "qlcplus"
+}

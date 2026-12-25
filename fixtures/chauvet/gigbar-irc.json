@@ -1,0 +1,20 @@
+{
+  "name": "GigBar IRC",
+  "brand": "Chauvet",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "20 Channels",
+      "channels": 20
+    },
+    {
+      "name": "9 Channels",
+      "channels": 9
+    },
+    {
+      "name": "3 Channels",
+      "channels": 3
+    }
+  ],
+  "source": "qlcplus"
+}

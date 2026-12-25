@@ -1,0 +1,12 @@
+{
+  "name": "LEDSTROB400",
+  "brand": "Involight",
+  "category": "Strobe",
+  "modes": [
+    {
+      "name": "Basic",
+      "channels": 3
+    }
+  ],
+  "source": "qlcplus"
+}

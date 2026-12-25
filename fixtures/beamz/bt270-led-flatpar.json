@@ -1,0 +1,12 @@
+{
+  "name": "BT270 LED FlatPAR",
+  "brand": "BeamZ",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "8 Channel",
+      "channels": 8
+    }
+  ],
+  "source": "qlcplus"
+}

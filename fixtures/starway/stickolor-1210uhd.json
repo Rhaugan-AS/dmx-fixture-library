@@ -1,0 +1,28 @@
+{
+  "name": "SticKolor 1210UHD",
+  "brand": "Starway",
+  "category": "Pixel Bar",
+  "modes": [
+    {
+      "name": "6ch",
+      "channels": 6
+    },
+    {
+      "name": "8ch",
+      "channels": 8
+    },
+    {
+      "name": "10ch",
+      "channels": 10
+    },
+    {
+      "name": "72ch",
+      "channels": 72
+    },
+    {
+      "name": "76ch",
+      "channels": 76
+    }
+  ],
+  "source": "ofl"
+}

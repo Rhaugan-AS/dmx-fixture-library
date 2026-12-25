@@ -1,0 +1,12 @@
+{
+  "name": "Disco Ball",
+  "brand": "VR Stage Lighting",
+  "category": "Effect",
+  "modes": [
+    {
+      "name": "1ch",
+      "channels": 1
+    }
+  ],
+  "source": "ofl"
+}

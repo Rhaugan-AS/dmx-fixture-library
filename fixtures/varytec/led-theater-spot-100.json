@@ -1,0 +1,16 @@
+{
+  "name": "LED Theater Spot 100",
+  "brand": "Varytec",
+  "category": "Dimmer",
+  "modes": [
+    {
+      "name": "1ch",
+      "channels": 1
+    },
+    {
+      "name": "2ch",
+      "channels": 2
+    }
+  ],
+  "source": "ofl"
+}

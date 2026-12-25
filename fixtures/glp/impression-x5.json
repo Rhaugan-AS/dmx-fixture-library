@@ -1,0 +1,32 @@
+{
+  "name": "Impression X5",
+  "brand": "GLP",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "M1 Basic",
+      "channels": 24
+    },
+    {
+      "name": "M2 Normal",
+      "channels": 35
+    },
+    {
+      "name": "M3 Segments",
+      "channels": 41
+    },
+    {
+      "name": "M4 Multipix Advanced",
+      "channels": 89
+    },
+    {
+      "name": "M5 Multipix Compressed RGB",
+      "channels": 70
+    },
+    {
+      "name": "M6 Multipix Compressed RGBL",
+      "channels": 89
+    }
+  ],
+  "source": "qlcplus"
+}

@@ -1,0 +1,44 @@
+{
+  "name": "ColorSource Fresnel V MAX",
+  "brand": "ETC",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "Standard",
+      "channels": 7
+    },
+    {
+      "name": "Direct",
+      "channels": 9
+    },
+    {
+      "name": "1 Channel",
+      "channels": 1
+    },
+    {
+      "name": "RGB",
+      "channels": 4
+    },
+    {
+      "name": "6 Channel",
+      "channels": 6
+    },
+    {
+      "name": "Studio",
+      "channels": 8
+    },
+    {
+      "name": "Standard 16-bit",
+      "channels": 12
+    },
+    {
+      "name": "Direct 16-bit",
+      "channels": 16
+    },
+    {
+      "name": "Studio 16-bit",
+      "channels": 10
+    }
+  ],
+  "source": "qlcplus"
+}

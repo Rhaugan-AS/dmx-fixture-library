@@ -1,0 +1,32 @@
+{
+  "name": "Orion Link V2",
+  "brand": "Lanta",
+  "category": "Pixel Bar",
+  "modes": [
+    {
+      "name": "2 Channel",
+      "channels": 2
+    },
+    {
+      "name": "3 Channel",
+      "channels": 3
+    },
+    {
+      "name": "4 Channel",
+      "channels": 4
+    },
+    {
+      "name": "7 Channel",
+      "channels": 7
+    },
+    {
+      "name": "14 Channel",
+      "channels": 14
+    },
+    {
+      "name": "26 Channel",
+      "channels": 26
+    }
+  ],
+  "source": "qlcplus"
+}

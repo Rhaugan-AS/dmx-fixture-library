@@ -1,0 +1,16 @@
+{
+  "name": "Spherion Tri LED",
+  "brand": "American DJ",
+  "category": "Effect",
+  "modes": [
+    {
+      "name": "1 Ch. [Default]",
+      "channels": 1
+    },
+    {
+      "name": "3 Ch",
+      "channels": 3
+    }
+  ],
+  "source": "qlcplus"
+}

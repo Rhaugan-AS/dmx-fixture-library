@@ -1,0 +1,16 @@
+{
+  "name": "Iowa 70",
+  "brand": "Audibax",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Basic",
+      "channels": 9
+    },
+    {
+      "name": "Advanced",
+      "channels": 14
+    }
+  ],
+  "source": "qlcplus"
+}

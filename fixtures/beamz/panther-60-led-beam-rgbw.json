@@ -1,0 +1,12 @@
+{
+  "name": "Panther 60 LED Beam RGBW",
+  "brand": "BeamZ",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "14 Channel",
+      "channels": 14
+    }
+  ],
+  "source": "qlcplus"
+}

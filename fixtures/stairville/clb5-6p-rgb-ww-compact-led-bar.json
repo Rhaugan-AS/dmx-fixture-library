@@ -1,0 +1,28 @@
+{
+  "name": "CLB5 6P RGB WW Compact LED Bar",
+  "brand": "Stairville",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "4 Channel",
+      "channels": 4
+    },
+    {
+      "name": "6 Channel",
+      "channels": 6
+    },
+    {
+      "name": "8 Channel",
+      "channels": 8
+    },
+    {
+      "name": "24 Channel",
+      "channels": 24
+    },
+    {
+      "name": "26 Channel",
+      "channels": 26
+    }
+  ],
+  "source": "qlcplus"
+}

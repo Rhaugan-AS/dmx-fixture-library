@@ -1,0 +1,28 @@
+{
+  "name": "ZQ06122 9-Eye COB Matrix",
+  "brand": "U`King",
+  "category": "Pixel Bar",
+  "modes": [
+    {
+      "name": "4 Channel",
+      "channels": 4
+    },
+    {
+      "name": "6 Channel",
+      "channels": 6
+    },
+    {
+      "name": "9 Channel",
+      "channels": 9
+    },
+    {
+      "name": "36 Channel",
+      "channels": 36
+    },
+    {
+      "name": "38 Channel",
+      "channels": 38
+    }
+  ],
+  "source": "qlcplus"
+}

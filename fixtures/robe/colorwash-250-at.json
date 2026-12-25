@@ -1,0 +1,24 @@
+{
+  "name": "ColorWash 250 AT",
+  "brand": "Robe",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Mode 1",
+      "channels": 18
+    },
+    {
+      "name": "Mode 2",
+      "channels": 16
+    },
+    {
+      "name": "Mode 3",
+      "channels": 20
+    },
+    {
+      "name": "Mode 4",
+      "channels": 18
+    }
+  ],
+  "source": "qlcplus"
+}

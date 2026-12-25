@@ -1,0 +1,16 @@
+{
+  "name": "CromoSpot300",
+  "brand": "Prolights",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Person2",
+      "channels": 11
+    },
+    {
+      "name": "Person1",
+      "channels": 14
+    }
+  ],
+  "source": "qlcplus"
+}

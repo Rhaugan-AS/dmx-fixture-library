@@ -1,0 +1,16 @@
+{
+  "name": "Studio Beam",
+  "brand": "High End Systems",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Flat Protocol",
+      "channels": 15
+    },
+    {
+      "name": "Standard Protocol",
+      "channels": 16
+    }
+  ],
+  "source": "qlcplus"
+}

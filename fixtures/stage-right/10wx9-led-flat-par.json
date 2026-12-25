@@ -1,0 +1,12 @@
+{
+  "name": "10Wx9 LED Flat PAR",
+  "brand": "Stage Right",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "Default",
+      "channels": 8
+    }
+  ],
+  "source": "qlcplus"
+}

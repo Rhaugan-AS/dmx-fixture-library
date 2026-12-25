@@ -1,0 +1,12 @@
+{
+  "name": "400 RGB",
+  "brand": "Ibiza",
+  "category": "Laser",
+  "modes": [
+    {
+      "name": "13 Channel",
+      "channels": 13
+    }
+  ],
+  "source": "qlcplus"
+}

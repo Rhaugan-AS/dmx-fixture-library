@@ -1,0 +1,16 @@
+{
+  "name": "40W Beam Spot Light RGBW",
+  "brand": "HSL",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "7ch",
+      "channels": 7
+    },
+    {
+      "name": "11ch",
+      "channels": 11
+    }
+  ],
+  "source": "ofl"
+}

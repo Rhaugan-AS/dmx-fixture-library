@@ -1,0 +1,16 @@
+{
+  "name": "IQ 28x12 Wash",
+  "brand": "FOS Technologies",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "19 Channel",
+      "channels": 19
+    },
+    {
+      "name": "35 Channel",
+      "channels": 35
+    }
+  ],
+  "source": "qlcplus"
+}

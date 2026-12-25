@@ -1,0 +1,24 @@
+{
+  "name": "BEAM-40 WS/RGBW",
+  "brand": "IMG Stageline",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "WS - 7 Channel",
+      "channels": 7
+    },
+    {
+      "name": "WS - 9 Channel",
+      "channels": 9
+    },
+    {
+      "name": "RGBW - 11 Channel",
+      "channels": 11
+    },
+    {
+      "name": "RGBW - 13 Channel",
+      "channels": 13
+    }
+  ],
+  "source": "qlcplus"
+}

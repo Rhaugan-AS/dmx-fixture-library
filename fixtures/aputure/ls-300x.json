@@ -1,0 +1,12 @@
+{
+  "name": "LS 300x",
+  "brand": "Aputure",
+  "category": "Dimmer",
+  "modes": [
+    {
+      "name": "Default",
+      "channels": 6
+    }
+  ],
+  "source": "ofl"
+}

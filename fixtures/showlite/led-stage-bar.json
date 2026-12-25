@@ -1,0 +1,32 @@
+{
+  "name": "LED Stage Bar",
+  "brand": "Showlite",
+  "category": "Pixel Bar",
+  "modes": [
+    {
+      "name": "26 Channel",
+      "channels": 26
+    },
+    {
+      "name": "24 Channel",
+      "channels": 24
+    },
+    {
+      "name": "14 Channel",
+      "channels": 14
+    },
+    {
+      "name": "8 Channel",
+      "channels": 8
+    },
+    {
+      "name": "5 Channel",
+      "channels": 5
+    },
+    {
+      "name": "3 Channel",
+      "channels": 3
+    }
+  ],
+  "source": "qlcplus"
+}

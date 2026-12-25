@@ -1,0 +1,12 @@
+{
+  "name": "6 Spot",
+  "brand": "Chauvet",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "Standard",
+      "channels": 8
+    }
+  ],
+  "source": "qlcplus"
+}

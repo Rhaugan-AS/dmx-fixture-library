@@ -1,0 +1,16 @@
+{
+  "name": "Focus Spot Three Z",
+  "brand": "American DJ",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "18 Channel",
+      "channels": 18
+    },
+    {
+      "name": "21 Channel",
+      "channels": 21
+    }
+  ],
+  "source": "qlcplus"
+}

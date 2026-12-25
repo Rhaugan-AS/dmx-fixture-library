@@ -1,0 +1,20 @@
+{
+  "name": "Movelight",
+  "brand": "Nicols",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "Auto",
+      "channels": 2
+    },
+    {
+      "name": "Simple",
+      "channels": 3
+    },
+    {
+      "name": "Full",
+      "channels": 5
+    }
+  ],
+  "source": "qlcplus"
+}

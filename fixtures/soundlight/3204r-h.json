@@ -1,0 +1,12 @@
+{
+  "name": "3204R-H",
+  "brand": "SoundLight",
+  "category": "Dimmer",
+  "modes": [
+    {
+      "name": "Relay control",
+      "channels": 4
+    }
+  ],
+  "source": "ofl"
+}

@@ -1,0 +1,24 @@
+{
+  "name": "BT-W07L12",
+  "brand": "Briteq",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "16 channel mode",
+      "channels": 16
+    },
+    {
+      "name": "12 channel mode",
+      "channels": 12
+    },
+    {
+      "name": "9 channel mode",
+      "channels": 9
+    },
+    {
+      "name": "28 channel mode",
+      "channels": 28
+    }
+  ],
+  "source": "qlcplus"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "LED Moving Head Mini Beam 18x3W RGB CREE",
+  "brand": "Flash-Butrym",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Full, 11 channel",
+      "channels": 11
+    }
+  ],
+  "source": "qlcplus"
+}

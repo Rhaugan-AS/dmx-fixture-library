@@ -1,0 +1,36 @@
+{
+  "name": "EclPar IPMFC",
+  "brand": "Prolights",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "Uno",
+      "channels": 1
+    },
+    {
+      "name": "Duo",
+      "channels": 2
+    },
+    {
+      "name": "Basic",
+      "channels": 5
+    },
+    {
+      "name": "Basic_16bit",
+      "channels": 10
+    },
+    {
+      "name": "Standard",
+      "channels": 9
+    },
+    {
+      "name": "Extended",
+      "channels": 12
+    },
+    {
+      "name": "Advanced",
+      "channels": 18
+    }
+  ],
+  "source": "qlcplus"
+}

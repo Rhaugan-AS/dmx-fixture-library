@@ -1,0 +1,16 @@
+{
+  "name": "LB Hex Unplugged",
+  "brand": "Blizzard Lighting",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "8 Channel",
+      "channels": 8
+    },
+    {
+      "name": "13 Channel",
+      "channels": 13
+    }
+  ],
+  "source": "qlcplus"
+}

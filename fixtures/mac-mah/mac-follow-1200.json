@@ -1,0 +1,12 @@
+{
+  "name": "Mac Follow 1200",
+  "brand": "Mac Mah",
+  "category": "Scanner",
+  "modes": [
+    {
+      "name": "Default",
+      "channels": 4
+    }
+  ],
+  "source": "qlcplus"
+}

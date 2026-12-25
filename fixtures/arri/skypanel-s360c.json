@@ -1,0 +1,68 @@
+{
+  "name": "Skypanel S360C",
+  "brand": "ARRI",
+  "category": "Dimmer",
+  "modes": [
+    {
+      "name": "P01",
+      "channels": 12
+    },
+    {
+      "name": "P02",
+      "channels": 7
+    },
+    {
+      "name": "P03",
+      "channels": 10
+    },
+    {
+      "name": "P04",
+      "channels": 9
+    },
+    {
+      "name": "P05",
+      "channels": 7
+    },
+    {
+      "name": "P06",
+      "channels": 20
+    },
+    {
+      "name": "P07",
+      "channels": 10
+    },
+    {
+      "name": "P08",
+      "channels": 16
+    },
+    {
+      "name": "P09",
+      "channels": 14
+    },
+    {
+      "name": "P10",
+      "channels": 10
+    },
+    {
+      "name": "P11",
+      "channels": 18
+    },
+    {
+      "name": "P12",
+      "channels": 9
+    },
+    {
+      "name": "P13",
+      "channels": 14
+    },
+    {
+      "name": "P14",
+      "channels": 14
+    },
+    {
+      "name": "P15",
+      "channels": 10
+    }
+  ],
+  "source": "ofl"
+}

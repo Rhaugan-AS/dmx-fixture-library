@@ -1,0 +1,20 @@
+{
+  "name": "XL 700 Spot (PR-2705)",
+  "brand": "PR LIGHTING",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Short",
+      "channels": 20
+    },
+    {
+      "name": "Standard",
+      "channels": 24
+    },
+    {
+      "name": "Extended",
+      "channels": 31
+    }
+  ],
+  "source": "qlcplus"
+}

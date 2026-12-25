@@ -1,0 +1,32 @@
+{
+  "name": "Idea BEAM 300",
+  "brand": "SGM",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Standard v1.1",
+      "channels": 19
+    },
+    {
+      "name": "Base v1.1",
+      "channels": 17
+    },
+    {
+      "name": "Extended v1.1",
+      "channels": 27
+    },
+    {
+      "name": "Standard v1.0",
+      "channels": 18
+    },
+    {
+      "name": "Base v1.0",
+      "channels": 16
+    },
+    {
+      "name": "Extended v1.0",
+      "channels": 26
+    }
+  ],
+  "source": "qlcplus"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Inno Color Beam Quad 7",
+  "brand": "American DJ",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "1 channel mode",
+      "channels": 1
+    },
+    {
+      "name": "13 Channels mode",
+      "channels": 13
+    }
+  ],
+  "source": "qlcplus"
+}

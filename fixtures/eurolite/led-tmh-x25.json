@@ -1,0 +1,16 @@
+{
+  "name": "LED TMH-X25",
+  "brand": "Eurolite",
+  "category": "Matrix",
+  "modes": [
+    {
+      "name": "Standard",
+      "channels": 16
+    },
+    {
+      "name": "Map",
+      "channels": 116
+    }
+  ],
+  "source": "ofl"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "XS 400",
+  "brand": "American DJ",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "16ch",
+      "channels": 16
+    },
+    {
+      "name": "18ch",
+      "channels": 18
+    }
+  ],
+  "source": "ofl"
+}

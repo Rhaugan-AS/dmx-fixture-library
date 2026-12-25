@@ -1,0 +1,12 @@
+{
+  "name": "LED Techno Strobe RGB",
+  "brand": "Chauvet",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "6 channel",
+      "channels": 6
+    }
+  ],
+  "source": "qlcplus"
+}

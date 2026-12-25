@@ -1,0 +1,16 @@
+{
+  "name": "MaxKolor 18",
+  "brand": "Starway",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "16 Bit",
+      "channels": 11
+    },
+    {
+      "name": "8 Bit",
+      "channels": 9
+    }
+  ],
+  "source": "qlcplus"
+}

@@ -1,0 +1,96 @@
+{
+  "name": "P3 Color",
+  "brand": "Fiilex",
+  "category": "Dimmer",
+  "modes": [
+    {
+      "name": "M01",
+      "channels": 6
+    },
+    {
+      "name": "M02",
+      "channels": 6
+    },
+    {
+      "name": "M03",
+      "channels": 8
+    },
+    {
+      "name": "M04",
+      "channels": 9
+    },
+    {
+      "name": "M05",
+      "channels": 11
+    },
+    {
+      "name": "M07",
+      "channels": 6
+    },
+    {
+      "name": "M09",
+      "channels": 10
+    },
+    {
+      "name": "M10",
+      "channels": 10
+    },
+    {
+      "name": "M11",
+      "channels": 14
+    },
+    {
+      "name": "M12",
+      "channels": 16
+    },
+    {
+      "name": "M13",
+      "channels": 20
+    },
+    {
+      "name": "M15",
+      "channels": 8
+    },
+    {
+      "name": "M50",
+      "channels": 3
+    },
+    {
+      "name": "M51",
+      "channels": 3
+    },
+    {
+      "name": "M42",
+      "channels": 5
+    },
+    {
+      "name": "M53",
+      "channels": 6
+    },
+    {
+      "name": "M54",
+      "channels": 8
+    },
+    {
+      "name": "M63",
+      "channels": 6
+    },
+    {
+      "name": "M64",
+      "channels": 6
+    },
+    {
+      "name": "M65",
+      "channels": 10
+    },
+    {
+      "name": "M66",
+      "channels": 12
+    },
+    {
+      "name": "M67",
+      "channels": 16
+    }
+  ],
+  "source": "ofl"
+}

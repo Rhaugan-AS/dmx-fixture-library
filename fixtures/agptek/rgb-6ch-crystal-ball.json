@@ -1,0 +1,12 @@
+{
+  "name": "RGB 6ch crystal ball",
+  "brand": "AGPtek",
+  "category": "Flower",
+  "modes": [
+    {
+      "name": "6 channel",
+      "channels": 6
+    }
+  ],
+  "source": "qlcplus"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "DJ Lase 40-G MK-III",
+  "brand": "Stairville",
+  "category": "Laser",
+  "modes": [
+    {
+      "name": "8 Channel",
+      "channels": 8
+    }
+  ],
+  "source": "qlcplus"
+}

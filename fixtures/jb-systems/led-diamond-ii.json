@@ -1,0 +1,16 @@
+{
+  "name": "LED Diamond II",
+  "brand": "JB Systems",
+  "category": "Flower",
+  "modes": [
+    {
+      "name": "6 Channel (manual + automatic)",
+      "channels": 6
+    },
+    {
+      "name": "1 Channel (automatic)",
+      "channels": 1
+    }
+  ],
+  "source": "qlcplus"
+}

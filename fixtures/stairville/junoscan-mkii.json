@@ -1,0 +1,16 @@
+{
+  "name": "JunoScan MKII",
+  "brand": "Stairville",
+  "category": "Scanner",
+  "modes": [
+    {
+      "name": "5 Channel",
+      "channels": 5
+    },
+    {
+      "name": "8 Channel",
+      "channels": 8
+    }
+  ],
+  "source": "qlcplus"
+}

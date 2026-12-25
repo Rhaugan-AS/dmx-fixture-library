@@ -1,0 +1,12 @@
+{
+  "name": "EL-200RGY",
+  "brand": "Laserworld",
+  "category": "Laser",
+  "modes": [
+    {
+      "name": "Default",
+      "channels": 10
+    }
+  ],
+  "source": "qlcplus"
+}

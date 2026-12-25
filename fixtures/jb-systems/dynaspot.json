@@ -1,0 +1,16 @@
+{
+  "name": "Dynaspot",
+  "brand": "JB Systems",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "8-Ch",
+      "channels": 8
+    },
+    {
+      "name": "10-Ch",
+      "channels": 10
+    }
+  ],
+  "source": "qlcplus"
+}

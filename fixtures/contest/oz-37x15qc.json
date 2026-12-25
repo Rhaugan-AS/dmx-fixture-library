@@ -1,0 +1,12 @@
+{
+  "name": "Oz-37x15QC",
+  "brand": "Contest",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "18 Ch Basic mode",
+      "channels": 18
+    }
+  ],
+  "source": "qlcplus"
+}

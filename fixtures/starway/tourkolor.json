@@ -1,0 +1,16 @@
+{
+  "name": "TourKolor",
+  "brand": "Starway",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "Stage 11 Channels",
+      "channels": 11
+    },
+    {
+      "name": "Ar2.s 6 Channels",
+      "channels": 6
+    }
+  ],
+  "source": "qlcplus"
+}

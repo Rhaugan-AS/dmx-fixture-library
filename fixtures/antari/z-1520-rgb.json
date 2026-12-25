@@ -1,0 +1,12 @@
+{
+  "name": "Z-1520 RGB",
+  "brand": "Antari",
+  "category": "Smoke",
+  "modes": [
+    {
+      "name": "8 Channel",
+      "channels": 8
+    }
+  ],
+  "source": "qlcplus"
+}

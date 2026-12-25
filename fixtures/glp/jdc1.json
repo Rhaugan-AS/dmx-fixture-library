@@ -1,0 +1,32 @@
+{
+  "name": "JDC1",
+  "brand": "GLP",
+  "category": "Strobe",
+  "modes": [
+    {
+      "name": "M1",
+      "channels": 14
+    },
+    {
+      "name": "M2",
+      "channels": 23
+    },
+    {
+      "name": "M3",
+      "channels": 68
+    },
+    {
+      "name": "M4",
+      "channels": 62
+    },
+    {
+      "name": "M5",
+      "channels": 17
+    },
+    {
+      "name": "M6",
+      "channels": 11
+    }
+  ],
+  "source": "ofl"
+}

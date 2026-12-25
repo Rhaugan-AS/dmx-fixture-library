@@ -1,0 +1,12 @@
+{
+  "name": "TMH-S90 Moving-Head Spot",
+  "brand": "Eurolite",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "15 Channel",
+      "channels": 15
+    }
+  ],
+  "source": "qlcplus"
+}

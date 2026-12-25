@@ -1,0 +1,12 @@
+{
+  "name": "Hurricane Haze 2D",
+  "brand": "Chauvet DJ",
+  "category": "Hazer",
+  "modes": [
+    {
+      "name": "2ch",
+      "channels": 2
+    }
+  ],
+  "source": "ofl"
+}

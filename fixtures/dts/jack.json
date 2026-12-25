@@ -1,0 +1,16 @@
+{
+  "name": "Jack",
+  "brand": "DTS",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "25 Channel",
+      "channels": 25
+    },
+    {
+      "name": "17 Channel",
+      "channels": 17
+    }
+  ],
+  "source": "qlcplus"
+}

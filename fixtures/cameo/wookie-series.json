@@ -1,0 +1,32 @@
+{
+  "name": "Wookie series",
+  "brand": "cameo",
+  "category": "Laser",
+  "modes": [
+    {
+      "name": "3 Channel (150G/200R/600B)",
+      "channels": 3
+    },
+    {
+      "name": "3 Channel (200RGY)",
+      "channels": 3
+    },
+    {
+      "name": "3 Channel (400RGB)",
+      "channels": 3
+    },
+    {
+      "name": "9 Channel (150G/200R/600B)",
+      "channels": 9
+    },
+    {
+      "name": "9 Channel (200RGY)",
+      "channels": 9
+    },
+    {
+      "name": "9 Channel (400RGB)",
+      "channels": 9
+    }
+  ],
+  "source": "qlcplus"
+}

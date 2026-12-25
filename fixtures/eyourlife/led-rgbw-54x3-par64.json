@@ -1,0 +1,16 @@
+{
+  "name": "LED RGBW 54x3 Par64",
+  "brand": "Eyourlife",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "8ch",
+      "channels": 8
+    },
+    {
+      "name": "eyl2",
+      "channels": 8
+    }
+  ],
+  "source": "ofl"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "StadiumBlaster",
+  "brand": "MagicFX",
+  "category": "Effect",
+  "modes": [
+    {
+      "name": "DMX",
+      "channels": 2
+    }
+  ],
+  "source": "qlcplus"
+}

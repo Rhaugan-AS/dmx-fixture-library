@@ -1,0 +1,16 @@
+{
+  "name": "Alpha Beam 1500",
+  "brand": "Clay Paky",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Standard",
+      "channels": 24
+    },
+    {
+      "name": "Vector",
+      "channels": 28
+    }
+  ],
+  "source": "qlcplus"
+}

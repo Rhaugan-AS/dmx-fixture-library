@@ -1,0 +1,12 @@
+{
+  "name": "EDX-4RT",
+  "brand": "Eurolite",
+  "category": "Dimmer",
+  "modes": [
+    {
+      "name": "4 Channel",
+      "channels": 4
+    }
+  ],
+  "source": "qlcplus"
+}

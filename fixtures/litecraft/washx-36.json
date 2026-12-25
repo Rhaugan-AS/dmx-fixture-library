@@ -1,0 +1,20 @@
+{
+  "name": "WashX.36",
+  "brand": "Litecraft",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "Color Mode",
+      "channels": 7
+    },
+    {
+      "name": "Col. M Mode",
+      "channels": 9
+    },
+    {
+      "name": "Stage Mode",
+      "channels": 12
+    }
+  ],
+  "source": "qlcplus"
+}

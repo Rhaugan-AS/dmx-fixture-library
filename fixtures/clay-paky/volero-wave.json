@@ -1,0 +1,24 @@
+{
+  "name": "Volero Wave",
+  "brand": "Clay Paky",
+  "category": "Pixel Bar",
+  "modes": [
+    {
+      "name": "Standard",
+      "channels": 23
+    },
+    {
+      "name": "Shape",
+      "channels": 29
+    },
+    {
+      "name": "Pixel RGB",
+      "channels": 24
+    },
+    {
+      "name": "Pixel RGBW",
+      "channels": 32
+    }
+  ],
+  "source": "qlcplus"
+}

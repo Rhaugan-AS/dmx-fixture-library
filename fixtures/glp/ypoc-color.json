@@ -1,0 +1,12 @@
+{
+  "name": "YPOC Color",
+  "brand": "GLP",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Mode1",
+      "channels": 14
+    }
+  ],
+  "source": "qlcplus"
+}

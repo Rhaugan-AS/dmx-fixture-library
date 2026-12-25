@@ -1,0 +1,12 @@
+{
+  "name": "Dragon F-350",
+  "brand": "Showtec",
+  "category": "Hazer",
+  "modes": [
+    {
+      "name": "Normal",
+      "channels": 1
+    }
+  ],
+  "source": "qlcplus"
+}

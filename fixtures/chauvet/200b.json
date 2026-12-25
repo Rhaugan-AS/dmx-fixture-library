@@ -1,0 +1,12 @@
+{
+  "name": "200b",
+  "brand": "Chauvet",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "All",
+      "channels": 6
+    }
+  ],
+  "source": "qlcplus"
+}

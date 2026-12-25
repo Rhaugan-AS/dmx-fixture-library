@@ -1,0 +1,12 @@
+{
+  "name": "Derby X",
+  "brand": "Chauvet",
+  "category": "Flower",
+  "modes": [
+    {
+      "name": "Standard",
+      "channels": 8
+    }
+  ],
+  "source": "qlcplus"
+}

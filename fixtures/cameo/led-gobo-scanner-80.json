@@ -1,0 +1,16 @@
+{
+  "name": "LED Gobo Scanner 80",
+  "brand": "cameo",
+  "category": "Scanner",
+  "modes": [
+    {
+      "name": "12 Channel",
+      "channels": 12
+    },
+    {
+      "name": "9 Channel",
+      "channels": 9
+    }
+  ],
+  "source": "qlcplus"
+}

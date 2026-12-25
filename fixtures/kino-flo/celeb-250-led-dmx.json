@@ -1,0 +1,128 @@
+{
+  "name": "Celeb 250 LED DMX",
+  "brand": "Kino Flo",
+  "category": "Dimmer",
+  "modes": [
+    {
+      "name": "P1",
+      "channels": 2
+    },
+    {
+      "name": "P2",
+      "channels": 6
+    },
+    {
+      "name": "P3",
+      "channels": 6
+    },
+    {
+      "name": "P4",
+      "channels": 8
+    },
+    {
+      "name": "P5",
+      "channels": 3
+    },
+    {
+      "name": "P6",
+      "channels": 4
+    },
+    {
+      "name": "P7",
+      "channels": 7
+    },
+    {
+      "name": "P8",
+      "channels": 7
+    },
+    {
+      "name": "P9",
+      "channels": 9
+    },
+    {
+      "name": "P10",
+      "channels": 4
+    },
+    {
+      "name": "P11",
+      "channels": 3
+    },
+    {
+      "name": "P12",
+      "channels": 5
+    },
+    {
+      "name": "P13",
+      "channels": 3
+    },
+    {
+      "name": "P14",
+      "channels": 5
+    },
+    {
+      "name": "P15",
+      "channels": 4
+    },
+    {
+      "name": "P16",
+      "channels": 8
+    },
+    {
+      "name": "P17",
+      "channels": 5
+    },
+    {
+      "name": "P18",
+      "channels": 10
+    },
+    {
+      "name": "P19",
+      "channels": 3
+    },
+    {
+      "name": "P20",
+      "channels": 6
+    },
+    {
+      "name": "P21",
+      "channels": 8
+    },
+    {
+      "name": "P22",
+      "channels": 10
+    },
+    {
+      "name": "P23",
+      "channels": 7
+    },
+    {
+      "name": "P24",
+      "channels": 13
+    },
+    {
+      "name": "P25",
+      "channels": 8
+    },
+    {
+      "name": "P26",
+      "channels": 15
+    },
+    {
+      "name": "P27",
+      "channels": 6
+    },
+    {
+      "name": "P28",
+      "channels": 12
+    },
+    {
+      "name": "P29",
+      "channels": 9
+    },
+    {
+      "name": "P30",
+      "channels": 17
+    }
+  ],
+  "source": "ofl"
+}

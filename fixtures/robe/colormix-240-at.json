@@ -1,0 +1,16 @@
+{
+  "name": "ColorMix 240 AT",
+  "brand": "Robe",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "Mode 1",
+      "channels": 11
+    },
+    {
+      "name": "Mode 2",
+      "channels": 8
+    }
+  ],
+  "source": "qlcplus"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "BSW-350 LED",
+  "brand": "Stairville",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "32-channel",
+      "channels": 32
+    },
+    {
+      "name": "26-channel",
+      "channels": 26
+    }
+  ],
+  "source": "qlcplus"
+}

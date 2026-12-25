@@ -1,0 +1,16 @@
+{
+  "name": "TMH-8",
+  "brand": "Eurolite",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "8bit",
+      "channels": 5
+    },
+    {
+      "name": "16bit",
+      "channels": 14
+    }
+  ],
+  "source": "qlcplus"
+}

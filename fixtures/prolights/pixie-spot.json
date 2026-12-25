@@ -1,0 +1,20 @@
+{
+  "name": "Pixie Spot",
+  "brand": "Prolights",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "15 Channel",
+      "channels": 15
+    },
+    {
+      "name": "18 Channel",
+      "channels": 18
+    },
+    {
+      "name": "23 Channel",
+      "channels": 23
+    }
+  ],
+  "source": "qlcplus"
+}

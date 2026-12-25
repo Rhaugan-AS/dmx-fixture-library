@@ -1,0 +1,20 @@
+{
+  "name": "Mini Gobo Moving Head",
+  "brand": "Tomshine",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Normal",
+      "channels": 11
+    },
+    {
+      "name": "9 Channel (2022)",
+      "channels": 9
+    },
+    {
+      "name": "11 Channel (2022)",
+      "channels": 11
+    }
+  ],
+  "source": "qlcplus"
+}

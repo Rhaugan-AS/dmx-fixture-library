@@ -1,0 +1,12 @@
+{
+  "name": "Instant Hazer 1500 T Pro",
+  "brand": "cameo",
+  "category": "Hazer",
+  "modes": [
+    {
+      "name": "2ch",
+      "channels": 2
+    }
+  ],
+  "source": "ofl"
+}

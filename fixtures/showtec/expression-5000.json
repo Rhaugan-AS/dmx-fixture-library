@@ -1,0 +1,16 @@
+{
+  "name": "Expression 5000",
+  "brand": "Showtec",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Advanced (12CH)",
+      "channels": 12
+    },
+    {
+      "name": "Basic (9CH)",
+      "channels": 9
+    }
+  ],
+  "source": "qlcplus"
+}

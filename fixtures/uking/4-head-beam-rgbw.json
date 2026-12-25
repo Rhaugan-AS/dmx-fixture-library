@@ -1,0 +1,16 @@
+{
+  "name": "4 Head Beam RGBW",
+  "brand": "U`King",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "28 Channel",
+      "channels": 28
+    },
+    {
+      "name": "16 Channel",
+      "channels": 16
+    }
+  ],
+  "source": "qlcplus"
+}

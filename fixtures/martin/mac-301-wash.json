@@ -1,0 +1,24 @@
+{
+  "name": "MAC 301 Wash",
+  "brand": "Martin",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Standard 8bit",
+      "channels": 16
+    },
+    {
+      "name": "Standard 16bit",
+      "channels": 19
+    },
+    {
+      "name": "Compressed 8bit",
+      "channels": 12
+    },
+    {
+      "name": "Compressed 16bit",
+      "channels": 15
+    }
+  ],
+  "source": "qlcplus"
+}

@@ -1,0 +1,48 @@
+{
+  "name": "COLORado 2 Quad Zoom",
+  "brand": "Chauvet",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "TR 16",
+      "channels": 17
+    },
+    {
+      "name": "STD.Y",
+      "channels": 17
+    },
+    {
+      "name": "TOUR",
+      "channels": 12
+    },
+    {
+      "name": "AR2.Z",
+      "channels": 7
+    },
+    {
+      "name": "AR2.S",
+      "channels": 6
+    },
+    {
+      "name": "AR2.D",
+      "channels": 5
+    },
+    {
+      "name": "ARC.2",
+      "channels": 4
+    },
+    {
+      "name": "AR1.D",
+      "channels": 4
+    },
+    {
+      "name": "ARC.1",
+      "channels": 3
+    },
+    {
+      "name": "HSV",
+      "channels": 3
+    }
+  ],
+  "source": "qlcplus"
+}

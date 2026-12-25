@@ -1,0 +1,16 @@
+{
+  "name": "Illusion II",
+  "brand": "BeamZ",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "12 Channel",
+      "channels": 12
+    },
+    {
+      "name": "23 Channel",
+      "channels": 23
+    }
+  ],
+  "source": "qlcplus"
+}

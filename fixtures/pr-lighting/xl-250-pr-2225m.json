@@ -1,0 +1,20 @@
+{
+  "name": "XL 250 PR-2225M",
+  "brand": "PR LIGHTING",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Short Mode",
+      "channels": 14
+    },
+    {
+      "name": "Standard Mode",
+      "channels": 18
+    },
+    {
+      "name": "Extended Mode",
+      "channels": 22
+    }
+  ],
+  "source": "qlcplus"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "STB-520 1500W Strobe",
+  "brand": "Contest",
+  "category": "Strobe",
+  "modes": [
+    {
+      "name": "2-Channel",
+      "channels": 2
+    }
+  ],
+  "source": "qlcplus"
+}

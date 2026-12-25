@@ -1,0 +1,16 @@
+{
+  "name": "Twister 4",
+  "brand": "Abstract",
+  "category": "Flower",
+  "modes": [
+    {
+      "name": "1CE-2ch",
+      "channels": 2
+    },
+    {
+      "name": "HP-3ch",
+      "channels": 3
+    }
+  ],
+  "source": "ofl"
+}

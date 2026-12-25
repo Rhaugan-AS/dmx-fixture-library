@@ -1,0 +1,24 @@
+{
+  "name": "BT Theatre HD1",
+  "brand": "Briteq",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "HSIC",
+      "channels": 8
+    },
+    {
+      "name": "SSP",
+      "channels": 10
+    },
+    {
+      "name": "TOUR",
+      "channels": 13
+    },
+    {
+      "name": "TR16",
+      "channels": 19
+    }
+  ],
+  "source": "qlcplus"
+}

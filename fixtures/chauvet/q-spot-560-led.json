@@ -1,0 +1,16 @@
+{
+  "name": "Q-Spot 560 LED",
+  "brand": "Chauvet",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Advanced",
+      "channels": 17
+    },
+    {
+      "name": "Basic",
+      "channels": 13
+    }
+  ],
+  "source": "qlcplus"
+}

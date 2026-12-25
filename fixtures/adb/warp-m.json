@@ -1,0 +1,16 @@
+{
+  "name": "WARP/M",
+  "brand": "ADB",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "warpm1230",
+      "channels": 34
+    },
+    {
+      "name": "warpm2250",
+      "channels": 34
+    }
+  ],
+  "source": "ofl"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Inno Color Beam Z7",
+  "brand": "American DJ",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "14 Channels",
+      "channels": 14
+    }
+  ],
+  "source": "qlcplus"
+}

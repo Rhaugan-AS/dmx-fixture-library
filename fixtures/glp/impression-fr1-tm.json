@@ -1,0 +1,12 @@
+{
+  "name": "Impression FR1 TM",
+  "brand": "GLP",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "8 Channel",
+      "channels": 16
+    }
+  ],
+  "source": "qlcplus"
+}

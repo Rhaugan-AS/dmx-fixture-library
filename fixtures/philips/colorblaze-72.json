@@ -1,0 +1,32 @@
+{
+  "name": "ColorBlaze 72",
+  "brand": "Philips",
+  "category": "Pixel Bar",
+  "modes": [
+    {
+      "name": "1 group",
+      "channels": 3
+    },
+    {
+      "name": "2 groups",
+      "channels": 6
+    },
+    {
+      "name": "3 groups",
+      "channels": 9
+    },
+    {
+      "name": "4 groups",
+      "channels": 12
+    },
+    {
+      "name": "6 groups",
+      "channels": 18
+    },
+    {
+      "name": "12 groups",
+      "channels": 36
+    }
+  ],
+  "source": "qlcplus"
+}

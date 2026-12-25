@@ -1,0 +1,12 @@
+{
+  "name": "LS 600D Pro",
+  "brand": "Aputure",
+  "category": "Dimmer",
+  "modes": [
+    {
+      "name": "Lighting & Effect 8-bit",
+      "channels": 6
+    }
+  ],
+  "source": "ofl"
+}

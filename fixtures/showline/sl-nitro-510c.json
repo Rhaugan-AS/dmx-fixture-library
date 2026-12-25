@@ -1,0 +1,80 @@
+{
+  "name": "SL NITRO 510C",
+  "brand": "Showline",
+  "category": "Strobe",
+  "modes": [
+    {
+      "name": "RGBW Full 1-zone",
+      "channels": 24
+    },
+    {
+      "name": "RGBW Full 2-zone",
+      "channels": 41
+    },
+    {
+      "name": "RGBW Full 3-zone",
+      "channels": 58
+    },
+    {
+      "name": "RGBW Full 6-zone",
+      "channels": 109
+    },
+    {
+      "name": "RGBW Expanded 1-zone",
+      "channels": 20
+    },
+    {
+      "name": "RGBW Expanded 2-zone",
+      "channels": 33
+    },
+    {
+      "name": "RGBW Expanded 3-zone",
+      "channels": 46
+    },
+    {
+      "name": "RGBW Expanded 6-zone",
+      "channels": 85
+    },
+    {
+      "name": "RGBW 16-Bit 1-zone",
+      "channels": 18
+    },
+    {
+      "name": "RGBW 16-Bit 2-zone",
+      "channels": 29
+    },
+    {
+      "name": "RGBW 16-Bit 3-zone",
+      "channels": 40
+    },
+    {
+      "name": "RGBW 16-Bit 6-zone",
+      "channels": 73
+    },
+    {
+      "name": "RGBW 8-Bit 1-zone",
+      "channels": 12
+    },
+    {
+      "name": "RGBW 8-Bit 2-zone",
+      "channels": 19
+    },
+    {
+      "name": "RGBW 8-Bit 3-zone",
+      "channels": 26
+    },
+    {
+      "name": "RGBW 8-Bit 6-zone",
+      "channels": 47
+    },
+    {
+      "name": "6ch",
+      "channels": 6
+    },
+    {
+      "name": "Mapping 16-Bit",
+      "channels": 48
+    }
+  ],
+  "source": "ofl"
+}

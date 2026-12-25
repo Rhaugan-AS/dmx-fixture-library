@@ -1,0 +1,20 @@
+{
+  "name": "BTX-Titan",
+  "brand": "Briteq",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "24ch",
+      "channels": 24
+    },
+    {
+      "name": "25ch",
+      "channels": 25
+    },
+    {
+      "name": "17ch",
+      "channels": 17
+    }
+  ],
+  "source": "ofl"
+}

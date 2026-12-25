@@ -1,0 +1,20 @@
+{
+  "name": "LED Pot 12x1W RGBW",
+  "brand": "Fun Generation",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "4 channel",
+      "channels": 4
+    },
+    {
+      "name": "6 channel",
+      "channels": 6
+    },
+    {
+      "name": "8 channel",
+      "channels": 8
+    }
+  ],
+  "source": "qlcplus"
+}

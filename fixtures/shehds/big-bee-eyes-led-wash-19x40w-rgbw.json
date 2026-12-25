@@ -1,0 +1,36 @@
+{
+  "name": "Big Bee Eyes LED Wash 19x40W RGBW",
+  "brand": "Shehds",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "21 Channel",
+      "channels": 21
+    },
+    {
+      "name": "23 Channel",
+      "channels": 23
+    },
+    {
+      "name": "35 Channel",
+      "channels": 35
+    },
+    {
+      "name": "78 Channel",
+      "channels": 78
+    },
+    {
+      "name": "92 Channel",
+      "channels": 92
+    },
+    {
+      "name": "97 Channel",
+      "channels": 97
+    },
+    {
+      "name": "99 Channel",
+      "channels": 99
+    }
+  ],
+  "source": "qlcplus"
+}

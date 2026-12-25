@@ -1,0 +1,16 @@
+{
+  "name": "XLED 1037",
+  "brand": "PR LIGHTING",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Standard Mode",
+      "channels": 17
+    },
+    {
+      "name": "Extended Mode",
+      "channels": 26
+    }
+  ],
+  "source": "qlcplus"
+}

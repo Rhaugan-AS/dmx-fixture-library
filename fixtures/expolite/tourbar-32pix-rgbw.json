@@ -1,0 +1,44 @@
+{
+  "name": "TourBar 32PIX RGBW",
+  "brand": "Expolite",
+  "category": "Pixel Bar",
+  "modes": [
+    {
+      "name": "3 Channel (RGB)",
+      "channels": 3
+    },
+    {
+      "name": "4 Channel (RGBW)",
+      "channels": 4
+    },
+    {
+      "name": "5 Channel (Dim RGBW)",
+      "channels": 5
+    },
+    {
+      "name": "10 Channel",
+      "channels": 10
+    },
+    {
+      "name": "16 Channel",
+      "channels": 16
+    },
+    {
+      "name": "24 Channel",
+      "channels": 24
+    },
+    {
+      "name": "24 Channel RGB",
+      "channels": 24
+    },
+    {
+      "name": "32 Channel",
+      "channels": 32
+    },
+    {
+      "name": "40 Channel",
+      "channels": 40
+    }
+  ],
+  "source": "qlcplus"
+}

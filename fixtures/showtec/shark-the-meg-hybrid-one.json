@@ -1,0 +1,20 @@
+{
+  "name": "Shark The Meg Hybrid One",
+  "brand": "Showtec",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "8ch",
+      "channels": 8
+    },
+    {
+      "name": "16ch",
+      "channels": 16
+    },
+    {
+      "name": "18ch",
+      "channels": 18
+    }
+  ],
+  "source": "ofl"
+}

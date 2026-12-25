@@ -1,0 +1,12 @@
+{
+  "name": "Firefly RGY II",
+  "brand": "Microh",
+  "category": "Laser",
+  "modes": [
+    {
+      "name": "Generic",
+      "channels": 12
+    }
+  ],
+  "source": "qlcplus"
+}

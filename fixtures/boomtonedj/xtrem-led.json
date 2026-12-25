@@ -1,0 +1,20 @@
+{
+  "name": "Xtrem LED",
+  "brand": "BoomToneDJ",
+  "category": "Flower",
+  "modes": [
+    {
+      "name": "custom",
+      "channels": 6
+    },
+    {
+      "name": "auto",
+      "channels": 3
+    },
+    {
+      "name": "combined",
+      "channels": 6
+    }
+  ],
+  "source": "ofl"
+}

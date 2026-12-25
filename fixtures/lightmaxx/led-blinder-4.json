@@ -1,0 +1,12 @@
+{
+  "name": "LED Blinder 4",
+  "brand": "lightmaXX",
+  "category": "Blinder",
+  "modes": [
+    {
+      "name": "8ch",
+      "channels": 8
+    }
+  ],
+  "source": "ofl"
+}

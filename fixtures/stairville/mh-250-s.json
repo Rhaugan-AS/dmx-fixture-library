@@ -1,0 +1,16 @@
+{
+  "name": "MH-250 S",
+  "brand": "Stairville",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Normal Color",
+      "channels": 8
+    },
+    {
+      "name": "Split Color",
+      "channels": 8
+    }
+  ],
+  "source": "qlcplus"
+}

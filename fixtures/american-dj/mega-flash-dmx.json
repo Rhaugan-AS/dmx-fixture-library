@@ -1,0 +1,12 @@
+{
+  "name": "Mega Flash DMX",
+  "brand": "American DJ",
+  "category": "Strobe",
+  "modes": [
+    {
+      "name": "DMX",
+      "channels": 2
+    }
+  ],
+  "source": "qlcplus"
+}

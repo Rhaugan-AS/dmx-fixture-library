@@ -1,0 +1,16 @@
+{
+  "name": "Idea Spot 575",
+  "brand": "SGM",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "16 Channels",
+      "channels": 16
+    },
+    {
+      "name": "14 Channels",
+      "channels": 14
+    }
+  ],
+  "source": "qlcplus"
+}

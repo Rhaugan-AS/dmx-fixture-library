@@ -1,0 +1,16 @@
+{
+  "name": "Performer 18 Quad",
+  "brand": "LEDJ",
+  "category": "Other",
+  "modes": [
+    {
+      "name": "8 channel",
+      "channels": 8
+    },
+    {
+      "name": "4 channel",
+      "channels": 4
+    }
+  ],
+  "source": "qlcplus"
+}

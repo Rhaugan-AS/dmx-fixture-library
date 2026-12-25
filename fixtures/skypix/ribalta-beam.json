@@ -1,0 +1,12 @@
+{
+  "name": "Ribalta Beam",
+  "brand": "Skypix",
+  "category": "Pixel Bar",
+  "modes": [
+    {
+      "name": "10ch",
+      "channels": 10
+    }
+  ],
+  "source": "ofl"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Mini Scan 300",
+  "brand": "Clay Paky",
+  "category": "Scanner",
+  "modes": [
+    {
+      "name": "Normal",
+      "channels": 4
+    }
+  ],
+  "source": "qlcplus"
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Roboscan 218",
+  "brand": "Martin",
+  "category": "Scanner",
+  "modes": [
+    {
+      "name": "Mode 1",
+      "channels": 6
+    },
+    {
+      "name": "Mode 2",
+      "channels": 8
+    },
+    {
+      "name": "Mode 3",
+      "channels": 8
+    }
+  ],
+  "source": "qlcplus"
+}

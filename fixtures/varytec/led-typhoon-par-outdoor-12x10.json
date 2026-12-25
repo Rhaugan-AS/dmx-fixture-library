@@ -1,0 +1,28 @@
+{
+  "name": "LED Typhoon PAR Outdoor (12x10)",
+  "brand": "Varytec",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "3 channel",
+      "channels": 3
+    },
+    {
+      "name": "6 channel",
+      "channels": 6
+    },
+    {
+      "name": "8 channel",
+      "channels": 8
+    },
+    {
+      "name": "10 channel",
+      "channels": 10
+    },
+    {
+      "name": "13 channel",
+      "channels": 13
+    }
+  ],
+  "source": "qlcplus"
+}

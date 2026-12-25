@@ -1,0 +1,12 @@
+{
+  "name": "LM150 Spot",
+  "brand": "GTD",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "17 Channel",
+      "channels": 17
+    }
+  ],
+  "source": "qlcplus"
+}

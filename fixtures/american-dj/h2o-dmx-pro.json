@@ -1,0 +1,12 @@
+{
+  "name": "H2O DMX PRO",
+  "brand": "American DJ",
+  "category": "Flower",
+  "modes": [
+    {
+      "name": "3 Channel",
+      "channels": 3
+    }
+  ],
+  "source": "qlcplus"
+}

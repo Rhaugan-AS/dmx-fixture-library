@@ -1,0 +1,12 @@
+{
+  "name": "TS-7B",
+  "brand": "Eurolite",
+  "category": "Scanner",
+  "modes": [
+    {
+      "name": "Normal",
+      "channels": 6
+    }
+  ],
+  "source": "qlcplus"
+}

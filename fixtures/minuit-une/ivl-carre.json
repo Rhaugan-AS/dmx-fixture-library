@@ -1,0 +1,16 @@
+{
+  "name": "IVL Carré",
+  "brand": "Minuit Une",
+  "category": "Laser",
+  "modes": [
+    {
+      "name": "25ch",
+      "channels": 25
+    },
+    {
+      "name": "45ch",
+      "channels": 45
+    }
+  ],
+  "source": "ofl"
+}

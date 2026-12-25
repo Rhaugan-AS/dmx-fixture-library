@@ -1,0 +1,16 @@
+{
+  "name": "LED Beam+Wash 7x40W RGBW Zoom",
+  "brand": "Shehds",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "54 Channel",
+      "channels": 54
+    },
+    {
+      "name": "24 Channel",
+      "channels": 24
+    }
+  ],
+  "source": "qlcplus"
+}

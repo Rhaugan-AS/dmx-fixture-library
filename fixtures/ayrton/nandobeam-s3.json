@@ -1,0 +1,20 @@
+{
+  "name": "NandoBeam S3",
+  "brand": "Ayrton",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Extended",
+      "channels": 28
+    },
+    {
+      "name": "Basic",
+      "channels": 17
+    },
+    {
+      "name": "Standard",
+      "channels": 20
+    }
+  ],
+  "source": "qlcplus"
+}

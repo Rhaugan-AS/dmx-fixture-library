@@ -1,0 +1,16 @@
+{
+  "name": "MAC 250 Wash",
+  "brand": "Martin",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "16Bt",
+      "channels": 13
+    },
+    {
+      "name": "16Ex",
+      "channels": 19
+    }
+  ],
+  "source": "ofl"
+}

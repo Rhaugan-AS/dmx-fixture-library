@@ -1,0 +1,12 @@
+{
+  "name": "AX470",
+  "brand": "Involight",
+  "category": "Flower",
+  "modes": [
+    {
+      "name": "Normal",
+      "channels": 4
+    }
+  ],
+  "source": "qlcplus"
+}

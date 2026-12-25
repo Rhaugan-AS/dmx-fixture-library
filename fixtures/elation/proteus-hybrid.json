@@ -1,0 +1,20 @@
+{
+  "name": "Proteus Hybrid",
+  "brand": "Elation",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "bas",
+      "channels": 24
+    },
+    {
+      "name": "std",
+      "channels": 26
+    },
+    {
+      "name": "ext",
+      "channels": 37
+    }
+  ],
+  "source": "ofl"
+}

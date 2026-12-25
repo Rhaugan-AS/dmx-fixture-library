@@ -1,0 +1,16 @@
+{
+  "name": "Pro Tri LED back drop controller",
+  "brand": "LEDJ",
+  "category": "Other",
+  "modes": [
+    {
+      "name": "7 channel",
+      "channels": 7
+    },
+    {
+      "name": "28 channel",
+      "channels": 28
+    }
+  ],
+  "source": "qlcplus"
+}

@@ -1,0 +1,28 @@
+{
+  "name": "CLB5 Compact LED Bar RGBW / RGBWW",
+  "brand": "Stairville",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "4 channel",
+      "channels": 4
+    },
+    {
+      "name": "8 channel",
+      "channels": 8
+    },
+    {
+      "name": "16 channel",
+      "channels": 16
+    },
+    {
+      "name": "18 channel",
+      "channels": 18
+    },
+    {
+      "name": "20 channel",
+      "channels": 20
+    }
+  ],
+  "source": "qlcplus"
+}

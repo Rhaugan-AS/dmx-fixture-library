@@ -1,0 +1,12 @@
+{
+  "name": "FM1200UP",
+  "brand": "Involight",
+  "category": "Smoke",
+  "modes": [
+    {
+      "name": "Normal",
+      "channels": 1
+    }
+  ],
+  "source": "qlcplus"
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Paladin",
+  "brand": "Elation",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "Basic",
+      "channels": 12
+    },
+    {
+      "name": "Standard",
+      "channels": 21
+    },
+    {
+      "name": "Extended",
+      "channels": 33
+    }
+  ],
+  "source": "qlcplus"
+}

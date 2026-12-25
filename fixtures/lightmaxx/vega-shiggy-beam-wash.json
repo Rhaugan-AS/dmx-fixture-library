@@ -1,0 +1,12 @@
+{
+  "name": "Vega Shiggy Beam Wash",
+  "brand": "lightmaXX",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Default",
+      "channels": 17
+    }
+  ],
+  "source": "qlcplus"
+}

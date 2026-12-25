@@ -1,0 +1,16 @@
+{
+  "name": "Inno Color Beam LED",
+  "brand": "American DJ",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "1 channel",
+      "channels": 1
+    },
+    {
+      "name": "13 Channel",
+      "channels": 13
+    }
+  ],
+  "source": "qlcplus"
+}

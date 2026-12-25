@@ -1,0 +1,16 @@
+{
+  "name": "ShowNET",
+  "brand": "Laserworld",
+  "category": "Laser",
+  "modes": [
+    {
+      "name": "DJ",
+      "channels": 19
+    },
+    {
+      "name": "Professional",
+      "channels": 34
+    }
+  ],
+  "source": "ofl"
+}

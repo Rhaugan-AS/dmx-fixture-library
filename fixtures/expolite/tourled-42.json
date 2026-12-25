@@ -1,0 +1,28 @@
+{
+  "name": "TourLed 42",
+  "brand": "Expolite",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "Tour",
+      "channels": 10
+    },
+    {
+      "name": "Arc.1",
+      "channels": 3
+    },
+    {
+      "name": "Ar1.d",
+      "channels": 4
+    },
+    {
+      "name": "Ar1.S",
+      "channels": 5
+    },
+    {
+      "name": "HSV",
+      "channels": 3
+    }
+  ],
+  "source": "qlcplus"
+}

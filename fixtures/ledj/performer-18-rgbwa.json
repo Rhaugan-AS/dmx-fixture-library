@@ -1,0 +1,16 @@
+{
+  "name": "Performer 18 RGBWA",
+  "brand": "LEDJ",
+  "category": "Other",
+  "modes": [
+    {
+      "name": "9 channel",
+      "channels": 9
+    },
+    {
+      "name": "5 channel",
+      "channels": 5
+    }
+  ],
+  "source": "qlcplus"
+}

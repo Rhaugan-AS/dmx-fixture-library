@@ -1,0 +1,40 @@
+{
+  "name": "P-5",
+  "brand": "SGM",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "3ch-calibrated",
+      "channels": 3
+    },
+    {
+      "name": "4ch-raw",
+      "channels": 4
+    },
+    {
+      "name": "6ch-raw",
+      "channels": 6
+    },
+    {
+      "name": "6ch-ctc",
+      "channels": 6
+    },
+    {
+      "name": "8ch-raw 16bit",
+      "channels": 8
+    },
+    {
+      "name": "9ch-raw 16bit",
+      "channels": 9
+    },
+    {
+      "name": "10ch-raw 16bit",
+      "channels": 10
+    },
+    {
+      "name": "10ch-ctc",
+      "channels": 10
+    }
+  ],
+  "source": "ofl"
+}

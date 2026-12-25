@@ -1,0 +1,12 @@
+{
+  "name": "Q-Spot 250",
+  "brand": "Chauvet",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Standard",
+      "channels": 13
+    }
+  ],
+  "source": "qlcplus"
+}

@@ -1,0 +1,40 @@
+{
+  "name": "AkkuLED Power Compact",
+  "brand": "Expolite",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "TOUR",
+      "channels": 10
+    },
+    {
+      "name": "TR16",
+      "channels": 15
+    },
+    {
+      "name": "ARC1",
+      "channels": 3
+    },
+    {
+      "name": "AR1.D",
+      "channels": 4
+    },
+    {
+      "name": "ARC2",
+      "channels": 4
+    },
+    {
+      "name": "AR2.D",
+      "channels": 5
+    },
+    {
+      "name": "AR2.S",
+      "channels": 6
+    },
+    {
+      "name": "HSV",
+      "channels": 3
+    }
+  ],
+  "source": "qlcplus"
+}

@@ -1,0 +1,24 @@
+{
+  "name": "Slimline 12Q5 RGBW",
+  "brand": "LEDJ",
+  "category": "Pixel Bar",
+  "modes": [
+    {
+      "name": "2ch",
+      "channels": 2
+    },
+    {
+      "name": "3ch",
+      "channels": 3
+    },
+    {
+      "name": "4ch",
+      "channels": 4
+    },
+    {
+      "name": "7ch",
+      "channels": 7
+    }
+  ],
+  "source": "ofl"
+}

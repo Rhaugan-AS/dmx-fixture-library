@@ -1,0 +1,12 @@
+{
+  "name": "Geyser P6",
+  "brand": "Chauvet",
+  "category": "Smoke",
+  "modes": [
+    {
+      "name": "10 Channel",
+      "channels": 10
+    }
+  ],
+  "source": "qlcplus"
+}

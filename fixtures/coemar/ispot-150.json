@@ -1,0 +1,12 @@
+{
+  "name": "iSpot 150",
+  "brand": "Coemar",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "13 Channel",
+      "channels": 13
+    }
+  ],
+  "source": "qlcplus"
+}

@@ -1,0 +1,132 @@
+{
+  "name": "Sunblast 3000 FC",
+  "brand": "Prolights",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "Basic Static",
+      "channels": 4
+    },
+    {
+      "name": "Basic Strobe",
+      "channels": 4
+    },
+    {
+      "name": "Basic Pixel",
+      "channels": 192
+    },
+    {
+      "name": "Basic RGBW Strobe",
+      "channels": 8
+    },
+    {
+      "name": "Basic 16 Static",
+      "channels": 8
+    },
+    {
+      "name": "Basic 16 Strobe",
+      "channels": 5
+    },
+    {
+      "name": "Basic 16 - Pixel 16",
+      "channels": 384
+    },
+    {
+      "name": "Basic16 - RGBW Strobe",
+      "channels": 13
+    },
+    {
+      "name": "Pixels - Pixels Ch",
+      "channels": 48
+    },
+    {
+      "name": "Pixels - Pixels Artnet DMX",
+      "channels": 196
+    },
+    {
+      "name": "Pixels - Pixels Artnet + DMX (Artnet)",
+      "channels": 192
+    },
+    {
+      "name": "Pixels - Pixels Artnet + DMX (DMX)",
+      "channels": 4
+    },
+    {
+      "name": "Advanced - Advanced 1",
+      "channels": 15
+    },
+    {
+      "name": "Advanced - Advanced 2 Artnet DMX",
+      "channels": 203
+    },
+    {
+      "name": "Advanced - Advanced 2 Artnet+DMX (Artnet)",
+      "channels": 192
+    },
+    {
+      "name": "Advanced - Advanced 2 Artnet+DMX (Dmx)",
+      "channels": 11
+    },
+    {
+      "name": "Advanced - Advanced 3 Basic Function",
+      "channels": 27
+    },
+    {
+      "name": "Advanced - Advanced 3 Function With L2 Fx",
+      "channels": 27
+    },
+    {
+      "name": "Advanced - Advanced 4 - Basic Function - Artnet DMX",
+      "channels": 215
+    },
+    {
+      "name": "Advanced - Advanced 4 - Basic Function - Artnet+DMX (Artnet)",
+      "channels": 192
+    },
+    {
+      "name": "Advanced - Advanced 4 - Basic Function - Artnet+DMX (Dmx)",
+      "channels": 23
+    },
+    {
+      "name": "Advanced - Advanced 4 - Function with L2 FX - Artnet DMX",
+      "channels": 215
+    },
+    {
+      "name": "Advanced - Advanced 4 - Function with L2 FX - Artnet+DMX (Ar",
+      "channels": 192
+    },
+    {
+      "name": "Advanced - Advanced 4 - Function with L2 FX - Artnet+DMX (Dm",
+      "channels": 23
+    },
+    {
+      "name": "Expert - Pixels - Ch",
+      "channels": 48
+    },
+    {
+      "name": "Expert - Pixels - Artnet/KlingNet + DMX (Artnet/KlingNet)",
+      "channels": 192
+    },
+    {
+      "name": "Expert - Pixels - Artnet/KlingNet + DMX (Dmx)",
+      "channels": 5
+    },
+    {
+      "name": "Expert - K Advanced 2 - Artnet/KlingNet + DMX (Artnet/KlingN",
+      "channels": 192
+    },
+    {
+      "name": "Expert - K Advanced 2 - Artnet/KlingNet + DMX (Dmx)",
+      "channels": 12
+    },
+    {
+      "name": "Expert - K Advanced 4 - Artnet/KlingNet + DMX (Artnet/KlingN",
+      "channels": 192
+    },
+    {
+      "name": "Expert - K Advanced 4 - Artnet/KlingNet + DMX (Dmx)",
+      "channels": 24
+    }
+  ],
+  "source": "qlcplus"
+}

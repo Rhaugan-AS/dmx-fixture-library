@@ -1,0 +1,12 @@
+{
+  "name": "DJ-LEDScan100",
+  "brand": "Futurelight",
+  "category": "Scanner",
+  "modes": [
+    {
+      "name": "Mode 1",
+      "channels": 5
+    }
+  ],
+  "source": "qlcplus"
+}

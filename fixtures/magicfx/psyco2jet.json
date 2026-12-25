@@ -1,0 +1,20 @@
+{
+  "name": "PSYCO2JET",
+  "brand": "MagicFX",
+  "category": "Effect",
+  "modes": [
+    {
+      "name": "Safety",
+      "channels": 1
+    },
+    {
+      "name": "Raw",
+      "channels": 3
+    },
+    {
+      "name": "Preset",
+      "channels": 4
+    }
+  ],
+  "source": "ofl"
+}

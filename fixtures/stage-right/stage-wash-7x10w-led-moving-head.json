@@ -1,0 +1,16 @@
+{
+  "name": "Stage Wash 7x10W LED Moving Head",
+  "brand": "Stage Right",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "9ch",
+      "channels": 9
+    },
+    {
+      "name": "14ch",
+      "channels": 14
+    }
+  ],
+  "source": "ofl"
+}

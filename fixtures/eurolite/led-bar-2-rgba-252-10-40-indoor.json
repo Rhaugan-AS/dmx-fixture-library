@@ -1,0 +1,20 @@
+{
+  "name": "LED Bar 2 RGBA 252/10 40° Indoor",
+  "brand": "Eurolite",
+  "category": "Pixel Bar",
+  "modes": [
+    {
+      "name": "19 channel",
+      "channels": 19
+    },
+    {
+      "name": "6 channel",
+      "channels": 6
+    },
+    {
+      "name": "4 channel",
+      "channels": 4
+    }
+  ],
+  "source": "qlcplus"
+}

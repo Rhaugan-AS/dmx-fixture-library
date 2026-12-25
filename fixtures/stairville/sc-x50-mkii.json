@@ -1,0 +1,16 @@
+{
+  "name": "SC-X50 MKII",
+  "brand": "Stairville",
+  "category": "Scanner",
+  "modes": [
+    {
+      "name": "11 channels",
+      "channels": 11
+    },
+    {
+      "name": "8 channels",
+      "channels": 8
+    }
+  ],
+  "source": "qlcplus"
+}

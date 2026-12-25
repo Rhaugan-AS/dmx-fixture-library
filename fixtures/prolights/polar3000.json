@@ -1,0 +1,24 @@
+{
+  "name": "POLAR3000",
+  "brand": "Prolights",
+  "category": "Strobe",
+  "modes": [
+    {
+      "name": "3ch",
+      "channels": 3
+    },
+    {
+      "name": "6ch",
+      "channels": 6
+    },
+    {
+      "name": "5ch",
+      "channels": 5
+    },
+    {
+      "name": "11ch",
+      "channels": 11
+    }
+  ],
+  "source": "ofl"
+}

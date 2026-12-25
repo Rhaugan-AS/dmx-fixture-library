@@ -1,0 +1,16 @@
+{
+  "name": "Lucid 1.2",
+  "brand": "BeamZ",
+  "category": "Pixel Bar",
+  "modes": [
+    {
+      "name": "4 Channel",
+      "channels": 4
+    },
+    {
+      "name": "10 Channel",
+      "channels": 10
+    }
+  ],
+  "source": "qlcplus"
+}

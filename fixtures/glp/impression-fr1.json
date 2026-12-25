@@ -1,0 +1,12 @@
+{
+  "name": "impression FR1",
+  "brand": "GLP",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Normal",
+      "channels": 16
+    }
+  ],
+  "source": "ofl"
+}

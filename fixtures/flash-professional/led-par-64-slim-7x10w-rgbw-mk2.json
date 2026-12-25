@@ -1,0 +1,44 @@
+{
+  "name": "LED PAR 64 SLIM 7x10W RGBW Mk2",
+  "brand": "Flash Professional",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "Classic 6",
+      "channels": 6
+    },
+    {
+      "name": "Classic 8",
+      "channels": 8
+    },
+    {
+      "name": "Pro 6",
+      "channels": 6
+    },
+    {
+      "name": "Pro 7",
+      "channels": 7
+    },
+    {
+      "name": "RGB",
+      "channels": 3
+    },
+    {
+      "name": "RGBW",
+      "channels": 4
+    },
+    {
+      "name": "RGB 16bit",
+      "channels": 6
+    },
+    {
+      "name": "RGBW 16bit",
+      "channels": 8
+    },
+    {
+      "name": "Flash A-DMX",
+      "channels": 8
+    }
+  ],
+  "source": "ofl"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "VL3000 Spot",
+  "brand": "Vari-Lite",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Standard",
+      "channels": 28
+    }
+  ],
+  "source": "qlcplus"
+}

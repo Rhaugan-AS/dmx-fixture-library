@@ -1,0 +1,12 @@
+{
+  "name": "Stinger",
+  "brand": "American DJ",
+  "category": "Flower",
+  "modes": [
+    {
+      "name": "10 channels",
+      "channels": 10
+    }
+  ],
+  "source": "qlcplus"
+}

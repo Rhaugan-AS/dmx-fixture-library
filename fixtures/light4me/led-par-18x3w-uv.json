@@ -1,0 +1,12 @@
+{
+  "name": "LED PAR 18x3W UV",
+  "brand": "Light4me",
+  "category": "Effect",
+  "modes": [
+    {
+      "name": "7ch",
+      "channels": 7
+    }
+  ],
+  "source": "ofl"
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Glow Up",
+  "brand": "Clay Paky",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "Glow Up C",
+      "channels": 7
+    },
+    {
+      "name": "Glow Up TW",
+      "channels": 3
+    },
+    {
+      "name": "Glow Up W",
+      "channels": 2
+    }
+  ],
+  "source": "qlcplus"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "LED 230W Beam Moving Head",
+  "brand": "Shehds",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "6 Channel",
+      "channels": 6
+    },
+    {
+      "name": "18 Channel",
+      "channels": 18
+    }
+  ],
+  "source": "qlcplus"
+}

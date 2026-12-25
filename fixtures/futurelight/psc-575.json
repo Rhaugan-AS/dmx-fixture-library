@@ -1,0 +1,12 @@
+{
+  "name": "PSC-575",
+  "brand": "Futurelight",
+  "category": "Scanner",
+  "modes": [
+    {
+      "name": "Mode 1",
+      "channels": 15
+    }
+  ],
+  "source": "qlcplus"
+}

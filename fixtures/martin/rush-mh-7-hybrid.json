@@ -1,0 +1,12 @@
+{
+  "name": "Rush MH 7 Hybrid",
+  "brand": "Martin",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "21ch",
+      "channels": 21
+    }
+  ],
+  "source": "ofl"
+}

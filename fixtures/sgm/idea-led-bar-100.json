@@ -1,0 +1,32 @@
+{
+  "name": "Idea LED BAR 100",
+  "brand": "SGM",
+  "category": "Pixel Bar",
+  "modes": [
+    {
+      "name": "3 channels",
+      "channels": 3
+    },
+    {
+      "name": "4 channels",
+      "channels": 4
+    },
+    {
+      "name": "6 channels",
+      "channels": 6
+    },
+    {
+      "name": "15 channels",
+      "channels": 15
+    },
+    {
+      "name": "60 channels",
+      "channels": 60
+    },
+    {
+      "name": "63 channels",
+      "channels": 63
+    }
+  ],
+  "source": "qlcplus"
+}

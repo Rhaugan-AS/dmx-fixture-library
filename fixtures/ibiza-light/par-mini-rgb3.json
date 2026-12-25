@@ -1,0 +1,12 @@
+{
+  "name": "LED PAR CAN 12x3W 3-in-1 RGB",
+  "brand": "Ibiza light",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "PAR-MINI-RGB3",
+      "channels": 7
+    }
+  ],
+  "source": "ofl"
+}

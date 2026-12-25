@@ -1,0 +1,16 @@
+{
+  "name": "30W LED Spot",
+  "brand": "Stage Right",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "9 Channel",
+      "channels": 9
+    },
+    {
+      "name": "12 Channel",
+      "channels": 12
+    }
+  ],
+  "source": "qlcplus"
+}

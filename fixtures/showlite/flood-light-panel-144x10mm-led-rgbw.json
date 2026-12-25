@@ -1,0 +1,12 @@
+{
+  "name": "Flood Light Panel 144x10mm LED RGBW",
+  "brand": "Showlite",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "default",
+      "channels": 7
+    }
+  ],
+  "source": "qlcplus"
+}

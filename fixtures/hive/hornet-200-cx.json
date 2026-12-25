@@ -1,0 +1,12 @@
+{
+  "name": "Hornet 200-CX",
+  "brand": "Hive Lighting",
+  "category": "Dimmer",
+  "modes": [
+    {
+      "name": "HSI",
+      "channels": 4
+    }
+  ],
+  "source": "ofl"
+}

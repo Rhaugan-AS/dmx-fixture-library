@@ -1,0 +1,20 @@
+{
+  "name": "80W Mini Gobo Moving Head",
+  "brand": "Tomshine",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "11ch",
+      "channels": 11
+    },
+    {
+      "name": "9ch (2022)",
+      "channels": 9
+    },
+    {
+      "name": "11ch (2022)",
+      "channels": 11
+    }
+  ],
+  "source": "ofl"
+}

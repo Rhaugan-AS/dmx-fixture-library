@@ -1,0 +1,16 @@
+{
+  "name": "Intimidator Wash Zoom 450 IRC",
+  "brand": "Chauvet",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "29 Channel",
+      "channels": 29
+    },
+    {
+      "name": "14 Channel",
+      "channels": 14
+    }
+  ],
+  "source": "qlcplus"
+}

@@ -1,0 +1,40 @@
+{
+  "name": "Hydrabeam 400 Series",
+  "brand": "cameo",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "6-CH (CLHB400W)",
+      "channels": 6
+    },
+    {
+      "name": "10-CH (CLHB400W)",
+      "channels": 10
+    },
+    {
+      "name": "15-CH (CLHB400W)",
+      "channels": 15
+    },
+    {
+      "name": "28-CH (CLHB400W)",
+      "channels": 28
+    },
+    {
+      "name": "6-CH (CLHB400RGBW)",
+      "channels": 6
+    },
+    {
+      "name": "10-CH (CLHB400RGBW)",
+      "channels": 10
+    },
+    {
+      "name": "19-CH (CLHB400RGBW)",
+      "channels": 19
+    },
+    {
+      "name": "32-CH (CLHB400RGBW)",
+      "channels": 32
+    }
+  ],
+  "source": "qlcplus"
+}

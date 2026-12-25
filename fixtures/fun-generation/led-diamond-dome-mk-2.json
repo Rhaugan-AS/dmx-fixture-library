@@ -1,0 +1,12 @@
+{
+  "name": "LED Diamond Dome MK 2",
+  "brand": "Fun Generation",
+  "category": "Flower",
+  "modes": [
+    {
+      "name": "9 Channel",
+      "channels": 9
+    }
+  ],
+  "source": "qlcplus"
+}

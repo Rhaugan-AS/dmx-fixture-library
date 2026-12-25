@@ -1,0 +1,16 @@
+{
+  "name": "Easy Move LED XS Wash",
+  "brand": "Varytec",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "12 channels",
+      "channels": 12
+    },
+    {
+      "name": "4 channels",
+      "channels": 4
+    }
+  ],
+  "source": "qlcplus"
+}

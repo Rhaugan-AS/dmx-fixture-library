@@ -1,0 +1,12 @@
+{
+  "name": "LMH460Z",
+  "brand": "AFX",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Default",
+      "channels": 15
+    }
+  ],
+  "source": "ofl"
+}

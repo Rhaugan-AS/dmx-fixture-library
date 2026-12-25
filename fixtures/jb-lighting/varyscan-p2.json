@@ -1,0 +1,12 @@
+{
+  "name": "Varyscan P2",
+  "brand": "JB-Lighting",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "16bit",
+      "channels": 21
+    }
+  ],
+  "source": "qlcplus"
+}

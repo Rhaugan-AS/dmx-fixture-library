@@ -1,0 +1,12 @@
+{
+  "name": "WGF-2000",
+  "brand": "Stairville",
+  "category": "Smoke",
+  "modes": [
+    {
+      "name": "Default",
+      "channels": 3
+    }
+  ],
+  "source": "qlcplus"
+}

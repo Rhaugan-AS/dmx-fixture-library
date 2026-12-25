@@ -1,0 +1,20 @@
+{
+  "name": "Evora Beam 5R",
+  "brand": "Contest",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Basic",
+      "channels": 12
+    },
+    {
+      "name": "Standard",
+      "channels": 14
+    },
+    {
+      "name": "Extended",
+      "channels": 18
+    }
+  ],
+  "source": "qlcplus"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "PAR 56 LED Full RGB 18x3W",
+  "brand": "Electroconcept",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "Default mode",
+      "channels": 4
+    }
+  ],
+  "source": "qlcplus"
+}

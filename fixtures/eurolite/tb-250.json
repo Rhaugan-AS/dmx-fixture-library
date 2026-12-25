@@ -1,0 +1,12 @@
+{
+  "name": "TB-250",
+  "brand": "Eurolite",
+  "category": "Scanner",
+  "modes": [
+    {
+      "name": "Protocol",
+      "channels": 5
+    }
+  ],
+  "source": "qlcplus"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "VDPL110CC LED Tri Spot",
+  "brand": "HQ Power",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "7-Channels",
+      "channels": 7
+    }
+  ],
+  "source": "qlcplus"
+}

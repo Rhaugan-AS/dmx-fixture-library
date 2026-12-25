@@ -1,0 +1,32 @@
+{
+  "name": "Stagepainter 12",
+  "brand": "Briteq",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "3 Channel",
+      "channels": 3
+    },
+    {
+      "name": "6 Channel 1",
+      "channels": 6
+    },
+    {
+      "name": "6 Channel 2",
+      "channels": 6
+    },
+    {
+      "name": "9 Channel",
+      "channels": 9
+    },
+    {
+      "name": "12 Channel",
+      "channels": 12
+    },
+    {
+      "name": "15 Channel",
+      "channels": 15
+    }
+  ],
+  "source": "qlcplus"
+}

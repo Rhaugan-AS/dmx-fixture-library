@@ -1,0 +1,12 @@
+{
+  "name": "Par Lite LED RGB",
+  "brand": "Coemar",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "Default",
+      "channels": 6
+    }
+  ],
+  "source": "qlcplus"
+}

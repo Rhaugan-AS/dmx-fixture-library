@@ -1,0 +1,12 @@
+{
+  "name": "DDS 405",
+  "brand": "Stairville",
+  "category": "Dimmer",
+  "modes": [
+    {
+      "name": "Mode1",
+      "channels": 4
+    }
+  ],
+  "source": "qlcplus"
+}

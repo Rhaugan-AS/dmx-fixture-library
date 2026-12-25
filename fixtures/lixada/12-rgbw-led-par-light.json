@@ -1,0 +1,12 @@
+{
+  "name": "12 RGBW LED Par Light",
+  "brand": "Lixada",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "Default",
+      "channels": 8
+    }
+  ],
+  "source": "qlcplus"
+}

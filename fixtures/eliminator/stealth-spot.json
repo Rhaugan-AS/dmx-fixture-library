@@ -1,0 +1,16 @@
+{
+  "name": "Stealth Spot",
+  "brand": "Eliminator Lighting",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "15ch",
+      "channels": 15
+    },
+    {
+      "name": "5ch",
+      "channels": 5
+    }
+  ],
+  "source": "ofl"
+}

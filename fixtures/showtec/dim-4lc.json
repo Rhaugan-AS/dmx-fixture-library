@@ -1,0 +1,32 @@
+{
+  "name": "DIM-4LC",
+  "brand": "Showtec",
+  "category": "Dimmer",
+  "modes": [
+    {
+      "name": "1ch",
+      "channels": 1
+    },
+    {
+      "name": "1ch-switch",
+      "channels": 1
+    },
+    {
+      "name": "2ch",
+      "channels": 2
+    },
+    {
+      "name": "2ch-switch",
+      "channels": 2
+    },
+    {
+      "name": "4ch",
+      "channels": 4
+    },
+    {
+      "name": "4ch-switch",
+      "channels": 4
+    }
+  ],
+  "source": "ofl"
+}

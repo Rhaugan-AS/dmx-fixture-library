@@ -1,0 +1,32 @@
+{
+  "name": "BT-Theatre 150EZ",
+  "brand": "Briteq",
+  "category": "Dimmer",
+  "modes": [
+    {
+      "name": "1 Channel DIM 8bit",
+      "channels": 1
+    },
+    {
+      "name": "2 Channel D+S 8bit",
+      "channels": 2
+    },
+    {
+      "name": "3 Channel D+S+F 8bit",
+      "channels": 3
+    },
+    {
+      "name": "2 Channel DIM 16bit",
+      "channels": 2
+    },
+    {
+      "name": "3 Channel D+S 16bit",
+      "channels": 3
+    },
+    {
+      "name": "4 Channel D+S+F 16bit",
+      "channels": 4
+    }
+  ],
+  "source": "qlcplus"
+}

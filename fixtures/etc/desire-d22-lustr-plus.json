@@ -1,0 +1,28 @@
+{
+  "name": "Desire D22 Lustr+",
+  "brand": "ETC",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "Direct",
+      "channels": 9
+    },
+    {
+      "name": "HSI",
+      "channels": 5
+    },
+    {
+      "name": "HSIC",
+      "channels": 6
+    },
+    {
+      "name": "RGB",
+      "channels": 5
+    },
+    {
+      "name": "Studio",
+      "channels": 3
+    }
+  ],
+  "source": "qlcplus"
+}

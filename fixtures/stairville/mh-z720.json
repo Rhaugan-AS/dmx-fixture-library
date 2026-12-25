@@ -1,0 +1,16 @@
+{
+  "name": "MH-z720",
+  "brand": "Stairville",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "14 Channel",
+      "channels": 14
+    },
+    {
+      "name": "29 Channel",
+      "channels": 29
+    }
+  ],
+  "source": "qlcplus"
+}
