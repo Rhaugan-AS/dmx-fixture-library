@@ -5,12 +5,80 @@
   "modes": [
     {
       "name": "DJ",
-      "channels": 19
+      "channels": 19,
+      "channelNames": [
+        "Intensity",
+        "Patterns",
+        "Pattern Speed",
+        "Size",
+        "Automatic Size",
+        "Rotation",
+        "Horizontal Position",
+        "Horizontal Position fine",
+        "Vertical Position",
+        "Vertical Position fine",
+        "Color Effects",
+        "Color Effects Extended",
+        "Strobe",
+        "Mode",
+        "Scan Speed",
+        "Safety Zone",
+        "Safety Zone Intensity",
+        "Blanking",
+        "Blank Shift"
+      ]
     },
     {
       "name": "Professional",
-      "channels": 34
+      "channels": 34,
+      "channelNames": [
+        "Intensity",
+        "Patterns",
+        "Pattern Speed",
+        "Horizontal Position",
+        "Horizontal Position fine",
+        "Vertical Position",
+        "Vertical Position fine",
+        "Rotation",
+        "Rotation fine",
+        "Horizontal Size",
+        "Vertical Size",
+        "Inversion",
+        "Color Selection",
+        "Red",
+        "Green",
+        "Blue",
+        "Strobe",
+        "Scan Speed",
+        "Safety Zone",
+        "Safety Zone Intensity",
+        "Color Balancing Red",
+        "Color Balancing Green",
+        "Color Balancing Blue",
+        "Reserved",
+        "Reserved",
+        "Reserved",
+        "Reserved",
+        "Reserved",
+        "Reserved",
+        "Reserved",
+        "Reserved",
+        "Reserved",
+        "Reserved",
+        "Reserved"
+      ]
     }
   ],
+  "physical": {
+    "dmxConnector": "3-pin"
+  },
+  "links": {
+    "manual": [
+      "https://www.laserworld.com/en/download-file-1243-ShowNET_extern_2020_web.html"
+    ],
+    "productPage": [
+      "https://www.laserworld.com/en/laser-software/showeditor-set.html"
+    ]
+  },
   "source": "ofl"
 }

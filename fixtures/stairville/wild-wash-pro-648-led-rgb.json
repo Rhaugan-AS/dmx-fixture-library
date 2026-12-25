@@ -5,36 +5,95 @@
   "modes": [
     {
       "name": "1 Channel",
-      "channels": 1
+      "channels": 1,
+      "channelNames": [
+        "Strobe 1Ch"
+      ]
     },
     {
       "name": "2 Channel 1",
-      "channels": 2
+      "channels": 2,
+      "channelNames": [
+        "Dimmer",
+        "Colour macro"
+      ]
     },
     {
       "name": "2 Channel 2",
-      "channels": 2
+      "channels": 2,
+      "channelNames": [
+        "Dimmer",
+        "Strobe"
+      ]
     },
     {
       "name": "3 Channel 1",
-      "channels": 3
+      "channels": 3,
+      "channelNames": [
+        "Dimmer",
+        "Strobe",
+        "Flash impulse"
+      ]
     },
     {
       "name": "3 Chanel 2",
-      "channels": 3
+      "channels": 3,
+      "channelNames": [
+        "Dimmer",
+        "Strobe",
+        "Colour macro"
+      ]
     },
     {
       "name": "3 Channel 3",
-      "channels": 3
+      "channels": 3,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue"
+      ]
     },
     {
       "name": "4 Channel",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "Dimmer",
+        "Strobe 4Ch",
+        "Colour macro",
+        "Sound control"
+      ]
     },
     {
       "name": "6 Channel",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "Dimmer",
+        "Strobe",
+        "Red",
+        "Green",
+        "Blue",
+        "Sound control"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      335,
+      182,
+      93
+    ],
+    "weight": 3.25,
+    "power": 130,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        75,
+        75
+      ]
+    }
+  },
   "source": "qlcplus"
 }

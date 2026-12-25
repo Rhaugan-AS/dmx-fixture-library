@@ -5,8 +5,43 @@
   "modes": [
     {
       "name": "Mode 1",
-      "channels": 18
+      "channels": 18,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Pan/tilt speed",
+        "Colour 1",
+        "Colour 2",
+        "Static gobo",
+        "Rotating gobo",
+        "Rotating gobo index, rotation",
+        "Prism",
+        "Prism rotation",
+        "Zoom",
+        "Focus",
+        "Iris",
+        "Shutter, strobe",
+        "Dimmer intensity",
+        "Lamp switch, reset, programs",
+        "Pan fine",
+        "Tilt fine"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      410,
+      240,
+      1060
+    ],
+    "weight": 48,
+    "power": 1725,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "HMI 1200W"
+    },
+    "panMax": 180,
+    "tiltMax": 50
+  },
   "source": "qlcplus"
 }

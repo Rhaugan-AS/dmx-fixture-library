@@ -5,20 +5,95 @@
   "modes": [
     {
       "name": "Mode 1",
-      "channels": 9
+      "channels": 9,
+      "channelNames": [
+        "Shutter, strobe, reset, lamp",
+        "Dimmer",
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "Colour",
+        "Frost",
+        "Pan",
+        "Tilt"
+      ]
     },
     {
       "name": "Mode 2",
-      "channels": 11
+      "channels": 11,
+      "channelNames": [
+        "Shutter, strobe, reset, lamp",
+        "Dimmer",
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "Colour",
+        "Frost",
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine"
+      ]
     },
     {
       "name": "Mode 3",
-      "channels": 11
+      "channels": 11,
+      "channelNames": [
+        "Shutter, strobe, reset, lamp",
+        "Dimmer",
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "Colour",
+        "Frost",
+        "Pan",
+        "Tilt",
+        "Pan/tilt speed",
+        "Effect speed"
+      ]
     },
     {
       "name": "Mode 4",
-      "channels": 13
+      "channels": 13,
+      "channelNames": [
+        "Shutter, strobe, reset, lamp",
+        "Dimmer",
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "Colour",
+        "Frost",
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/tilt speed",
+        "Effect speed"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      384,
+      536,
+      330
+    ],
+    "weight": 21,
+    "power": 350,
+    "dmxConnector": "5-pin",
+    "bulb": {
+      "type": "MSD 250W",
+      "colorTemperature": 6500,
+      "lumens": 4765
+    },
+    "lens": {
+      "degrees": [
+        18,
+        35
+      ]
+    },
+    "panMax": 270,
+    "tiltMax": 265
+  },
   "source": "qlcplus"
 }

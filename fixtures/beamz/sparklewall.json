@@ -5,16 +5,59 @@
   "modes": [
     {
       "name": "LED96 RGBW 3x2m",
-      "channels": 8
+      "channels": 8,
+      "channelNames": [
+        "Master Dimmer",
+        "LED Red",
+        "LED Green",
+        "LED Blue",
+        "LED White",
+        "Strobe",
+        "Mode",
+        "Speed"
+      ]
     },
     {
       "name": "LED96 Coolwhite 3x2mtr",
-      "channels": 8
+      "channels": 8,
+      "channelNames": [
+        "Master Dimmer",
+        "1/4 Coolwhite",
+        "2/4 Coolwhite",
+        "3/4 Coolwhite",
+        "4/4 Coolwhite",
+        "Strobe",
+        "Mode",
+        "Speed"
+      ]
     },
     {
       "name": "LED36 RGBW 1x2m",
-      "channels": 8
+      "channels": 8,
+      "channelNames": [
+        "Master Dimmer",
+        "LED Red",
+        "LED Green",
+        "LED Blue",
+        "LED White",
+        "Strobe",
+        "Mode",
+        "Speed"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      3000,
+      2000,
+      10
+    ],
+    "weight": 5.3,
+    "power": 30,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    }
+  },
   "source": "qlcplus"
 }

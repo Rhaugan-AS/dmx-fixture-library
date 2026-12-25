@@ -5,8 +5,48 @@
   "modes": [
     {
       "name": "Normal",
-      "channels": 17
+      "channels": 17,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan / Tilt Speed",
+        "Dimmer",
+        "Strobe / Shutter effect",
+        "Color wheel 1",
+        "Color wheel 2",
+        "Gobo wheel 1 - select (rotating gobos)",
+        "Gobo wheel 1 - rotation",
+        "Gobo wheel 2 - select (static gobos)",
+        "Prism on/off",
+        "Prism - rotation",
+        "Iris (maximum to minimum)",
+        "Focus (close to distant)",
+        "Special functions"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      435,
+      587,
+      343
+    ],
+    "weight": 17.5,
+    "power": 330,
+    "dmxConnector": "3-pin and 5-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        16,
+        16
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 270
+  },
   "source": "qlcplus"
 }

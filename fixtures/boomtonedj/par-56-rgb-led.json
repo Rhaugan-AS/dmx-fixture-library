@@ -5,12 +5,56 @@
   "modes": [
     {
       "name": "7ch",
-      "channels": 7
+      "channels": 7,
+      "channelNames": [
+        "Dimmer",
+        "Strobe",
+        "Red",
+        "Blue",
+        "Green",
+        "Mode",
+        "Effect Speed"
+      ]
     },
     {
       "name": "3ch",
-      "channels": 3
+      "channels": 3,
+      "channelNames": [
+        "Red",
+        "Blue",
+        "Green"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      222,
+      222,
+      295
+    ],
+    "weight": 1.7,
+    "power": 12,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "153× 5mm LEDs (51× red, 51× green, 51× b"
+    },
+    "lens": {
+      "degrees": [
+        25,
+        25
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://static.boomtonedj.com/pdf/manual/40/40642_par-56-rgb-led-manual.pdf"
+    ],
+    "productPage": [
+      "https://www.boomtonedj.com/boomtonedj-par-56-rgb-led-black-p40642.html"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=Yo59m61HiFk"
+    ]
+  },
   "source": "ofl"
 }

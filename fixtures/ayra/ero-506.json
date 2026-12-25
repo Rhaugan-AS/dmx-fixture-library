@@ -5,12 +5,64 @@
   "modes": [
     {
       "name": "15 channel",
-      "channels": 15
+      "channels": 15,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "X/Y Speed (slow-fast)",
+        "Master Dimmer",
+        "Shutter / Strobe mode",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber",
+        "UV",
+        "Colour Led Macro",
+        "FX Mode"
+      ]
     },
     {
       "name": "11 channel",
-      "channels": 11
+      "channels": 11,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Shutter / Strobe mode",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber",
+        "UV",
+        "Master Dimmer",
+        "FX Mode"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      178,
+      175,
+      240
+    ],
+    "weight": 3,
+    "power": 57,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "lumens": 5390
+    },
+    "lens": {
+      "degrees": [
+        45,
+        45
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 180
+  },
   "source": "qlcplus"
 }

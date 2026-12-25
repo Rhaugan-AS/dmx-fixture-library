@@ -5,8 +5,33 @@
   "modes": [
     {
       "name": "4 Channel",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "Gobo",
+        "Effect Wheel",
+        "Shutter/Strobe",
+        "Dimmer"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      235,
+      210,
+      370
+    ],
+    "weight": 4,
+    "power": 82,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        30,
+        30
+      ]
+    }
+  },
   "source": "qlcplus"
 }

@@ -5,8 +5,26 @@
   "modes": [
     {
       "name": "Normal",
-      "channels": 2
+      "channels": 2,
+      "channelNames": [
+        "Dimmer",
+        "Strobe"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      240,
+      340,
+      265
+    ],
+    "weight": 3,
+    "power": 32,
+    "dmxConnector": "5-pin",
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 6000
+    }
+  },
   "source": "qlcplus"
 }

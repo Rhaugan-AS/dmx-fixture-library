@@ -5,16 +5,81 @@
   "modes": [
     {
       "name": "3ch",
-      "channels": 3
+      "channels": 3,
+      "channelNames": [
+        "Auto Programs",
+        "Auto Programs Speed",
+        "Rotation"
+      ]
     },
     {
       "name": "10ch",
-      "channels": 10
+      "channels": 10,
+      "channelNames": [
+        "LED Red",
+        "LED Green",
+        "LED Blue",
+        "LED White",
+        "Color Presets",
+        "Master Dimmer",
+        "LED Strobe",
+        "Laser",
+        "Laser Strobe",
+        "Rotation"
+      ]
     },
     {
       "name": "22ch",
-      "channels": 22
+      "channels": 22,
+      "channelNames": [
+        "LED Group 1 Red",
+        "LED Group 1 Green",
+        "LED Group 1 Blue",
+        "LED Group 1 White",
+        "LED Group 1 Strobe",
+        "LED Group 2 Red",
+        "LED Group 2 Green",
+        "LED Group 2 Blue",
+        "LED Group 2 White",
+        "LED Group 2 Strobe",
+        "LED Group 3 Red",
+        "LED Group 3 Green",
+        "LED Group 3 Blue",
+        "LED Group 3 White",
+        "LED Group 3 Strobe",
+        "Color Presets",
+        "Master Dimmer",
+        "Laser",
+        "Laser Strobe",
+        "Auto Programs",
+        "Auto Programs Speed",
+        "Rotation"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      310,
+      310,
+      390
+    ],
+    "weight": 4,
+    "power": 65,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "5× 8W QCL RGBW LEDs, red laser (650nm, 9"
+    }
+  },
+  "links": {
+    "manual": [
+      "https://www.steinigke.de/download/51741087-Manual-138662-1.300-eurolite-led-b-40-laser-beam-effect-de_en.pdf"
+    ],
+    "productPage": [
+      "https://www.steinigke.de/en/mpn51741087-eurolite-led-b-40-laser-beam-effect.html"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=_AniHjqqb_0"
+    ]
+  },
   "source": "ofl"
 }

@@ -5,8 +5,32 @@
   "modes": [
     {
       "name": "Default",
-      "channels": 2
+      "channels": 2,
+      "channelNames": [
+        "Color",
+        "Intensity"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      590,
+      290,
+      260
+    ],
+    "weight": 7,
+    "power": 100,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "lumens": 7500
+    },
+    "lens": {
+      "degrees": [
+        9,
+        14
+      ]
+    }
+  },
   "source": "qlcplus"
 }

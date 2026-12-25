@@ -5,12 +5,51 @@
   "modes": [
     {
       "name": "12 Channels",
-      "channels": 12
+      "channels": 12,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "16bit Pan",
+        "16bit Tilt",
+        "Pan/Tilt Speed",
+        "Color wheel",
+        "Strobing",
+        "Master dimmer",
+        "Gobo wheel",
+        "Gobo rotation",
+        "Moving Blackout and Reposition Function",
+        "Program function"
+      ]
     },
     {
       "name": "8 Channels",
-      "channels": 8
+      "channels": 8,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Pan/Tilt Speed",
+        "Color wheel",
+        "Gobo wheel",
+        "Gobo rotation",
+        "Strobing",
+        "Master dimmer"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      266,
+      304,
+      254
+    ],
+    "weight": 18.6,
+    "power": 250,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "panMax": 540,
+    "tiltMax": 270
+  },
   "source": "qlcplus"
 }

@@ -5,20 +5,85 @@
   "modes": [
     {
       "name": "3 Channel",
-      "channels": 3
+      "channels": 3,
+      "channelNames": [
+        "Built-in Programs",
+        "No function 2",
+        "No function 3"
+      ]
     },
     {
       "name": "5 Channel",
-      "channels": 5
+      "channels": 5,
+      "channelNames": [
+        "PAR and Derby Red",
+        "PAR and Derby Green",
+        "PAR and Derby Blue",
+        "PAR and Derby Dimmer",
+        "Derby LED Motor rotating speed"
+      ]
     },
     {
       "name": "9 Channel",
-      "channels": 9
+      "channels": 9,
+      "channelNames": [
+        "PAR and Derby Red",
+        "PAR and Derby Green",
+        "PAR and Derby Blue",
+        "PAR and Derby Dimmer",
+        "Derby LED Motor rotating speed",
+        "Red Laser Dimmer/Strobe",
+        "Green Laser Dimmer/Strobe",
+        "Laser Motor rotating speed",
+        "4pcs Strobe LED"
+      ]
     },
     {
       "name": "27 Channel",
-      "channels": 27
+      "channels": 27,
+      "channelNames": [
+        "Derby 1 Red",
+        "Derby 1 Green",
+        "Derby 1 Blue",
+        "Derby 1 Shutter",
+        "Derby 1 Motor rotating speed",
+        "PAR 1 Red",
+        "PAR 1 Green",
+        "PAR 1 Blue",
+        "PAR 1 Shutter",
+        "PAR 1 Reserved",
+        "PAR 2 Red",
+        "PAR 2 Green",
+        "PAR 2 Blue",
+        "PAR 2 Shutter",
+        "PAR 2 Reserved",
+        "Derby 2 Red",
+        "Derby 2 Green",
+        "Derby 2 Blue",
+        "Derby 2 Shutter",
+        "Derby 2 Motor rotating speed",
+        "Red Laser Dimmer/Strobe",
+        "Green Laser Dimmer/Strobe",
+        "Laser Motor rotating speed",
+        "LED Strobe 1",
+        "LED Strobe 2",
+        "LED Strobe 3",
+        "LED Strobe 4"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      1185,
+      110,
+      387
+    ],
+    "weight": 6.6,
+    "power": 45,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    }
+  },
   "source": "qlcplus"
 }

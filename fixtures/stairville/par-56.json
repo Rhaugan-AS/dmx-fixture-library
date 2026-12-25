@@ -5,8 +5,39 @@
   "modes": [
     {
       "name": "5ch",
-      "channels": 5
+      "channels": 5,
+      "channelNames": [
+        "Mode",
+        "Red",
+        "Green",
+        "Blue",
+        "Effect Speed"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      295,
+      225,
+      225
+    ],
+    "weight": 1.4,
+    "power": 16,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    }
+  },
+  "links": {
+    "manual": [
+      "https://images.thomann.de/pics/atg/atgdata/document/manual/c_193245_v2_r3_en_online.pdf"
+    ],
+    "productPage": [
+      "https://www.thomann.de/intl/stairville_led_par_56_alu_schwarz.htm"
+    ],
+    "video": [
+      "https://video2.thomann.de//vidiot/02591c1c/video_i2192p10_yd59vqpa.mp4"
+    ]
+  },
   "source": "ofl"
 }

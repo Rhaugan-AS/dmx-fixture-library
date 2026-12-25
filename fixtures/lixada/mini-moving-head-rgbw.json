@@ -5,12 +5,68 @@
   "modes": [
     {
       "name": "9ch",
-      "channels": 9
+      "channels": 9,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Dimmer / Strobe",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Pan/Tilt Speed",
+        "Reset"
+      ]
     },
     {
       "name": "14ch",
-      "channels": 14
+      "channels": 14,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt Speed",
+        "Dimmer / Strobe",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Color Presets",
+        "Color Effect Speed",
+        "Auto / Sound Mode",
+        "Reset"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      240,
+      300,
+      240
+    ],
+    "weight": 3.8,
+    "power": 80,
+    "dmxConnector": "3-pin",
+    "powerConnectors": [
+      "IEC C13 in"
+    ],
+    "bulb": {
+      "type": "7× 10W RGBW LEDs"
+    }
+  },
+  "links": {
+    "manual": [
+      "https://downloads.monoprice.com/files/manuals/612870_Manual_170822.pdf",
+      "https://images-na.ssl-images-amazon.com/images/I/817xvVgs88L.pdf"
+    ],
+    "productPage": [
+      "https://www.monoprice.com/product?p_id=612870",
+      "https://www.lixada.com/p-l0761us.html"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=GOy2Memx1qQ"
+    ]
+  },
   "source": "ofl"
 }

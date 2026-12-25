@@ -5,16 +5,145 @@
   "modes": [
     {
       "name": "Basic",
-      "channels": 24
+      "channels": 24,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber",
+        "Cyan",
+        "UV",
+        "Color Macros",
+        "Color Presets",
+        "Color Presets Dimmer",
+        "Shutter",
+        "Dimmer",
+        "Dimmer Mode",
+        "Zoom",
+        "Chase Patterns",
+        "Chase Pattern Speed",
+        "Chase Fade",
+        "White Balance",
+        "Pan/Tilt Speed",
+        "Special Functions"
+      ]
     },
     {
       "name": "Standard",
-      "channels": 31
+      "channels": 31,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Red",
+        "Red fine",
+        "Green",
+        "Green fine",
+        "Blue",
+        "Blue fine",
+        "White",
+        "White fine",
+        "Amber",
+        "Amber fine",
+        "Cyan",
+        "Cyan fine",
+        "UV",
+        "UV fine",
+        "Color Macros",
+        "Color Presets",
+        "Color Presets Dimmer",
+        "Shutter",
+        "Dimmer",
+        "Dimmer Mode",
+        "Zoom",
+        "Chase Patterns",
+        "Chase Pattern Speed",
+        "Chase Fade",
+        "White Balance",
+        "Pan/Tilt Speed",
+        "Special Functions"
+      ]
     },
     {
       "name": "Extended",
-      "channels": 40
+      "channels": 40,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Red Center",
+        "Green Center",
+        "Blue Center",
+        "White Center",
+        "Amber Center",
+        "Cyan Center",
+        "UV Center",
+        "Red Middle",
+        "Green Middle",
+        "Blue Middle",
+        "White Middle",
+        "Amber Middle",
+        "Cyan Middle",
+        "UV Middle",
+        "Red Outer",
+        "Green Outer",
+        "Blue Outer",
+        "White Outer",
+        "Amber Outer",
+        "Cyan Outer",
+        "UV Outer",
+        "Color Macros",
+        "Color Presets",
+        "Color Presets Dimmer",
+        "Shutter",
+        "Dimmer",
+        "Dimmer fine",
+        "Dimmer Mode",
+        "Zoom",
+        "Zoom fine",
+        "Chase Patterns",
+        "Chase Pattern Speed",
+        "Chase Fade",
+        "White Balance",
+        "Pan/Tilt Speed",
+        "Special Functions"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      418.1,
+      558.9,
+      284.4
+    ],
+    "weight": 21.3,
+    "power": 600,
+    "dmxConnector": "5-pin",
+    "lens": {
+      "degrees": [
+        5,
+        50
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://cdb.s3.amazonaws.com/ItemRelatedFiles/9777/Platinum%20Seven%20-%20User%20Manual%20.pdf"
+    ],
+    "productPage": [
+      "https://www.elationlighting.com/products/platinum-seven"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=-PrtJCjpubU",
+      "https://www.youtube.com/watch?v=8SB8obfPL0M"
+    ]
+  },
   "source": "ofl"
 }

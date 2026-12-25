@@ -5,8 +5,23 @@
   "modes": [
     {
       "name": "3 Channel",
-      "channels": 3
+      "channels": 3,
+      "channelNames": [
+        "Volume",
+        "Interval",
+        "Duration"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      352,
+      359,
+      448
+    ],
+    "weight": 11.28,
+    "power": 1600,
+    "dmxConnector": "3-pin"
+  },
   "source": "qlcplus"
 }

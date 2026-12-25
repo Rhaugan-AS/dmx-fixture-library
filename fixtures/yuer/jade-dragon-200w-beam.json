@@ -5,12 +5,73 @@
   "modes": [
     {
       "name": "11ch",
-      "channels": 11
+      "channels": 11,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Pan/Tilt Speed",
+        "Intensity",
+        "Strobe",
+        "Color Wheel",
+        "Gobo Wheel",
+        "Prism",
+        "Rainbow effect",
+        "Automatic",
+        "Reset"
+      ]
     },
     {
       "name": "13ch",
-      "channels": 13
+      "channels": 13,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt Speed",
+        "Intensity",
+        "Strobe",
+        "Color Wheel",
+        "Gobo Wheel",
+        "Prism",
+        "Rainbow effect",
+        "Automatic",
+        "Reset"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      250,
+      375,
+      175
+    ],
+    "weight": 4.5,
+    "power": 280,
+    "dmxConnector": "3-pin",
+    "powerConnectors": [
+      "IEC C13 in"
+    ],
+    "bulb": {
+      "type": "200W white LED"
+    },
+    "lens": {
+      "degrees": [
+        2,
+        2
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://cdn.shopify.com/s/files/1/0768/8775/2982/files/200W.pdf?v=1719968791"
+    ],
+    "productPage": [
+      "https://yuerlights.com/collections/moving-head-light/products/yuer-new-led-moving-head-light-200w-beam-spot-18-rotating-prisms-rainbow-effect-dj-dmx-stage-light-effect-light-disco-dj-bar?variant=46625979891990"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=gvYC1FJCVKo"
+    ]
+  },
   "source": "ofl"
 }

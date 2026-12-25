@@ -5,20 +5,118 @@
   "modes": [
     {
       "name": "std",
-      "channels": 16
+      "channels": 16,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Pan / Tilt Speed",
+        "Pan / Tilt function",
+        "Shutter / Strobe function",
+        "Shutter / Strobe",
+        "Dimmer intensity",
+        "Color wheel function",
+        "Color wheel",
+        "Gobo wheel function",
+        "Gobo wheel",
+        "Gobo rotation function",
+        "Gobo rotation",
+        "Prism",
+        "Focus",
+        "Reset, display control"
+      ]
     },
     {
       "name": "ext",
-      "channels": 18
+      "channels": 18,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan / Tilt Speed",
+        "Pan / Tilt function",
+        "Shutter / Strobe function",
+        "Shutter / Strobe",
+        "Dimmer intensity",
+        "Color wheel function",
+        "Color wheel",
+        "Gobo wheel function",
+        "Gobo wheel",
+        "Gobo rotation function",
+        "Gobo rotation",
+        "Prism",
+        "Focus",
+        "Reset, display control"
+      ]
     },
     {
       "name": "bas8bit",
-      "channels": 12
+      "channels": 12,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Pan / Tilt Speed",
+        "Pan / Tilt function",
+        "Shutter / Strobe",
+        "Dimmer intensity",
+        "Color wheel",
+        "Gobo wheel",
+        "Gobo rotation",
+        "Prism",
+        "Focus",
+        "Reset, display control"
+      ]
     },
     {
       "name": "bas16bit",
-      "channels": 14
+      "channels": 14,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan / Tilt Speed",
+        "Pan / Tilt function",
+        "Shutter / Strobe",
+        "Dimmer intensity",
+        "Color wheel",
+        "Gobo wheel",
+        "Gobo rotation",
+        "Prism",
+        "Focus",
+        "Reset, display control"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      299,
+      398,
+      252
+    ],
+    "weight": 8.5,
+    "power": 115,
+    "dmxConnector": "5-pin",
+    "powerConnectors": [
+      "powerCON in/out"
+    ],
+    "bulb": {
+      "type": "72W white LED"
+    },
+    "lens": {
+      "degrees": [
+        13,
+        18
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://www.steinigke.de/download/51841840-Manual-87817-1.100-futurelight-dmh-75i-led-spot-de_en.pdf"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=oMMej19YziM"
+    ]
+  },
   "source": "ofl"
 }

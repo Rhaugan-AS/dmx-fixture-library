@@ -5,8 +5,46 @@
   "modes": [
     {
       "name": "6ch",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Dimmer",
+        "Effects"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      250,
+      245,
+      130
+    ],
+    "weight": 1.1,
+    "power": 60,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "54x 1W LEDs (12x red, 18x green, 18x blu"
+    },
+    "lens": {
+      "degrees": [
+        12,
+        12
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://www.steinigke.de/download/42110195-Manual-126303-1.100-eurolite-led-big-party-spot-de_en.pdf"
+    ],
+    "productPage": [
+      "https://www.steinigke.de/en/mpn42110195-eurolite-led-big-party-spot.html"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=O6SUj9P8Yaw"
+    ]
+  },
   "source": "ofl"
 }

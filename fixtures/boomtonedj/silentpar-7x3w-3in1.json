@@ -5,12 +5,53 @@
   "modes": [
     {
       "name": "3ch",
-      "channels": 3
+      "channels": 3,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue"
+      ]
     },
     {
       "name": "7ch",
-      "channels": 7
+      "channels": 7,
+      "channelNames": [
+        "Intensity",
+        "Red",
+        "Green",
+        "Blue",
+        "Strobe",
+        "Program Speed",
+        "Mode"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      270,
+      90,
+      252
+    ],
+    "weight": 3,
+    "power": 30,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "7x 3W RGB LEDs"
+    },
+    "lens": {
+      "degrees": [
+        45,
+        45
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://static.boomtonedj.com/pdf/manual/49/49094_silentpar7x3w3in12016enfr.pdf"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=wFqLpt4mC8I"
+    ]
+  },
   "source": "ofl"
 }

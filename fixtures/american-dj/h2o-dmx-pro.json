@@ -5,8 +5,32 @@
   "modes": [
     {
       "name": "3 Channel",
-      "channels": 3
+      "channels": 3,
+      "channelNames": [
+        "Master Dimmer",
+        "Rotation",
+        "Colour Wheel"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      236,
+      121,
+      292
+    ],
+    "weight": 4,
+    "power": 69,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "45 Watt LED"
+    },
+    "lens": {
+      "degrees": [
+        34,
+        52
+      ]
+    }
+  },
   "source": "qlcplus"
 }

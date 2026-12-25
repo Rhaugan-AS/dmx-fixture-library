@@ -5,8 +5,70 @@
   "modes": [
     {
       "name": "37Channel",
-      "channels": 37
+      "channels": 37,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Color Mix Function",
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "Static Color Function",
+        "Static Color Position/Wheel Motion/Wheel",
+        "Gobo 1 Function",
+        "Gobo 1 Position",
+        "Gobo 1 Rotate Function",
+        "Gobo 1 Rotate Position/Speed - Coarse",
+        "Gobo 1 Rotate Position/Speed - Fine",
+        "Gobo 2 Function",
+        "Gobo 2 Position",
+        "Gobo 2 Rotate Function",
+        "Gobo 2 Rotate Position/Speed - Coarse",
+        "Gobo 2 Rotate Position/Speed - Fine",
+        "Prism Function",
+        "Prism Rotate Position/Speed",
+        "Animation Function",
+        "Animation Rotate Position/Speed",
+        "Frost",
+        "Focus - Coarse",
+        "Focus - Fine",
+        "Zoom - Coarse",
+        "Zoom - Fine",
+        "Iris",
+        "Shutter Functions",
+        "Shutter",
+        "Dim",
+        "Motor Speed",
+        "Control functions",
+        "Indigo Highlighter Function",
+        "Indigo Highlighter Dim"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      483,
+      348,
+      793
+    ],
+    "weight": 41,
+    "power": 850,
+    "dmxConnector": "3-pin and 5-pin",
+    "bulb": {
+      "type": "MSR 575W",
+      "colorTemperature": 7000,
+      "lumens": 12000
+    },
+    "lens": {
+      "degrees": [
+        11,
+        34
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 245
+  },
   "source": "qlcplus"
 }

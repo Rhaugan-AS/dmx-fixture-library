@@ -5,12 +5,51 @@
   "modes": [
     {
       "name": "1 channel",
-      "channels": 1
+      "channels": 1,
+      "channelNames": [
+        "Shows"
+      ]
     },
     {
       "name": "13 Channel",
-      "channels": 13
+      "channels": 13,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Shutter / strobing",
+        "Master Dimming",
+        "Rainbow",
+        "Pan/ Tilt movement Speed",
+        "open/ reset / internal programs"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      304,
+      168,
+      262
+    ],
+    "weight": 5.8,
+    "power": 110,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        13,
+        13
+      ]
+    },
+    "panMax": 630,
+    "tiltMax": 220
+  },
   "source": "qlcplus"
 }

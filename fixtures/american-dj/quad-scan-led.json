@@ -5,16 +5,71 @@
   "modes": [
     {
       "name": "1 Channel mode",
-      "channels": 1
+      "channels": 1,
+      "channelNames": [
+        "Shows"
+      ]
     },
     {
       "name": "5 Channels mode",
-      "channels": 5
+      "channels": 5,
+      "channelNames": [
+        "Pan/Tilt Movements",
+        "Pan/Tilt Speed Movement",
+        "Master Dimmer",
+        "Strobing",
+        "Static Color Sequence"
+      ]
     },
     {
       "name": "28 Channels mode",
-      "channels": 28
+      "channels": 28,
+      "channelNames": [
+        "Mirror 1 Pan",
+        "Mirror 1 Tilt",
+        "Red (Mirror 1)",
+        "Green (Mirror 1)",
+        "Blue (Mirror 1)",
+        "Master Dimmer (Mirror 1)",
+        "Strobing (Mirror 1)",
+        "Mirror 2 Pan",
+        "Mirror 2 Tilt",
+        "Red (Mirror 2)",
+        "Green (Mirror 2)",
+        "Blue (Mirror 2)",
+        "Master Dimmer (Mirror 2)",
+        "Strobing (Mirror 2)",
+        "Mirror 3 Pan",
+        "Mirror 3 Tilt",
+        "Red (Mirror 3)",
+        "Green (Mirror 3)",
+        "Blue (Mirror 3)",
+        "Master Dimmer (Mirror 3)",
+        "Strobing (Mirror 3)",
+        "Mirror 4 Pan",
+        "Mirror 4 Tilt",
+        "Red (Mirror 4)",
+        "Green (Mirror 4)",
+        "Blue (Mirror 4)",
+        "Master Dimmer (Mirror 4)",
+        "Strobing (Mirror 4)"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      438,
+      338,
+      126
+    ],
+    "weight": 6,
+    "power": 65,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "panMax": 180,
+    "tiltMax": 60
+  },
   "source": "qlcplus"
 }

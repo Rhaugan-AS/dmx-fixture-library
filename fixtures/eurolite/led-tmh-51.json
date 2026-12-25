@@ -5,16 +5,103 @@
   "modes": [
     {
       "name": "16 Channel",
-      "channels": 16
+      "channels": 16,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Pan/Tilt speed",
+        "Master dimmer",
+        "LED Strobe",
+        "Red LED",
+        "Green LED",
+        "Blue LED",
+        "White LED",
+        "SMD Dimmer",
+        "SMD Strobe",
+        "SMD Section 1",
+        "SMD Section 2",
+        "SMD Section 3",
+        "SMD Section 4",
+        "Functions"
+      ]
     },
     {
       "name": "21 Channel",
-      "channels": 21
+      "channels": 21,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt speed",
+        "Master dimmer",
+        "LED Strobe",
+        "Red LED",
+        "Green LED",
+        "Blue LED",
+        "White LED",
+        "SMD Dimmer",
+        "SMD Strobe",
+        "SMD Red",
+        "SMD Green",
+        "SMD Blue",
+        "SMD Section 1",
+        "SMD Section 2",
+        "SMD Section 3",
+        "SMD Section 4",
+        "Functions"
+      ]
     },
     {
       "name": "23 Channel",
-      "channels": 23
+      "channels": 23,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt speed",
+        "Master dimmer",
+        "LED Strobe",
+        "Red LED",
+        "Green LED",
+        "Blue LED",
+        "White LED",
+        "SMD section 1 Red",
+        "SMD section 1 Green",
+        "SMD section 1 Blue",
+        "SMD section 2 Red",
+        "SMD section 2 Green",
+        "SMD section 2 Blue",
+        "SMD section 3 Red",
+        "SMD section 3 Green",
+        "SMD section 3 Blue",
+        "SMD section 4 Red",
+        "SMD section 4 Green",
+        "SMD section 4 Blue"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      170,
+      250,
+      160
+    ],
+    "weight": 2.92,
+    "power": 70,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        8,
+        8
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 210
+  },
   "source": "qlcplus"
 }

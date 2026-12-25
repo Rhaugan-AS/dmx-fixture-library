@@ -5,12 +5,51 @@
   "modes": [
     {
       "name": "Standard",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Pan/Tilt Speed",
+        "Colour Wheel",
+        "Gobo Wheel",
+        "Strobe / Dimmer"
+      ]
     },
     {
       "name": "Extended",
-      "channels": 7
+      "channels": 7,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Pan/Tilt Speed",
+        "Colour Wheel",
+        "Gobo Wheel",
+        "Strobe / Dimmer",
+        "Lamp Control"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      220,
+      350,
+      220
+    ],
+    "weight": 6,
+    "power": 250,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "ELC 250W",
+      "colorTemperature": 3400
+    },
+    "lens": {
+      "degrees": [
+        17,
+        17
+      ]
+    },
+    "panMax": 510,
+    "tiltMax": 260
+  },
   "source": "qlcplus"
 }

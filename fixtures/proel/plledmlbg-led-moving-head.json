@@ -5,12 +5,49 @@
   "modes": [
     {
       "name": "8-Bit Movement",
-      "channels": 8
+      "channels": 8,
+      "channelNames": [
+        "Strobe",
+        "Red",
+        "Green",
+        "Blue",
+        "Auto",
+        "Speed",
+        "Pan",
+        "Tilt"
+      ]
     },
     {
       "name": "16-Bit Movement",
-      "channels": 10
+      "channels": 10,
+      "channelNames": [
+        "Strobe",
+        "Red",
+        "Green",
+        "Blue",
+        "Auto",
+        "Speed",
+        "Pan",
+        "Tilt",
+        "Pan Fine",
+        "Tilt Fine"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      300,
+      280,
+      350
+    ],
+    "weight": 6,
+    "power": 50,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "panMax": 540,
+    "tiltMax": 270
+  },
   "source": "qlcplus"
 }

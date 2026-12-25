@@ -5,12 +5,59 @@
   "modes": [
     {
       "name": "8 channels",
-      "channels": 8
+      "channels": 8,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Shutter",
+        "Gobo",
+        "Colour",
+        "Gobo rotation",
+        "Dimmer",
+        "Special function"
+      ]
     },
     {
       "name": "13 channels",
-      "channels": 13
+      "channels": 13,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt speed",
+        "Macros",
+        "Macro speed",
+        "Special function",
+        "Dimmer",
+        "Shutter",
+        "Gobo",
+        "Gobo rotation",
+        "Colour"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      276,
+      369,
+      266
+    ],
+    "weight": 11.5,
+    "power": 200,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "HTI 150W",
+      "colorTemperature": 5500
+    },
+    "lens": {
+      "degrees": [
+        14,
+        14
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 270
+  },
   "source": "qlcplus"
 }

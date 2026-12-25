@@ -5,8 +5,38 @@
   "modes": [
     {
       "name": "6 Channel",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Speed",
+        "Dimmer",
+        "Shutter",
+        "Special Function (Reset / DMX Record)"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      190,
+      230,
+      145
+    ],
+    "weight": 2.1,
+    "power": 20,
+    "dmxConnector": "5-pin",
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 5500
+    },
+    "lens": {
+      "degrees": [
+        7,
+        12
+      ]
+    },
+    "panMax": 350,
+    "tiltMax": 105
+  },
   "source": "qlcplus"
 }

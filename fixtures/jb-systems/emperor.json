@@ -5,8 +5,41 @@
   "modes": [
     {
       "name": "Normal",
-      "channels": 16
+      "channels": 16,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Speed",
+        "Intensity",
+        "Shutter",
+        "Color",
+        "No1",
+        "No2",
+        "Gobos",
+        "Gobos rotation",
+        "Prism",
+        "Prism Rotation",
+        "Focus",
+        "Auto",
+        "Auto2",
+        "Reset"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      400,
+      510,
+      360
+    ],
+    "weight": 19,
+    "power": 350,
+    "dmxConnector": "5-pin",
+    "bulb": {
+      "type": "MSD 250W"
+    },
+    "panMax": 570,
+    "tiltMax": 270
+  },
   "source": "qlcplus"
 }

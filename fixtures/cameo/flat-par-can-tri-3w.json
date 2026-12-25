@@ -5,20 +5,61 @@
   "modes": [
     {
       "name": "2-Channel Mode",
-      "channels": 2
+      "channels": 2,
+      "channelNames": [
+        "Master dimmer",
+        "Colour macro"
+      ]
     },
     {
       "name": "3-Channel Mode 1",
-      "channels": 3
+      "channels": 3,
+      "channelNames": [
+        "Master dimmer",
+        "Stroboscope rate",
+        "Mode"
+      ]
     },
     {
       "name": "3-Channel Mode 2",
-      "channels": 3
+      "channels": 3,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue"
+      ]
     },
     {
       "name": "6-Channel Mode",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "Master dimmer",
+        "Stroboscope rate",
+        "Red",
+        "Green",
+        "Blue",
+        "Mode"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      176,
+      180,
+      113
+    ],
+    "weight": 1.2,
+    "power": 25,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        30,
+        30
+      ]
+    }
+  },
   "source": "qlcplus"
 }

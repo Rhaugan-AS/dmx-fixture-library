@@ -5,8 +5,34 @@
   "modes": [
     {
       "name": "DMX",
-      "channels": 5
+      "channels": 5,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Dimmer",
+        "Flash"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      455,
+      240,
+      125
+    ],
+    "weight": 4,
+    "power": 35,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        19,
+        19
+      ]
+    }
+  },
   "source": "qlcplus"
 }

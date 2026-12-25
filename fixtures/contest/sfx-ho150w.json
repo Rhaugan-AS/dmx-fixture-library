@@ -5,12 +5,33 @@
   "modes": [
     {
       "name": "1 Channel",
-      "channels": 1
+      "channels": 1,
+      "channelNames": [
+        "Dimmer"
+      ]
     },
     {
       "name": "2 Channel",
-      "channels": 2
+      "channels": 2,
+      "channelNames": [
+        "Dimmer",
+        "Strobe"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      295,
+      315,
+      377
+    ],
+    "weight": 6.2,
+    "power": 155,
+    "dmxConnector": "5-pin",
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 3200
+    }
+  },
   "source": "qlcplus"
 }

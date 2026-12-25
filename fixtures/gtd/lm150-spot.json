@@ -5,8 +5,50 @@
   "modes": [
     {
       "name": "17 Channel",
-      "channels": 17
+      "channels": 17,
+      "channelNames": [
+        "Shutter",
+        "Dimmer",
+        "Color wheel",
+        "Gobo 1 Wheel (static)",
+        "Gobo 1 Rotation",
+        "Gobo 2 Wheel (rot)",
+        "Prism",
+        "Prism Rotation",
+        "Iris",
+        "Iris Macro",
+        "Focus",
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Scan Speed",
+        "Control Special"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      260,
+      412,
+      256
+    ],
+    "weight": 11,
+    "power": 150,
+    "dmxConnector": "5-pin",
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 8000,
+      "lumens": 2200
+    },
+    "lens": {
+      "degrees": [
+        21,
+        21
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 270
+  },
   "source": "qlcplus"
 }

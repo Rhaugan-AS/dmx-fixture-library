@@ -5,8 +5,28 @@
   "modes": [
     {
       "name": "Normal",
-      "channels": 2
+      "channels": 2,
+      "channelNames": [
+        "Dimmer/Strobe",
+        "Rotation"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      292,
+      203,
+      229
+    ],
+    "weight": 1.4,
+    "power": 3,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "name": "PC"
+    }
+  },
   "source": "qlcplus"
 }

@@ -5,12 +5,97 @@
   "modes": [
     {
       "name": "20 Channel",
-      "channels": 20
+      "channels": 20,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt speed",
+        "Strobe",
+        "Dimmer",
+        "Dimmer speed (step response)",
+        "Lens rotation",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Color presets",
+        "Color presets 2",
+        "Dimmer intensity color presets 2",
+        "Chaser, LED patterns",
+        "Chaser speed",
+        "Chaser fade",
+        "Reset"
+      ]
     },
     {
       "name": "40 Channel",
-      "channels": 40
+      "channels": 40,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt speed",
+        "Strobe",
+        "Dimmer",
+        "Dimmer speed (step response)",
+        "Lens rotation",
+        "Red Segment 1",
+        "Green Segment 1",
+        "Blue Segment 1",
+        "White Segment 1",
+        "Red Segment 2",
+        "Green Segment 2",
+        "Blue Segment 2",
+        "White Segment 2",
+        "Red Segment 3",
+        "Green Segment 3",
+        "Blue Segment 3",
+        "White Segment 3",
+        "Red Segment 4",
+        "Green Segment 4",
+        "Blue Segment 4",
+        "White Segment 4",
+        "Red Segment 5",
+        "Green Segment 5",
+        "Blue Segment 5",
+        "White Segment 5",
+        "Red Segment 6",
+        "Green Segment 6",
+        "Blue Segment 6",
+        "White Segment 6",
+        "Color presets",
+        "Color presets 2",
+        "Dimmer intensity color presets 2",
+        "Chaser, LED patterns",
+        "Chaser speed",
+        "Chaser fade",
+        "Reset"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      330,
+      430,
+      240
+    ],
+    "weight": 10.45,
+    "power": 310,
+    "dmxConnector": "3-pin and 5-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        6.5,
+        6.5
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 190
+  },
   "source": "qlcplus"
 }

@@ -5,16 +5,61 @@
   "modes": [
     {
       "name": "10 Ch Mode",
-      "channels": 10
+      "channels": 10,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Color Macro",
+        "Strobe",
+        "Auto Program",
+        "Auto Speed Adj",
+        "Dimmer Speed"
+      ]
     },
     {
       "name": "5 Ch Mode",
-      "channels": 5
+      "channels": 5,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "White"
+      ]
     },
     {
       "name": "4 Ch Mode",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      302,
+      239,
+      259
+    ],
+    "weight": 5,
+    "power": 200,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "lumens": 3000
+    },
+    "lens": {
+      "degrees": [
+        33,
+        33
+      ]
+    }
+  },
   "source": "qlcplus"
 }

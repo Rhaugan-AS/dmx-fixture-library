@@ -5,12 +5,87 @@
   "modes": [
     {
       "name": "25 Channel",
-      "channels": 25
+      "channels": 25,
+      "channelNames": [
+        "Off / Auto / Sound",
+        "Pattern A 1",
+        "Pattern A 2",
+        "Pattern A Rotation",
+        "Pattern A Horizontal Flip",
+        "Pattern A Vertical Flip",
+        "Pattern A Horizontal Move",
+        "Pattern A Vertical Move",
+        "Pattern A scale",
+        "Pattern A Painting",
+        "Pattern A Scan",
+        "Pattern A Color",
+        "Pattern A maximize",
+        "Pattern B 1",
+        "Pattern B 2",
+        "Pattern B Rotation",
+        "Pattern B Horizontal Flip",
+        "Pattern B Vertical Flip",
+        "Pattern B Horizontal Move",
+        "Pattern B Vertical Move",
+        "Pattern B scale",
+        "Pattern B Painting",
+        "Pattern B Scan",
+        "Pattern B Color",
+        "Pattern B maximize"
+      ]
     },
     {
       "name": "25 Channel enhanced",
-      "channels": 25
+      "channels": 25,
+      "channelNames": [
+        "Off / Auto / Sound",
+        "Pattern A Group",
+        "Pattern A 2",
+        "Pattern A Rotation",
+        "Pattern A Horizontal Flip",
+        "Pattern A Vertical Flip",
+        "Pattern A Horizontal Move",
+        "Pattern A Vertical Move",
+        "Pattern A scale",
+        "Pattern A Painting",
+        "Pattern A Scan",
+        "Pattern A Color",
+        "Pattern A maximize",
+        "Pattern B 1",
+        "Pattern B 2",
+        "Pattern B Rotation",
+        "Pattern B Horizontal Flip",
+        "Pattern B Vertical Flip",
+        "Pattern B Horizontal Move",
+        "Pattern B Vertical Move",
+        "Pattern B scale",
+        "Pattern B Painting",
+        "Pattern B Scan",
+        "Pattern B Color",
+        "Pattern B maximize"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      200,
+      180,
+      236
+    ],
+    "weight": 3.55,
+    "power": 50,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        1,
+        25
+      ]
+    },
+    "panMax": 24,
+    "tiltMax": 24
+  },
   "source": "qlcplus"
 }

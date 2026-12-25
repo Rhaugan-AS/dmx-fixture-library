@@ -5,20 +5,116 @@
   "modes": [
     {
       "name": "22 channel",
-      "channels": 22
+      "channels": 22,
+      "channelNames": [
+        "Pan (Head 1)",
+        "Pan Fine (Head 1)",
+        "Tilt (Head 1)",
+        "Tilt Fine (Head 1)",
+        "Head 1 Dimmer",
+        "Pan (Head 2)",
+        "Pan Fine (Head 2)",
+        "Tilt (Head 2)",
+        "Tilt Fine (Head 2)",
+        "Head 2 Dimmer",
+        "Pan (Head 3)",
+        "Pan Fine (Head 3)",
+        "Tilt (Head 3)",
+        "Tilt Fine (Head 3)",
+        "Head 3 Dimmer",
+        "Pan (Head 4)",
+        "Pan Fine (Head 4)",
+        "Tilt (Head 4)",
+        "Tilt Fine (Head 4)",
+        "Head 4 Dimmer",
+        "Master Dimmer",
+        "Strobe"
+      ]
     },
     {
       "name": "25 channel",
-      "channels": 25
+      "channels": 25,
+      "channelNames": [
+        "Pan (Head 1)",
+        "Pan Fine (Head 1)",
+        "Tilt (Head 1)",
+        "Tilt Fine (Head 1)",
+        "Head 1 Dimmer",
+        "Pan (Head 2)",
+        "Pan Fine (Head 2)",
+        "Tilt (Head 2)",
+        "Tilt Fine (Head 2)",
+        "Head 2 Dimmer",
+        "Pan (Head 3)",
+        "Pan Fine (Head 3)",
+        "Tilt (Head 3)",
+        "Tilt Fine (Head 3)",
+        "Head 3 Dimmer",
+        "Pan (Head 4)",
+        "Pan Fine (Head 4)",
+        "Tilt (Head 4)",
+        "Tilt Fine (Head 4)",
+        "Head 4 Dimmer",
+        "Master Dimmer",
+        "Strobe",
+        "Shows",
+        "Show Speed/Sound Sensitivity",
+        "Dimmer Curves"
+      ]
     },
     {
       "name": "2 channel",
-      "channels": 2
+      "channels": 2,
+      "channelNames": [
+        "Shows",
+        "Show Speed/Sound Sensitivity"
+      ]
     },
     {
       "name": "17 channel",
-      "channels": 17
+      "channels": 17,
+      "channelNames": [
+        "Pan (Head 1)",
+        "Pan Fine (Head 1)",
+        "Tilt (Head 1)",
+        "Tilt Fine (Head 1)",
+        "Pan (Head 2)",
+        "Pan Fine (Head 2)",
+        "Tilt (Head 2)",
+        "Tilt Fine (Head 2)",
+        "Pan (Head 3)",
+        "Pan Fine (Head 3)",
+        "Tilt (Head 3)",
+        "Tilt Fine (Head 3)",
+        "Pan (Head 4)",
+        "Pan Fine (Head 4)",
+        "Tilt (Head 4)",
+        "Tilt Fine (Head 4)",
+        "Master Dimmer"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      1033,
+      270,
+      83
+    ],
+    "weight": 11,
+    "power": 85,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 10000
+    },
+    "lens": {
+      "degrees": [
+        3,
+        3
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 270
+  },
   "source": "qlcplus"
 }

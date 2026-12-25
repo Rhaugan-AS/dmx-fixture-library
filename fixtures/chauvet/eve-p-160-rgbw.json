@@ -5,16 +5,64 @@
   "modes": [
     {
       "name": "11 Channel",
-      "channels": 11
+      "channels": 11,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Colour Macros",
+        "Colour temperature",
+        "Strobe",
+        "Automatic programs",
+        "No function",
+        "Dimmer speed"
+      ]
     },
     {
       "name": "6 Channel",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Strobe"
+      ]
     },
     {
       "name": "4 Channel",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      245,
+      305,
+      220
+    ],
+    "weight": 3.6,
+    "power": 160,
+    "dmxConnector": "3-pin and 5-pin",
+    "bulb": {
+      "type": "LED",
+      "lumens": 4880
+    },
+    "lens": {
+      "name": "Fresnel",
+      "degrees": [
+        23,
+        48
+      ]
+    }
+  },
   "source": "qlcplus"
 }

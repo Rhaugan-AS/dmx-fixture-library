@@ -5,8 +5,28 @@
   "modes": [
     {
       "name": "5 Channel",
-      "channels": 5
+      "channels": 5,
+      "channelNames": [
+        "Operating Mode",
+        "Red",
+        "Green",
+        "Blue",
+        "Fast Change of Colour, Music Control"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      116,
+      116,
+      155
+    ],
+    "weight": 1,
+    "power": 12,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    }
+  },
   "source": "qlcplus"
 }

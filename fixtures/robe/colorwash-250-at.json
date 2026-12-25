@@ -5,20 +5,123 @@
   "modes": [
     {
       "name": "Mode 1",
-      "channels": 18
+      "channels": 18,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Pan/Tilt Speed",
+        "Power/Special Function",
+        "Color Wheel",
+        "Color Wheel - Fine",
+        "Magenta",
+        "Cyan",
+        "Yellow",
+        "Speed of CMY + dimmer",
+        "CMY Color Macros",
+        "Efeect Wheel",
+        "Zoom",
+        "Shuttter, strobe",
+        "Dimmer",
+        "Dimmer Fine"
+      ]
     },
     {
       "name": "Mode 2",
-      "channels": 16
+      "channels": 16,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Pan/Tilt Speed",
+        "Power/Special Function",
+        "Color Wheel",
+        "Magenta",
+        "Cyan",
+        "Yellow",
+        "Speed of CMY + dimmer",
+        "CMY Color Macros",
+        "Efeect Wheel",
+        "Zoom",
+        "Shuttter, strobe",
+        "Dimmer"
+      ]
     },
     {
       "name": "Mode 3",
-      "channels": 20
+      "channels": 20,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Pan/Tilt Speed",
+        "Power/Special Function",
+        "Pan/Tilt Macro",
+        "Pan/Tilt Macro Speed",
+        "Color Wheel",
+        "Color Wheel - Fine",
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "Speed of CMY + dimmer",
+        "CMY Color Macros",
+        "Efeect Wheel",
+        "Zoom",
+        "Shuttter, strobe",
+        "Dimmer",
+        "Dimmer Fine"
+      ]
     },
     {
       "name": "Mode 4",
-      "channels": 18
+      "channels": 18,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Pan/Tilt Speed",
+        "Power/Special Function",
+        "Pan/Tilt Macro",
+        "Pan/Tilt Macro Speed",
+        "Color Wheel",
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "Speed of CMY + dimmer",
+        "CMY Color Macros",
+        "Efeect Wheel",
+        "Zoom",
+        "Shuttter, strobe",
+        "Dimmer"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      416,
+      513,
+      438
+    ],
+    "weight": 20.5,
+    "power": 350,
+    "dmxConnector": "3-pin and 5-pin",
+    "bulb": {
+      "type": "HTI 250W",
+      "colorTemperature": 8500,
+      "lumens": 18000
+    },
+    "lens": {
+      "degrees": [
+        8,
+        32
+      ]
+    },
+    "panMax": 530,
+    "tiltMax": 268
+  },
   "source": "qlcplus"
 }

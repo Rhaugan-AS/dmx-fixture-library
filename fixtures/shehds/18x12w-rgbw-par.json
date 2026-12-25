@@ -5,12 +5,58 @@
   "modes": [
     {
       "name": "8ch",
-      "channels": 8
+      "channels": 8,
+      "channelNames": [
+        "Master Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Strobe",
+        "Effects",
+        "Speed"
+      ]
     },
     {
       "name": "4ch",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      200,
+      265,
+      115
+    ],
+    "weight": 3.15,
+    "power": 216,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        0,
+        25
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://drive.google.com/file/d/1uMpShfMAUMFvymKPGpqtAn3REG90t5Ad/view"
+    ],
+    "productPage": [
+      "https://shehds.com/products/2pcs-lot-led-par-can-18x12w-rgbw-4in1-led-flat-par-dmx512-for-discos-music-stage-effect-disco-lamp-stage-light"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=S4MggzefVw8"
+    ]
+  },
   "source": "ofl"
 }

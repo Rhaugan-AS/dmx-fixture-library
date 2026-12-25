@@ -5,12 +5,54 @@
   "modes": [
     {
       "name": "9ch",
-      "channels": 9
+      "channels": 9,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber",
+        "Strobe",
+        "Mode",
+        "Color Presets / Effect Speed / Sound Col"
+      ]
     },
     {
       "name": "RGBWA",
-      "channels": 5
+      "channels": 5,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      180,
+      180,
+      110
+    ],
+    "weight": 2,
+    "power": 100,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "7×12W RGBWA LEDs"
+    },
+    "lens": {
+      "degrees": [
+        25,
+        25
+      ]
+    }
+  },
+  "links": {
+    "productPage": [
+      "https://fractallights.com/en/par-led-7x12w/"
+    ]
+  },
   "source": "ofl"
 }

@@ -5,8 +5,32 @@
   "modes": [
     {
       "name": "DMX Mode",
-      "channels": 9
+      "channels": 9,
+      "channelNames": [
+        "Control / Operating Mode",
+        "Cluster 1",
+        "Cluster 2",
+        "Cluster 3",
+        "Cluster 4",
+        "Cluster 5",
+        "Cluster 6",
+        "Cluster 7",
+        "Run / Strobe Speed"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      273,
+      271,
+      312
+    ],
+    "weight": 4,
+    "power": 30,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    }
+  },
   "source": "qlcplus"
 }

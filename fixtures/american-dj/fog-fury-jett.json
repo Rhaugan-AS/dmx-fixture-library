@@ -5,24 +5,65 @@
   "modes": [
     {
       "name": "1 Channel",
-      "channels": 1
+      "channels": 1,
+      "channelNames": [
+        "Fog & Random Colour Change"
+      ]
     },
     {
       "name": "2 Channel",
-      "channels": 2
+      "channels": 2,
+      "channelNames": [
+        "Fog",
+        "Colour Macros"
+      ]
     },
     {
       "name": "3 Channel",
-      "channels": 3
+      "channels": 3,
+      "channelNames": [
+        "Fog",
+        "Colour Macros",
+        "Strobing"
+      ]
     },
     {
       "name": "5 Channel",
-      "channels": 5
+      "channels": 5,
+      "channelNames": [
+        "Fog",
+        "Red",
+        "Green",
+        "Blue",
+        "Amber"
+      ]
     },
     {
       "name": "7 Channel",
-      "channels": 7
+      "channels": 7,
+      "channelNames": [
+        "Fog",
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "Strobing",
+        "Master Dimmer"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      397,
+      191,
+      302
+    ],
+    "weight": 7.1,
+    "power": 730,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    }
+  },
   "source": "qlcplus"
 }

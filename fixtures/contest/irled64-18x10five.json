@@ -5,28 +5,90 @@
   "modes": [
     {
       "name": "5 Channel (CHA5)",
-      "channels": 5
+      "channels": 5,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber"
+      ]
     },
     {
       "name": "6 Channel (CHB6)",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber",
+        "Dimmer"
+      ]
     },
     {
       "name": "2 Channel (CHC2)",
-      "channels": 2
+      "channels": 2,
+      "channelNames": [
+        "Colours Macros",
+        "Dimmer/Speed/Mic sensitivity"
+      ]
     },
     {
       "name": "8 Channel (CHD8)",
-      "channels": 8
+      "channels": 8,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber",
+        "Dimmer/Speed/Mic sensitivity",
+        "Strobe",
+        "Colours Macros"
+      ]
     },
     {
       "name": "4 Channel (CHE4)",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Dimmer"
+      ]
     },
     {
       "name": "5 Channel (CHF5)",
-      "channels": 5
+      "channels": 5,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Dimmer",
+        "White"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      430,
+      270,
+      220
+    ],
+    "weight": 4.6,
+    "power": 165,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "lumens": 9525
+    },
+    "lens": {
+      "degrees": [
+        40,
+        40
+      ]
+    }
+  },
   "source": "qlcplus"
 }

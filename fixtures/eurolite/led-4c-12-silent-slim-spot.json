@@ -5,8 +5,38 @@
   "modes": [
     {
       "name": "9 Channel",
-      "channels": 9
+      "channels": 9,
+      "channelNames": [
+        "Master Dimmer",
+        "Strobe Effect",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Preset Colors",
+        "Internal Programs",
+        "Speed/Sensitivity"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      285,
+      295,
+      105
+    ],
+    "weight": 3.5,
+    "power": 55,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        16,
+        16
+      ]
+    }
+  },
   "source": "qlcplus"
 }

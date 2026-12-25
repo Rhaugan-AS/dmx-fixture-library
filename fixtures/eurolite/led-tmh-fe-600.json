@@ -5,8 +5,41 @@
   "modes": [
     {
       "name": "15-Channel",
-      "channels": 15
+      "channels": 15,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt Speed",
+        "Strobe",
+        "Dimmer",
+        "Dimmer Speed",
+        "Lens Rotation",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Colour Preset",
+        "Reset"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      190,
+      330,
+      245
+    ],
+    "weight": 5,
+    "power": 90,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 8300
+    },
+    "panMax": 540,
+    "tiltMax": 190
+  },
   "source": "qlcplus"
 }

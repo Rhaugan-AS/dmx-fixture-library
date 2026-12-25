@@ -5,8 +5,62 @@
   "modes": [
     {
       "name": "Standard",
-      "channels": 31
+      "channels": 31,
+      "channelNames": [
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "Colour Wheel 1",
+        "Colour Wheel 2",
+        "Colour Wheel 3",
+        "Strobe",
+        "Dimmer",
+        "Dimmer fine",
+        "Fixed Gobo",
+        "Animation disk insertion",
+        "Animation Disk Rotation",
+        "Rotating Gobo Select",
+        "Gobo Rotation",
+        "Gobo Rotation Fine",
+        "4 Facet Prism Insertion",
+        "4 Facet Prism Rotation",
+        "8 Facet Prism Insertion",
+        "8 Facet Prism Rotation",
+        "Frost",
+        "Zoom",
+        "Focus",
+        "Focus fine",
+        "Beam Mode",
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Function",
+        "Reset",
+        "Lamp Control"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      375,
+      635,
+      307
+    ],
+    "weight": 23,
+    "power": 500,
+    "dmxConnector": "5-pin",
+    "bulb": {
+      "type": "OSRAM 330W X8 HRI Sirius"
+    },
+    "lens": {
+      "degrees": [
+        3,
+        36
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 270
+  },
   "source": "qlcplus"
 }

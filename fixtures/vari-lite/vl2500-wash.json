@@ -5,8 +5,47 @@
   "modes": [
     {
       "name": "Normal Mode",
-      "channels": 15
+      "channels": 15,
+      "channelNames": [
+        "Dimmer",
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Cyan",
+        "Yellow",
+        "Magenta",
+        "Color Wheel",
+        "Beam Diffuser",
+        "Strobe",
+        "F Time",
+        "C Time",
+        "B Time",
+        "Control"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      478,
+      480,
+      650
+    ],
+    "weight": 26.1,
+    "power": 900,
+    "dmxConnector": "5-pin",
+    "bulb": {
+      "type": "HMI 700W",
+      "colorTemperature": 5600
+    },
+    "lens": {
+      "degrees": [
+        14,
+        55.5
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 270
+  },
   "source": "qlcplus"
 }

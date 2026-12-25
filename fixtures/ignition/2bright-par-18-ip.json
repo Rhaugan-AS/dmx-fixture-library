@@ -5,24 +5,95 @@
   "modes": [
     {
       "name": "2ch",
-      "channels": 2
+      "channels": 2,
+      "channelNames": [
+        "Dimmer",
+        "Color Temperature"
+      ]
     },
     {
       "name": "3ch",
-      "channels": 3
+      "channels": 3,
+      "channelNames": [
+        "Dimmer",
+        "Shutter / Strobe",
+        "Color Macros"
+      ]
     },
     {
       "name": "6ch",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber",
+        "UV"
+      ]
     },
     {
       "name": "9ch",
-      "channels": 9
+      "channels": 9,
+      "channelNames": [
+        "Dimmer",
+        "Shutter / Strobe",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber",
+        "UV",
+        "Color Macros"
+      ]
     },
     {
       "name": "11ch",
-      "channels": 11
+      "channels": 11,
+      "channelNames": [
+        "Dimmer",
+        "Shutter / Strobe",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber",
+        "UV",
+        "Color Macros",
+        "Color Temperature",
+        "Dimmer Curve"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      290,
+      220,
+      140
+    ],
+    "weight": 7.5,
+    "power": 200,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "18× 12W 6in1 RGBWA UV LED"
+    },
+    "lens": {
+      "degrees": [
+        25,
+        25
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://images.static-thomann.de/pics/atg/atgdata/document/manual/c_481058_v3_en_online.pdf"
+    ],
+    "productPage": [
+      "https://www.thomann.de/intl/ignition_2bright_par_18_ip.htm"
+    ],
+    "video": [
+      "https://video1.thomann.de/vidiot/02591c1c/video_i8896p10_yd59vqpa.mp4"
+    ]
+  },
   "source": "ofl"
 }

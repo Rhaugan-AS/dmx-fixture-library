@@ -5,8 +5,30 @@
   "modes": [
     {
       "name": "10ch",
-      "channels": 10
+      "channels": 10,
+      "channelNames": [
+        "Tilt",
+        "Tilt Speed",
+        "Dimmer",
+        "Strobe",
+        "Auto",
+        "Sound Sensitivity",
+        "Red Master",
+        "Green Master",
+        "Blue Master",
+        "White Master"
+      ]
     }
   ],
+  "physical": {
+    "bulb": {
+      "type": "8x 10W RGBW LEDs"
+    }
+  },
+  "links": {
+    "video": [
+      "https://www.youtube.com/watch?v=5DTkpKhS_kE"
+    ]
+  },
   "source": "ofl"
 }

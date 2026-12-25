@@ -5,8 +5,31 @@
   "modes": [
     {
       "name": "8 Channel",
-      "channels": 8
+      "channels": 8,
+      "channelNames": [
+        "Fog",
+        "Red",
+        "Green",
+        "Blue",
+        "Chase",
+        "Chase Speed",
+        "Master Dimmer",
+        "Strobe"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      295,
+      210,
+      418
+    ],
+    "weight": 10.4,
+    "power": 1550,
+    "dmxConnector": "3-pin and 5-pin",
+    "bulb": {
+      "type": "LED"
+    }
+  },
   "source": "qlcplus"
 }

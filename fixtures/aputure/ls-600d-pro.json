@@ -5,8 +5,43 @@
   "modes": [
     {
       "name": "Lighting & Effect 8-bit",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "Intensity",
+        "Mode Selection",
+        "Effects",
+        "Frequency",
+        "Lightning",
+        "Explosion"
+      ]
     }
+  ],
+  "physical": {
+    "dimensions": [
+      308,
+      156,
+      150
+    ],
+    "weight": 4.6,
+    "power": 600,
+    "dmxConnector": "5-pin",
+    "powerConnectors": [
+      "powerCON in"
+    ],
+    "bulb": {
+      "type": "LED"
+    }
+  },
+  "links": {
+    "manual": [
+      "https://docs.aputure.com/hubfs/Knowledge%20Base/Aputure/LS%20600d%20Pro/All%20Files/LS-600d-Pro-DMX-Profile-Specification-V1.0-.pdf"
+    ],
+    "productPage": [
+      "https://aputure.com/products/ls-600d-pro/"
+    ]
+  },
+  "images": [
+    "https://cdn.shopify.com/s/files/1/1343/1935/files/LS600dPro-_1.png?v=1708329212"
   ],
   "source": "ofl"
 }

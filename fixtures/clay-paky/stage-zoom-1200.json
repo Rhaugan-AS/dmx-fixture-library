@@ -5,8 +5,53 @@
   "modes": [
     {
       "name": "Default",
-      "channels": 19
+      "channels": 19,
+      "channelNames": [
+        "Iris",
+        "Color Effects",
+        "Frost",
+        "Dim+Strb",
+        "Pan",
+        "Tilt",
+        "Zoom",
+        "Focus",
+        "Prism Change",
+        "Prism Rotation",
+        "Fixed Gobo",
+        "Rotating Gobo",
+        "Gobo Rotation",
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "Lamp Cntl",
+        "Pan fine",
+        "Tilt fine"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      590,
+      710,
+      390
+    ],
+    "weight": 41.5,
+    "power": 2200,
+    "dmxConnector": "5-pin",
+    "bulb": {
+      "type": "HMI 1200W",
+      "colorTemperature": 6000,
+      "lumens": 110000
+    },
+    "lens": {
+      "name": "Fresnel",
+      "degrees": [
+        15.9,
+        23.7
+      ]
+    },
+    "panMax": 450,
+    "tiltMax": 252
+  },
   "source": "qlcplus"
 }

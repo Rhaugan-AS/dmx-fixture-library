@@ -5,12 +5,99 @@
   "modes": [
     {
       "name": "std",
-      "channels": 14
+      "channels": 14,
+      "channelNames": [
+        "Shutter",
+        "Beam dimmer",
+        "Zoom",
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Fixture control settings",
+        "Beam color wheel effect",
+        "Beam red",
+        "Beam green",
+        "Beam blue",
+        "Beam white",
+        "Beam CTC"
+      ]
     },
     {
       "name": "ext",
-      "channels": 25
+      "channels": 25,
+      "channelNames": [
+        "Shutter",
+        "Beam dimmer",
+        "Zoom",
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Fixture control settings",
+        "Beam color wheel effect",
+        "Beam red",
+        "Beam green",
+        "Beam blue",
+        "Beam white",
+        "Beam CTC",
+        "FX1 select",
+        "FX1 adjust",
+        "FX2 select",
+        "FX2 adjust",
+        "FX sync",
+        "Aura shutter",
+        "Aura dimmer",
+        "Aura color wheel effect",
+        "Aura red",
+        "Aura green",
+        "Aura blue"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      302,
+      360,
+      302
+    ],
+    "weight": 5.6,
+    "power": 260,
+    "dmxConnector": "5-pin",
+    "powerConnectors": [
+      "powerCON in/out"
+    ],
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 10000,
+      "lumens": 3850
+    },
+    "lens": {
+      "name": "beam&aura",
+      "degrees": [
+        11,
+        58
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://www.martin.com/files/files/productdocuments/11_MANUALS/999/UM_MACAura_EN_B.pdf"
+    ],
+    "productPage": [
+      "https://www.martin.com/en/products/mac-aura"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=PKBiIK7Yr1E",
+      "https://www.youtube.com/watch?v=8kL6YO1U70Q"
+    ]
+  },
+  "images": [
+    "https://adn.harmanpro.com/productattachment/4827/product_attachment/x_large-f9278af79c13c5d74f89eeab4b53a9c0.webp"
+  ],
+  "rdm": {
+    "manufacturerId": 19792,
+    "modelId": 4
+  },
   "source": "ofl"
 }

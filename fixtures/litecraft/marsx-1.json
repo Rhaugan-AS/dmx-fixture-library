@@ -5,20 +5,67 @@
   "modes": [
     {
       "name": "3 Channel",
-      "channels": 3
+      "channels": 3,
+      "channelNames": [
+        "Dimmer 8-bit",
+        "Red Shift",
+        "Dimmer Mode"
+      ]
     },
     {
       "name": "4 Channel",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "Dimmer 8-bit",
+        "Dimmer 16-bit",
+        "Red Shift",
+        "Dimmer Mode"
+      ]
     },
     {
       "name": "5 Channel",
-      "channels": 5
+      "channels": 5,
+      "channelNames": [
+        "Dimmer 8-bit",
+        "Red Shift",
+        "Strobe Slow to Fast",
+        "Auto Program",
+        "Dimmer Mode"
+      ]
     },
     {
       "name": "6 Channel",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "Dimmer 8-bit",
+        "Dimmer 16-bit",
+        "Red Shift",
+        "Strobe Slow to Fast",
+        "Auto Program",
+        "Dimmer Mode"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      380,
+      193,
+      371
+    ],
+    "weight": 8.8,
+    "power": 276,
+    "dmxConnector": "5-pin",
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 2700
+    },
+    "lens": {
+      "name": "Fresnel",
+      "degrees": [
+        60,
+        60
+      ]
+    }
+  },
   "source": "qlcplus"
 }

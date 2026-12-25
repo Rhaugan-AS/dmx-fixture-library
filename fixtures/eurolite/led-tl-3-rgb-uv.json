@@ -5,20 +5,71 @@
   "modes": [
     {
       "name": "3ch",
-      "channels": 3
+      "channels": 3,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue"
+      ]
     },
     {
       "name": "4-1c",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "UV"
+      ]
     },
     {
       "name": "4ch",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "Master Dimmer",
+        "Strobe",
+        "Preset Colours",
+        "Auto mode / Sound control"
+      ]
     },
     {
       "name": "8ch",
-      "channels": 8
+      "channels": 8,
+      "channelNames": [
+        "Master Dimmer",
+        "Strobe",
+        "Red",
+        "Green",
+        "Blue",
+        "UV",
+        "Preset Colours",
+        "Auto mode / Sound control"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      122,
+      108,
+      117
+    ],
+    "weight": 0.89,
+    "power": 15,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "3× 7W RGB+UV 4in1 LEDs"
+    }
+  },
+  "links": {
+    "manual": [
+      "https://www.steinigke.de/download/51915445-Manual-128720-1.100-eurolite-led-tl-3-rgb+uv-trusslight-de_en.pdf"
+    ],
+    "productPage": [
+      "https://www.steinigke.de/en/mpn51915445-eurolite-led-tl-3-rgb+uv-trusslight.html"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=0MoC10E_w90"
+    ]
+  },
   "source": "ofl"
 }

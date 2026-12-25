@@ -5,12 +5,52 @@
   "modes": [
     {
       "name": "13 Channel",
-      "channels": 13
+      "channels": 13,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Movement speed",
+        "Dimmer/strobe",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Color macros",
+        "Program",
+        "Reset"
+      ]
     },
     {
       "name": "8 Channels",
-      "channels": 8
+      "channels": 8,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Dimmer/strobe",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Movement speed"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      180,
+      230,
+      180
+    ],
+    "weight": 3,
+    "power": 70,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "panMax": 560,
+    "tiltMax": 180
+  },
   "source": "qlcplus"
 }

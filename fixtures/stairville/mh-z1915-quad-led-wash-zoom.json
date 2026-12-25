@@ -5,12 +5,85 @@
   "modes": [
     {
       "name": "34 Channel",
-      "channels": 34
+      "channels": 34,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Moving Speed",
+        "Intensity Red LED Group 1",
+        "Intensity Green LED Group 1",
+        "Intensity Blue LED Group 1",
+        "Intensity White LED Group 1",
+        "Intensity Red LED Group 2",
+        "Intensity Green LED Group 2",
+        "Intensity Blue LED Group 2",
+        "Intensity White LED Group 2",
+        "Intensity Red LED Group 3",
+        "Intensity Green LED Group 3",
+        "Intensity Blue LED Group 3",
+        "Intensity White LED Group 3",
+        "Intensity Red LED Group 4",
+        "Intensity Green LED Group 4",
+        "Intensity Blue LED Group 4",
+        "Intensity White LED Group 4",
+        "Intensity Red LED Group 5",
+        "Intensity Green LED Group 5",
+        "Intensity Blue LED Group 5",
+        "Intensity White LED Group 5",
+        "Virtual Colour Wheel",
+        "Selection of LED groups",
+        "Preprogrammed Light Effects",
+        "Light Effect Speed",
+        "Dimmer",
+        "Shutter",
+        "Optical Zoom",
+        "Special Functions",
+        "Preprogrammed movement patterns"
+      ]
     },
     {
       "name": "14 Channel",
-      "channels": 14
+      "channels": 14,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Moving Speed",
+        "Intensity Red (when channel 8 = 0)",
+        "Intensity Green (when channel 8 = 0)",
+        "Intensity Blue (when channel 8 = 0)",
+        "Intensity White (when channel 8 = 0)",
+        "Preprogrammed Light Effects",
+        "Light Effect Speed",
+        "Dimmer",
+        "Shutter",
+        "Optical Zoom",
+        "Special Functions",
+        "Preprogrammed movement patterns"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      340,
+      420,
+      250
+    ],
+    "weight": 10.6,
+    "power": 320,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        10,
+        50
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 270
+  },
   "source": "qlcplus"
 }

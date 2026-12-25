@@ -5,32 +5,199 @@
   "modes": [
     {
       "name": "37 Channel Mode (v2.0)",
-      "channels": 37
+      "channels": 37,
+      "channelNames": [
+        "Pan (Head 1)",
+        "Pan Fine (Head 1)",
+        "Tilt (Head 1)",
+        "Tilt Fine (Head 1)",
+        "Red (Head 1)",
+        "Green (Head 1)",
+        "Blue (Head 1)",
+        "White (Head 1)",
+        "Pan (Head 2)",
+        "Pan Fine (Head 2)",
+        "Tilt (Head 2)",
+        "Tilt Fine (Head 2)",
+        "Red (Head 2)",
+        "Green (Head 2)",
+        "Blue (Head 2)",
+        "White (Head 2)",
+        "Pan (Head 3)",
+        "Pan Fine (Head 3)",
+        "Tilt (Head 3)",
+        "Tilt Fine (Head 3)",
+        "Red (Head 3)",
+        "Green (Head 3)",
+        "Blue (Head 3)",
+        "White (Head 3)",
+        "Pan (Head 4)",
+        "Pan Fine (Head 4)",
+        "Tilt (Head 4)",
+        "Tilt Fine (Head 4)",
+        "Red (Head 4)",
+        "Green (Head 4)",
+        "Blue (Head 4)",
+        "White (Head 4)",
+        "Master Dimmer",
+        "Strobe",
+        "Shows",
+        "Show Speed/Sound Sensitivity (v2.0)",
+        "Dimmer Curves"
+      ]
     },
     {
       "name": "12 Channel Mode",
-      "channels": 12
+      "channels": 12,
+      "channelNames": [
+        "Pan (Head 1)",
+        "Tilt (Head 1)",
+        "Color (Head 1)",
+        "Pan (Head 2)",
+        "Tilt (Head 2)",
+        "Color (Head 2)",
+        "Pan (Head 3)",
+        "Tilt (Head 3)",
+        "Color (Head 3)",
+        "Pan (Head 4)",
+        "Tilt (Head 4)",
+        "Color (Head 4)"
+      ]
     },
     {
       "name": "14 Channel Mode",
-      "channels": 14
+      "channels": 14,
+      "channelNames": [
+        "Pan (Head 1)",
+        "Tilt (Head 1)",
+        "Color (Head 1)",
+        "Pan (Head 2)",
+        "Tilt (Head 2)",
+        "Color (Head 2)",
+        "Pan (Head 3)",
+        "Tilt (Head 3)",
+        "Color (Head 3)",
+        "Pan (Head 4)",
+        "Tilt (Head 4)",
+        "Color (Head 4)",
+        "Strobe",
+        "Master Dimmer"
+      ]
     },
     {
       "name": "32 Channel Mode (v2.0)",
-      "channels": 32
+      "channels": 32,
+      "channelNames": [
+        "Pan (Head 1)",
+        "Pan Fine (Head 1)",
+        "Tilt (Head 1)",
+        "Tilt Fine (Head 1)",
+        "Red (Head 1)",
+        "Green (Head 1)",
+        "Blue (Head 1)",
+        "White (Head 1)",
+        "Pan (Head 2)",
+        "Pan Fine (Head 2)",
+        "Tilt (Head 2)",
+        "Tilt Fine (Head 2)",
+        "Red (Head 2)",
+        "Green (Head 2)",
+        "Blue (Head 2)",
+        "White (Head 2)",
+        "Pan (Head 3)",
+        "Pan Fine (Head 3)",
+        "Tilt (Head 3)",
+        "Tilt Fine (Head 3)",
+        "Red (Head 3)",
+        "Green (Head 3)",
+        "Blue (Head 3)",
+        "White (Head 3)",
+        "Pan (Head 4)",
+        "Pan Fine (Head 4)",
+        "Tilt (Head 4)",
+        "Tilt Fine (Head 4)",
+        "Red (Head 4)",
+        "Green (Head 4)",
+        "Blue (Head 4)",
+        "White (Head 4)"
+      ]
     },
     {
       "name": "34 Channel Mode (v2.0)",
-      "channels": 34
+      "channels": 34,
+      "channelNames": [
+        "Pan (Head 1)",
+        "Pan Fine (Head 1)",
+        "Tilt (Head 1)",
+        "Tilt Fine (Head 1)",
+        "Red (Head 1)",
+        "Green (Head 1)",
+        "Blue (Head 1)",
+        "White (Head 1)",
+        "Pan (Head 2)",
+        "Pan Fine (Head 2)",
+        "Tilt (Head 2)",
+        "Tilt Fine (Head 2)",
+        "Red (Head 2)",
+        "Green (Head 2)",
+        "Blue (Head 2)",
+        "White (Head 2)",
+        "Pan (Head 3)",
+        "Pan Fine (Head 3)",
+        "Tilt (Head 3)",
+        "Tilt Fine (Head 3)",
+        "Red (Head 3)",
+        "Green (Head 3)",
+        "Blue (Head 3)",
+        "White (Head 3)",
+        "Pan (Head 4)",
+        "Pan Fine (Head 4)",
+        "Tilt (Head 4)",
+        "Tilt Fine (Head 4)",
+        "Red (Head 4)",
+        "Green (Head 4)",
+        "Blue (Head 4)",
+        "White (Head 4)",
+        "Strobe",
+        "Master Dimmer"
+      ]
     },
     {
       "name": "1 Channel",
-      "channels": 1
+      "channels": 1,
+      "channelNames": [
+        "Shows"
+      ]
     },
     {
       "name": "2 Channel (v2.0)",
-      "channels": 2
+      "channels": 2,
+      "channelNames": [
+        "Shows (v2.0)",
+        "Show Speed/Sound Sensitivity (v2.0)"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      1040,
+      270,
+      103
+    ],
+    "weight": 11,
+    "power": 89,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        5,
+        5
+      ]
+    },
+    "panMax": 360,
+    "tiltMax": 270
+  },
   "source": "qlcplus"
 }

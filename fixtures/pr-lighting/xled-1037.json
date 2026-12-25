@@ -5,12 +5,81 @@
   "modes": [
     {
       "name": "Standard Mode",
-      "channels": 17
+      "channels": 17,
+      "channelNames": [
+        "Strobe",
+        "Dimmer",
+        "Color Temperature",
+        "Animation",
+        "Color Macro",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Zoom",
+        "Zoom fine",
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan & Tilt speeds",
+        "Control Function"
+      ]
     },
     {
       "name": "Extended Mode",
-      "channels": 26
+      "channels": 26,
+      "channelNames": [
+        "Strobe",
+        "Dimmer",
+        "Dimmer Fine",
+        "Color Temperature",
+        "Animation",
+        "Color Macro",
+        "Area 1 Red",
+        "Area 2 Red",
+        "Area 3 Red",
+        "Area 1 Green",
+        "Area 2 Green",
+        "Area 3 Green",
+        "Area 1 Blue",
+        "Area 2 Blue",
+        "Area 3 Blue",
+        "Area 1 White",
+        "Area 2 White",
+        "Area 3 White",
+        "Zoom",
+        "Zoom fine",
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan & Tilt speeds",
+        "Control Function"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      382,
+      466,
+      276
+    ],
+    "weight": 12.85,
+    "power": 450,
+    "dmxConnector": "3-pin and 5-pin",
+    "bulb": {
+      "type": "LED",
+      "lumens": 15862
+    },
+    "lens": {
+      "degrees": [
+        13,
+        52
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 270
+  },
   "source": "qlcplus"
 }

@@ -5,12 +5,66 @@
   "modes": [
     {
       "name": "9ch",
-      "channels": 9
+      "channels": 9,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Color Wheel",
+        "Gobo Wheel",
+        "Shutter",
+        "Dimmer",
+        "Pan/Tilt Speed",
+        "Control",
+        "Dimmer Type"
+      ]
     },
     {
       "name": "11ch",
-      "channels": 11
+      "channels": 11,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Color Wheel",
+        "Gobo Wheel",
+        "Shutter",
+        "Dimmer",
+        "Pan/Tilt Speed",
+        "Control",
+        "Dimmer Type"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      210,
+      260,
+      280
+    ],
+    "weight": 2.67,
+    "power": 25,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "10W LED"
+    },
+    "lens": {
+      "degrees": [
+        11,
+        11
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://forums.pioneerdj.com/hc/en-us/community/posts/360000675466-Lixada-25W-DMX-512-Mini-Moving-Head-8-Colours-with-9-11-channels"
+    ],
+    "productPage": [
+      "https://www.lixada.com/p-l0686us.html"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=VY0OZTM9W68"
+    ]
+  },
   "source": "ofl"
 }

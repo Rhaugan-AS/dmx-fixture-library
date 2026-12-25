@@ -5,8 +5,31 @@
   "modes": [
     {
       "name": "Default",
-      "channels": 8
+      "channels": 8,
+      "channelNames": [
+        "Master dimmer",
+        "Strobe",
+        "Color macro",
+        "Change Color Speed",
+        "Red",
+        "Green",
+        "Blue",
+        "White"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      120,
+      120,
+      140
+    ],
+    "weight": 0.4,
+    "power": 15,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    }
+  },
   "source": "qlcplus"
 }

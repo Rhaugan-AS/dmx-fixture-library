@@ -5,16 +5,70 @@
   "modes": [
     {
       "name": "4ch",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White"
+      ]
     },
     {
       "name": "6ch",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Strobe"
+      ]
     },
     {
       "name": "8ch",
-      "channels": 8
+      "channels": 8,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Program",
+        "No Function / Color Presets / Sound Cont",
+        "Strobe"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      168,
+      172,
+      130
+    ],
+    "weight": 0.42,
+    "power": 17,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "12x 1W QCL-LEDs (RGBWW)"
+    },
+    "lens": {
+      "degrees": [
+        40,
+        40
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://images.static-thomann.de/pics/atg/atgdata/document/manual/c_409499_428047_512677_512675_v5_en_online.pdf"
+    ],
+    "productPage": [
+      "https://www.thomann.de/intl/fun_generation_led_pot_12x1w_qcl_rgb_ww_428047.htm"
+    ],
+    "video": [
+      "https://video1.thomann.de/vidiot/02591c1c/video_i5958p8_yd59vq8a.mp4"
+    ]
+  },
   "source": "ofl"
 }

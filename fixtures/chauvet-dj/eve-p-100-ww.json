@@ -5,16 +5,67 @@
   "modes": [
     {
       "name": "1ch",
-      "channels": 1
+      "channels": 1,
+      "channelNames": [
+        "Dimmer"
+      ]
     },
     {
       "name": "2ch",
-      "channels": 2
+      "channels": 2,
+      "channelNames": [
+        "Dimmer",
+        "Strobe"
+      ]
     },
     {
       "name": "4ch",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "Dimmer",
+        "Strobe / Speed / Sensitivity",
+        "Auto Programs",
+        "Dimmer Speed Mode"
+      ]
     }
+  ],
+  "physical": {
+    "dimensions": [
+      245,
+      305,
+      220
+    ],
+    "weight": 3.5,
+    "power": 122,
+    "dmxConnector": "3-pin and 5-pin",
+    "powerConnectors": [
+      "powerCON in/out"
+    ],
+    "bulb": {
+      "type": "100WCOB LED",
+      "colorTemperature": 3500,
+      "lumens": 5048
+    },
+    "lens": {
+      "degrees": [
+        25,
+        45
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://www.chauvetdj.com/wp-content/uploads/2018/07/EVE_P-100_WW_UM_Rev2_WO.pdf"
+    ],
+    "productPage": [
+      "https://www.chauvetdj.com/products/eve-p-100-ww/"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=ff6zGjdt2Tc"
+    ]
+  },
+  "images": [
+    "https://www.chauvetdj.com/wp-content/uploads/2018/07/cat-EVE-P-100-WW.jpg"
   ],
   "source": "ofl"
 }

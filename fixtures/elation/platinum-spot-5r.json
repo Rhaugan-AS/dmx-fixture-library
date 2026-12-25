@@ -5,16 +5,100 @@
   "modes": [
     {
       "name": "Basic",
-      "channels": 15
+      "channels": 15,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Color",
+        "Rotating Gobos (Continuous Rotation)",
+        "Rotating Gobos (Indexing)",
+        "Fixed Gobos",
+        "3 Facet Prism / Gobo Macros",
+        "Rotating Prism / Gobo Macros",
+        "Focus",
+        "Shutter",
+        "Dimmer",
+        "Iris",
+        "Frost",
+        "Speed",
+        "Lamp / Internal Programs"
+      ]
     },
     {
       "name": "Standard",
-      "channels": 17
+      "channels": 17,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Color",
+        "Rotating Gobos (Continuous Rotation)",
+        "Rotating Gobos (Indexing)",
+        "Fixed Gobos",
+        "3 Facet Prism / Gobo Macros",
+        "Rotating Prism / Gobo Macros",
+        "Focus",
+        "Shutter",
+        "Dimmer",
+        "Iris",
+        "Frost",
+        "Speed",
+        "Lamp / Internal Programs"
+      ]
     },
     {
       "name": "Extended",
-      "channels": 24
+      "channels": 24,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Color",
+        "Color Fine",
+        "Rotating Gobos (Continuous Rotation)",
+        "Rotating Gobos (Indexing)",
+        "Rotating Gobo (Indexing) Fine",
+        "Fixed Gobos",
+        "Fixed Gobo (Indexing) Fine",
+        "3 Facet Prism / Gobo Macros",
+        "Rotating Prism / Gobo Macros",
+        "Rotating Prism Indexing Fine",
+        "Focus",
+        "Focus Fine",
+        "Shutter",
+        "Dimmer",
+        "Dimmer Fine",
+        "Iris",
+        "Iris Fine",
+        "Frost",
+        "Speed",
+        "Lamp / Internal Programs"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      460,
+      635,
+      350
+    ],
+    "weight": 14.8,
+    "power": 350,
+    "dmxConnector": "3-pin and 5-pin",
+    "bulb": {
+      "type": "MSD Platinum 5R",
+      "colorTemperature": 8000
+    },
+    "lens": {
+      "degrees": [
+        16,
+        16
+      ]
+    },
+    "panMax": 630,
+    "tiltMax": 270
+  },
   "source": "qlcplus"
 }

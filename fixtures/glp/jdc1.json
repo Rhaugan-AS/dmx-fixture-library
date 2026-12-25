@@ -5,28 +5,268 @@
   "modes": [
     {
       "name": "M1",
-      "channels": 14
+      "channels": 14,
+      "channelNames": [
+        "Tilt",
+        "Tilt fine",
+        "Beam Intensity",
+        "Beam Duration",
+        "Beam Rate",
+        "Beam FX Shutter",
+        "Special / Control",
+        "Color Plate Intensity",
+        "Color Flash Duration",
+        "Color Flash Rate",
+        "Color FX Shutter",
+        "Plate Red Intensity",
+        "Plate Green Intensity",
+        "Plate Blue Intensity"
+      ]
     },
     {
       "name": "M2",
-      "channels": 23
+      "channels": 23,
+      "channelNames": [
+        "Tilt",
+        "Tilt fine",
+        "Beam Intensity",
+        "Beam Duration",
+        "Beam Rate",
+        "Beam FX Shutter",
+        "Special / Control",
+        "Color Plate Intensity",
+        "Color Flash Duration",
+        "Color Flash Rate",
+        "Color FX Shutter",
+        "Plate Red Intensity",
+        "Plate Green Intensity",
+        "Plate Blue Intensity",
+        "FX Crossfade",
+        "Pattern Color Movement",
+        "Pattern Select Color",
+        "Pattern Beam Movement",
+        "Pattern Select Beam",
+        "Color Set 2 Master Intensity",
+        "Color Set 2 Red Intensity",
+        "Color Set 2 Green Intensity",
+        "Color Set 2 Blue Intensity"
+      ]
     },
     {
       "name": "M3",
-      "channels": 68
+      "channels": 68,
+      "channelNames": [
+        "Tilt",
+        "Tilt fine",
+        "Beam Intensity",
+        "Beam Duration",
+        "Beam Rate",
+        "Beam FX Shutter",
+        "Special / Control",
+        "Color Plate Intensity",
+        "Color Flash Duration",
+        "Color Flash Rate",
+        "Color FX Shutter",
+        "Plate Red Intensity",
+        "Plate Green Intensity",
+        "Plate Blue Intensity",
+        "FX Crossfade",
+        "Pattern Color Movement",
+        "Pattern Select Color",
+        "Pattern Beam Movement",
+        "Pattern Select Beam",
+        "Master Pix Intensity",
+        "Pixel 1 Red Intensity",
+        "Pixel 1 Green Intensity",
+        "Pixel 1 Blue Intensity",
+        "Pixel 2 Red Intensity",
+        "Pixel 2 Green Intensity",
+        "Pixel 2 Blue Intensity",
+        "Pixel 3 Red Intensity",
+        "Pixel 3 Green Intensity",
+        "Pixel 3 Blue Intensity",
+        "Pixel 4 Red Intensity",
+        "Pixel 4 Green Intensity",
+        "Pixel 4 Blue Intensity",
+        "Pixel 5 Red Intensity",
+        "Pixel 5 Green Intensity",
+        "Pixel 5 Blue Intensity",
+        "Pixel 6 Red Intensity",
+        "Pixel 6 Green Intensity",
+        "Pixel 6 Blue Intensity",
+        "Pixel 7 Red Intensity",
+        "Pixel 7 Green Intensity",
+        "Pixel 7 Blue Intensity",
+        "Pixel 8 Red Intensity",
+        "Pixel 8 Green Intensity",
+        "Pixel 8 Blue Intensity",
+        "Pixel 9 Red Intensity",
+        "Pixel 9 Green Intensity",
+        "Pixel 9 Blue Intensity",
+        "Pixel 10 Red Intensity",
+        "Pixel 10 Green Intensity",
+        "Pixel 10 Blue Intensity",
+        "Pixel 11 Red Intensity",
+        "Pixel 11 Green Intensity",
+        "Pixel 11 Blue Intensity",
+        "Pixel 12 Red Intensity",
+        "Pixel 12 Green Intensity",
+        "Pixel 12 Blue Intensity",
+        "White 1 Intensity",
+        "White 2 Intensity",
+        "White 3 Intensity",
+        "White 4 Intensity",
+        "White 5 Intensity",
+        "White 6 Intensity",
+        "White 7 Intensity",
+        "White 8 Intensity",
+        "White 9 Intensity",
+        "White 10 Intensity",
+        "White 11 Intensity",
+        "White 12 Intensity"
+      ]
     },
     {
       "name": "M4",
-      "channels": 62
+      "channels": 62,
+      "channelNames": [
+        "Tilt",
+        "Tilt fine",
+        "Beam Intensity",
+        "Beam Duration",
+        "Beam Rate",
+        "Beam FX Shutter",
+        "Special / Control",
+        "Color Plate Intensity",
+        "Color Flash Duration",
+        "Color Flash Rate",
+        "Color FX Shutter",
+        "Plate Red Intensity",
+        "Plate Green Intensity",
+        "Plate Blue Intensity",
+        "Pixel 1 Red Intensity",
+        "Pixel 1 Green Intensity",
+        "Pixel 1 Blue Intensity",
+        "Pixel 2 Red Intensity",
+        "Pixel 2 Green Intensity",
+        "Pixel 2 Blue Intensity",
+        "Pixel 3 Red Intensity",
+        "Pixel 3 Green Intensity",
+        "Pixel 3 Blue Intensity",
+        "Pixel 4 Red Intensity",
+        "Pixel 4 Green Intensity",
+        "Pixel 4 Blue Intensity",
+        "Pixel 5 Red Intensity",
+        "Pixel 5 Green Intensity",
+        "Pixel 5 Blue Intensity",
+        "Pixel 6 Red Intensity",
+        "Pixel 6 Green Intensity",
+        "Pixel 6 Blue Intensity",
+        "Pixel 7 Red Intensity",
+        "Pixel 7 Green Intensity",
+        "Pixel 7 Blue Intensity",
+        "Pixel 8 Red Intensity",
+        "Pixel 8 Green Intensity",
+        "Pixel 8 Blue Intensity",
+        "Pixel 9 Red Intensity",
+        "Pixel 9 Green Intensity",
+        "Pixel 9 Blue Intensity",
+        "Pixel 10 Red Intensity",
+        "Pixel 10 Green Intensity",
+        "Pixel 10 Blue Intensity",
+        "Pixel 11 Red Intensity",
+        "Pixel 11 Green Intensity",
+        "Pixel 11 Blue Intensity",
+        "Pixel 12 Red Intensity",
+        "Pixel 12 Green Intensity",
+        "Pixel 12 Blue Intensity",
+        "White 1 Intensity",
+        "White 2 Intensity",
+        "White 3 Intensity",
+        "White 4 Intensity",
+        "White 5 Intensity",
+        "White 6 Intensity",
+        "White 7 Intensity",
+        "White 8 Intensity",
+        "White 9 Intensity",
+        "White 10 Intensity",
+        "White 11 Intensity",
+        "White 12 Intensity"
+      ]
     },
     {
       "name": "M5",
-      "channels": 17
+      "channels": 17,
+      "channelNames": [
+        "Tilt",
+        "Tilt fine",
+        "Beam Intensity",
+        "Beam Duration",
+        "Beam Rate",
+        "Beam FX Shutter",
+        "Special / Control",
+        "Color Plate Intensity",
+        "Color Flash Duration",
+        "Color Flash Rate",
+        "Color FX Shutter",
+        "Plate Red Intensity",
+        "Plate Green Intensity",
+        "Plate Blue Intensity",
+        "Color Set 2 Red Intensity",
+        "Color Set 2 Green Intensity",
+        "Color Set 2 Blue Intensity"
+      ]
     },
     {
       "name": "M6",
-      "channels": 11
+      "channels": 11,
+      "channelNames": [
+        "Tilt",
+        "Tilt fine",
+        "Beam Intensity",
+        "Beam Duration",
+        "Beam Rate",
+        "Beam FX Shutter",
+        "Special / Control",
+        "Plate Red Intensity",
+        "Plate Green Intensity",
+        "Plate Blue Intensity",
+        "Plate White Intensity"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      390,
+      284,
+      154
+    ],
+    "weight": 12,
+    "power": 1200,
+    "dmxConnector": "5-pin",
+    "powerConnectors": [
+      "powerCON TRUE1 in"
+    ],
+    "bulb": {
+      "type": "1320x Osram LRTB GVTG RGB LEDs, 216x CRE"
+    },
+    "lens": {
+      "degrees": [
+        86,
+        148
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://glp.de/files/products/jdc1-product-data/GLP_JDC1_User_Manual_EN_Rev20240830-01.pdf"
+    ],
+    "productPage": [
+      "https://glp.de/en/products/discontinued/jdc1-en"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=fUEht-I-nZ4"
+    ]
+  },
   "source": "ofl"
 }

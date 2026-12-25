@@ -5,8 +5,34 @@
   "modes": [
     {
       "name": "Normal",
-      "channels": 3
+      "channels": 3,
+      "channelNames": [
+        "Colour",
+        "Gobo",
+        "Shutter, strobe"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      270,
+      285,
+      315
+    ],
+    "weight": 7,
+    "power": 320,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "HTI 150W",
+      "colorTemperature": 4500,
+      "lumens": 9500
+    },
+    "lens": {
+      "degrees": [
+        18,
+        18
+      ]
+    }
+  },
   "source": "qlcplus"
 }

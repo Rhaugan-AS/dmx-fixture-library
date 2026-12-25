@@ -5,20 +5,77 @@
   "modes": [
     {
       "name": "3 Channel",
-      "channels": 3
+      "channels": 3,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue"
+      ]
     },
     {
       "name": "4 Channel",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White"
+      ]
     },
     {
       "name": "8 Channel",
-      "channels": 8
+      "channels": 8,
+      "channelNames": [
+        "Dimmer",
+        "Strobe speed Spots",
+        "Spot 1 Color Presets",
+        "Spot 2 Color Presets",
+        "Spot 3 Color Presets",
+        "Spot 4 Color Presets",
+        "Strobe LEDs",
+        "Internal Programs via DMX"
+      ]
     },
     {
       "name": "21 Channel",
-      "channels": 21
+      "channels": 21,
+      "channelNames": [
+        "Dimmer",
+        "Strobe speed Spots",
+        "Program Strobe LEDs",
+        "Strobe LEDs",
+        "Red (Spot 1)",
+        "Green (Spot 1)",
+        "Blue (Spot 1)",
+        "White (Spot 1)",
+        "Red (Spot 2)",
+        "Green (Spot 2)",
+        "Blue (Spot 2)",
+        "White (Spot 2)",
+        "Red (Spot 3)",
+        "Green (Spot 3)",
+        "Blue (Spot 3)",
+        "White (Spot 3)",
+        "Red (Spot 4)",
+        "Green (Spot 4)",
+        "Blue (Spot 4)",
+        "White (Spot 4)",
+        "Programs via DMX"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      605,
+      230,
+      140
+    ],
+    "weight": 4.5,
+    "power": 80,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    }
+  },
   "source": "qlcplus"
 }

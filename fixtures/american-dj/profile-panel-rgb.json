@@ -5,32 +5,138 @@
   "modes": [
     {
       "name": "2 Channel",
-      "channels": 2
+      "channels": 2,
+      "channelNames": [
+        "Color Macros",
+        "Master Dimmer"
+      ]
     },
     {
       "name": "3 Channel",
-      "channels": 3
+      "channels": 3,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue"
+      ]
     },
     {
       "name": "4 Channel",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Master Dimmer"
+      ]
     },
     {
       "name": "6 Channel",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Color Macros",
+        "Strobe",
+        "Master Dimmer"
+      ]
     },
     {
       "name": "7 Channel",
-      "channels": 7
+      "channels": 7,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Color Macros",
+        "Strobe",
+        "Programs",
+        "Master Dimmer"
+      ]
     },
     {
       "name": "24 Channel",
-      "channels": 24
+      "channels": 24,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Red 2",
+        "Green 2",
+        "Blue 2",
+        "Red 3",
+        "Green 3",
+        "Blue 3",
+        "Red 4",
+        "Green 4",
+        "Blue 4",
+        "Red 5",
+        "Green 5",
+        "Blue 5",
+        "Red 6",
+        "Green 6",
+        "Blue 6",
+        "Red 7",
+        "Green 7",
+        "Blue 7",
+        "Red 8",
+        "Green 8",
+        "Blue 8"
+      ]
     },
     {
       "name": "27 Channel",
-      "channels": 27
+      "channels": 27,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Red 2",
+        "Green 2",
+        "Blue 2",
+        "Red 3",
+        "Green 3",
+        "Blue 3",
+        "Red 4",
+        "Green 4",
+        "Blue 4",
+        "Red 5",
+        "Green 5",
+        "Blue 5",
+        "Red 6",
+        "Green 6",
+        "Blue 6",
+        "Red 7",
+        "Green 7",
+        "Blue 7",
+        "Red 8",
+        "Green 8",
+        "Blue 8",
+        "Strobe",
+        "Programs",
+        "Master Dimmer"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      240,
+      425,
+      515
+    ],
+    "weight": 2.9,
+    "power": 37,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        40,
+        40
+      ]
+    }
+  },
   "source": "qlcplus"
 }

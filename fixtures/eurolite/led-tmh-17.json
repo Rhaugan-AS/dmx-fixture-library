@@ -5,12 +5,66 @@
   "modes": [
     {
       "name": "9ch",
-      "channels": 9
+      "channels": 9,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Color wheel",
+        "Gobo Wheel",
+        "Strobe",
+        "Intensity",
+        "Pan/Tilt Speed",
+        "Auto Programs",
+        "Maintenance"
+      ]
     },
     {
       "name": "11ch",
-      "channels": 11
+      "channels": 11,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Color wheel",
+        "Gobo Wheel",
+        "Strobe",
+        "Intensity",
+        "Pan/Tilt Speed",
+        "Auto Programs",
+        "Maintenance"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      170,
+      240,
+      145
+    ],
+    "weight": 2.65,
+    "power": 50,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "White 30W LED"
+    },
+    "lens": {
+      "degrees": [
+        12,
+        12
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://www.steinigke.de/download/51786065-Manual-111842-1.100-eurolite-led-tmh-17-moving-head-spot-en_de.pdf"
+    ],
+    "productPage": [
+      "https://www.steinigke.de/en/mpn51786065-eurolite-led-tmh-17-moving-head-spot.html"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=vWXsAjraBTw"
+    ]
+  },
   "source": "ofl"
 }

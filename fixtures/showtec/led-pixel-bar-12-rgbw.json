@@ -5,32 +5,168 @@
   "modes": [
     {
       "name": "4 Channel",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "Built-in Programs",
+        "Color running programs",
+        "Speed/Audio Sensitivity",
+        "Linear Strobe"
+      ]
     },
     {
       "name": "6 Channel",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "Master Dimmer",
+        "Linear Strobe",
+        "Red Section 1",
+        "Green Section 1",
+        "Blue Section 1",
+        "White Section 1"
+      ]
     },
     {
       "name": "18 Channel",
-      "channels": 18
+      "channels": 18,
+      "channelNames": [
+        "Master Dimmer",
+        "Linear Strobe",
+        "Red Section 1",
+        "Green Section 1",
+        "Blue Section 1",
+        "White Section 1",
+        "Red Section 2",
+        "Green Section 2",
+        "Blue Section 2",
+        "White Section 2",
+        "Red Section 3",
+        "Green Section 3",
+        "Blue Section 3",
+        "White Section 3",
+        "Red Section 4",
+        "Green Section 4",
+        "Blue Section 4",
+        "White Section 4"
+      ]
     },
     {
       "name": "48 Channel",
-      "channels": 48
+      "channels": 48,
+      "channelNames": [
+        "Red Section 1",
+        "Green Section 1",
+        "Blue Section 1",
+        "White Section 1",
+        "Red Section 2",
+        "Green Section 2",
+        "Blue Section 2",
+        "White Section 2",
+        "Red Section 3",
+        "Green Section 3",
+        "Blue Section 3",
+        "White Section 3",
+        "Red Section 4",
+        "Green Section 4",
+        "Blue Section 4",
+        "White Section 4",
+        "Red Section 5",
+        "Green Section 5",
+        "Blue Section 5",
+        "White Section 5",
+        "Red Section 6",
+        "Green Section 6",
+        "Blue Section 6",
+        "White Section 6",
+        "Red Section 7",
+        "Green Section 7",
+        "Blue Section 7",
+        "White Section 7",
+        "Red Section 8",
+        "Green Section 8",
+        "Blue Section 8",
+        "White Section 8",
+        "Red Section 9",
+        "Green Section 9",
+        "Blue Section 9",
+        "White Section 9",
+        "Red Section 10",
+        "Green Section 10",
+        "Blue Section 10",
+        "White Section 10",
+        "Red Section 11",
+        "Green Section 11",
+        "Blue Section 11",
+        "White Section 11",
+        "Red Section 12",
+        "Green Section 12",
+        "Blue Section 12",
+        "White Section 12"
+      ]
     },
     {
       "name": "10 Channel",
-      "channels": 10
+      "channels": 10,
+      "channelNames": [
+        "Master Dimmer",
+        "Linear Strobe",
+        "Red Section 1",
+        "Green Section 1",
+        "Blue Section 1",
+        "White Section 1",
+        "Red Section 2",
+        "Green Section 2",
+        "Blue Section 2",
+        "White Section 2"
+      ]
     },
     {
       "name": "4 Channel RGBW",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "Red Section 1",
+        "Green Section 1",
+        "Blue Section 1",
+        "White Section 1"
+      ]
     },
     {
       "name": "12 Channel",
-      "channels": 12
+      "channels": 12,
+      "channelNames": [
+        "Master Dimmer",
+        "Linear Strobe",
+        "Random Strobe",
+        "Color presets",
+        "Pixel Programs",
+        "Color running programs",
+        "Speed",
+        "Sound mode",
+        "Red",
+        "Green",
+        "Blue",
+        "White"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      1080,
+      88,
+      65
+    ],
+    "weight": 2.14,
+    "power": 45,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "lumens": 1380
+    },
+    "lens": {
+      "degrees": [
+        30,
+        30
+      ]
+    }
+  },
   "source": "qlcplus"
 }

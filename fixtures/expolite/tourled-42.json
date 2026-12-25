@@ -5,24 +5,72 @@
   "modes": [
     {
       "name": "Tour",
-      "channels": 10
+      "channels": 10,
+      "channelNames": [
+        "Master Dimmer",
+        "Red | Step Time",
+        "Green | Fade Time",
+        "Blue",
+        "Color Macro",
+        "Strobe",
+        "Auto",
+        "Auto Speed Adjustment",
+        "Dimmer Speed",
+        "ID"
+      ]
     },
     {
       "name": "Arc.1",
-      "channels": 3
+      "channels": 3,
+      "channelNames": [
+        "Red | Step Time",
+        "Green | Fade Time",
+        "Blue"
+      ]
     },
     {
       "name": "Ar1.d",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "Master Dimmer",
+        "Red | Step Time",
+        "Green | Fade Time",
+        "Blue"
+      ]
     },
     {
       "name": "Ar1.S",
-      "channels": 5
+      "channels": 5,
+      "channelNames": [
+        "Master Dimmer",
+        "Red | Step Time",
+        "Green | Fade Time",
+        "Blue",
+        "Store"
+      ]
     },
     {
       "name": "HSV",
-      "channels": 3
+      "channels": 3,
+      "channelNames": [
+        "Hue",
+        "Saturation",
+        "Value"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      245,
+      205,
+      245
+    ],
+    "weight": 4.8,
+    "power": 52,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    }
+  },
   "source": "qlcplus"
 }

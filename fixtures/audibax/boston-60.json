@@ -5,12 +5,54 @@
   "modes": [
     {
       "name": "9ch",
-      "channels": 9
+      "channels": 9,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Color Wheel",
+        "Gobo Wheel",
+        "Strobe Speed",
+        "Dimmer",
+        "Pan/Tilt Speed",
+        "Auto Programs",
+        "Reset"
+      ]
     },
     {
       "name": "11ch",
-      "channels": 11
+      "channels": 11,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Color Wheel",
+        "Gobo Wheel",
+        "Strobe Speed",
+        "Dimmer",
+        "Pan/Tilt Speed",
+        "Auto Programs",
+        "Reset"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      155,
+      235,
+      145
+    ],
+    "weight": 3.5,
+    "power": 80,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "60W White LED"
+    }
+  },
+  "links": {
+    "manual": [
+      "https://www.madridhifi.com/crm/documents/produit/9/4/10157449/photos/pdf/1/Boston%2060.pdf"
+    ]
+  },
   "source": "ofl"
 }

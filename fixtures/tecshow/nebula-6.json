@@ -5,12 +5,62 @@
   "modes": [
     {
       "name": "6ch",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber",
+        "UV"
+      ]
     },
     {
       "name": "10ch",
-      "channels": 10
+      "channels": 10,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber",
+        "UV",
+        "Dimmer",
+        "Strobe",
+        "Color Wheel Rotation",
+        "Color Macros"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      260,
+      260,
+      360
+    ],
+    "weight": 1,
+    "power": 80,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        40,
+        40
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://web.archive.org/web/20190919043507/http://amproweb.com/_admin/files/02b55bNebula%206%20B.pdf"
+    ],
+    "productPage": [
+      "https://amproweb.com/producto/nebula-6/"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=IQQqpnKiArE"
+    ]
+  },
   "source": "ofl"
 }

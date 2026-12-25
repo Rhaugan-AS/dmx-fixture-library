@@ -5,8 +5,30 @@
   "modes": [
     {
       "name": "2ch",
-      "channels": 2
+      "channels": 2,
+      "channelNames": [
+        "Pump",
+        "Fan"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      550,
+      265,
+      415
+    ],
+    "weight": 16.5,
+    "power": 1500,
+    "dmxConnector": "5-pin"
+  },
+  "links": {
+    "manual": [
+      "https://smoke-factory.de/pdf/datenblatt_tour_hazer_ii.pdf"
+    ],
+    "productPage": [
+      "https://smoke-factory.de/product-categories/machines/hazer-en/?lang=en"
+    ]
+  },
   "source": "ofl"
 }

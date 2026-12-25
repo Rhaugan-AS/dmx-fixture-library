@@ -5,32 +5,133 @@
   "modes": [
     {
       "name": "4 Channel",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White"
+      ]
     },
     {
       "name": "6 Channel",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Master dimmer",
+        "Function channel 6 mode 6"
+      ]
     },
     {
       "name": "8 Channel",
-      "channels": 8
+      "channels": 8,
+      "channelNames": [
+        "Red Light 1+2",
+        "Green Light 1+2",
+        "Blue Light 1+2",
+        "White Light 1+2",
+        "Red Light 3+4",
+        "Green Light 3+4",
+        "Blue Light 3+4",
+        "White Light 3+4"
+      ]
     },
     {
       "name": "9 Channel",
-      "channels": 9
+      "channels": 9,
+      "channelNames": [
+        "Color Macro (Mode 9)",
+        "Master dimmer Mode 9",
+        "Strobe",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Dimmer Light1 external",
+        "Dimmer Light2 external"
+      ]
     },
     {
       "name": "21 Channel",
-      "channels": 21
+      "channels": 21,
+      "channelNames": [
+        "Color Macro (Mode 21)",
+        "Master dimmer Mode 21",
+        "Strobe",
+        "Red Light 1",
+        "Green Light 1",
+        "Blue Light 1",
+        "White Light 1",
+        "Red Light 2",
+        "Green Light 2",
+        "Blue Light 2",
+        "White Light 2",
+        "Red Light 3",
+        "Green Light 3",
+        "Blue Light 3",
+        "White Light 3",
+        "Red Light 4",
+        "Green Light 4",
+        "Blue Light 4",
+        "White Light 4",
+        "Dimmer Light1 external",
+        "Dimmer Light2 external"
+      ]
     },
     {
       "name": "16 Channel",
-      "channels": 16
+      "channels": 16,
+      "channelNames": [
+        "Red Light 1",
+        "Green Light 1",
+        "Blue Light 1",
+        "White Light 1",
+        "Red Light 2",
+        "Green Light 2",
+        "Blue Light 2",
+        "White Light 2",
+        "Red Light 3",
+        "Green Light 3",
+        "Blue Light 3",
+        "White Light 3",
+        "Red Light 4",
+        "Green Light 4",
+        "Blue Light 4",
+        "White Light 4"
+      ]
     },
     {
       "name": "4 Channel 2",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "Color Macro 1",
+        "Color Macro 2",
+        "Color Macro 3",
+        "Color Macro 4"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      1030,
+      290,
+      100
+    ],
+    "weight": 9.7,
+    "power": 210,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        25,
+        25
+      ]
+    }
+  },
   "source": "qlcplus"
 }

@@ -5,12 +5,99 @@
   "modes": [
     {
       "name": "33 Channel",
-      "channels": 33
+      "channels": 33,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Dimmer",
+        "Dimmer fine",
+        "Strobe",
+        "Cyan",
+        "Cyan fine",
+        "Magenta",
+        "Magenta fine",
+        "Yellow",
+        "Yellow fine",
+        "CTO",
+        "CTO fine",
+        "Colour Wheel",
+        "Gobo Wheel 1",
+        "Gobo Wheel 1 Rotation",
+        "Gobo Wheel 1 Rotation fine",
+        "Gobo Wheel 2",
+        "Zoom",
+        "Zoom fine",
+        "Focus",
+        "Focus fine",
+        "Iris",
+        "Prism Wheel",
+        "Prism Rotation",
+        "Frost",
+        "Effect Wheel",
+        "Pan/Tilt Macro",
+        "Pan/Tilt Speed",
+        "Set Dimmer Curve",
+        "Device Settings"
+      ]
     },
     {
       "name": "27 Channel",
-      "channels": 27
+      "channels": 27,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Dimmer",
+        "Dimmer fine",
+        "Strobe",
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "CTO",
+        "Colour Wheel",
+        "Gobo Wheel 1",
+        "Gobo Wheel 1 Rotation",
+        "Gobo Wheel 1 Rotation fine",
+        "Gobo Wheel 2",
+        "Zoom",
+        "Focus",
+        "Iris",
+        "Prism Wheel",
+        "Prism Rotation",
+        "Frost",
+        "Effect Wheel",
+        "Pan/Tilt Macro",
+        "Pan/Tilt Speed",
+        "Set Dimmer Curve",
+        "Device Settings"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      400,
+      630,
+      250
+    ],
+    "weight": 27.8,
+    "power": 380,
+    "dmxConnector": "3-pin and 5-pin",
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 6600,
+      "lumens": 17500
+    },
+    "lens": {
+      "degrees": [
+        6,
+        46
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 270
+  },
   "source": "qlcplus"
 }

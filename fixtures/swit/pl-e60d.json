@@ -5,8 +5,38 @@
   "modes": [
     {
       "name": "normal",
-      "channels": 2
+      "channels": 2,
+      "channelNames": [
+        "Dimmer",
+        "Color Temperature"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      382,
+      403,
+      48
+    ],
+    "weight": 3.2,
+    "power": 60,
+    "bulb": {
+      "type": "320× SMD LEDs"
+    },
+    "lens": {
+      "degrees": [
+        70,
+        70
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://www.swit.cc/uploads/2025/03/121414185091.pdf"
+    ],
+    "productPage": [
+      "https://www.swit.cc/index.php?c=article&id=513"
+    ]
+  },
   "source": "ofl"
 }

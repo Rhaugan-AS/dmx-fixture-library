@@ -5,16 +5,107 @@
   "modes": [
     {
       "name": "Basic",
-      "channels": 12
+      "channels": 12,
+      "channelNames": [
+        "Red (All LEDs)",
+        "Green (All LEDs)",
+        "Blue (All LEDs)",
+        "White (All LEDs)",
+        "Shutter / Strobe",
+        "Dimmer Intensity",
+        "Zoom",
+        "Program Macros",
+        "Program Macro Speed",
+        "Program Macro Fade",
+        "Color Presets",
+        "Dimming Curve Modes"
+      ]
     },
     {
       "name": "Standard",
-      "channels": 21
+      "channels": 21,
+      "channelNames": [
+        "Red (Pixel Set #1)",
+        "Green (Pixel Set #1)",
+        "Blue (Pixel Set #1)",
+        "White (Pixel Set #1)",
+        "Red (Pixel Set #2)",
+        "Green (Pixel Set #2)",
+        "Blue (Pixel Set #2)",
+        "White (Pixel Set #2)",
+        "Red (Pixel Set #3)",
+        "Green (Pixel Set #3)",
+        "Blue (Pixel Set #3)",
+        "White (Pixel Set #3)",
+        "Shutter / Strobe",
+        "Dimmer Intensity",
+        "Dimmer Intensity Fine",
+        "Zoom",
+        "Program Macros",
+        "Program Macro Speed",
+        "Program Macro Fade",
+        "Color Presets",
+        "Dimming Curve Modes"
+      ]
     },
     {
       "name": "Extended",
-      "channels": 33
+      "channels": 33,
+      "channelNames": [
+        "Red (Pixel Set #1)",
+        "Green (Pixel Set #1)",
+        "Blue (Pixel Set #1)",
+        "White (Pixel Set #1)",
+        "Red (Pixel Set #2)",
+        "Green (Pixel Set #2)",
+        "Blue (Pixel Set #2)",
+        "White (Pixel Set #2)",
+        "Red (Pixel Set #3)",
+        "Green (Pixel Set #3)",
+        "Blue (Pixel Set #3)",
+        "White (Pixel Set #3)",
+        "Red (Pixel Set #4)",
+        "Green (Pixel Set #4)",
+        "Blue (Pixel Set #4)",
+        "White (Pixel Set #4)",
+        "Red (Pixel Set #5)",
+        "Green (Pixel Set #5)",
+        "Blue (Pixel Set #5)",
+        "White (Pixel Set #5)",
+        "Red (Pixel Set #6)",
+        "Green (Pixel Set #6)",
+        "Blue (Pixel Set #6)",
+        "White (Pixel Set #6)",
+        "Shutter / Strobe",
+        "Dimmer Intensity",
+        "Dimmer Intensity Fine",
+        "Zoom",
+        "Program Macros",
+        "Program Macro Speed",
+        "Program Macro Fade",
+        "Color Presets",
+        "Dimming Curve Modes"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      478,
+      233,
+      407
+    ],
+    "weight": 20.9,
+    "power": 900,
+    "dmxConnector": "5-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        6,
+        32
+      ]
+    }
+  },
   "source": "qlcplus"
 }

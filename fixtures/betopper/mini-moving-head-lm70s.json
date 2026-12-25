@@ -5,12 +5,67 @@
   "modes": [
     {
       "name": "9ch",
-      "channels": 9
+      "channels": 9,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Dimmer / Strobe",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Pan/Tilt Speed",
+        "Reset"
+      ]
     },
     {
       "name": "14ch",
-      "channels": 14
+      "channels": 14,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt Speed",
+        "Dimmer / Strobe",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Color Macros",
+        "Color Speed",
+        "Auto Programs",
+        "Reset"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      175,
+      235,
+      175
+    ],
+    "weight": 2.7,
+    "power": 100,
+    "dmxConnector": "3-pin",
+    "powerConnectors": [
+      "IEC C13 in"
+    ],
+    "bulb": {
+      "type": "7× 8W RGBW LED"
+    }
+  },
+  "links": {
+    "manual": [
+      "https://cdn.shopify.com/s/files/1/0084/5230/9047/files/BETOPPER_Moving_Head_Stage_Led_Light_LM70_LM70S_Standard_User_Manual.pdf"
+    ],
+    "productPage": [
+      "https://web.archive.org/web/20251113180849/https://betopperdj.com/products/betopper-7x8w-rgbw-moving-head-wash-lights-lm70s"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=lpFxo8kybdE",
+      "https://www.youtube.com/watch?v=a1uHqBU6CS0"
+    ]
+  },
   "source": "ofl"
 }

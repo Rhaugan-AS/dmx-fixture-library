@@ -5,16 +5,79 @@
   "modes": [
     {
       "name": "8 channels",
-      "channels": 8
+      "channels": 8,
+      "channelNames": [
+        "Gobo rotation",
+        "Color",
+        "Gobo wheel",
+        "Shutter (8/10ch)",
+        "Pan",
+        "Tilt",
+        "Prism / prism rotation",
+        "Focus / light beam angle / frost"
+      ]
     },
     {
       "name": "10 channels",
-      "channels": 10
+      "channels": 10,
+      "channelNames": [
+        "Gobo rotation",
+        "Color",
+        "Gobo wheel",
+        "Shutter (8/10ch)",
+        "Pan",
+        "Tilt",
+        "Prism / prism rotation",
+        "Focus / light beam angle / frost",
+        "Pan Fine",
+        "Tilt Fine"
+      ]
     },
     {
       "name": "16 channels",
-      "channels": 16
+      "channels": 16,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Movement speed",
+        "Dimmer",
+        "Shutter",
+        "Color",
+        "Proportional colour (priority)",
+        "Gobo wheel",
+        "Gobo rotation",
+        "Prism / prism rotation",
+        "Focus",
+        "Light beam angle",
+        "Frost (priority)",
+        "Reset"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      450,
+      660,
+      360
+    ],
+    "weight": 26,
+    "power": 800,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "MSR 575/2 W",
+      "colorTemperature": 7200,
+      "lumens": 49000
+    },
+    "lens": {
+      "degrees": [
+        13,
+        21
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 319
+  },
   "source": "qlcplus"
 }

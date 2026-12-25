@@ -5,32 +5,99 @@
   "modes": [
     {
       "name": "5ch-pc",
-      "channels": 5
+      "channels": 5,
+      "channelNames": [
+        "Shutter / Strobe",
+        "Dimmer",
+        "Dimmer fine",
+        "Zoom",
+        "Reset"
+      ]
     },
     {
       "name": "4ch-pc",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "Shutter / Strobe",
+        "Dimmer",
+        "Zoom",
+        "Reset"
+      ]
     },
     {
       "name": "2ch-pc",
-      "channels": 2
+      "channels": 2,
+      "channelNames": [
+        "Dimmer",
+        "Zoom"
+      ]
     },
     {
       "name": "5ch-fres",
-      "channels": 5
+      "channels": 5,
+      "channelNames": [
+        "Shutter / Strobe",
+        "Dimmer",
+        "Dimmer fine",
+        "Zoom",
+        "Reset"
+      ]
     },
     {
       "name": "4ch-fres",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "Shutter / Strobe",
+        "Dimmer",
+        "Zoom",
+        "Reset"
+      ]
     },
     {
       "name": "2ch-fres",
-      "channels": 2
+      "channels": 2,
+      "channelNames": [
+        "Dimmer",
+        "Zoom"
+      ]
     },
     {
       "name": "1ch",
-      "channels": 1
+      "channels": 1,
+      "channelNames": [
+        "Dimmer"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      250,
+      185,
+      330
+    ],
+    "weight": 5.3,
+    "power": 160,
+    "dmxConnector": "5-pin",
+    "bulb": {
+      "type": "150W LED",
+      "colorTemperature": 3000,
+      "lumens": 7000
+    },
+    "lens": {
+      "name": "PC",
+      "degrees": [
+        8.2,
+        70
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://dts-lighting.it/download/scena-led-150-m-pc/"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=Vvi90cLiRmo"
+    ]
+  },
   "source": "ofl"
 }

@@ -5,8 +5,42 @@
   "modes": [
     {
       "name": "8ch",
-      "channels": 8
+      "channels": 8,
+      "channelNames": [
+        "Shutter / Strobe",
+        "Color Wheel",
+        "Gobo Wheel",
+        "Gobo Rotation",
+        "Pan",
+        "Tilt",
+        "Prism Rotation",
+        "Focus"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      535,
+      295,
+      180
+    ],
+    "weight": 13.95,
+    "power": 350,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "lamp not included"
+    }
+  },
+  "links": {
+    "manual": [
+      "https://cdn.velleman.eu/downloads/4/vdp250sc8m2gbnlfresd.pdf"
+    ],
+    "productPage": [
+      "https://www.velleman.eu/products/view/?id=371050"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=K54gwldy2_8"
+    ]
+  },
   "source": "ofl"
 }

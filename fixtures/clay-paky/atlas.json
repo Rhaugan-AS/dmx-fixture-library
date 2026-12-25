@@ -5,8 +5,32 @@
   "modes": [
     {
       "name": "Default",
-      "channels": 1
+      "channels": 1,
+      "channelNames": [
+        "Strobe"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      725,
+      400,
+      600
+    ],
+    "weight": 27,
+    "power": 575,
+    "dmxConnector": "5-pin",
+    "bulb": {
+      "type": "HTI 575W",
+      "colorTemperature": 5600,
+      "lumens": 49000
+    },
+    "lens": {
+      "degrees": [
+        1,
+        1
+      ]
+    }
+  },
   "source": "qlcplus"
 }

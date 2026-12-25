@@ -5,8 +5,33 @@
   "modes": [
     {
       "name": "3-Channel",
-      "channels": 3
+      "channels": 3,
+      "channelNames": [
+        "Dimmer",
+        "Color Wheel",
+        "Wave Effect Wheel"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      228,
+      246,
+      195
+    ],
+    "weight": 2.7,
+    "power": 38,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "lumens": 2876
+    },
+    "lens": {
+      "degrees": [
+        59,
+        59
+      ]
+    }
+  },
   "source": "qlcplus"
 }

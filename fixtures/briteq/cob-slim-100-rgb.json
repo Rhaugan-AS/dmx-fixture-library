@@ -5,20 +5,83 @@
   "modes": [
     {
       "name": "RGB",
-      "channels": 3
+      "channels": 3,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue"
+      ]
     },
     {
       "name": "4LC",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Mode"
+      ]
     },
     {
       "name": "4+",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Master dimmer"
+      ]
     },
     {
       "name": "6ch",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "Master dimmer",
+        "Strobe",
+        "Effect",
+        "Red",
+        "Green",
+        "Blue"
+      ]
     }
+  ],
+  "physical": {
+    "dimensions": [
+      245,
+      280,
+      140
+    ],
+    "weight": 3.46,
+    "power": 120,
+    "dmxConnector": "3-pin",
+    "powerConnectors": [
+      "powerCON in/out"
+    ],
+    "bulb": {
+      "type": "100W COB RGB LED",
+      "colorTemperature": 3200
+    },
+    "lens": {
+      "name": "Other",
+      "degrees": [
+        15,
+        70
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://briteq-lighting.com/fileuploader/download/download/?d=0&file=custom%2Fupload%2FFile-1496150553.pdf"
+    ],
+    "productPage": [
+      "https://briteq-lighting.com/cob-slim100-rgb"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=wAYsrW8YaZM"
+    ]
+  },
+  "images": [
+    "https://briteq-lighting.com/media/catalog/product/s/m/small_cob_slim100-rgb_front_5hr_lens.jpg"
   ],
   "source": "ofl"
 }

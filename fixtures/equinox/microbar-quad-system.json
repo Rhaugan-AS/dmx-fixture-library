@@ -5,24 +5,109 @@
   "modes": [
     {
       "name": "4 channel",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White"
+      ]
     },
     {
       "name": "6 channel",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "Auto & Sound modes",
+        "Auto/sound mode speed (when using CH1) S",
+        "Red",
+        "Green",
+        "Blue",
+        "White"
+      ]
     },
     {
       "name": "10 channel",
-      "channels": 10
+      "channels": 10,
+      "channelNames": [
+        "Auto & Sound modes",
+        "Auto/sound mode speed (when using CH1) S",
+        "Par 1 & 2 Red",
+        "Par 1 & 2 Green",
+        "Par 1 & 2 Blue",
+        "Par 1 & 2 White",
+        "Par 3 & 4 Red",
+        "Par 3 & 4 Green",
+        "Par 3 & 4 Blue",
+        "Par 3 & 4 White"
+      ]
     },
     {
       "name": "16 channel",
-      "channels": 16
+      "channels": 16,
+      "channelNames": [
+        "Par 1 Red",
+        "Par 1 Green",
+        "Par 1 Blue",
+        "Par 1 White",
+        "Par 2 Red",
+        "Par 2 Green",
+        "Par 2 Blue",
+        "Par 2 White",
+        "Par 3 Red",
+        "Par 3 Green",
+        "Par 3 Blue",
+        "Par 3 White",
+        "Par 4 Red",
+        "Par 4 Green",
+        "Par 4 Blue",
+        "Par 4 White"
+      ]
     },
     {
       "name": "18 channel",
-      "channels": 18
+      "channels": 18,
+      "channelNames": [
+        "Master dimmer",
+        "Strobe",
+        "Par 1 Red",
+        "Par 1 Green",
+        "Par 1 Blue",
+        "Par 1 White",
+        "Par 2 Red",
+        "Par 2 Green",
+        "Par 2 Blue",
+        "Par 2 White",
+        "Par 3 Red",
+        "Par 3 Green",
+        "Par 3 Blue",
+        "Par 3 White",
+        "Par 4 Red",
+        "Par 4 Green",
+        "Par 4 Blue",
+        "Par 4 White"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      975,
+      230,
+      80
+    ],
+    "weight": 10.2,
+    "power": 108,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        25,
+        25
+      ]
+    },
+    "panMax": 360,
+    "tiltMax": 90
+  },
   "source": "qlcplus"
 }

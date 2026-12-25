@@ -5,12 +5,50 @@
   "modes": [
     {
       "name": "2ch",
-      "channels": 2
+      "channels": 2,
+      "channelNames": [
+        "Dimmer",
+        "Zoom"
+      ]
     },
     {
       "name": "6ch",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "Shutter",
+        "Dimmer",
+        "Dimmer fine",
+        "Functions",
+        "Zoom",
+        "Reset"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      214,
+      188,
+      315
+    ],
+    "weight": 5.5,
+    "power": 150,
+    "dmxConnector": "5-pin",
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 3000
+    },
+    "lens": {
+      "name": "Ø 120mm PC lens",
+      "degrees": [
+        12,
+        79
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://www.manualslib.com/manual/1370155/Ignition-Teatro-Led-Spot-100-Pc.html"
+    ]
+  },
   "source": "ofl"
 }

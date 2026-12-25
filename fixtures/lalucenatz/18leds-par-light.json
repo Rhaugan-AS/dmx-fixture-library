@@ -5,12 +5,57 @@
   "modes": [
     {
       "name": "4ch",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "Master",
+        "Red",
+        "Green",
+        "Blue"
+      ]
     },
     {
       "name": "7ch",
-      "channels": 7
+      "channels": 7,
+      "channelNames": [
+        "Master",
+        "Red",
+        "Green",
+        "Blue",
+        "RGB",
+        "Strobe",
+        "Mode"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      175,
+      175,
+      99
+    ],
+    "weight": 0.8,
+    "power": 21,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "18× 1W LEDs (6× red, 6× green, 6× blue)"
+    },
+    "lens": {
+      "degrees": [
+        25,
+        25
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://images-na.ssl-images-amazon.com/images/I/B1vDZm6YD0S.pdf"
+    ],
+    "productPage": [
+      "https://www.amazon.com/dp/B00WU5OM5M/"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=tXqQy4PfIeA"
+    ]
+  },
   "source": "ofl"
 }

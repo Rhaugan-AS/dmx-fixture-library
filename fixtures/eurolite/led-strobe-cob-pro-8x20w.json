@@ -5,8 +5,30 @@
   "modes": [
     {
       "name": "Default",
-      "channels": 5
+      "channels": 5,
+      "channelNames": [
+        "Master dimmer",
+        "Strobe (Slow to fast)",
+        "Running light effect",
+        "Blinder effect",
+        "Auto programs"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      345,
+      180,
+      110
+    ],
+    "weight": 2.35,
+    "power": 95,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 6500,
+      "lumens": 4800
+    }
+  },
   "source": "qlcplus"
 }

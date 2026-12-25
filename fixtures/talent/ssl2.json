@@ -5,12 +5,61 @@
   "modes": [
     {
       "name": "9 Channel",
-      "channels": 9
+      "channels": 9,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Functions control",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Speed",
+        "Reset"
+      ]
     },
     {
       "name": "14 Channel",
-      "channels": 14
+      "channels": 14,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Speed",
+        "Functions control",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Color macros",
+        "Color jumping speed",
+        "Auto programs",
+        "Reset"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      175,
+      241,
+      178
+    ],
+    "weight": 3.3,
+    "power": 80,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "name": "PC",
+      "degrees": [
+        25,
+        25
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 270
+  },
   "source": "qlcplus"
 }

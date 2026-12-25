@@ -5,8 +5,22 @@
   "modes": [
     {
       "name": "Default",
-      "channels": 2
+      "channels": 2,
+      "channelNames": [
+        "Fog Level",
+        "Fan Speed"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      420,
+      246,
+      303
+    ],
+    "weight": 11,
+    "power": 975,
+    "dmxConnector": "3-pin"
+  },
   "source": "qlcplus"
 }

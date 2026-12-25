@@ -5,8 +5,39 @@
   "modes": [
     {
       "name": "Normal",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Colour",
+        "Gobo",
+        "Shutter, strobe",
+        "Gobo rotation"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      285,
+      555,
+      270
+    ],
+    "weight": 8,
+    "power": 320,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "HTI 150W",
+      "colorTemperature": 4500,
+      "lumens": 9500
+    },
+    "lens": {
+      "degrees": [
+        18,
+        18
+      ]
+    },
+    "panMax": 180,
+    "tiltMax": 90
+  },
   "source": "qlcplus"
 }

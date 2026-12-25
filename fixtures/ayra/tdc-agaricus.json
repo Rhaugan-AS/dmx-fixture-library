@@ -5,8 +5,31 @@
   "modes": [
     {
       "name": "8 Channel",
-      "channels": 8
+      "channels": 8,
+      "channelNames": [
+        "Dimmer",
+        "Red Dimmer",
+        "Green dimmer",
+        "Blue dimmer",
+        "Strobe",
+        "RGB color mixation",
+        "Motor",
+        "Sound Controlled"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      280,
+      280,
+      310
+    ],
+    "weight": 3,
+    "power": 25,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    }
+  },
   "source": "qlcplus"
 }

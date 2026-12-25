@@ -5,8 +5,22 @@
   "modes": [
     {
       "name": "Mode 1",
-      "channels": 2
+      "channels": 2,
+      "channelNames": [
+        "Haze Density",
+        "Fan Speed"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      544,
+      459,
+      344
+    ],
+    "weight": 21,
+    "power": 675,
+    "dmxConnector": "3-pin and 5-pin"
+  },
   "source": "qlcplus"
 }

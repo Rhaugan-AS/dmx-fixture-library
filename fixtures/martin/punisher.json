@@ -5,12 +5,36 @@
   "modes": [
     {
       "name": "Normal",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "Lamp",
+        "Trigger Mode",
+        "Parabol speed",
+        "Trigger decay",
+        "Colour/Gobo",
+        "Shake"
+      ]
     },
     {
       "name": "Single",
-      "channels": 1
+      "channels": 1,
+      "channelNames": [
+        "Control"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      265,
+      303,
+      340
+    ],
+    "weight": 7,
+    "power": 270,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "EHJ 250W"
+    }
+  },
   "source": "qlcplus"
 }

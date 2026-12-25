@@ -5,20 +5,73 @@
   "modes": [
     {
       "name": "1ch",
-      "channels": 1
+      "channels": 1,
+      "channelNames": [
+        "Color Macros"
+      ]
     },
     {
       "name": "3ch",
-      "channels": 3
+      "channels": 3,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue"
+      ]
     },
     {
       "name": "4ch",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue"
+      ]
     },
     {
       "name": "6ch",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "Dimmer",
+        "Red / RGB Macros / Program Speed / Sound",
+        "Green",
+        "Blue",
+        "Strobe",
+        "Color Programs"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      250,
+      290,
+      96
+    ],
+    "weight": 2.84,
+    "power": 60,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "18× 3W RGB LEDs",
+      "lumens": 9600
+    },
+    "lens": {
+      "degrees": [
+        28,
+        28
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://assets.highlite.com/attachments/MANUAL/42592_MANUAL_GB_V1.pdf"
+    ],
+    "productPage": [
+      "https://www.highlite.com/en/42592-compact-par-18-mkii.html"
+    ],
+    "video": [
+      "https://vimeo.com/202769399"
+    ]
+  },
   "source": "ofl"
 }

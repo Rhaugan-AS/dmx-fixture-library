@@ -5,12 +5,63 @@
   "modes": [
     {
       "name": "Mode 1",
-      "channels": 15
+      "channels": 15,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Pan/Tilt Speed",
+        "Dimming",
+        "LED Effect",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber",
+        "UV",
+        "Static LED Color Select",
+        "Movement functions"
+      ]
     },
     {
       "name": "Mode 2",
-      "channels": 11
+      "channels": 11,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "LED Effect",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber",
+        "UV",
+        "Dimming",
+        "Movement functions"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      175,
+      245,
+      178
+    ],
+    "weight": 3.3,
+    "power": 60,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "5 x HEX LED"
+    },
+    "lens": {
+      "degrees": [
+        22,
+        42
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 180
+  },
   "source": "qlcplus"
 }

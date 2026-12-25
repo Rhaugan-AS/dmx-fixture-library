@@ -5,16 +5,55 @@
   "modes": [
     {
       "name": "Advanced",
-      "channels": 8
+      "channels": 8,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Gobo",
+        "Colour",
+        "Dimmer/Shutter",
+        "Iris",
+        "Gobo rotation",
+        "Effect"
+      ]
     },
     {
       "name": "Simple",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Gobo & Effect",
+        "Colour",
+        "Dimmer/Shutter",
+        "Iris & Gobo rotation"
+      ]
     },
     {
       "name": "Clay Paky GS3",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "Iris & Gobo rotation",
+        "Colour",
+        "Gobo & Effect",
+        "Dimmer/Shutter",
+        "Pan",
+        "Tilt"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      270,
+      650,
+      290
+    ],
+    "weight": 19,
+    "bulb": {
+      "type": "HMI 575W"
+    },
+    "panMax": 170,
+    "tiltMax": 110
+  },
   "source": "qlcplus"
 }

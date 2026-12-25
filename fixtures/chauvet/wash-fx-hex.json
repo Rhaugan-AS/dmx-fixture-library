@@ -5,20 +5,102 @@
   "modes": [
     {
       "name": "3 Channel",
-      "channels": 3
+      "channels": 3,
+      "channelNames": [
+        "Auto programs",
+        "Auto program speed",
+        "Dimmer"
+      ]
     },
     {
       "name": "6 Channel",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "White",
+        "UV"
+      ]
     },
     {
       "name": "11 Channel",
-      "channels": 11
+      "channels": 11,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "White",
+        "UV",
+        "Strobe",
+        "Auto programs",
+        "Zone macro",
+        "Auto program speed",
+        "Dimmer"
+      ]
     },
     {
       "name": "40 Channel",
-      "channels": 40
+      "channels": 40,
+      "channelNames": [
+        "Auto programs",
+        "Auto program speed",
+        "Dimmer",
+        "Strobe",
+        "Red zone 1",
+        "Green zone 1",
+        "Blue zone 1",
+        "Amber zone 1",
+        "White zone 1",
+        "UV zone 1",
+        "Red zone 2",
+        "Green zone 2",
+        "Blue zone 2",
+        "Amber zone 2",
+        "White zone 2",
+        "UV zone 2",
+        "Red zone 3",
+        "Green zone 3",
+        "Blue zone 3",
+        "Amber zone 3",
+        "White zone 3",
+        "UV zone 3",
+        "Red zone 4",
+        "Green zone 4",
+        "Blue zone 4",
+        "Amber zone 4",
+        "White zone 4",
+        "UV zone 4",
+        "Red zone 5",
+        "Green zone 5",
+        "Blue zone 5",
+        "Amber zone 5",
+        "White zone 5",
+        "UV zone 5",
+        "Red zone 6",
+        "Green zone 6",
+        "Blue zone 6",
+        "Amber zone 6",
+        "White zone 6",
+        "UV zone 6"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      285,
+      330,
+      160
+    ],
+    "weight": 3.2,
+    "power": 200,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "lumens": 30000
+    }
+  },
   "source": "qlcplus"
 }

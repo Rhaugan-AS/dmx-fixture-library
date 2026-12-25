@@ -5,8 +5,45 @@
   "modes": [
     {
       "name": "8ch",
-      "channels": 8
+      "channels": 8,
+      "channelNames": [
+        "Special Functions",
+        "Color Presets",
+        "Speed",
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "UV"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      140,
+      140,
+      140
+    ],
+    "weight": 0.595,
+    "power": 15,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "3x 4W LED (RGBUV)"
+    },
+    "lens": {
+      "degrees": [
+        40,
+        40
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://forums.pioneerdj.com/hc/user_images/rB7cJ4VXCxgGGiFUXQsAyg.jpeg"
+    ],
+    "productPage": [
+      "https://www.tomshine.com/p-l1582us.html"
+    ]
+  },
   "source": "ofl"
 }

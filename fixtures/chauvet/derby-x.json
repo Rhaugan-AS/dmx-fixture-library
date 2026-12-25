@@ -5,8 +5,37 @@
   "modes": [
     {
       "name": "Standard",
-      "channels": 8
+      "channels": 8,
+      "channelNames": [
+        "Cluster Control 1",
+        "Cluster Control 2",
+        "Cluster Control 3",
+        "Cluster Control 4",
+        "Cluster Control 5",
+        "Cluster Control 6",
+        "Strobe",
+        "Auto Speed"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      302,
+      187,
+      382
+    ],
+    "weight": 1.8,
+    "power": 50,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        16,
+        96
+      ]
+    }
+  },
   "source": "qlcplus"
 }

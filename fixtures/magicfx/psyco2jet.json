@@ -5,16 +5,59 @@
   "modes": [
     {
       "name": "Safety",
-      "channels": 1
+      "channels": 1,
+      "channelNames": [
+        "Safety"
+      ]
     },
     {
       "name": "Raw",
-      "channels": 3
+      "channels": 3,
+      "channelNames": [
+        "Angle",
+        "Speed",
+        "Output"
+      ]
     },
     {
       "name": "Preset",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "Preset",
+        "Speed",
+        "Direction",
+        "Go"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      250,
+      165,
+      330
+    ],
+    "weight": 9,
+    "power": 35,
+    "dmxConnector": "5-pin",
+    "powerConnectors": [
+      "powerCON TRUE1 in/out"
+    ]
+  },
+  "links": {
+    "manual": [
+      "https://magicfx.com/cdn/shop/files/Psyco2jet_manual.pdf"
+    ],
+    "productPage": [
+      "https://magicfx.com/products/psyco2jet"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=l9QZ8UaUbmg",
+      "https://www.youtube.com/watch?v=E4rW5SLIgoo"
+    ]
+  },
+  "rdm": {
+    "manufacturerId": 18008,
+    "modelId": 1
+  },
   "source": "ofl"
 }

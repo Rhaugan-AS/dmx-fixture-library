@@ -5,12 +5,51 @@
   "modes": [
     {
       "name": "14 Channel",
-      "channels": 14
+      "channels": 14,
+      "channelNames": [
+        "Pan (coarse)",
+        "Pan (fine)",
+        "Tilt (coarse)",
+        "Tilt (fine)",
+        "Pan/Tilt Speed",
+        "Shutter",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Color Macro",
+        "Color Speed",
+        "Auto Program",
+        "Gobo"
+      ]
     },
     {
       "name": "6 Channel",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "Pan (coarse)",
+        "Tilt (coarse)",
+        "Shutter",
+        "White",
+        "Color Macro",
+        "Gobo"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      173,
+      249,
+      173
+    ],
+    "weight": 3.8,
+    "power": 66,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "panMax": 540,
+    "tiltMax": 270
+  },
   "source": "qlcplus"
 }

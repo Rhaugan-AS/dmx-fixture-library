@@ -5,16 +5,77 @@
   "modes": [
     {
       "name": "7 Channel",
-      "channels": 7
+      "channels": 7,
+      "channelNames": [
+        "Tilt 1",
+        "Tilt 2",
+        "Motor Speed",
+        "Dimmer",
+        "Stroboscope",
+        "Automatic mode / reset / sound control",
+        "Sensitivity/Speed"
+      ]
     },
     {
       "name": "11 Channel",
-      "channels": 11
+      "channels": 11,
+      "channelNames": [
+        "Tilt 1",
+        "Tilt 2",
+        "Motor Speed",
+        "Dimmer",
+        "Stroboscope",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Automatic mode / reset / sound control",
+        "Sensitivity/Speed"
+      ]
     },
     {
       "name": "17 Channel",
-      "channels": 17
+      "channels": 17,
+      "channelNames": [
+        "Tilt 1",
+        "Tilt 1 fine",
+        "Tilt 2",
+        "Tilt 2 fine",
+        "Motor Speed",
+        "Dimmer",
+        "Stroboscope",
+        "Red Pixel 1",
+        "Green Pixel 1",
+        "Blue Pixel 1",
+        "White Pixel 1",
+        "Red Pixel 2",
+        "Green Pixel 2",
+        "Blue Pixel 2",
+        "White Pixel 2",
+        "Automatic mode / reset / sound control",
+        "Sensitivity/Speed"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      280,
+      125,
+      160
+    ],
+    "weight": 2.2,
+    "power": 35,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        3,
+        3
+      ]
+    },
+    "tiltMax": 270
+  },
   "source": "qlcplus"
 }

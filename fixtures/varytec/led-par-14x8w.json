@@ -5,8 +5,37 @@
   "modes": [
     {
       "name": "8 Channel",
-      "channels": 8
+      "channels": 8,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Colour selection",
+        "Stroboscope",
+        "Auto colour"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      248,
+      203,
+      290
+    ],
+    "weight": 5,
+    "power": 90,
+    "dmxConnector": "3-pin IP65",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        25,
+        25
+      ]
+    }
+  },
   "source": "qlcplus"
 }

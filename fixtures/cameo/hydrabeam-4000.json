@@ -5,24 +5,173 @@
   "modes": [
     {
       "name": "6 Channel",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "Master dimmer",
+        "Strobe",
+        "Show Mode",
+        "Show Mode Speed",
+        "Colour",
+        "Automatic Colour Change Speed"
+      ]
     },
     {
       "name": "10 Channel",
-      "channels": 10
+      "channels": 10,
+      "channelNames": [
+        "Pan All",
+        "Tilt All",
+        "Master dimmer",
+        "Strobe",
+        "Show Mode",
+        "Show Mode Speed",
+        "Colour",
+        "Automatic Colour Change Speed",
+        "Pan Fine All",
+        "Tilt Fine All"
+      ]
     },
     {
       "name": "19 Channel",
-      "channels": 19
+      "channels": 19,
+      "channelNames": [
+        "Master dimmer",
+        "Strobe",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Pan 1",
+        "Tilt 1",
+        "Dimmer 1",
+        "Pan 2",
+        "Tilt 2",
+        "Dimmer 2",
+        "Pan 3",
+        "Tilt 3",
+        "Dimmer 3",
+        "Pan 4",
+        "Tilt 4",
+        "Dimmer 4",
+        "Head Speed"
+      ]
     },
     {
       "name": "32 Channel",
-      "channels": 32
+      "channels": 32,
+      "channelNames": [
+        "Master dimmer",
+        "Strobe",
+        "Pan 1",
+        "Pan Fine 1",
+        "Tilt 1",
+        "Tilt Fine 1",
+        "Head Speed 1 32-CH",
+        "Head Colour 1 32-CH",
+        "Pan 2",
+        "Pan Fine 2",
+        "Tilt 2",
+        "Tilt Fine 2",
+        "Head Speed 2 32-CH",
+        "Head Colour 2 32-CH",
+        "Pan 3",
+        "Pan Fine 3",
+        "Tilt 3",
+        "Tilt Fine 3",
+        "Head Speed 3 32-CH",
+        "Head Colour 3 32-CH",
+        "Pan 4",
+        "Pan Fine 4",
+        "Tilt 4",
+        "Tilt Fine 4",
+        "Head Speed 4 32-CH",
+        "Head Colour 4 32-CH",
+        "Sound Mode / Reset",
+        "Sound Sensitivity",
+        "Red",
+        "Green",
+        "Blue",
+        "White"
+      ]
     },
     {
       "name": "56 Channel",
-      "channels": 56
+      "channels": 56,
+      "channelNames": [
+        "Pan 1",
+        "Pan Fine 1",
+        "Tilt 1",
+        "Tilt Fine 1",
+        "Head Speed 1 56-CH",
+        "Dimmer 1",
+        "Strobe 1 56-CH",
+        "Head Colour 1 56-CH",
+        "Auto Mode / Sound Mode / Reset Head 1 56",
+        "Sound Sensitivity / Auto Mode Speed 1 56",
+        "Red 1 56-CH",
+        "Green 1 56-CH",
+        "Blue 1 56-CH",
+        "White 1 56-CH",
+        "Pan 2",
+        "Pan Fine 2",
+        "Tilt 2",
+        "Tilt Fine 2",
+        "Head Speed 2 56-CH",
+        "Dimmer 2",
+        "Strobe 2 56-CH",
+        "Head Colour 2 56-CH",
+        "Auto Mode / Sound Mode / Reset Head 2 56",
+        "Sound Sensitivity / Auto Mode Speed 2 56",
+        "Red 2 56-CH",
+        "Green 2 56-CH",
+        "Blue 2 56-CH",
+        "White 2 56-CH",
+        "Pan 3",
+        "Pan Fine 3",
+        "Tilt 3",
+        "Tilt Fine 3",
+        "Head Speed 3 56-CH",
+        "Dimmer 3",
+        "Strobe 3 56-CH",
+        "Head Colour 3 56-CH",
+        "Auto Mode / Sound Mode / Reset Head 3 56",
+        "Sound Sensitivity / Auto Mode Speed 3 56",
+        "Red 3 56-CH",
+        "Green 3 56-CH",
+        "Blue 3 56-CH",
+        "White 3 56-CH",
+        "Pan 4",
+        "Pan Fine 4",
+        "Tilt 4",
+        "Tilt Fine 4",
+        "Head Speed 4 56-CH",
+        "Dimmer 4",
+        "Strobe 4 56-CH",
+        "Head Colour 4 56-CH",
+        "Auto Mode / Sound Mode / Reset Head 4 56",
+        "Sound Sensitivity / Auto Mode Speed 4 56",
+        "Red 4 56-CH",
+        "Green 4 56-CH",
+        "Blue 4 56-CH",
+        "White 4 56-CH"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      1000,
+      270,
+      90
+    ],
+    "weight": 12,
+    "power": 220,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "lumens": 67200
+    },
+    "panMax": 540,
+    "tiltMax": 270
+  },
   "source": "qlcplus"
 }

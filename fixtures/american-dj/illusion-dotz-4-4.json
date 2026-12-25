@@ -5,16 +5,143 @@
   "modes": [
     {
       "name": "14ch",
-      "channels": 14
+      "channels": 14,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Red Master",
+        "Green Master",
+        "Blue Master",
+        "Shutter / Strobe",
+        "Dimmer",
+        "Dimmer Curves",
+        "Auto Programs",
+        "Program Speed",
+        "Pan/Tilt Movement Speed",
+        "Maintenance / Internal Programs"
+      ]
     },
     {
       "name": "12ch",
-      "channels": 12
+      "channels": 12,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Red Master",
+        "Green Master",
+        "Blue Master",
+        "Shutter / Strobe",
+        "Dimmer",
+        "Dimmer Curves",
+        "Auto Programs",
+        "Program Speed",
+        "Pan/Tilt Movement Speed",
+        "Maintenance / Internal Programs"
+      ]
     },
     {
       "name": "59ch",
-      "channels": 59
+      "channels": 59,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Red (1, 1)",
+        "Green (1, 1)",
+        "Blue (1, 1)",
+        "Red (2, 1)",
+        "Green (2, 1)",
+        "Blue (2, 1)",
+        "Red (3, 1)",
+        "Green (3, 1)",
+        "Blue (3, 1)",
+        "Red (4, 1)",
+        "Green (4, 1)",
+        "Blue (4, 1)",
+        "Red (1, 2)",
+        "Green (1, 2)",
+        "Blue (1, 2)",
+        "Red (2, 2)",
+        "Green (2, 2)",
+        "Blue (2, 2)",
+        "Red (3, 2)",
+        "Green (3, 2)",
+        "Blue (3, 2)",
+        "Red (4, 2)",
+        "Green (4, 2)",
+        "Blue (4, 2)",
+        "Red (1, 3)",
+        "Green (1, 3)",
+        "Blue (1, 3)",
+        "Red (2, 3)",
+        "Green (2, 3)",
+        "Blue (2, 3)",
+        "Red (3, 3)",
+        "Green (3, 3)",
+        "Blue (3, 3)",
+        "Red (4, 3)",
+        "Green (4, 3)",
+        "Blue (4, 3)",
+        "Red (1, 4)",
+        "Green (1, 4)",
+        "Blue (1, 4)",
+        "Red (2, 4)",
+        "Green (2, 4)",
+        "Blue (2, 4)",
+        "Red (3, 4)",
+        "Green (3, 4)",
+        "Blue (3, 4)",
+        "Red (4, 4)",
+        "Green (4, 4)",
+        "Blue (4, 4)",
+        "Shutter / Strobe",
+        "Dimmer",
+        "Dimmer Curves",
+        "Auto Programs",
+        "Program Speed",
+        "Pan/Tilt Movement Speed",
+        "Maintenance / Internal Programs"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      492,
+      467,
+      393
+    ],
+    "weight": 16.5,
+    "power": 468,
+    "dmxConnector": "3-pin and 5-pin",
+    "powerConnectors": [
+      "powerCON in/out"
+    ],
+    "bulb": {
+      "type": "16× 30W RGB COB LEDs"
+    },
+    "lens": {
+      "degrees": [
+        15,
+        15
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://cdb.s3.amazonaws.com/ItemRelatedFiles/8697/Illusion%20Dotz%204.4%20-%20User%20Manual.pdf"
+    ],
+    "productPage": [
+      "https://www.adj.com/products/illusion-dotz-4-4"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=NbQMI2cSr00",
+      "https://www.youtube.com/watch?v=9Q4ybDqgpP4",
+      "https://www.youtube.com/watch?v=m9pnTYFYrGs",
+      "https://www.youtube.com/watch?v=vyVgKv-uXws"
+    ]
+  },
   "source": "ofl"
 }

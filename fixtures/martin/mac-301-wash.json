@@ -5,20 +5,111 @@
   "modes": [
     {
       "name": "Standard 8bit",
-      "channels": 16
+      "channels": 16,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "General control",
+        "Electronic shutter effect",
+        "Dimmer",
+        "Zoom",
+        "Red",
+        "Green",
+        "Blue",
+        "CTC",
+        "Color wheel effect",
+        "Pan/Tilt speed",
+        "Effects speed",
+        "Movement blackout"
+      ]
     },
     {
       "name": "Standard 16bit",
-      "channels": 19
+      "channels": 19,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "General control",
+        "Electronic shutter effect",
+        "Dimmer",
+        "Zoom",
+        "Red",
+        "Red fine",
+        "Green",
+        "Green fine",
+        "Blue",
+        "Blue fine",
+        "CTC",
+        "Color wheel effect",
+        "Pan/Tilt speed",
+        "Effects speed",
+        "Movement blackout"
+      ]
     },
     {
       "name": "Compressed 8bit",
-      "channels": 12
+      "channels": 12,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "General control",
+        "Electronic shutter effect",
+        "Dimmer",
+        "Zoom",
+        "Red",
+        "Green",
+        "Blue",
+        "CTC"
+      ]
     },
     {
       "name": "Compressed 16bit",
-      "channels": 15
+      "channels": 15,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "General control",
+        "Electronic shutter effect",
+        "Dimmer",
+        "Zoom",
+        "Red",
+        "Red fine",
+        "Green",
+        "Green fine",
+        "Blue",
+        "Blue fine",
+        "CTC"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      320,
+      388,
+      200
+    ],
+    "weight": 8.9,
+    "power": 350,
+    "dmxConnector": "3-pin and 5-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        12,
+        36
+      ]
+    },
+    "panMax": 430,
+    "tiltMax": 300
+  },
   "source": "qlcplus"
 }

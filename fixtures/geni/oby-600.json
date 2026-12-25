@@ -5,8 +5,47 @@
   "modes": [
     {
       "name": "Pan/Tilt 16 bit mode",
-      "channels": 15
+      "channels": 15,
+      "channelNames": [
+        "Dimmer",
+        "Shutter",
+        "Colour wheel",
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "Colour macros",
+        "Beam",
+        "Zoom",
+        "Pan coarse",
+        "Tilt coarse",
+        "Pan fine",
+        "Tilt fine",
+        "Control",
+        "Lamp"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      400,
+      564,
+      416
+    ],
+    "weight": 27.5,
+    "power": 800,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "HMI 575W",
+      "colorTemperature": 6000
+    },
+    "lens": {
+      "degrees": [
+        10,
+        30
+      ]
+    },
+    "panMax": 570,
+    "tiltMax": 270
+  },
   "source": "qlcplus"
 }

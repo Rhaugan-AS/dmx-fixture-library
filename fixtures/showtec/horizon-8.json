@@ -5,60 +5,221 @@
   "modes": [
     {
       "name": "Tour-Clas",
-      "channels": 11
+      "channels": 11,
+      "channelNames": [
+        "Dimmer",
+        "Red / Step Time",
+        "Green / Fade Time",
+        "Blue",
+        "White",
+        "Amber",
+        "Macro Colors",
+        "Clas Strobe",
+        "Auto/Custom Programs",
+        "Auto Speed Adjustment",
+        "Dimmer Speed"
+      ]
     },
     {
       "name": "Tour-Spec",
-      "channels": 11
+      "channels": 11,
+      "channelNames": [
+        "Dimmer",
+        "Red / Step Time",
+        "Green / Fade Time",
+        "Blue",
+        "White",
+        "Amber",
+        "Macro Colors",
+        "Spec Strobe",
+        "Auto/Custom Programs",
+        "Auto Speed Adjustment",
+        "Dimmer Speed"
+      ]
     },
     {
       "name": "TR16-Clas",
-      "channels": 17
+      "channels": 17,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer fine / Step Time",
+        "Red / Fade Time",
+        "Red fine",
+        "Green",
+        "Green fine",
+        "Blue",
+        "Blue fine",
+        "White",
+        "White fine",
+        "Amber",
+        "Amber fine",
+        "Macro Colors",
+        "Clas Strobe",
+        "Auto/Custom Programs",
+        "Auto Speed Adjustment",
+        "Dimmer Speed"
+      ]
     },
     {
       "name": "TR16-Spec",
-      "channels": 17
+      "channels": 17,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer fine / Step Time",
+        "Red / Fade Time",
+        "Red fine",
+        "Green",
+        "Green fine",
+        "Blue",
+        "Blue fine",
+        "White",
+        "White fine",
+        "Amber",
+        "Amber fine",
+        "Macro Colors",
+        "Spec Strobe",
+        "Auto/Custom Programs",
+        "Auto Speed Adjustment",
+        "Dimmer Speed"
+      ]
     },
     {
       "name": "ARC1",
-      "channels": 3
+      "channels": 3,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue"
+      ]
     },
     {
       "name": "AR1.D",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue"
+      ]
     },
     {
       "name": "ARC2",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White"
+      ]
     },
     {
       "name": "ARC3",
-      "channels": 5
+      "channels": 5,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber"
+      ]
     },
     {
       "name": "AR3.D",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber"
+      ]
     },
     {
       "name": "AR3.S-Clas",
-      "channels": 7
+      "channels": 7,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber",
+        "Clas Strobe"
+      ]
     },
     {
       "name": "AR3.S-Spec",
-      "channels": 7
+      "channels": 7,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber",
+        "Spec Strobe"
+      ]
     },
     {
       "name": "HSV",
-      "channels": 3
+      "channels": 3,
+      "channelNames": [
+        "Hue",
+        "Saturation",
+        "Value"
+      ]
     },
     {
       "name": "PIX1",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "P1 Red",
+        "P1 Green",
+        "P1 Blue",
+        "P2 Red",
+        "P2 Green",
+        "P2 Blue"
+      ]
     },
     {
       "name": "PIX3",
-      "channels": 10
+      "channels": 10,
+      "channelNames": [
+        "P1 Red",
+        "P1 Green",
+        "P1 Blue",
+        "P1 White",
+        "P1 Amber",
+        "P2 Red",
+        "P2 Green",
+        "P2 Blue",
+        "P2 White",
+        "P2 Amber"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      622,
+      299,
+      310
+    ],
+    "weight": 15,
+    "power": 298,
+    "dmxConnector": "3-pin and 5-pin",
+    "powerConnectors": [
+      "powerCON in/out"
+    ],
+    "bulb": {
+      "type": "LED",
+      "lumens": 7200
+    }
+  },
+  "links": {
+    "manual": [
+      "https://www.highlite.com/media/attachments/MANUAL/43536_MANUAL_GB_V1.pdf"
+    ]
+  },
   "source": "ofl"
 }

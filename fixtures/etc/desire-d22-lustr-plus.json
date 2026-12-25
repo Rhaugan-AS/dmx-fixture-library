@@ -5,24 +5,83 @@
   "modes": [
     {
       "name": "Direct",
-      "channels": 9
+      "channels": 9,
+      "channelNames": [
+        "Red",
+        "White",
+        "Amber",
+        "Green",
+        "Cyan",
+        "Blue",
+        "Indigo",
+        "Intensity",
+        "Strobe"
+      ]
     },
     {
       "name": "HSI",
-      "channels": 5
+      "channels": 5,
+      "channelNames": [
+        "Hue (coarse)",
+        "Hue (fine)",
+        "Saturation",
+        "Intensity",
+        "Strobe"
+      ]
     },
     {
       "name": "HSIC",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "Hue (coarse)",
+        "Hue (fine)",
+        "Saturation",
+        "Intensity",
+        "Strobe",
+        "Color Point"
+      ]
     },
     {
       "name": "RGB",
-      "channels": 5
+      "channels": 5,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Not Used (RGB Mode)",
+        "Strobe"
+      ]
     },
     {
       "name": "Studio",
-      "channels": 3
+      "channels": 3,
+      "channelNames": [
+        "Intensity",
+        "Color Point",
+        "Tint"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      270,
+      338,
+      305
+    ],
+    "weight": 6.8,
+    "power": 115,
+    "dmxConnector": "5-pin",
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 3200
+    },
+    "lens": {
+      "name": "Fresnel",
+      "degrees": [
+        18,
+        18
+      ]
+    }
+  },
   "source": "qlcplus"
 }

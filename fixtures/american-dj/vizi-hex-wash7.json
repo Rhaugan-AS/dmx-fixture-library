@@ -5,16 +5,110 @@
   "modes": [
     {
       "name": "19 Channel",
-      "channels": 19
+      "channels": 19,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "All Red LED",
+        "All Green LED",
+        "All Blue LED",
+        "All White LED",
+        "All Amber LED",
+        "All UV LED",
+        "Color Macros",
+        "Shutter / Strobe",
+        "Master Dimmer",
+        "Dimmer Fine",
+        "Focus",
+        "Auto Programs",
+        "Program Speed",
+        "Auto Program Fade",
+        "Dimmer Mode",
+        "Pan / Tilt Speed",
+        "Internal Programs"
+      ]
     },
     {
       "name": "21 Channel",
-      "channels": 21
+      "channels": 21,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "All Red LED",
+        "All Green LED",
+        "All Blue LED",
+        "All White LED",
+        "All Amber LED",
+        "All UV LED",
+        "Color Macros",
+        "Shutter / Strobe",
+        "Master Dimmer",
+        "Dimmer Fine",
+        "Focus",
+        "Auto Programs",
+        "Program Speed",
+        "Auto Program Fade",
+        "Dimmer Mode",
+        "Pan / Tilt Speed",
+        "Internal Programs"
+      ]
     },
     {
       "name": "27 Channel",
-      "channels": 27
+      "channels": 27,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Red Center LED",
+        "Green Center LED",
+        "Blue Center LED",
+        "White Center LED",
+        "Amber Center LED",
+        "UV Center LED",
+        "Red Outer LED's",
+        "Green Outer LED's",
+        "Blue Outer LED's",
+        "White Outer LED's",
+        "Amber Outer LED's",
+        "UV Outer LED's",
+        "Color Macros",
+        "Shutter / Strobe",
+        "Master Dimmer",
+        "Dimmer Fine",
+        "Focus",
+        "Auto Programs",
+        "Program Speed",
+        "Auto Program Fade",
+        "Dimmer Mode",
+        "Pan / Tilt Speed",
+        "Internal Programs"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      300,
+      400,
+      200
+    ],
+    "weight": 8.5,
+    "power": 137,
+    "dmxConnector": "3-pin and 5-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        7,
+        58
+      ]
+    },
+    "panMax": 630,
+    "tiltMax": 270
+  },
   "source": "qlcplus"
 }

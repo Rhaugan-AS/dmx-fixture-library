@@ -5,12 +5,52 @@
   "modes": [
     {
       "name": "Mode 1",
-      "channels": 11
+      "channels": 11,
+      "channelNames": [
+        "Mode 1",
+        "Shutter / Speed",
+        "Red1 / All Red",
+        "Green1 / All Green",
+        "Blue 1 / All Blue",
+        "Red 2",
+        "Green 2",
+        "Blue 2",
+        "Red 3",
+        "Green 3",
+        "Blue 3"
+      ]
     },
     {
       "name": "Mode 2",
-      "channels": 5
+      "channels": 5,
+      "channelNames": [
+        "Mode 2",
+        "Shutter / Speed",
+        "Red1 / All Red",
+        "Green1 / All Green",
+        "Blue 1 / All Blue"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      1100,
+      161,
+      114
+    ],
+    "weight": 4.5,
+    "power": 30,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 4500
+    },
+    "lens": {
+      "degrees": [
+        20,
+        20
+      ]
+    }
+  },
   "source": "qlcplus"
 }

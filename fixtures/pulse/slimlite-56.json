@@ -5,16 +5,56 @@
   "modes": [
     {
       "name": "1 = 3-Ch",
-      "channels": 3
+      "channels": 3,
+      "channelNames": [
+        "Red Dimming/Static Colour/Speed Adjust/S",
+        "Green Dimming",
+        "Blue Dimming"
+      ]
     },
     {
       "name": "2 = 4-Ch",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "Master Dimmer",
+        "Red Dimming/Static Colour/Speed Adjust/S",
+        "Green Dimming",
+        "Blue Dimming"
+      ]
     },
     {
       "name": "3 = 8-Ch",
-      "channels": 8
+      "channels": 8,
+      "channelNames": [
+        "Master Dimmer",
+        "Red Dimming/Static Colour/Speed Adjust/S",
+        "Green Dimming",
+        "Blue Dimming",
+        "Strobe",
+        "Color Programs",
+        "ID Address",
+        "Fader Response"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      205,
+      205,
+      69
+    ],
+    "weight": 1.81,
+    "power": 20,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        30,
+        30
+      ]
+    }
+  },
   "source": "qlcplus"
 }

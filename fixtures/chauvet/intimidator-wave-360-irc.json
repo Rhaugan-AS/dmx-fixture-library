@@ -5,12 +5,88 @@
   "modes": [
     {
       "name": "33 ch.",
-      "channels": 33
+      "channels": 33,
+      "channelNames": [
+        "Pan",
+        "Pan 16-bit",
+        "Pan Speed",
+        "Continuous Pan Rotating",
+        "Head 1 Tilt",
+        "Head 2 Tilt",
+        "Head 3 Tilt",
+        "Head 4 Tilt",
+        "Built-In Auto Tilt",
+        "Tilt Built-In Speed",
+        "Head 1 Red Dimmer",
+        "Head 1 Green Dimmer",
+        "Head 1 Blue Dimmer",
+        "Head 1 White Dimmer",
+        "Head 2 Red Dimmer",
+        "Head 2 Green Dimmer",
+        "Head 2 Blue Dimmer",
+        "Head 2 White Dimmer",
+        "Head 3 Red Dimmer",
+        "Head 3 Green Dimmer",
+        "Head 3 Blue Dimmer",
+        "Head 3 White Dimmer",
+        "Head 4 Red Dimmer",
+        "Head 4 Green Dimmer",
+        "Head 4 Blue Dimmer",
+        "Head 4 White Dimmer",
+        "Colors",
+        "Heads On/Off",
+        "Auto Programs",
+        "Program Speed",
+        "Dimmer All Heads",
+        "Shutter Programs",
+        "Settings"
+      ]
     },
     {
       "name": "17 ch.",
-      "channels": 17
+      "channels": 17,
+      "channelNames": [
+        "Pan",
+        "Pan 16-bit",
+        "Pan Speed",
+        "Continuous Pan Rotating",
+        "Head 1 Tilt",
+        "Head 2 Tilt",
+        "Head 3 Tilt",
+        "Head 4 Tilt",
+        "Built-In Auto Tilt",
+        "Tilt Built-In Speed",
+        "Colors",
+        "Heads On/Off",
+        "Auto Programs",
+        "Program Speed",
+        "Dimmer All Heads",
+        "Shutter Programs",
+        "Settings"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      559,
+      297,
+      189
+    ],
+    "weight": 8.8,
+    "power": 177,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "lumens": 400
+    },
+    "lens": {
+      "degrees": [
+        5,
+        5
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 270
+  },
   "source": "qlcplus"
 }

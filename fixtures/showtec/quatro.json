@@ -5,12 +5,34 @@
   "modes": [
     {
       "name": "Default",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Yellow"
+      ]
     },
     {
       "name": "Parallel",
-      "channels": 1
+      "channels": 1,
+      "channelNames": [
+        "Intensity"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      400,
+      175,
+      230
+    ],
+    "weight": 9.24,
+    "power": 500,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "R7S"
+    }
+  },
   "source": "qlcplus"
 }

@@ -5,20 +5,104 @@
   "modes": [
     {
       "name": "6 channel",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "Colour and Programmes",
+        "Master Dimmer (11<=Ch1<=21) Speed (Ch1>=",
+        "Flash",
+        "All Red/Colour Select",
+        "All Green/Colour Select",
+        "All Blue"
+      ]
     },
     {
       "name": "9 channel",
-      "channels": 9
+      "channels": 9,
+      "channelNames": [
+        "Colour and Programmes",
+        "Master Dimmer (11<=Ch1<=21) Speed (Ch1>=",
+        "Flash",
+        "Red 1 Top Row",
+        "Green 1 Top Row",
+        "Blue 1 Top Row",
+        "Red 2 Bottom Row",
+        "Green 2 Bottom Row",
+        "Blue 2 Bottom Row"
+      ]
     },
     {
       "name": "15 channel",
-      "channels": 15
+      "channels": 15,
+      "channelNames": [
+        "Colour and Programmes",
+        "Master Dimmer (11<=Ch1<=21) Speed (Ch1>=",
+        "Flash",
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "Red 2",
+        "Green 2",
+        "Blue 2",
+        "Red 3",
+        "Green 3",
+        "Blue 3",
+        "Red 4",
+        "Green 4",
+        "Blue 4"
+      ]
     },
     {
       "name": "27 channel",
-      "channels": 27
+      "channels": 27,
+      "channelNames": [
+        "Colour and Programmes",
+        "Master Dimmer (11<=Ch1<=21) Speed (Ch1>=",
+        "Flash",
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "Red 2",
+        "Green 2",
+        "Blue 2",
+        "Red 3",
+        "Green 3",
+        "Blue 3",
+        "Red 4",
+        "Green 4",
+        "Blue 4",
+        "Red 5",
+        "Green 5",
+        "Blue 5",
+        "Red 6",
+        "Green 6",
+        "Blue 6",
+        "Red 7",
+        "Green 7",
+        "Blue 7",
+        "Red 8",
+        "Green 8",
+        "Blue 8"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      445,
+      179,
+      144
+    ],
+    "weight": 5,
+    "power": 100,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        40,
+        40
+      ]
+    }
+  },
   "source": "qlcplus"
 }

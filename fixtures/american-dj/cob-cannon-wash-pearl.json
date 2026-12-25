@@ -5,32 +5,110 @@
   "modes": [
     {
       "name": "3 Channel",
-      "channels": 3
+      "channels": 3,
+      "channelNames": [
+        "Color Macros",
+        "Shutter/Strobe",
+        "Master Dimmer"
+      ]
     },
     {
       "name": "4 Channel",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Amber"
+      ]
     },
     {
       "name": "5 Channel",
-      "channels": 5
+      "channels": 5,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "Master Dimmer"
+      ]
     },
     {
       "name": "6 Channel",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "Shutter/Strobe",
+        "Master Dimmer"
+      ]
     },
     {
       "name": "9 Channel",
-      "channels": 9
+      "channels": 9,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "Shutter/Strobe",
+        "Master Dimmer",
+        "Program Selection Mode",
+        "Color Macros/Programs/Sound Activity",
+        "Program speed/Sound Sensitive"
+      ]
     },
     {
       "name": "7 Channel",
-      "channels": 7
+      "channels": 7,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "Shutter/Strobe",
+        "Master Dimmer",
+        "Dimmer Curves"
+      ]
     },
     {
       "name": "10 Channel",
-      "channels": 10
+      "channels": 10,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "Shutter/Strobe",
+        "Master Dimmer",
+        "Program Selection Mode",
+        "Color Macros/Programs/Sound Activity",
+        "Program speed/Sound Sensitive",
+        "Dimmer Curves"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      245,
+      192,
+      415
+    ],
+    "weight": 4.1,
+    "power": 132,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "lumens": 8627
+    },
+    "lens": {
+      "degrees": [
+        80,
+        80
+      ]
+    }
+  },
   "source": "qlcplus"
 }

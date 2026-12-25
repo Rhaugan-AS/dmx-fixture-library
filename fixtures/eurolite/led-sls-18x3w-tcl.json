@@ -5,20 +5,65 @@
   "modes": [
     {
       "name": "3 Channel",
-      "channels": 3
+      "channels": 3,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue"
+      ]
     },
     {
       "name": "4 Channel",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Intensity"
+      ]
     },
     {
       "name": "5 Channel",
-      "channels": 5
+      "channels": 5,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Intensity",
+        "ColorControl"
+      ]
     },
     {
       "name": "6 Channel",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Intensity",
+        "Shutter",
+        "Colors"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      280,
+      310,
+      110
+    ],
+    "weight": 3.5,
+    "power": 110,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        26,
+        26
+      ]
+    }
+  },
   "source": "qlcplus"
 }

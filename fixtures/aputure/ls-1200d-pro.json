@@ -5,28 +5,94 @@
   "modes": [
     {
       "name": "P1",
-      "channels": 1
+      "channels": 1,
+      "channelNames": [
+        "Intensity"
+      ]
     },
     {
       "name": "P2",
-      "channels": 5
+      "channels": 5,
+      "channelNames": [
+        "Intensity",
+        "Effects",
+        "Frequency",
+        "Lightning",
+        "Explosion"
+      ]
     },
     {
       "name": "P3",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "Intensity",
+        "Mode Selection",
+        "Effects",
+        "Frequency",
+        "Lightning",
+        "Explosion"
+      ]
     },
     {
       "name": "P4",
-      "channels": 2
+      "channels": 2,
+      "channelNames": [
+        "Intensity",
+        "Intensity fine"
+      ]
     },
     {
       "name": "P5",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "Intensity",
+        "Intensity fine",
+        "Effects",
+        "Frequency",
+        "Lightning",
+        "Explosion"
+      ]
     },
     {
       "name": "P6",
-      "channels": 7
+      "channels": 7,
+      "channelNames": [
+        "Intensity",
+        "Intensity fine",
+        "Mode Selection",
+        "Effects",
+        "Frequency",
+        "Lightning",
+        "Explosion"
+      ]
     }
+  ],
+  "physical": {
+    "dimensions": [
+      332,
+      231,
+      216
+    ],
+    "weight": 7.6,
+    "power": 1200,
+    "dmxConnector": "5-pin",
+    "powerConnectors": [
+      "powerCON TRUE1 TOP in"
+    ],
+    "bulb": {
+      "type": "LED"
+    }
+  },
+  "links": {
+    "manual": [
+      "https://docs.aputure.com/hubfs/Knowledge%20Base/Aputure/LS%201200d%20Pro/All%20Files/LS1200D-Pro-DMX-Profile-Specification-V1.0-.pdf"
+    ],
+    "productPage": [
+      "https://aputure.com/products/ls-1200d-pro/"
+    ]
+  },
+  "images": [
+    "https://cdn.shopify.com/s/files/1/1343/1935/files/LS1200dPro-_2.png?v=1708329090"
   ],
   "source": "ofl"
 }

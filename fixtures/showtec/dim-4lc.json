@@ -5,28 +5,72 @@
   "modes": [
     {
       "name": "1ch",
-      "channels": 1
+      "channels": 1,
+      "channelNames": [
+        "Dimmer Master"
+      ]
     },
     {
       "name": "1ch-switch",
-      "channels": 1
+      "channels": 1,
+      "channelNames": [
+        "Switch Master"
+      ]
     },
     {
       "name": "2ch",
-      "channels": 2
+      "channels": 2,
+      "channelNames": [
+        "Dimmer 1/2",
+        "Dimmer 3/4"
+      ]
     },
     {
       "name": "2ch-switch",
-      "channels": 2
+      "channels": 2,
+      "channelNames": [
+        "Switch 1/2",
+        "Switch 3/4"
+      ]
     },
     {
       "name": "4ch",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "Dimmer 1",
+        "Dimmer 2",
+        "Dimmer 3",
+        "Dimmer 4"
+      ]
     },
     {
       "name": "4ch-switch",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "Switch 1",
+        "Switch 2",
+        "Switch 3",
+        "Switch 4"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      275,
+      220,
+      82
+    ],
+    "weight": 3.5,
+    "power": 3000,
+    "dmxConnector": "3-pin"
+  },
+  "links": {
+    "manual": [
+      "https://www.highlite.com/en/mwdownloads/download/link/id/17431130"
+    ],
+    "productPage": [
+      "https://www.highlite.com/en/products/entertainment-lighting/light-controllers/50443-dim-4lc.html"
+    ]
+  },
   "source": "ofl"
 }

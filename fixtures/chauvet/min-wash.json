@@ -5,12 +5,55 @@
   "modes": [
     {
       "name": "13 Channel",
-      "channels": 13
+      "channels": 13,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Vector speed",
+        "Dimmer/Strobe",
+        "Red",
+        "Green",
+        "Blue",
+        "Color Macro",
+        "Vector Speed (Color)",
+        "Movement Macros",
+        "Reserved"
+      ]
     },
     {
       "name": "5 Channel",
-      "channels": 5
+      "channels": 5,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Dimmer/Strobe",
+        "Color Macro",
+        "Reserved"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      173,
+      249,
+      173
+    ],
+    "weight": 3.8,
+    "power": 61,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        27,
+        53
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 270
+  },
   "source": "qlcplus"
 }

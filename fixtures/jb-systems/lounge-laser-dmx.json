@@ -5,12 +5,37 @@
   "modes": [
     {
       "name": "1-Channel",
-      "channels": 1
+      "channels": 1,
+      "channelNames": [
+        "1-Channel Mode"
+      ]
     },
     {
       "name": "7-Channel",
-      "channels": 7
+      "channels": 7,
+      "channelNames": [
+        "Mode Select",
+        "Red Laser Strobe",
+        "Green Laser Strobe",
+        "Rotation Laser Dots",
+        "Rotation LED Effect",
+        "Dimmer LED",
+        "LED Strobe"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      233,
+      86,
+      160
+    ],
+    "weight": 1.6,
+    "power": 15,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "Laser/LED"
+    }
+  },
   "source": "qlcplus"
 }

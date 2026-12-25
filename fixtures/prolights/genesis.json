@@ -5,12 +5,75 @@
   "modes": [
     {
       "name": "20 Channel",
-      "channels": 20
+      "channels": 20,
+      "channelNames": [
+        "Color Wheel",
+        "Strobe",
+        "Dimmer",
+        "Gobos Index",
+        "Prism Insertion",
+        "Prism / Gobo Rotation",
+        "Effects Movement",
+        "Frost",
+        "Focus",
+        "Pan 8 Bit",
+        "Pan 16 Bit",
+        "Tilt 8 Bit",
+        "Tilt 16 Bit",
+        "Function",
+        "Reset",
+        "Lamp Control",
+        "Speed Pan Tilt Movement",
+        "Speed Color",
+        "Speed Focus",
+        "Speed Gobo"
+      ]
     },
     {
       "name": "16 Channel",
-      "channels": 16
+      "channels": 16,
+      "channelNames": [
+        "Color Wheel",
+        "Strobe",
+        "Dimmer",
+        "Gobos Index",
+        "Prism Insertion",
+        "Prism / Gobo Rotation",
+        "Effects Movement",
+        "Frost",
+        "Focus",
+        "Pan 8 Bit",
+        "Pan 16 Bit",
+        "Tilt 8 Bit",
+        "Tilt 16 Bit",
+        "Function",
+        "Reset",
+        "Lamp Control"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      376,
+      478,
+      366
+    ],
+    "weight": 17.8,
+    "power": 430,
+    "dmxConnector": "3-pin and 5-pin",
+    "bulb": {
+      "type": "MSD Platinum 15 R 300W",
+      "colorTemperature": 8000,
+      "lumens": 14550
+    },
+    "lens": {
+      "degrees": [
+        3.7,
+        3.7
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 270
+  },
   "source": "qlcplus"
 }

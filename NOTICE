@@ -1,9 +1,10 @@
 DMX Fixture Library
 Copyright (c) 2026 Rhaugan AS and contributors
 
-This repository contains data derived from the following projects. Only each
-fixture's name, manufacturer, category and the name and channel count of each
-mode were kept, rewritten into this repository's JSON format.
+This repository contains data derived from the following projects, reduced to
+the fields this repository's format holds (names, modes and channel names,
+physical specs, links and RDM IDs) and converted to its JSON format. Picture
+links point to the manufacturers' own websites; no pictures are stored here.
 
 Files with "source": "ofl"
   Derived from Open Fixture Library, https://open-fixture-library.org

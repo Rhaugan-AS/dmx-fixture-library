@@ -5,12 +5,35 @@
   "modes": [
     {
       "name": "1 Channel",
-      "channels": 1
+      "channels": 1,
+      "channelNames": [
+        "Effect"
+      ]
     },
     {
       "name": "4 Channel",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "Color macro",
+        "Strobe",
+        "Motor",
+        "Strobe Effect"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      258,
+      190,
+      182
+    ],
+    "weight": 2,
+    "power": 28,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "lumens": 1800
+    }
+  },
   "source": "qlcplus"
 }

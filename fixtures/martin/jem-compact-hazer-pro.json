@@ -5,8 +5,23 @@
   "modes": [
     {
       "name": "3 Channel",
-      "channels": 3
+      "channels": 3,
+      "channelNames": [
+        "Haze Output Level",
+        "Fan output level (fan will always run if",
+        "Special Functions"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      224,
+      278,
+      532
+    ],
+    "weight": 8.5,
+    "power": 900,
+    "dmxConnector": "5-pin"
+  },
   "source": "qlcplus"
 }

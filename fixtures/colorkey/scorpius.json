@@ -5,12 +5,61 @@
   "modes": [
     {
       "name": "14 Channel",
-      "channels": 14
+      "channels": 14,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Pan Tilt Speed",
+        "Z Axis",
+        "Master Dimmer",
+        "Strobe",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "LED Macro",
+        "LED Macro Speed",
+        "Macro",
+        "Reset"
+      ]
     },
     {
       "name": "16 Channel",
-      "channels": 16
+      "channels": 16,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Pan Tilt Speed",
+        "Z Axis",
+        "Master Dimmer",
+        "Strobe",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "LED Macro",
+        "LED Macro Speed",
+        "Macro",
+        "Reset"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      265,
+      338,
+      207
+    ],
+    "weight": 5.8,
+    "power": 240,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "panMax": 540,
+    "tiltMax": 320
+  },
   "source": "qlcplus"
 }

@@ -5,16 +5,76 @@
   "modes": [
     {
       "name": "3ch",
-      "channels": 3
+      "channels": 3,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Dimmer"
+      ]
     },
     {
       "name": "8ch",
-      "channels": 8
+      "channels": 8,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt Speed",
+        "Dimmer",
+        "Program",
+        "Program Speed / Sound Sensitivity"
+      ]
     },
     {
       "name": "13ch",
-      "channels": 13
+      "channels": 13,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt Speed",
+        "Dimmer",
+        "Strobe",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Program",
+        "Program Speed / Sound Sensitivity"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      172,
+      235,
+      174
+    ],
+    "weight": 3,
+    "power": 46,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "30W RGBW LED"
+    },
+    "lens": {
+      "degrees": [
+        4,
+        4
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://images.static-thomann.de/pics/atg/atgdata/document/manual/372682_c_372682_v3_en_online.pdf"
+    ],
+    "productPage": [
+      "https://www.thomann.de/de/fun_generation_picobeam_30_quad_led.htm"
+    ],
+    "video": [
+      "https://video2.thomann.de//vidiot/02591c1c/video_i4648p8_yd59vq8a.mp4"
+    ]
+  },
   "source": "ofl"
 }

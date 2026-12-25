@@ -5,8 +5,27 @@
   "modes": [
     {
       "name": "Normal",
-      "channels": 2
+      "channels": 2,
+      "channelNames": [
+        "Flash rate",
+        "Dimmer"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      453,
+      132,
+      214
+    ],
+    "weight": 5,
+    "power": 1600,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "XOP 1500W",
+      "colorTemperature": 5600,
+      "lumens": 645
+    }
+  },
   "source": "qlcplus"
 }

@@ -5,8 +5,32 @@
   "modes": [
     {
       "name": "Mode1",
-      "channels": 3
+      "channels": 3,
+      "channelNames": [
+        "Colour",
+        "Colour 2",
+        "Strobo"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      300,
+      300,
+      300
+    ],
+    "weight": 3.06,
+    "power": 40,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        110,
+        110
+      ]
+    }
+  },
   "source": "qlcplus"
 }

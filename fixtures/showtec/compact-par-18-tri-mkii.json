@@ -5,20 +5,65 @@
   "modes": [
     {
       "name": "6 Channels",
-      "channels": 9
+      "channels": 9,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "RGB Macro",
+        "Programs Speed",
+        "Audio Sensitivity",
+        "Green",
+        "Blue",
+        "Strobe",
+        "Color Programs"
+      ]
     },
     {
       "name": "4 Channels",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue"
+      ]
     },
     {
       "name": "3 Channels",
-      "channels": 3
+      "channels": 3,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue"
+      ]
     },
     {
       "name": "1 Channel",
-      "channels": 1
+      "channels": 1,
+      "channelNames": [
+        "RGB Macro"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      250,
+      290,
+      96
+    ],
+    "weight": 2.84,
+    "power": 60,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "lumens": 9600
+    },
+    "lens": {
+      "degrees": [
+        28,
+        28
+      ]
+    }
+  },
   "source": "qlcplus"
 }

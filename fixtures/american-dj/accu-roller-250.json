@@ -5,8 +5,32 @@
   "modes": [
     {
       "name": "8 Channel",
-      "channels": 8
+      "channels": 8,
+      "channelNames": [
+        "Pan",
+        "Barrel rotation",
+        "Color",
+        "Gobo",
+        "Gobo rotation",
+        "Shutter/Strobe",
+        "Reset/Internal programs",
+        "Speed of pan/tilt movement"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      292,
+      571,
+      229
+    ],
+    "weight": 13.6,
+    "power": 390,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "MSD 250W"
+    },
+    "panMax": 180
+  },
   "source": "qlcplus"
 }

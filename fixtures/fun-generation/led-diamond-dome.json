@@ -5,16 +5,47 @@
   "modes": [
     {
       "name": "4 Channel - RGBW",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "RGBW",
+        "Stroboscope effect - channel 1 from 10 t",
+        "Program Speed - channel 1 from 160 to 22",
+        "Rotation Speed - channel 1 from 10 to 22"
+      ]
     },
     {
       "name": "4 Channel - UV",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "UV",
+        "Stroboscope effect - channel 1 from 10 t",
+        "Program Speed - channel 1 from 160 to 22",
+        "Rotation Speed - channel 1 from 10 to 22"
+      ]
     },
     {
       "name": "4 Channel - RGBWA",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "RGBWA",
+        "Stroboscope effect - channel 1 from 10 t",
+        "Program Speed - channel 1 from 160 to 22",
+        "Rotation Speed - channel 1 from 10 to 22"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      182,
+      162,
+      182
+    ],
+    "weight": 0.8,
+    "power": 25,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    }
+  },
   "source": "qlcplus"
 }

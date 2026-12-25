@@ -5,8 +5,27 @@
   "modes": [
     {
       "name": "Normal",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "Colour",
+        "Strobe",
+        "Colour change speed",
+        "Rotation"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      320,
+      242,
+      206
+    ],
+    "weight": 3.6,
+    "power": 10,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    }
+  },
   "source": "qlcplus"
 }

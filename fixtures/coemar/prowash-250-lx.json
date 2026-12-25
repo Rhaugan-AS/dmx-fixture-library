@@ -5,8 +5,46 @@
   "modes": [
     {
       "name": "Standard",
-      "channels": 14
+      "channels": 14,
+      "channelNames": [
+        "Pan Coarse",
+        "Pan Fine",
+        "Tilt Coarse",
+        "Tilt Fine",
+        "Movement Speed",
+        "Dimmer",
+        "Shutter",
+        "Black-out while moving",
+        "Beam",
+        "Colour wheel",
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "Lamp/Reset (at DMX change hold for 6 sec"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      377,
+      535,
+      350
+    ],
+    "weight": 23.5,
+    "power": 460,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "MSD 250W",
+      "colorTemperature": 8500
+    },
+    "lens": {
+      "degrees": [
+        6,
+        31
+      ]
+    },
+    "panMax": 530,
+    "tiltMax": 284
+  },
   "source": "qlcplus"
 }

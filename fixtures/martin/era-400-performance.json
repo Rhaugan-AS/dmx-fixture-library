@@ -5,12 +5,101 @@
   "modes": [
     {
       "name": "Std. 30 channel",
-      "channels": 30
+      "channels": 30,
+      "channelNames": [
+        "Shutter",
+        "Dimmer",
+        "Dimmer Fine",
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "Colour",
+        "Gobo 1 (rotating)",
+        "Rotate Gobo 1",
+        "Gobo 2 (rotating)",
+        "Prism",
+        "Prism rotation",
+        "Iris",
+        "Zoom",
+        "Focus",
+        "Blade 1 angle",
+        "Blade 1 Position",
+        "Blade 2 Position",
+        "Blade 2 angle",
+        "Blade 3 Position",
+        "Blade 3 angle",
+        "Blade 4 Position",
+        "Blade 4 angle",
+        "Blade System Rotation",
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/tilt speed",
+        "Special Function"
+      ]
     },
     {
       "name": "EXT 32 channel",
-      "channels": 32
+      "channels": 32,
+      "channelNames": [
+        "Shutter",
+        "Dimmer",
+        "Dimmer Fine",
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "Colour",
+        "Gobo 1 (rotating)",
+        "Rotate Gobo 1",
+        "Gobo 2 (rotating)",
+        "Prism",
+        "Prism rotation",
+        "Iris",
+        "Zoom",
+        "Zoom fine",
+        "Focus",
+        "Focus fine",
+        "Blade 1 angle",
+        "Blade 1 Position",
+        "Blade 2 Position",
+        "Blade 2 angle",
+        "Blade 3 Position",
+        "Blade 3 angle",
+        "Blade 4 Position",
+        "Blade 4 angle",
+        "Blade System Rotation",
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/tilt speed",
+        "Special Function"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      237,
+      632,
+      379
+    ],
+    "weight": 22.5,
+    "power": 362,
+    "dmxConnector": "5-pin",
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 6500,
+      "lumens": 10000
+    },
+    "lens": {
+      "degrees": [
+        13,
+        28
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 260
+  },
   "source": "qlcplus"
 }

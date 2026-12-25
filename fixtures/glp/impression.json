@@ -5,16 +5,80 @@
   "modes": [
     {
       "name": "Normal",
-      "channels": 14
+      "channels": 14,
+      "channelNames": [
+        "Pan coarse",
+        "Pan fine",
+        "Tilt coarse",
+        "Tilt fine",
+        "Colour",
+        "Red coarse",
+        "Green coarse",
+        "Blue coarse",
+        "Shutter",
+        "Dimmer coarse",
+        "Colour temperature",
+        "Special",
+        "Movement",
+        "Movement speed"
+      ]
     },
     {
       "name": "Compressed",
-      "channels": 10
+      "channels": 10,
+      "channelNames": [
+        "Pan coarse",
+        "Pan fine",
+        "Tilt coarse",
+        "Tilt fine",
+        "Colour",
+        "Red coarse",
+        "Green coarse",
+        "Blue coarse",
+        "Shutter",
+        "Dimmer coarse"
+      ]
     },
     {
       "name": "Extended",
-      "channels": 13
+      "channels": 13,
+      "channelNames": [
+        "Pan coarse",
+        "Pan fine",
+        "Tilt coarse",
+        "Tilt fine",
+        "Red coarse",
+        "Red fine",
+        "Green coarse",
+        "Green fine",
+        "Blue coarse",
+        "Blue fine",
+        "Shutter extended",
+        "Dimmer coarse",
+        "Dimmer fine"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      340,
+      145,
+      370
+    ],
+    "weight": 8,
+    "power": 350,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        10,
+        25
+      ]
+    },
+    "panMax": 660,
+    "tiltMax": 300
+  },
   "source": "qlcplus"
 }

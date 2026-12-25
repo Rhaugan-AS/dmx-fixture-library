@@ -5,8 +5,36 @@
   "modes": [
     {
       "name": "Mode 1",
-      "channels": 11
+      "channels": 11,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Pan/tilt speed",
+        "Rainbow",
+        "Red",
+        "Green",
+        "Blue",
+        "Shutter",
+        "Lamp switch, reset, programs",
+        "Pan fine",
+        "Tilt fine"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      290,
+      350,
+      290
+    ],
+    "weight": 8.5,
+    "power": 80,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "panMax": 540,
+    "tiltMax": 270
+  },
   "source": "qlcplus"
 }

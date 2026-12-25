@@ -5,12 +5,53 @@
   "modes": [
     {
       "name": "9 Channel",
-      "channels": 9
+      "channels": 9,
+      "channelNames": [
+        "Dimmer",
+        "Strobe",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Effects",
+        "Pan",
+        "Tilt"
+      ]
     },
     {
       "name": "13 Channel",
-      "channels": 13
+      "channels": 13,
+      "channelNames": [
+        "Dimmer",
+        "Strobe",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Effects",
+        "Effect Speed",
+        "Pan",
+        "Tilt",
+        "Pan Speed",
+        "Tilt Speed",
+        "Reset"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      515,
+      260,
+      100
+    ],
+    "weight": 4.3,
+    "power": 20,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "panMax": 360,
+    "tiltMax": 270
+  },
   "source": "qlcplus"
 }

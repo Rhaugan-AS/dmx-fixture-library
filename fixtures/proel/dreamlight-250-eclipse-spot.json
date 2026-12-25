@@ -5,8 +5,41 @@
   "modes": [
     {
       "name": "Default",
-      "channels": 14
+      "channels": 14,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Pan Fine",
+        "Tilt Fine",
+        "Speed",
+        "Reset",
+        "Colour Wheel",
+        "Gobo Wheel",
+        "Gobo rotation",
+        "Shutter",
+        "Dimmer",
+        "Prism",
+        "Prism rotation",
+        "Focus"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      380,
+      510,
+      315
+    ],
+    "weight": 25,
+    "power": 400,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "HSD 250W",
+      "colorTemperature": 7200,
+      "lumens": 17000
+    },
+    "panMax": 530,
+    "tiltMax": 280
+  },
   "source": "qlcplus"
 }

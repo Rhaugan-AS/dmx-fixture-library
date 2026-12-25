@@ -5,16 +5,67 @@
   "modes": [
     {
       "name": "11 Channel",
-      "channels": 11
+      "channels": 11,
+      "channelNames": [
+        "Master Dimmer",
+        "Red Dimmer",
+        "Green Dimmer",
+        "Blue Dimmer",
+        "Amber Dimmer",
+        "White Dimmer",
+        "UV Dimmer",
+        "Strobe",
+        "Color Presets",
+        "Programs",
+        "Program Speed/Sensitivity"
+      ]
     },
     {
       "name": "8 Channel",
-      "channels": 8
+      "channels": 8,
+      "channelNames": [
+        "Master Dimmer",
+        "Red Dimmer",
+        "Green Dimmer",
+        "Blue Dimmer",
+        "Amber Dimmer",
+        "White Dimmer",
+        "UV Dimmer",
+        "Strobe"
+      ]
     },
     {
       "name": "6 Channel",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "Red Dimmer",
+        "Green Dimmer",
+        "Blue Dimmer",
+        "Amber Dimmer",
+        "White Dimmer",
+        "UV Dimmer"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      310,
+      255,
+      121
+    ],
+    "weight": 3,
+    "power": 71,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "lumens": 1598
+    },
+    "lens": {
+      "degrees": [
+        25,
+        25
+      ]
+    }
+  },
   "source": "qlcplus"
 }

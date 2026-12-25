@@ -5,28 +5,109 @@
   "modes": [
     {
       "name": "04CH RGB+DIM",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Functions"
+      ]
     },
     {
       "name": "04CH RGBW",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White"
+      ]
     },
     {
       "name": "05CH RGBW+DIM",
-      "channels": 5
+      "channels": 5,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Functions"
+      ]
     },
     {
       "name": "06CH",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Master Dimmer",
+        "Sound / Strobe"
+      ]
     },
     {
       "name": "06CH+",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Master Dimmer",
+        "Strobe"
+      ]
     },
     {
       "name": "07CH",
-      "channels": 7
+      "channels": 7,
+      "channelNames": [
+        "Master Dimmer",
+        "Extended Strobe",
+        "Programs",
+        "Red",
+        "Green",
+        "Blue",
+        "White"
+      ]
     }
+  ],
+  "physical": {
+    "dimensions": [
+      124.5,
+      195.5,
+      172.25
+    ],
+    "weight": 1.23,
+    "power": 15,
+    "dmxConnector": "3-pin",
+    "powerConnectors": [
+      "powerCON in/out"
+    ],
+    "bulb": {
+      "type": "15W RGBW LED",
+      "lumens": 275
+    },
+    "lens": {
+      "degrees": [
+        4,
+        45
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://briteq-lighting.com/fileuploader/download/download/?d=0&file=custom%2Fupload%2FFile-1476262257.pdf"
+    ],
+    "productPage": [
+      "https://briteq-lighting.com/beamspot1-dmx-fc"
+    ],
+    "video": [
+      "https://www.facebook.com/MRProducts/videos/briteq-sound-lightshow-2016-hq-video/1103561746357817/"
+    ]
+  },
+  "images": [
+    "https://briteq-lighting.com/media/catalog/product/b/e/beamspot_filter_1.jpg"
   ],
   "source": "ofl"
 }

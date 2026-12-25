@@ -5,20 +5,134 @@
   "modes": [
     {
       "name": "21ch",
-      "channels": 21
+      "channels": 21,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt Speed",
+        "Dimmer",
+        "Dimmer fine",
+        "Shutter",
+        "Red",
+        "Red fine",
+        "Green",
+        "Green fine",
+        "Blue",
+        "Blue fine",
+        "White",
+        "White fine",
+        "Color Presets",
+        "Zoom",
+        "Movement Macros",
+        "Movement Macro Speed",
+        "Control"
+      ]
     },
     {
       "name": "19ch",
-      "channels": 19
+      "channels": 19,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt Speed",
+        "Dimmer",
+        "Dimmer fine",
+        "Shutter",
+        "Red",
+        "Red fine",
+        "Green",
+        "Green fine",
+        "Blue",
+        "Blue fine",
+        "White",
+        "White fine",
+        "Color Presets",
+        "Zoom",
+        "Control"
+      ]
     },
     {
       "name": "15ch",
-      "channels": 15
+      "channels": 15,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt Speed",
+        "Dimmer",
+        "Dimmer fine",
+        "Shutter",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Color Presets",
+        "Zoom",
+        "Control"
+      ]
     },
     {
       "name": "14ch",
-      "channels": 14
+      "channels": 14,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt Speed",
+        "Dimmer",
+        "Shutter",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Color Presets",
+        "Zoom",
+        "Control"
+      ]
     }
+  ],
+  "physical": {
+    "dimensions": [
+      265,
+      354,
+      187
+    ],
+    "weight": 5.9,
+    "power": 161,
+    "dmxConnector": "3-pin and 5-pin",
+    "powerConnectors": [
+      "powerCON in/out"
+    ],
+    "bulb": {
+      "type": "7× 15W RGBW LEDs",
+      "lumens": 2300
+    },
+    "lens": {
+      "degrees": [
+        8,
+        30
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://chauvetprofessional.com/wp-content/uploads/2015/06/ROGUE_R1_Wash_UM_Rev2_WO1.pdf"
+    ],
+    "productPage": [
+      "https://chauvetprofessional.com/product/rogue-r1-wash/"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=YWUMAocTR_w"
+    ]
+  },
+  "images": [
+    "https://chauvetprofessional.com/wp-content/uploads/2025/10/ROGUE_R1_WASH-FRONT.897-FEAT.png"
   ],
   "source": "ofl"
 }

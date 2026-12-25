@@ -5,8 +5,44 @@
   "modes": [
     {
       "name": "DMX",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Patterns / Shows",
+        "Strobe"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      145,
+      165,
+      425
+    ],
+    "weight": 3.1,
+    "power": 40,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED matrix (16× red, 12× green, 12× blue"
+    },
+    "lens": {
+      "degrees": [
+        21,
+        21
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://images.thomann.de/pics/atg/atgdata/document/manual/119950_c_119950_v2_en_online.pdf"
+    ],
+    "productPage": [
+      "https://www.thomann.de/intl/stairville_matrixx_sc100_dmx_led_effect.htm"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=h0Ih3R4Rldc"
+    ]
+  },
   "source": "ofl"
 }

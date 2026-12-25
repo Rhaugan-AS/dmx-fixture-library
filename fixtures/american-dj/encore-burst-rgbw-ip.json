@@ -5,24 +5,91 @@
   "modes": [
     {
       "name": "4 Channel",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White"
+      ]
     },
     {
       "name": "6 Channel",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Master Dimmer",
+        "Master Dimmer Fine"
+      ]
     },
     {
       "name": "7 Channel",
-      "channels": 7
+      "channels": 7,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Shutter",
+        "Master Dimmer",
+        "Master Dimmer Fine"
+      ]
     },
     {
       "name": "8 Channel",
-      "channels": 8
+      "channels": 8,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Shutter",
+        "Master Dimmer",
+        "Master Dimmer Fine",
+        "Dim Modes"
+      ]
     },
     {
       "name": "11 Channel",
-      "channels": 11
+      "channels": 11,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Color Macro",
+        "Shutter",
+        "Master Dimmer",
+        "Master Dimmer Fine",
+        "Dim Modes",
+        "Refresh Rates",
+        "Gamma"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      249,
+      308,
+      234
+    ],
+    "weight": 3.6,
+    "power": 118,
+    "dmxConnector": "5-pin IP65",
+    "bulb": {
+      "type": "LED",
+      "lumens": 2027
+    },
+    "lens": {
+      "name": "Fresnel",
+      "degrees": [
+        50,
+        50
+      ]
+    }
+  },
   "source": "qlcplus"
 }

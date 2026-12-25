@@ -5,16 +5,73 @@
   "modes": [
     {
       "name": "4ch",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White"
+      ]
     },
     {
       "name": "6ch",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Strobe"
+      ]
     },
     {
       "name": "10ch",
-      "channels": 10
+      "channels": 10,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Color Presets / Temperature",
+        "Strobe",
+        "Auto/Sound Programs",
+        "Auto Speed",
+        "Dimmer Speed"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      137.8,
+      184,
+      145
+    ],
+    "weight": 3.4,
+    "power": 30,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "4× 8W RGBW LED",
+      "lumens": 1127
+    },
+    "lens": {
+      "degrees": [
+        15,
+        15
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://www.musiclights.it/download.php?id=3844"
+    ],
+    "productPage": [
+      "https://www.musiclights.it/product/SMARTBAT"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=2A7gp6_6tMQ"
+    ]
+  },
   "source": "ofl"
 }

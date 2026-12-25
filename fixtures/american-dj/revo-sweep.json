@@ -5,12 +5,71 @@
   "modes": [
     {
       "name": "3ch",
-      "channels": 3
+      "channels": 3,
+      "channelNames": [
+        "Mode",
+        "Color / Chase",
+        "Strobe / Chase Speed"
+      ]
     },
     {
       "name": "28ch",
-      "channels": 28
+      "channels": 28,
+      "channelNames": [
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "White 1",
+        "Red 2",
+        "Green 2",
+        "Blue 2",
+        "White 2",
+        "Red 3",
+        "Green 3",
+        "Blue 3",
+        "White 3",
+        "Red 4",
+        "Green 4",
+        "Blue 4",
+        "White 4",
+        "Red 5",
+        "Green 5",
+        "Blue 5",
+        "White 5",
+        "Red 6",
+        "Green 6",
+        "Blue 6",
+        "White 6",
+        "Red 7",
+        "Green 7",
+        "Blue 7",
+        "White 7"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      317,
+      182,
+      250
+    ],
+    "weight": 2,
+    "power": 13,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        116,
+        116
+      ]
+    }
+  },
+  "links": {
+    "video": [
+      "https://www.youtube.com/watch?v=FnVigOaqr4E"
+    ]
+  },
   "source": "ofl"
 }

@@ -5,8 +5,31 @@
   "modes": [
     {
       "name": "Default",
-      "channels": 8
+      "channels": 8,
+      "channelNames": [
+        "Master dimmer",
+        "Strobe",
+        "Auto",
+        "Change Color Speed",
+        "UV 1",
+        "UV 2",
+        "UV 3",
+        "UV 4"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      330,
+      185,
+      130
+    ],
+    "weight": 2.2,
+    "power": 80,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    }
+  },
   "source": "qlcplus"
 }

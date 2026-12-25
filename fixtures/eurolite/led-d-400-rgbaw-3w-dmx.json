@@ -5,8 +5,26 @@
   "modes": [
     {
       "name": "Default",
-      "channels": 3
+      "channels": 3,
+      "channelNames": [
+        "Color",
+        "Strobe",
+        "Motor speed"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      245,
+      385,
+      155
+    ],
+    "weight": 3.5,
+    "power": 45,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    }
+  },
   "source": "qlcplus"
 }

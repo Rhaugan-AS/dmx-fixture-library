@@ -5,48 +5,188 @@
   "modes": [
     {
       "name": "1 Channel DIM",
-      "channels": 1
+      "channels": 1,
+      "channelNames": [
+        "Master dimmer"
+      ]
     },
     {
       "name": "3 Channel CCT+COL",
-      "channels": 3
+      "channels": 3,
+      "channelNames": [
+        "Master dimmer",
+        "CCT (Color temperature)",
+        "Color filter presets (White point = 3200"
+      ]
     },
     {
       "name": "4 Channel CCT",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "Master dimmer",
+        "Strobe",
+        "CCT (Color temperature)",
+        "Tint: green / magenta correction"
+      ]
     },
     {
       "name": "6 Channel easy",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "Master dimmer",
+        "Strobe",
+        "CCT (Color temperature)",
+        "X-Fade: color temp vs color",
+        "Color filter presets (White point = 3200",
+        "Color filter fade over time"
+      ]
     },
     {
       "name": "6 Channel HSI",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "Master dimmer",
+        "Strobe",
+        "Hue",
+        "Hue fine",
+        "Saturation",
+        "Control (active after 3s)"
+      ]
     },
     {
       "name": "12 Channel HSIC full",
-      "channels": 12
+      "channels": 12,
+      "channelNames": [
+        "Master dimmer",
+        "Master dimmer fine",
+        "Strobe",
+        "CCT (Color temperature)",
+        "Tint: green / magenta correction",
+        "X-Fade: color temp vs color",
+        "Color filter presets (White point = 3200",
+        "Color filter fade over time",
+        "Hue",
+        "Hue fine",
+        "Saturation",
+        "Control (active after 3s)"
+      ]
     },
     {
       "name": "12 Channel CMY",
-      "channels": 12
+      "channels": 12,
+      "channelNames": [
+        "Master dimmer",
+        "Master dimmer fine",
+        "Strobe",
+        "CCT (Color temperature)",
+        "Tint: green / magenta correction",
+        "X-Fade: color temp vs color",
+        "Color filter presets (White point = 3200",
+        "Color filter fade over time",
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "Control (active after 3s)"
+      ]
     },
     {
       "name": "14 Channel Full 8bit",
-      "channels": 14
+      "channels": 14,
+      "channelNames": [
+        "Master dimmer",
+        "Strobe",
+        "CCT (Color temperature)",
+        "Tint: green / magenta correction",
+        "X-Fade: color temp vs color",
+        "Color filter presets (White point = 3200",
+        "Color filter fade over time",
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "Lime",
+        "Cyan",
+        "Control (active after 3s)"
+      ]
     },
     {
       "name": "21 Channel Full 16bit",
-      "channels": 21
+      "channels": 21,
+      "channelNames": [
+        "Master dimmer",
+        "Master dimmer fine",
+        "Strobe",
+        "CCT (Color temperature)",
+        "Tint: green / magenta correction",
+        "X-Fade: color temp vs color",
+        "Color filter presets (White point = 3200",
+        "Color filter fade over time",
+        "Red",
+        "Red fine",
+        "Green",
+        "Green fine",
+        "Blue",
+        "Blue fine",
+        "Amber",
+        "Amber fine",
+        "Lime",
+        "Lime fine",
+        "Cyan",
+        "Cyan fine",
+        "Control (active after 3s)"
+      ]
     },
     {
       "name": "9 Channel Raw 8bit",
-      "channels": 9
+      "channels": 9,
+      "channelNames": [
+        "Master dimmer",
+        "Strobe",
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "Lime",
+        "Cyan",
+        "Control (active after 3s)"
+      ]
     },
     {
       "name": "16 Channel Raw 16bit",
-      "channels": 16
+      "channels": 16,
+      "channelNames": [
+        "Master dimmer",
+        "Master dimmer fine",
+        "Strobe",
+        "Red",
+        "Red fine",
+        "Green",
+        "Green fine",
+        "Blue",
+        "Blue fine",
+        "Amber",
+        "Amber fine",
+        "Lime",
+        "Lime fine",
+        "Cyan",
+        "Cyan fine",
+        "Control (active after 3s)"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      223,
+      392,
+      350
+    ],
+    "weight": 8.2,
+    "power": 230,
+    "dmxConnector": "3-pin and 5-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "panMax": 360
+  },
   "source": "qlcplus"
 }

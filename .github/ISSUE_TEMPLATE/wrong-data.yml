@@ -1,0 +1,22 @@
+name: Wrong data
+description: Report a fixture whose channels, modes or other data are wrong
+title: "Wrong data: <brand> <model>"
+body:
+  - type: input
+    id: fixture
+    attributes:
+      label: Fixture
+      description: The fixture's id, for example robe/robin-600e-spot. The app fills this in.
+    validations:
+      required: true
+  - type: textarea
+    id: wrong
+    attributes:
+      label: What is wrong, and what is right
+      placeholder: "Mode Extended has 34 channels, not 32. Channel 12 is Gobo rotation."
+    validations:
+      required: true
+  - type: input
+    id: manual
+    attributes:
+      label: Link to the user manual or DMX chart

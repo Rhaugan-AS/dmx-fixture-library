@@ -5,32 +5,120 @@
   "modes": [
     {
       "name": "3ch",
-      "channels": 3
+      "channels": 3,
+      "channelNames": [
+        "Color Macros",
+        "Shutter / Strobe",
+        "Master Dimmer"
+      ]
     },
     {
       "name": "4ch",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Amber"
+      ]
     },
     {
       "name": "5ch",
-      "channels": 5
+      "channels": 5,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "Master Dimmer"
+      ]
     },
     {
       "name": "6ch",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "Shutter / Strobe",
+        "Master Dimmer"
+      ]
     },
     {
       "name": "7ch",
-      "channels": 7
+      "channels": 7,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "Shutter / Strobe",
+        "Master Dimmer",
+        "Dimmer Curves"
+      ]
     },
     {
       "name": "9ch",
-      "channels": 9
+      "channels": 9,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "Shutter / Strobe",
+        "Master Dimmer",
+        "Program Selection Mode",
+        "Program Selection",
+        "Program Speed / Sound Sensitivity"
+      ]
     },
     {
       "name": "10ch",
-      "channels": 10
+      "channels": 10,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "Shutter / Strobe",
+        "Master Dimmer",
+        "Program Selection Mode",
+        "Program Selection",
+        "Program Speed / Sound Sensitivity",
+        "Dimmer Curves"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      415,
+      245,
+      192
+    ],
+    "weight": 4.1,
+    "power": 132,
+    "dmxConnector": "3-pin",
+    "powerConnectors": [
+      "powerCON in/out"
+    ],
+    "bulb": {
+      "type": "150W RGBA COB LED"
+    },
+    "lens": {
+      "degrees": [
+        80,
+        80
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://d295jznhem2tn9.cloudfront.net/ItemRelatedFiles/8775/COB%20CANNON%20WASH%20-%20USER%20MANUAL.pdf"
+    ],
+    "productPage": [
+      "https://www.adj.com/products/cob-cannon-wash"
+    ]
+  },
   "source": "ofl"
 }

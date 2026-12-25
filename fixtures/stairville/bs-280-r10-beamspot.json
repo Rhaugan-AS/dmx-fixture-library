@@ -5,12 +5,76 @@
   "modes": [
     {
       "name": "15 Channel",
-      "channels": 15
+      "channels": 15,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Pan/Tilt speed",
+        "Special functions",
+        "Colour wheel",
+        "Gobo wheel 1",
+        "Gobo wheel 2",
+        "Rotation of the gobo in gobo wheel 2",
+        "Prism",
+        "Prism rotation",
+        "Zoom",
+        "Focus",
+        "Frost",
+        "Strobe effect",
+        "Dimmer"
+      ]
     },
     {
       "name": "21 Channel",
-      "channels": 21
+      "channels": 21,
+      "channelNames": [
+        "Pan",
+        "Fine adjustment for rotation (pan)",
+        "Tilt",
+        "Fine adjustment for inclination (tilt)",
+        "Pan/Tilt speed",
+        "Special functions",
+        "Movement macros",
+        "Speed of the movement macro",
+        "Colour wheel",
+        "Gobo wheel 1",
+        "Gobo wheel 2",
+        "Rotation of the gobo in gobo wheel 2",
+        "Prism",
+        "Prism rotation",
+        "Zoom",
+        "Fine adjustment of the zoom",
+        "Focus",
+        "Fine adjustment of the focus",
+        "Frost",
+        "Strobe effect",
+        "Dimmer"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      365,
+      574,
+      256
+    ],
+    "weight": 17,
+    "power": 347,
+    "dmxConnector": "5-pin",
+    "bulb": {
+      "type": "HRI 280W",
+      "colorTemperature": 7800,
+      "lumens": 11000
+    },
+    "lens": {
+      "name": "PC",
+      "degrees": [
+        3,
+        25
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 270
+  },
   "source": "qlcplus"
 }

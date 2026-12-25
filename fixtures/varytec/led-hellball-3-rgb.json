@@ -5,8 +5,40 @@
   "modes": [
     {
       "name": "default",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "Strobe",
+        "Red",
+        "Green",
+        "Blue",
+        "Rotation (Pan)",
+        "Shows"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      180,
+      160,
+      180
+    ],
+    "weight": 0.8,
+    "power": 15,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "3× 3W RGB LEDs"
+    }
+  },
+  "links": {
+    "manual": [
+      "https://images.static-thomann.de/pics/atg/atgdata/document/manual/278299_c_278299_r3_en_online.pdf"
+    ],
+    "productPage": [
+      "https://www.thomann.de/intl/varytec_led_hellball_3_rgb.htm"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=aZWRgRL9f_E"
+    ]
+  },
   "source": "ofl"
 }

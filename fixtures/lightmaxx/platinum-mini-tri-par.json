@@ -5,8 +5,46 @@
   "modes": [
     {
       "name": "6ch",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "Intensity",
+        "Red",
+        "Green",
+        "Blue",
+        "Macro",
+        "Strobe"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      170,
+      170,
+      160
+    ],
+    "weight": 2,
+    "power": 30,
+    "dmxConnector": "3-pin",
+    "powerConnectors": [
+      "Hardwired in"
+    ],
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        25,
+        25
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://www.musicstore.de/INTERSHOP/web/WFS/MusicStore-MusicStoreShop-Site/de_DE/-/EUR/ViewProductAttachment-ResolveManualURL?File=DE_LIG0008746-000.pdf"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=P5xIg3SfnnY"
+    ]
+  },
   "source": "ofl"
 }

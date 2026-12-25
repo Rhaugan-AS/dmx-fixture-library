@@ -5,12 +5,48 @@
   "modes": [
     {
       "name": "Mode 1 (Tracking)",
-      "channels": 5
+      "channels": 5,
+      "channelNames": [
+        "Strobe",
+        "Dimmer",
+        "Colour 1",
+        "Colour 2",
+        "Gobo"
+      ]
     },
     {
       "name": "Mode 2 (Vector)",
-      "channels": 7
+      "channels": 7,
+      "channelNames": [
+        "Strobe",
+        "Dimmer",
+        "Colour 1",
+        "Colour 2",
+        "Gobo",
+        "Color speed",
+        "Dimmer speed"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      337,
+      282,
+      306
+    ],
+    "weight": 11,
+    "power": 270,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "MSD 200W"
+    },
+    "lens": {
+      "name": "PC",
+      "degrees": [
+        15,
+        33
+      ]
+    }
+  },
   "source": "qlcplus"
 }

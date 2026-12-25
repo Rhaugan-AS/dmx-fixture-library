@@ -5,12 +5,62 @@
   "modes": [
     {
       "name": "6ch",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber",
+        "UV"
+      ]
     },
     {
       "name": "10ch",
-      "channels": 10
+      "channels": 10,
+      "channelNames": [
+        "Master Intensity",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber",
+        "UV",
+        "Strobe",
+        "Programs",
+        "Program Speed"
+      ]
     }
+  ],
+  "physical": {
+    "dimensions": [
+      240,
+      165,
+      210
+    ],
+    "weight": 3,
+    "power": 72,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "6x12W RGWAUV LEDs"
+    },
+    "lens": {
+      "degrees": [
+        40,
+        40
+      ]
+    }
+  },
+  "links": {
+    "productPage": [
+      "https://www.sonorythme.fr/product-page/ghost-ipspot-bat"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=_nbH55XYGYU"
+    ]
+  },
+  "images": [
+    "https://static.wixstatic.com/media/0d3840_1534f4d9ed6a41c4aa8c06ad0f7df435~mv2.jpeg/v1/fit/w_500,h_500,q_90/file.jpg"
   ],
   "source": "ofl"
 }

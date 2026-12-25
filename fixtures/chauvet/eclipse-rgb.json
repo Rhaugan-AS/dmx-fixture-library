@@ -5,8 +5,35 @@
   "modes": [
     {
       "name": "12 Ch",
-      "channels": 12
+      "channels": 12,
+      "channelNames": [
+        "Auto Mode",
+        "Color",
+        "Strobe (laser)",
+        "Rotation (laser)",
+        "Vibration",
+        "Flash",
+        "Red",
+        "Green",
+        "Blue",
+        "Dimmer",
+        "Strobe (LED)",
+        "Rotation (LED)"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      241,
+      162,
+      196
+    ],
+    "weight": 1.7,
+    "power": 43,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    }
+  },
   "source": "qlcplus"
 }

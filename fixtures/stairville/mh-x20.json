@@ -5,12 +5,52 @@
   "modes": [
     {
       "name": "6ch",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Color",
+        "Shutter / Strobe",
+        "Dimmer",
+        "Gobo"
+      ]
     },
     {
       "name": "11ch",
-      "channels": 11
+      "channels": 11,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Pan Fine",
+        "Tilt Fine",
+        "Pan/Tilt Speed",
+        "Color",
+        "Shutter / Strobe",
+        "Dimmer",
+        "Gobo",
+        "Special functions",
+        "Programs"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      200,
+      290,
+      210
+    ],
+    "weight": 4.2,
+    "power": 40,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "lumens": 9800
+    }
+  },
+  "links": {
+    "manual": [
+      "https://images.thomann.de/pics/atg/atgdata/document/manual/c_299888_en_online.pdf"
+    ]
+  },
   "source": "ofl"
 }

@@ -5,8 +5,37 @@
   "modes": [
     {
       "name": "8-Channel",
-      "channels": 8
+      "channels": 8,
+      "channelNames": [
+        "Macro function",
+        "Color macro",
+        "Speed Adjustable",
+        "Master dimming",
+        "Red Dimming",
+        "Green dimming",
+        "Blue dimming",
+        "White dimming"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      115,
+      115,
+      90
+    ],
+    "weight": 0.45,
+    "power": 15,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        25,
+        25
+      ]
+    }
+  },
   "source": "qlcplus"
 }

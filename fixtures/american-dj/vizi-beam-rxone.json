@@ -5,12 +5,71 @@
   "modes": [
     {
       "name": "15-Channel",
-      "channels": 15
+      "channels": 15,
+      "channelNames": [
+        "Pan Movement",
+        "Tilt Movement",
+        "Colour Wheel",
+        "Gobo Wheel",
+        "Shutter & Strobe",
+        "Master Dimmer",
+        "Prism",
+        "Prism Rotation",
+        "Frost",
+        "Pan/Tilt Macros",
+        "Pan/Tilt Macro Speed",
+        "Color Time",
+        "Gobo Time",
+        "Pan/Tilt Speed",
+        "Special Functions"
+      ]
     },
     {
       "name": "17-Channel",
-      "channels": 17
+      "channels": 17,
+      "channelNames": [
+        "Pan Movement",
+        "Pan Fine",
+        "Tilt Movement",
+        "Tilt Fine",
+        "Colour Wheel",
+        "Gobo Wheel",
+        "Shutter & Strobe",
+        "Master Dimmer",
+        "Prism",
+        "Prism Rotation",
+        "Frost",
+        "Pan/Tilt Macros",
+        "Pan/Tilt Macro Speed",
+        "Color Time",
+        "Gobo Time",
+        "Pan/Tilt Speed",
+        "Special Functions"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      225,
+      387,
+      279
+    ],
+    "weight": 23,
+    "power": 199,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "Osram Sirius HRI 100W",
+      "colorTemperature": 9000,
+      "lumens": 21380
+    },
+    "lens": {
+      "degrees": [
+        3,
+        21
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 270
+  },
   "source": "qlcplus"
 }

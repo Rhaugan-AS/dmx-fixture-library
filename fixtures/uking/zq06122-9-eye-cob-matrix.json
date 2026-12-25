@@ -5,24 +5,146 @@
   "modes": [
     {
       "name": "4 Channel",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "Red1",
+        "Green1",
+        "Blue1",
+        "White1"
+      ]
     },
     {
       "name": "6 Channel",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "Master dimmer",
+        "Strobe",
+        "Red1",
+        "Green1",
+        "Blue1",
+        "White1"
+      ]
     },
     {
       "name": "9 Channel",
-      "channels": 9
+      "channels": 9,
+      "channelNames": [
+        "Master dimmer",
+        "Strobe",
+        "EFX Macro",
+        "Multi-Function-Channel",
+        "Color macro",
+        "Green1",
+        "Red1",
+        "Blue1",
+        "White1"
+      ]
     },
     {
       "name": "36 Channel",
-      "channels": 36
+      "channels": 36,
+      "channelNames": [
+        "Red1",
+        "Green1",
+        "Blue1",
+        "White1",
+        "Red2",
+        "Green2",
+        "Blue2",
+        "White2",
+        "Red3",
+        "Green3",
+        "Blue3",
+        "White3",
+        "Red4",
+        "Green4",
+        "Blue4",
+        "White4",
+        "Red5",
+        "Green5",
+        "Blue5",
+        "White5",
+        "Red6",
+        "Green6",
+        "Blue6",
+        "White6",
+        "Red7",
+        "Green7",
+        "Blue7",
+        "White7",
+        "Red8",
+        "Green8",
+        "Blue8",
+        "White8",
+        "Red9",
+        "Green9",
+        "Blue9",
+        "White9"
+      ]
     },
     {
       "name": "38 Channel",
-      "channels": 38
+      "channels": 38,
+      "channelNames": [
+        "Master dimmer",
+        "Strobe",
+        "Red1",
+        "Green1",
+        "Blue1",
+        "White1",
+        "Red2",
+        "Green2",
+        "Blue2",
+        "White2",
+        "Red3",
+        "Green3",
+        "Blue3",
+        "White3",
+        "Red4",
+        "Green4",
+        "Blue4",
+        "White4",
+        "Red5",
+        "Green5",
+        "Blue5",
+        "White5",
+        "Red6",
+        "Green6",
+        "Blue6",
+        "White6",
+        "Red7",
+        "Green7",
+        "Blue7",
+        "White7",
+        "Red8",
+        "Green8",
+        "Blue8",
+        "White8",
+        "Red9",
+        "Green9",
+        "Blue9",
+        "White9"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      280,
+      300,
+      110
+    ],
+    "weight": 3.5,
+    "power": 80,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        60,
+        60
+      ]
+    }
+  },
   "source": "qlcplus"
 }

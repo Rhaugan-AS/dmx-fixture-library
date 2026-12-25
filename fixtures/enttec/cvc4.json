@@ -5,20 +5,67 @@
   "modes": [
     {
       "name": "8-bit - RGB",
-      "channels": 3
+      "channels": 3,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue"
+      ]
     },
     {
       "name": "8-bit - RGBW",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White"
+      ]
     },
     {
       "name": "16-bit - RGB",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "Red",
+        "Red fine",
+        "Green",
+        "Green fine",
+        "Blue",
+        "Blue fine"
+      ]
     },
     {
       "name": "16-bit - RGBW",
-      "channels": 8
+      "channels": 8,
+      "channelNames": [
+        "Red",
+        "Red fine",
+        "Green",
+        "Green fine",
+        "Blue",
+        "Blue fine",
+        "White",
+        "White fine"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      88,
+      117,
+      31
+    ],
+    "weight": 0.01,
+    "power": 480,
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        180,
+        180
+      ]
+    }
+  },
   "source": "qlcplus"
 }

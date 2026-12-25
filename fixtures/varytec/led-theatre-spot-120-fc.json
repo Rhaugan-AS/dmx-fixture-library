@@ -5,16 +5,67 @@
   "modes": [
     {
       "name": "4ch",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White"
+      ]
     },
     {
       "name": "6ch",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Strobe"
+      ]
     },
     {
       "name": "8ch",
-      "channels": 8
+      "channels": 8,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Color Presets",
+        "Strobe",
+        "Program"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      185,
+      160,
+      260
+    ],
+    "weight": 5,
+    "power": 135,
+    "dmxConnector": "3-pin",
+    "powerConnectors": [
+      "powerCON TRUE1 in/out"
+    ],
+    "bulb": {
+      "type": "120W COB LED"
+    }
+  },
+  "links": {
+    "manual": [
+      "https://fast-images.static-thomann.de/pics/atg/atgdata/document/manual/543403_v2_en_online.pdf"
+    ],
+    "productPage": [
+      "https://www.thomann.de/de/varytec_led_theater_spot_120_fc.htm"
+    ],
+    "video": [
+      "https://video1.thomann.de/vidiot/02591c1c/video_i11071p8_yd59vq1a.mp4"
+    ]
+  },
   "source": "ofl"
 }

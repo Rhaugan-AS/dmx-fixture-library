@@ -5,16 +5,89 @@
   "modes": [
     {
       "name": "23ch",
-      "channels": 23
+      "channels": 23,
+      "channelNames": [
+        "Par 1 Red",
+        "Par 1 Green",
+        "Par 1 Blue",
+        "Par 1 UV",
+        "Par 1 Shutter",
+        "Par 2 Red",
+        "Par 2 Green",
+        "Par 2 Blue",
+        "Par 2 UV",
+        "Par 2 Shutter",
+        "Derby 1 Color",
+        "Derby 1 Strobe",
+        "Derby 1 Rotation",
+        "Derby 2 Color",
+        "Derby 2 Strobe",
+        "Derby 2 Rotation",
+        "Laser Color",
+        "Laser Strobe",
+        "Laser Movement Speed",
+        "Strobe Patterns",
+        "White Strobe Dimmer",
+        "UV Strobe Dimmer",
+        "White / UV Strobe Speed"
+      ]
     },
     {
       "name": "11ch",
-      "channels": 11
+      "channels": 11,
+      "channelNames": [
+        "Pars / Derby Red",
+        "Pars / Derby Green",
+        "Pars / Derby Blue",
+        "Pars / Derby UV",
+        "Pars / Derby Shutter",
+        "Derby Rotation",
+        "Red Laser",
+        "Green Laser",
+        "Laser Movement Speed",
+        "White Strobe",
+        "UV Strobe"
+      ]
     },
     {
       "name": "3ch",
-      "channels": 3
+      "channels": 3,
+      "channelNames": [
+        "LED Operation",
+        "Show setting",
+        "Auto Program Speed"
+      ]
     }
+  ],
+  "physical": {
+    "dimensions": [
+      1185,
+      387,
+      110
+    ],
+    "weight": 6.6,
+    "power": 64,
+    "dmxConnector": "3-pin",
+    "powerConnectors": [
+      "IEC C13 in",
+      "Hardwired out"
+    ]
+  },
+  "links": {
+    "manual": [
+      "https://www.chauvetdj.com/wp-content/uploads/2016/09/GigBAR_2_UM_Rev6_ML5_WO.pdf"
+    ],
+    "productPage": [
+      "https://www.chauvetdj.com/products/gigbar-2/"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=Nh8hEiiYxkQ",
+      "https://www.youtube.com/watch?v=mzO46xfRiBs",
+      "https://www.youtube.com/watch?v=WwCh6UE78hw"
+    ]
+  },
+  "images": [
+    "https://www.chauvetdj.com/wp-content/uploads/2016/05/cat-GigBAR-2-1.jpg"
   ],
   "source": "ofl"
 }

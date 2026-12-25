@@ -5,8 +5,39 @@
   "modes": [
     {
       "name": "8 Channel",
-      "channels": 8
+      "channels": 8,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Colors",
+        "Gobo Wheel",
+        "Shutter/Strobe",
+        "Dimmer",
+        "Moving Head Movement",
+        "Movement Speed"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      150,
+      386,
+      200
+    ],
+    "weight": 4.5,
+    "power": 40,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        13,
+        13
+      ]
+    },
+    "panMax": 180,
+    "tiltMax": 70
+  },
   "source": "qlcplus"
 }

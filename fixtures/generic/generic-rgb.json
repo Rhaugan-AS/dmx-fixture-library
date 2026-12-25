@@ -5,24 +5,64 @@
   "modes": [
     {
       "name": "RGB",
-      "channels": 3
+      "channels": 3,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue"
+      ]
     },
     {
       "name": "GRB",
-      "channels": 3
+      "channels": 3,
+      "channelNames": [
+        "Green",
+        "Red",
+        "Blue"
+      ]
     },
     {
       "name": "BGR",
-      "channels": 3
+      "channels": 3,
+      "channelNames": [
+        "Blue",
+        "Green",
+        "Red"
+      ]
     },
     {
       "name": "RGB Dimmer",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Dimmer"
+      ]
     },
     {
       "name": "Dimmer RGB",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      250,
+      250,
+      250
+    ],
+    "weight": 3,
+    "power": 30,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    }
+  },
   "source": "qlcplus"
 }

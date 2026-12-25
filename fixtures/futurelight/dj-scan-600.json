@@ -5,8 +5,35 @@
   "modes": [
     {
       "name": "8 Channels",
-      "channels": 8
+      "channels": 8,
+      "channelNames": [
+        "Horizontal movement (Pan)",
+        "Vertical movement (Tilt)",
+        "Colour-Wheel",
+        "Rotating Gobo-Wheel",
+        "Gobo Rotation",
+        "Shutter, Strobe",
+        "Focus",
+        "Effect-wheel"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      340,
+      760,
+      340
+    ],
+    "weight": 24,
+    "power": 1035,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "HMI 575W",
+      "colorTemperature": 6000,
+      "lumens": 49000
+    },
+    "panMax": 180,
+    "tiltMax": 75
+  },
   "source": "qlcplus"
 }

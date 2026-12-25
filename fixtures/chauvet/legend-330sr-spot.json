@@ -5,12 +5,85 @@
   "modes": [
     {
       "name": "21 channel",
-      "channels": 21
+      "channels": 21,
+      "channelNames": [
+        "Pan",
+        "Fine Pan",
+        "Tilt",
+        "Fine Tilt",
+        "Pan/Tilt Speed",
+        "Dimmer",
+        "Shutter",
+        "Color Wheel",
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "Gobo Wheel 1",
+        "Gobo Wheel 1 Rotate",
+        "Gobo Wheel 2",
+        "Focus",
+        "Zoom",
+        "Prism Wheel",
+        "Prism Rotation",
+        "Iris",
+        "Frost",
+        "Control"
+      ]
     },
     {
       "name": "27 channel",
-      "channels": 27
+      "channels": 27,
+      "channelNames": [
+        "Pan",
+        "Fine Pan",
+        "Tilt",
+        "Fine Tilt",
+        "Pan/Tilt Speed",
+        "Dimmer",
+        "Fine Dimmer",
+        "Shutter",
+        "Color Wheel",
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "CMY Speed",
+        "Gobo Wheel 1",
+        "Gobo Wheel 1 Rotate",
+        "Gobo Wheel 2",
+        "Focus",
+        "Zoom",
+        "Prism Wheel",
+        "Prism Rotation",
+        "Iris",
+        "Frost",
+        "Pan/Tilt Macro",
+        "Pan/Tilt Macro Speed",
+        "Preset Color",
+        "Color Macro",
+        "Control"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      435,
+      649,
+      344
+    ],
+    "weight": 21.3,
+    "power": 514,
+    "dmxConnector": "3-pin and 5-pin",
+    "bulb": {
+      "type": "Osram Sirius 330W"
+    },
+    "lens": {
+      "degrees": [
+        5,
+        24
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 270
+  },
   "source": "qlcplus"
 }

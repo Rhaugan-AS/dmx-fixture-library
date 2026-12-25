@@ -5,24 +5,90 @@
   "modes": [
     {
       "name": "2ch",
-      "channels": 2
+      "channels": 2,
+      "channelNames": [
+        "Auto Program",
+        "Auto Program Speed"
+      ]
     },
     {
       "name": "4ch",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Amber"
+      ]
     },
     {
       "name": "5ch",
-      "channels": 5
+      "channels": 5,
+      "channelNames": [
+        "Dimmer",
+        "Color Presets",
+        "Strobe",
+        "Auto Program",
+        "Auto Program Speed"
+      ]
     },
     {
       "name": "6ch",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "Dimmer",
+        "Strobe / Program"
+      ]
     },
     {
       "name": "9ch",
-      "channels": 9
+      "channels": 9,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "Color Temperature",
+        "Dimmer",
+        "Strobe",
+        "Auto Program",
+        "Auto Program Speed"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      1090,
+      65,
+      100
+    ],
+    "weight": 2.9,
+    "power": 24,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        17,
+        17
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://www.steinigke.de/download/51930396-Manual-120587-1.200-eurolite-led-bar-12-qcl-rgba-bar-de_en.pdf"
+    ],
+    "productPage": [
+      "https://www.steinigke.de/en/mpn51930396-eurolite-led-bar-12-qcl-rgba-bar.html"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=ZIj0aZyng1Q"
+    ]
+  },
   "source": "ofl"
 }

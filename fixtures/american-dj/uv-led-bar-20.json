@@ -5,16 +5,48 @@
   "modes": [
     {
       "name": "1 Channel",
-      "channels": 1
+      "channels": 1,
+      "channelNames": [
+        "Dimmer"
+      ]
     },
     {
       "name": "2 Channel",
-      "channels": 2
+      "channels": 2,
+      "channelNames": [
+        "Dimmer",
+        "Strobing"
+      ]
     },
     {
       "name": "3 Channel",
-      "channels": 3
+      "channels": 3,
+      "channelNames": [
+        "Dimmer",
+        "Strobing",
+        "Dimmer Curves"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      334,
+      61,
+      175
+    ],
+    "weight": 2.45,
+    "power": 30,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "name": "Fresnel",
+      "degrees": [
+        10,
+        40
+      ]
+    }
+  },
   "source": "qlcplus"
 }

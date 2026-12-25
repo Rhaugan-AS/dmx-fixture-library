@@ -5,16 +5,54 @@
   "modes": [
     {
       "name": "2-Channel",
-      "channels": 2
+      "channels": 2,
+      "channelNames": [
+        "Cold White",
+        "Warm White"
+      ]
     },
     {
       "name": "5-Channel",
-      "channels": 5
+      "channels": 5,
+      "channelNames": [
+        "Cold White",
+        "Warm White",
+        "Master dimmer",
+        "Stroboscope",
+        "Temperature"
+      ]
     },
     {
       "name": "6-Channel",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "Cold White",
+        "Warm White",
+        "Master dimmer",
+        "Stroboscope",
+        "Temperature",
+        "Dimmer"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      168,
+      186,
+      186
+    ],
+    "weight": 2,
+    "power": 30,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        35,
+        35
+      ]
+    }
+  },
   "source": "qlcplus"
 }

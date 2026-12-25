@@ -5,20 +5,114 @@
   "modes": [
     {
       "name": "16 channel mode",
-      "channels": 16
+      "channels": 16,
+      "channelNames": [
+        "Shutter",
+        "Dimmer",
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Fixture Control",
+        "Color Wheel Effect",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Color Macro",
+        "Color Macro Speed",
+        "Pan/Tilt Macro",
+        "Pan/Tilt Macro Speed"
+      ]
     },
     {
       "name": "12 channel mode",
-      "channels": 12
+      "channels": 12,
+      "channelNames": [
+        "Shutter",
+        "Dimmer",
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Fixture Control",
+        "Color Wheel Effect",
+        "Red",
+        "Green",
+        "Blue",
+        "White"
+      ]
     },
     {
       "name": "9 channel mode",
-      "channels": 9
+      "channels": 9,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Strobe",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Dimmer",
+        "Function"
+      ]
     },
     {
       "name": "28 channel mode",
-      "channels": 28
+      "channels": 28,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Pan/Tilt Speed",
+        "Pan/Tilt Macro",
+        "Pan/Tilt Macro Speed",
+        "Function",
+        "Dimmer",
+        "Strobe",
+        "Red1",
+        "Green1",
+        "Blue1",
+        "White1",
+        "Red2",
+        "Green2",
+        "Blue2",
+        "White2",
+        "Red3",
+        "Green3",
+        "Blue3",
+        "White3",
+        "Red4",
+        "Green4",
+        "Blue4",
+        "White4",
+        "Color Macro",
+        "Color Macro Speed"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      267,
+      322,
+      154
+    ],
+    "weight": 5.6,
+    "power": 150,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        10,
+        10
+      ]
+    },
+    "panMax": 630,
+    "tiltMax": 200
+  },
   "source": "qlcplus"
 }

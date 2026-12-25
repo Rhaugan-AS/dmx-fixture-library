@@ -5,8 +5,27 @@
   "modes": [
     {
       "name": "Normal",
-      "channels": 2
+      "channels": 2,
+      "channelNames": [
+        "Gobo",
+        "Rotation"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      280,
+      250,
+      360
+    ],
+    "weight": 8,
+    "power": 300,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "ELC 250W",
+      "colorTemperature": 3200,
+      "lumens": 5000
+    }
+  },
   "source": "qlcplus"
 }

@@ -5,8 +5,39 @@
   "modes": [
     {
       "name": "Default",
-      "channels": 5
+      "channels": 5,
+      "channelNames": [
+        "Shutter",
+        "Gobo Wheel",
+        "Color Wheel",
+        "Pan",
+        "Tilt"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      155,
+      500,
+      200
+    ],
+    "weight": 11,
+    "power": 350,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "ELC 250W"
+    },
+    "lens": {
+      "name": "Other"
+    }
+  },
+  "links": {
+    "manual": [
+      "https://www.levenly.com/photo/maxi/nicols_pat_252_dmx_fiche_technique.jpg"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=YbxBEFb9ACk"
+    ]
+  },
   "source": "ofl"
 }

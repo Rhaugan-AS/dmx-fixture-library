@@ -5,16 +5,53 @@
   "modes": [
     {
       "name": "Strobe 2 Channel",
-      "channels": 2
+      "channels": 2,
+      "channelNames": [
+        "Master Dimmer",
+        "Strobe"
+      ]
     },
     {
       "name": "Sectors 6 Channel",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "Master Dimmer",
+        "Dimmer 1",
+        "Dimmer 2",
+        "Dimmer 3",
+        "Dimmer 4",
+        "Strobe"
+      ]
     },
     {
       "name": "Effects 8 Channel",
-      "channels": 8
+      "channels": 8,
+      "channelNames": [
+        "Master Dimmer",
+        "Strobe",
+        "Chase",
+        "Effects",
+        "Effect Speed",
+        "Effect Automatic",
+        "Effect Sound",
+        "Effect Lightning"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      540,
+      205,
+      320
+    ],
+    "weight": 7.5,
+    "power": 600,
+    "dmxConnector": "3-pin and 5-pin",
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 7200,
+      "lumens": 8000
+    }
+  },
   "source": "qlcplus"
 }

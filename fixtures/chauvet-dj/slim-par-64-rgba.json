@@ -5,12 +5,58 @@
   "modes": [
     {
       "name": "4ch",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Amber"
+      ]
     },
     {
       "name": "8ch",
-      "channels": 8
+      "channels": 8,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "Color Macros",
+        "Speed / Strobe",
+        "Mode",
+        "Dimmer"
+      ]
     }
+  ],
+  "physical": {
+    "dimensions": [
+      276,
+      66,
+      275
+    ],
+    "weight": 1.3,
+    "power": 30,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "180× ¼W RGBA LED"
+    },
+    "lens": {
+      "degrees": [
+        14,
+        23
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://www.chauvetdj.com/wp-content/uploads/2015/09/SlimPAR_64_RGBA_UM_Rev2_WO.pdf"
+    ],
+    "productPage": [
+      "https://www.chauvetdj.com/products/slimpar-64-rgba/"
+    ]
+  },
+  "images": [
+    "https://www.chauvetdj.com/wp-content/uploads/2015/12/SLIMPAR-64-RGBA-FRONT-OFF-1.jpg"
   ],
   "source": "ofl"
 }

@@ -5,32 +5,126 @@
   "modes": [
     {
       "name": "3 Channel DMX Mode",
-      "channels": 3
+      "channels": 3,
+      "channelNames": [
+        "Red (All)",
+        "Green (All)",
+        "Blue (All)"
+      ]
     },
     {
       "name": "5 Channel DMX Mode",
-      "channels": 5
+      "channels": 5,
+      "channelNames": [
+        "Red (All)",
+        "Green (All)",
+        "Blue (All)",
+        "Strobing",
+        "Master dimmer"
+      ]
     },
     {
       "name": "6 Channel DMX Mode",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "Red (All)",
+        "Green (All)",
+        "Blue (All)",
+        "Color macros",
+        "Strobing",
+        "Master dimmer"
+      ]
     },
     {
       "name": "8 Channel DMX Mode",
-      "channels": 8
+      "channels": 8,
+      "channelNames": [
+        "Red (All)",
+        "Green (All)",
+        "Blue (All)",
+        "Color macros",
+        "Programs",
+        "Program Speed / Sound Sensitivity",
+        "Strobing",
+        "Master dimmer"
+      ]
     },
     {
       "name": "8 Channek DMX Mode 2",
-      "channels": 8
+      "channels": 8,
+      "channelNames": [
+        "Red (Pinspots 1- 3)",
+        "Green (Pinspots 1 - 3)",
+        "Blue (Pinspots 1- 3)",
+        "Red (Pinspots 4 - 6)",
+        "Green (Pinspots 4 - 6)",
+        "Blue (Pinspots 4- 6)",
+        "Strobing",
+        "Master dimmer"
+      ]
     },
     {
       "name": "11 Channel DMX Mode",
-      "channels": 11
+      "channels": 11,
+      "channelNames": [
+        "Red (Pinspots 1 & 2)",
+        "Green (Pinspots 1 & 2)",
+        "Blue (Pinspots 1 & 2)",
+        "Red (Pinspots 3 & 4)",
+        "Green (Pinspots 3 & 4)",
+        "Blue (Pinspots 3 & 4)",
+        "Red (Pinspots 5 & 6)",
+        "Green (Pinspots 5 & 6)",
+        "Blue (Pinspots 5 & 6)",
+        "Strobing",
+        "Master dimmer"
+      ]
     },
     {
       "name": "20 Channel DMX Mode",
-      "channels": 20
+      "channels": 20,
+      "channelNames": [
+        "Red (Pinspot 1)",
+        "Green (Pinspot 1)",
+        "Blue (Pinspot 1)",
+        "Red (Pinspot 2)",
+        "Green (Pinspot 2)",
+        "Blue (Pinspot 2)",
+        "Red (Pinspot 3)",
+        "Green (Pinspot 3)",
+        "Blue (Pinspot 3)",
+        "Red (Pinspot 4)",
+        "Green (Pinspot 4)",
+        "Blue (Pinspot 4)",
+        "Red (Pinspot 5)",
+        "Green (Pinspot 5)",
+        "Blue (Pinspot 5)",
+        "Red (Pinspot 6)",
+        "Green (Pinspot 6)",
+        "Blue (Pinspot 6)",
+        "Strobing",
+        "Master dimmer"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      800,
+      230,
+      90
+    ],
+    "weight": 4.9,
+    "power": 40,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        12,
+        12
+      ]
+    }
+  },
   "source": "qlcplus"
 }

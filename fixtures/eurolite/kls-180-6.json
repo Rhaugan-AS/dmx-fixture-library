@@ -5,40 +5,192 @@
   "modes": [
     {
       "name": "3 Channel",
-      "channels": 3
+      "channels": 3,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue"
+      ]
     },
     {
       "name": "4 Channel",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White"
+      ]
     },
     {
       "name": "6 Channel",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "Master dimmer",
+        "Spots Strobe Effect",
+        "Spots Preset colors",
+        "Bar Strobe Effect",
+        "Bar",
+        "Internal programs"
+      ]
     },
     {
       "name": "8 Channel",
-      "channels": 8
+      "channels": 8,
+      "channelNames": [
+        "Master dimmer",
+        "Spots Strobe Effect",
+        "Spot 1 Preset colors",
+        "Spot 2+3 Preset colors",
+        "Spot 4+5 Preset colors",
+        "Spot 6 Preset colors",
+        "Bar Strobe Effect",
+        "Programs via DMX"
+      ]
     },
     {
       "name": "9 Channel",
-      "channels": 9
+      "channels": 9,
+      "channelNames": [
+        "Master dimmer",
+        "Spots Strobe Effect",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Bar Strobe Effect",
+        "Bar",
+        "Internal programs"
+      ]
     },
     {
       "name": "11 Channel",
-      "channels": 11
+      "channels": 11,
+      "channelNames": [
+        "Master dimmer",
+        "Spots Strobe Effect",
+        "Spot 1 Preset colors",
+        "Spot 2 Preset colors",
+        "Spot 3 Preset colors",
+        "Spot 4 Preset colors",
+        "Spot 5 Preset colors",
+        "Spot 6 Preset colors",
+        "Bar Strobe Effect",
+        "Bar",
+        "Internal programs"
+      ]
     },
     {
       "name": "21 Channel",
-      "channels": 21
+      "channels": 21,
+      "channelNames": [
+        "Master dimmer",
+        "Spots Strobe Effect",
+        "Bar Program",
+        "Bar Strobe Effect",
+        "Red Spot 1",
+        "Green Spot 1",
+        "Blue Spot 1",
+        "White Spot 1",
+        "Red Spot 2+3",
+        "Green Spot 2+3",
+        "Blue Spot 2+3",
+        "White Spot 2+3",
+        "Red Spot 4+5",
+        "Green Spot 4+5",
+        "Blue Spot 4+5",
+        "White Spot 4+5",
+        "Red Spot 6",
+        "Green Spot 6",
+        "Blue Spot 6",
+        "White Spot 6",
+        "Programs via DMX"
+      ]
     },
     {
       "name": "24 Channel",
-      "channels": 24
+      "channels": 24,
+      "channelNames": [
+        "Red Spot 1",
+        "Green Spot 1",
+        "Blue Spot 1",
+        "White Spot 1",
+        "Red Spot 2",
+        "Green Spot 2",
+        "Blue Spot 2",
+        "White Spot 2",
+        "Red Spot 3",
+        "Green Spot 3",
+        "Blue Spot 3",
+        "White Spot 3",
+        "Red Spot 4",
+        "Green Spot 4",
+        "Blue Spot 4",
+        "White Spot 4",
+        "Red Spot 5",
+        "Green Spot 5",
+        "Blue Spot 5",
+        "White Spot 5",
+        "Red Spot 6",
+        "Green Spot 6",
+        "Blue Spot 6",
+        "White Spot 6"
+      ]
     },
     {
       "name": "29 Channel",
-      "channels": 29
+      "channels": 29,
+      "channelNames": [
+        "Master dimmer",
+        "Spots Strobe Effect",
+        "Red Spot 1",
+        "Green Spot 1",
+        "Blue Spot 1",
+        "White Spot 1",
+        "Red Spot 2",
+        "Green Spot 2",
+        "Blue Spot 2",
+        "White Spot 2",
+        "Red Spot 3",
+        "Green Spot 3",
+        "Blue Spot 3",
+        "White Spot 3",
+        "Red Spot 4",
+        "Green Spot 4",
+        "Blue Spot 4",
+        "White Spot 4",
+        "Red Spot 5",
+        "Green Spot 5",
+        "Blue Spot 5",
+        "White Spot 5",
+        "Red Spot 6",
+        "Green Spot 6",
+        "Blue Spot 6",
+        "White Spot 6",
+        "Bar Strobe Effect",
+        "Bar",
+        "Internal programs"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      926,
+      267,
+      146
+    ],
+    "weight": 6,
+    "power": 90,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        9,
+        18
+      ]
+    }
+  },
   "source": "qlcplus"
 }

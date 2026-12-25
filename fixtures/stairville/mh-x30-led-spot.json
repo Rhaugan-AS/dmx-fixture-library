@@ -5,12 +5,71 @@
   "modes": [
     {
       "name": "9ch",
-      "channels": 9
+      "channels": 9,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Pan/Tilt Speed",
+        "Dimmer",
+        "Strobe",
+        "Color Wheel",
+        "Gobo Wheel",
+        "Gobo Rotation",
+        "Focus"
+      ]
     },
     {
       "name": "12ch",
-      "channels": 12
+      "channels": 12,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt Speed",
+        "Dimmer",
+        "Strobe",
+        "Color Wheel",
+        "Gobo Wheel",
+        "Gobo Rotation",
+        "Focus",
+        "Maintenance"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      280,
+      374,
+      150
+    ],
+    "weight": 5.8,
+    "power": 94,
+    "dmxConnector": "3-pin",
+    "powerConnectors": [
+      "powerCON in/out"
+    ],
+    "bulb": {
+      "type": "30W white LED",
+      "colorTemperature": 6000
+    },
+    "lens": {
+      "degrees": [
+        14,
+        14
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://images.thomann.de/pics/atg/atgdata/document/manual/398853_c_398853_v2_en_online.pdf"
+    ],
+    "productPage": [
+      "https://www.thomann.de/intl/stairville_mh_x30_led_spot_moving_head.htm"
+    ],
+    "video": [
+      "https://video2.thomann.de/vidiot/02591c1c/video_i5728p10_yd59vqpa.mp4"
+    ]
+  },
   "source": "ofl"
 }

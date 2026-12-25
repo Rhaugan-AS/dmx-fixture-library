@@ -5,12 +5,50 @@
   "modes": [
     {
       "name": "6 Channel",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "Strobe",
+        "Master Dimmer",
+        "Preset Colors",
+        "Rotation M1 + M2",
+        "Auto and Sound Program",
+        "Auto and Sound Program Speed"
+      ]
     },
     {
       "name": "9 Channel",
-      "channels": 9
+      "channels": 9,
+      "channelNames": [
+        "Strobe",
+        "Master Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "Rotation M1",
+        "Rotation M2",
+        "Auto and Sound Program",
+        "Auto and Sound Program Speed"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      270,
+      205,
+      246
+    ],
+    "weight": 2.6,
+    "power": 40,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        30,
+        30
+      ]
+    }
+  },
   "source": "qlcplus"
 }

@@ -5,12 +5,66 @@
   "modes": [
     {
       "name": "Mode 16 Bits",
-      "channels": 16
+      "channels": 16,
+      "channelNames": [
+        "Colour Wheel",
+        "Strobe",
+        "Dimmer",
+        "Static Gobo Change",
+        "Prism Insertion",
+        "Prism Rotation",
+        "Frost",
+        "Pan - Tilt Time",
+        "Focus",
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Gobos Effect",
+        "Reset",
+        "Lamp Control"
+      ]
     },
     {
       "name": "Mode 8 Bits",
-      "channels": 12
+      "channels": 12,
+      "channelNames": [
+        "Colour Wheel",
+        "Strobe",
+        "Dimmer",
+        "Static Gobo Change",
+        "Prism Insertion",
+        "Prism Rotation",
+        "Frost",
+        "Pan - Tilt Time",
+        "Focus",
+        "Pan",
+        "Tilt",
+        "Lamp Control"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      330,
+      420,
+      320
+    ],
+    "weight": 11.5,
+    "power": 150,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "2R YODN",
+      "colorTemperature": 5600
+    },
+    "lens": {
+      "degrees": [
+        3.8,
+        3.8
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 270
+  },
   "source": "qlcplus"
 }

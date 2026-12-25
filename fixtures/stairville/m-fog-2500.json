@@ -5,8 +5,34 @@
   "modes": [
     {
       "name": "3ch",
-      "channels": 3
+      "channels": 3,
+      "channelNames": [
+        "Volume",
+        "Interval",
+        "Duration"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      300,
+      262,
+      595
+    ],
+    "weight": 13,
+    "power": 2500,
+    "dmxConnector": "3-pin"
+  },
+  "links": {
+    "manual": [
+      "https://images.static-thomann.de/pics/atg/atgdata/document/manual/c_355877_355990_355991_v6_en_online.pdf"
+    ],
+    "productPage": [
+      "https://www.thomannmusic.com/stairville_m_fog_2500_dmx_fog_machine.htm"
+    ],
+    "video": [
+      "https://video1.thomann.de/vidiot/02591c1c/video_i4308p10_yd59vqpa.mp4"
+    ]
+  },
   "source": "ofl"
 }

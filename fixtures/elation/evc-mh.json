@@ -5,8 +5,43 @@
   "modes": [
     {
       "name": "12-CH",
-      "channels": 12
+      "channels": 12,
+      "channelNames": [
+        "Pan Coarse",
+        "Pan Fine",
+        "Tilt Coarse",
+        "Tilt Fine",
+        "Pan / Tilt Speed",
+        "LED Color Temperature",
+        "Warm White LED",
+        "Cool White LED",
+        "Zoom",
+        "Focus Coarse",
+        "Focus Fine",
+        "Function"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      207,
+      209,
+      246
+    ],
+    "weight": 3.8,
+    "power": 36,
+    "dmxConnector": "5-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        60,
+        60
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 270
+  },
   "source": "qlcplus"
 }

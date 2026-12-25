@@ -5,12 +5,34 @@
   "modes": [
     {
       "name": "4 DMX",
-      "channels": 2
+      "channels": 2,
+      "channelNames": [
+        "Dimmer Spot 1",
+        "Dimmer Spot 2"
+      ]
     },
     {
       "name": "2 DMX",
-      "channels": 1
+      "channels": 1,
+      "channelNames": [
+        "Dimmer"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      475,
+      515,
+      70
+    ],
+    "weight": 6.72,
+    "power": 2600,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "MFL 650W",
+      "colorTemperature": 3200,
+      "lumens": 48000
+    }
+  },
   "source": "qlcplus"
 }

@@ -5,8 +5,39 @@
   "modes": [
     {
       "name": "Dimmer",
-      "channels": 1
+      "channels": 1,
+      "channelNames": [
+        "Dimmer"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      330,
+      415,
+      565
+    ],
+    "weight": 11,
+    "power": 1000,
+    "bulb": {
+      "type": "Tungsten T19",
+      "colorTemperature": 3050,
+      "lumens": 21000
+    },
+    "lens": {
+      "degrees": [
+        28,
+        54
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://www.robertjuliat.com/Product_Specifications/Fiches_EN/Standard/DSEN045_613SX.pdf"
+    ],
+    "productPage": [
+      "https://www.robertjuliat.com/profilespots/600SX.html"
+    ]
+  },
   "source": "ofl"
 }

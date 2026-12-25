@@ -5,12 +5,52 @@
   "modes": [
     {
       "name": "A",
-      "channels": 8
+      "channels": 8,
+      "channelNames": [
+        "Master dimmer",
+        "Strobe",
+        "Built-in pattern",
+        "Speed",
+        "Red",
+        "Green",
+        "Blue",
+        "White"
+      ]
     },
     {
       "name": "d",
-      "channels": 8
+      "channels": 8,
+      "channelNames": [
+        "Master dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Strobe",
+        "Built-in pattern",
+        "Speed"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      260,
+      260,
+      380
+    ],
+    "weight": 1.8,
+    "power": 180,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 6000
+    },
+    "lens": {
+      "degrees": [
+        45,
+        45
+      ]
+    }
+  },
   "source": "qlcplus"
 }

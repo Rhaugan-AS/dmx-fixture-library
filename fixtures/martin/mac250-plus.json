@@ -5,20 +5,96 @@
   "modes": [
     {
       "name": "Mode 1",
-      "channels": 9
+      "channels": 9,
+      "channelNames": [
+        "Shutter, strobe, reset, lamp",
+        "Dimmer",
+        "Color",
+        "Gobo",
+        "Gobo rotation",
+        "Focus",
+        "Prism",
+        "Pan",
+        "Tilt"
+      ]
     },
     {
       "name": "Mode 2",
-      "channels": 11
+      "channels": 11,
+      "channelNames": [
+        "Shutter, strobe, reset, lamp",
+        "Dimmer",
+        "Color",
+        "Gobo",
+        "Gobo rotation",
+        "Focus",
+        "Prism",
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine"
+      ]
     },
     {
       "name": "Mode 3",
-      "channels": 11
+      "channels": 11,
+      "channelNames": [
+        "Shutter, strobe, reset, lamp",
+        "Dimmer",
+        "Color",
+        "Gobo",
+        "Gobo rotation",
+        "Focus",
+        "Prism",
+        "Pan",
+        "Tilt",
+        "Pan/tilt speed",
+        "Effect speed"
+      ]
     },
     {
       "name": "Mode 4",
-      "channels": 13
+      "channels": 13,
+      "channelNames": [
+        "Shutter, strobe, reset, lamp",
+        "Dimmer",
+        "Color",
+        "Gobo",
+        "Gobo rotation",
+        "Focus",
+        "Prism",
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/tilt speed",
+        "Effect speed"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      384,
+      525,
+      330
+    ],
+    "weight": 22,
+    "power": 350,
+    "dmxConnector": "5-pin",
+    "bulb": {
+      "type": "MSD 250W",
+      "colorTemperature": 6500,
+      "lumens": 3180
+    },
+    "lens": {
+      "name": "PC",
+      "degrees": [
+        18,
+        18
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 270
+  },
   "source": "qlcplus"
 }

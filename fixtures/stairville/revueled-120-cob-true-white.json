@@ -5,24 +5,77 @@
   "modes": [
     {
       "name": "1ch",
-      "channels": 1
+      "channels": 1,
+      "channelNames": [
+        "Dimmer"
+      ]
     },
     {
       "name": "2ch-1",
-      "channels": 2
+      "channels": 2,
+      "channelNames": [
+        "Dimmer",
+        "Color Temperature"
+      ]
     },
     {
       "name": "2ch-2",
-      "channels": 2
+      "channels": 2,
+      "channelNames": [
+        "Intensity Warm White",
+        "Intensity Cold White"
+      ]
     },
     {
       "name": "3ch",
-      "channels": 3
+      "channels": 3,
+      "channelNames": [
+        "Dimmer",
+        "Strobe",
+        "Color Temperature"
+      ]
     },
     {
       "name": "4ch",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "Dimmer",
+        "Strobe",
+        "Intensity Warm White",
+        "Intensity Cold White"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      440,
+      250,
+      160
+    ],
+    "weight": 5.5,
+    "power": 120,
+    "dmxConnector": "3-pin",
+    "powerConnectors": [
+      "powerCON in/out"
+    ],
+    "bulb": {
+      "type": "1× 120W COB CW/WW LED",
+      "lumens": 7000
+    },
+    "lens": {
+      "degrees": [
+        50,
+        50
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://images.static-thomann.de/pics/atg/atgdata/document/manual/443734_c_443734_v2_en_online.pdf"
+    ],
+    "productPage": [
+      "https://www.thomann.de/intl/stairville_revueled_120_cob_true_white.htm"
+    ]
+  },
   "source": "ofl"
 }

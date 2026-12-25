@@ -5,8 +5,32 @@
   "modes": [
     {
       "name": "3 Channel",
-      "channels": 3
+      "channels": 3,
+      "channelNames": [
+        "Dimmer",
+        "Color",
+        "Strobe"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      279,
+      341,
+      582
+    ],
+    "weight": 6,
+    "power": 185,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        14,
+        20
+      ]
+    }
+  },
   "source": "qlcplus"
 }

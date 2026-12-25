@@ -5,12 +5,67 @@
   "modes": [
     {
       "name": "5ch",
-      "channels": 5
+      "channels": 5,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Zoom"
+      ]
     },
     {
       "name": "9ch",
-      "channels": 9
+      "channels": 9,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer fine",
+        "Shutter / Strobe",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Color Presets",
+        "Zoom"
+      ]
     }
+  ],
+  "physical": {
+    "dimensions": [
+      287,
+      329,
+      266
+    ],
+    "weight": 5.5,
+    "power": 151,
+    "dmxConnector": "5-pin",
+    "powerConnectors": [
+      "powerCON in/out"
+    ],
+    "bulb": {
+      "type": "12× 10W RGBW LEDs"
+    },
+    "lens": {
+      "degrees": [
+        10,
+        60
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://adn.harmanpro.com/site_elements/executables/6829_1526699833/UM_RUSHPAR2RGBWZoom_EN_I_original.pdf"
+    ],
+    "productPage": [
+      "https://www.martin.com/en/products/rush-par-2-rgbw-zoom"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=pXoW-NA1lK4",
+      "https://www.youtube.com/watch?v=N_loyyozkzE"
+    ]
+  },
+  "images": [
+    "https://adn.harmanpro.com/productattachment/4855/product_attachment/x_large-a3cfb36fcd5c23441097f7f54ad87356.webp"
   ],
   "source": "ofl"
 }

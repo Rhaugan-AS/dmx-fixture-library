@@ -5,8 +5,37 @@
   "modes": [
     {
       "name": "6 Channel Mode",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Strobe",
+        "Color + Gobo",
+        "Master Dimmer",
+        "Dimmer Mode"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      132,
+      165,
+      294
+    ],
+    "weight": 2.4,
+    "power": 36,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        13,
+        13
+      ]
+    },
+    "panMax": 180,
+    "tiltMax": 90
+  },
   "source": "qlcplus"
 }

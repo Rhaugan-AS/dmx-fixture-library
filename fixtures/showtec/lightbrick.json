@@ -5,8 +5,24 @@
   "modes": [
     {
       "name": "4 channel",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "Light 1",
+        "Light 2",
+        "Light 3",
+        "Light 4"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      325,
+      150,
+      105
+    ],
+    "weight": 3,
+    "power": 3680,
+    "dmxConnector": "3-pin"
+  },
   "source": "qlcplus"
 }

@@ -5,8 +5,34 @@
   "modes": [
     {
       "name": "Standard",
-      "channels": 9
+      "channels": 9,
+      "channelNames": [
+        "Dimmer",
+        "Colour",
+        "Gobo",
+        "Shutter",
+        "Pan",
+        "Tilt",
+        "Reset",
+        "Pan fine",
+        "Tilt fine"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      180,
+      650,
+      350
+    ],
+    "weight": 14,
+    "power": 300,
+    "dmxConnector": "5-pin",
+    "bulb": {
+      "type": "ELC 250W"
+    },
+    "panMax": 90,
+    "tiltMax": 180
+  },
   "source": "qlcplus"
 }

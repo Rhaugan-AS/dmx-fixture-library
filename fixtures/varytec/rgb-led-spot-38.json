@@ -5,8 +5,27 @@
   "modes": [
     {
       "name": "Default",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "Dimmer/Strobe",
+        "Red",
+        "Green",
+        "Blue"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      140,
+      140,
+      195
+    ],
+    "weight": 1,
+    "power": 10,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    }
+  },
   "source": "qlcplus"
 }

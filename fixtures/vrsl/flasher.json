@@ -5,8 +5,16 @@
   "modes": [
     {
       "name": "1ch",
-      "channels": 1
+      "channels": 1,
+      "channelNames": [
+        "Dimmer"
+      ]
     }
   ],
+  "links": {
+    "manual": [
+      "https://github.com/AcChosen/VR-Stage-Lighting/wiki/Appendix:-Fixture-Definitions"
+    ]
+  },
   "source": "ofl"
 }

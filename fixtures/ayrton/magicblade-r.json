@@ -5,16 +5,126 @@
   "modes": [
     {
       "name": "St (20ch)",
-      "channels": 20
+      "channels": 20,
+      "channelNames": [
+        "Pan Movement",
+        "Pan Fine",
+        "Tilt Movement",
+        "Tilt Fine",
+        "Speed Pan/Tilt Movement",
+        "Pan motor continuous rotation",
+        "Tilt motor continuous rotation",
+        "Red LED all arrays",
+        "Green LED all arrays",
+        "Blue LED all arrays",
+        "White LED all arrays",
+        "Shutter, Strobe",
+        "Dimmer",
+        "Color Macro",
+        "Color Presets",
+        "Chase Patterns",
+        "Chase Speed",
+        "Chase Fade",
+        "Color Presets Dimmer",
+        "Reset, internal programs"
+      ]
     },
     {
       "name": "Ba (18ch)",
-      "channels": 18
+      "channels": 18,
+      "channelNames": [
+        "Pan Movement",
+        "Tilt Movement",
+        "Speed Pan/Tilt Movement",
+        "Pan motor continuous rotation",
+        "Tilt motor continuous rotation",
+        "Red LED all arrays",
+        "Green LED all arrays",
+        "Blue LED all arrays",
+        "White LED all arrays",
+        "Shutter, Strobe",
+        "Dimmer",
+        "Color Macro",
+        "Color Presets",
+        "Chase Patterns",
+        "Chase Speed",
+        "Chase Fade",
+        "Color Presets Dimmer",
+        "Reset, internal programs"
+      ]
     },
     {
       "name": "Ex (44ch)",
-      "channels": 44
+      "channels": 44,
+      "channelNames": [
+        "Pan Movement",
+        "Pan Fine",
+        "Tilt Movement",
+        "Tilt Fine",
+        "Speed Pan/Tilt Movement",
+        "Pan motor continuous rotation",
+        "Tilt motor continuous rotation",
+        "Shutter, Strobe",
+        "Dimmer",
+        "Color Macro",
+        "Color Presets",
+        "Chase Patterns",
+        "Chase Speed",
+        "Chase Fade",
+        "Color Presets Dimmer",
+        "Reset, internal programs",
+        "Red LED array 1",
+        "Green LED array 1",
+        "Blue LED array 1",
+        "White LED array 1",
+        "Red LED array 2",
+        "Green LED array 2",
+        "Blue LED array 2",
+        "White LED array 2",
+        "Red LED array 3",
+        "Green LED array 3",
+        "Blue LED array 3",
+        "White LED array 3",
+        "Red LED array 4",
+        "Green LED array 4",
+        "Blue LED array 4",
+        "White LED array 4",
+        "Red LED array 5",
+        "Green LED array 5",
+        "Blue LED array 5",
+        "White LED array 5",
+        "Red LED array 6",
+        "Green LED array 6",
+        "Blue LED array 6",
+        "White LED array 6",
+        "Red LED array 7",
+        "Green LED array 7",
+        "Blue LED array 7",
+        "White LED array 7"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      571,
+      266,
+      184
+    ],
+    "weight": 11.2,
+    "power": 200,
+    "dmxConnector": "5-pin",
+    "bulb": {
+      "type": "LED",
+      "lumens": 3200
+    },
+    "lens": {
+      "degrees": [
+        4.5,
+        4.5
+      ]
+    },
+    "panMax": 630,
+    "tiltMax": 540
+  },
   "source": "qlcplus"
 }

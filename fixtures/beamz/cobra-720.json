@@ -5,12 +5,67 @@
   "modes": [
     {
       "name": "16 Channel",
-      "channels": 16
+      "channels": 16,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "P/T Speed",
+        "Dimmer",
+        "Strobe",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Zoom",
+        "Color Auto Running",
+        "Motor Auto Running",
+        "Auto/Sound",
+        "Reset"
+      ]
     },
     {
       "name": "14 Channel",
-      "channels": 14
+      "channels": 14,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "P/T Speed",
+        "Dimmer",
+        "Strobe",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Zoom",
+        "Color Auto Running",
+        "Motor Auto Running",
+        "Auto/Sound",
+        "Reset"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      145,
+      298,
+      240
+    ],
+    "weight": 4.5,
+    "power": 245,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        8,
+        50
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 190
+  },
   "source": "qlcplus"
 }

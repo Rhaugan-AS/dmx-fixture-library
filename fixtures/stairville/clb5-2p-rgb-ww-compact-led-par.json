@@ -5,20 +5,83 @@
   "modes": [
     {
       "name": "4ch",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "Red Master",
+        "Green Master",
+        "Blue Master",
+        "Warm White Master"
+      ]
     },
     {
       "name": "8ch",
-      "channels": 8
+      "channels": 8,
+      "channelNames": [
+        "Red Spot 1",
+        "Green Spot 1",
+        "Blue Spot 1",
+        "Warm White Spot 1",
+        "Red Spot 2",
+        "Green Spot 2",
+        "Blue Spot 2",
+        "Warm White Spot 2"
+      ]
     },
     {
       "name": "10ch",
-      "channels": 10
+      "channels": 10,
+      "channelNames": [
+        "Dimmer",
+        "Red Spot 1",
+        "Green Spot 1",
+        "Blue Spot 1",
+        "Warm White Spot 1",
+        "Red Spot 2",
+        "Green Spot 2",
+        "Blue Spot 2",
+        "Warm White Spot 2",
+        "Strobe"
+      ]
     },
     {
       "name": "12ch",
-      "channels": 12
+      "channels": 12,
+      "channelNames": [
+        "Dimmer",
+        "Red Spot 1",
+        "Green Spot 1",
+        "Blue Spot 1",
+        "Warm White Spot 1",
+        "Red Spot 2",
+        "Green Spot 2",
+        "Blue Spot 2",
+        "Warm White Spot 2",
+        "Auto Shows",
+        "Color Macros / Show Speed / Sound Shows",
+        "Strobe"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      473,
+      253,
+      67
+    ],
+    "weight": 3.5,
+    "power": 60,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "14× 4W RGBWW LEDs"
+    }
+  },
+  "links": {
+    "manual": [
+      "https://images.static-thomann.de/pics/atg/atgdata/document/manual/c_448711_v4_en_online.pdf"
+    ],
+    "productPage": [
+      "https://www.thomann.de/intl/stairville_clb5_2p_rgb_ww_compact_led_bar.htm"
+    ]
+  },
   "source": "ofl"
 }

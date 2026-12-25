@@ -5,16 +5,86 @@
   "modes": [
     {
       "name": "8 Channel",
-      "channels": 8
+      "channels": 8,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Wash Intensity",
+        "Wash Strobe/Shutter",
+        "Spot Intensity",
+        "Spot Strobe/Shutter 1",
+        "Color Sequence and Gobos",
+        "Auto Programs"
+      ]
     },
     {
       "name": "15 Channel",
-      "channels": 15
+      "channels": 15,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Wash Intensity",
+        "Wash Strobe/Shutter",
+        "Wash Red",
+        "Wash Green",
+        "Wash Blue",
+        "Wash White",
+        "Color Macros",
+        "Spot Intensity",
+        "Spot Strobe/Shutter 1",
+        "Spot Color Wheel",
+        "Gobo",
+        "Focus",
+        "Auto Programs"
+      ]
     },
     {
       "name": "20 Channel",
-      "channels": 20
+      "channels": 20,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt speed",
+        "Wash Intensity",
+        "Wash Strobe/Shutter",
+        "Wash Red",
+        "Wash Green",
+        "Wash Blue",
+        "Wash White",
+        "Color Temperature",
+        "Color Macros",
+        "Spot Intensity",
+        "Spot Strobe/Shutter 1",
+        "Spot Color Wheel",
+        "Gobo",
+        "Focus",
+        "Color Sequence and Gobos",
+        "Auto Programs"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      144,
+      310,
+      214
+    ],
+    "weight": 4.5,
+    "power": 110,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        13,
+        25
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 190
+  },
   "source": "qlcplus"
 }

@@ -5,8 +5,44 @@
   "modes": [
     {
       "name": "16 channel",
-      "channels": 16
+      "channels": 16,
+      "channelNames": [
+        "Mode",
+        "Patterns",
+        "Grating",
+        "Color Seletion",
+        "Red fading",
+        "Green fading",
+        "Blue fading",
+        "Horizontal movement",
+        "Vertical movement",
+        "Zoom",
+        "X Rotation",
+        "Y Rotation",
+        "Z rotation",
+        "Pattern Buildup (drawing)",
+        "Y wave",
+        "X wave"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      235,
+      205,
+      165
+    ],
+    "weight": 4.7,
+    "power": 50,
+    "dmxConnector": "3-pin",
+    "lens": {
+      "degrees": [
+        1,
+        1
+      ]
+    },
+    "panMax": 90,
+    "tiltMax": 90
+  },
   "source": "qlcplus"
 }

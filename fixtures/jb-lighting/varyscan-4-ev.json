@@ -5,8 +5,34 @@
   "modes": [
     {
       "name": "Normal",
-      "channels": 9
+      "channels": 9,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Gobo",
+        "Colour",
+        "Dimmer/Shutter",
+        "Iris",
+        "Gobo rotation",
+        "Effect",
+        "Gobo 2"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      450,
+      895,
+      320
+    ],
+    "weight": 34,
+    "power": 1430,
+    "dmxConnector": "3-pin and 5-pin",
+    "bulb": {
+      "type": "HMI 1200W"
+    },
+    "panMax": 170,
+    "tiltMax": 90
+  },
   "source": "qlcplus"
 }

@@ -5,12 +5,53 @@
   "modes": [
     {
       "name": "2ch",
-      "channels": 2
+      "channels": 2,
+      "channelNames": [
+        "Show Mode",
+        "Show Speed / Sound Mode"
+      ]
     },
     {
       "name": "9ch",
-      "channels": 9
+      "channels": 9,
+      "channelNames": [
+        "Show Mode",
+        "Color Macro",
+        "LED Strobe",
+        "UV",
+        "UV Chase Speed / Strobe",
+        "Lasers",
+        "Laser Strobe",
+        "LED Rotation",
+        "Laser Rotation"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      230.5,
+      304,
+      248
+    ],
+    "weight": 5,
+    "power": 60,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "6x 5W RGBWAUV and 8x 3W UV LEDs; red and"
+    }
+  },
+  "links": {
+    "manual": [
+      "https://d295jznhem2tn9.cloudfront.net/ItemRelatedFiles/8885/ADJ%20Stinger%20II%20-%20User%20Manual%202023-08-11.pdf"
+    ],
+    "productPage": [
+      "https://www.adj.com/products/stinger-ii"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=XCDmUI576hg",
+      "https://www.youtube.com/watch?v=aC-e9Qma0fU",
+      "https://www.youtube.com/watch?v=YECVi23sda8"
+    ]
+  },
   "source": "ofl"
 }

@@ -5,8 +5,49 @@
   "modes": [
     {
       "name": "Default",
-      "channels": 16
+      "channels": 16,
+      "channelNames": [
+        "Pan coarse",
+        "Pan fine",
+        "Tilt coarse",
+        "Tilt fine",
+        "Colour",
+        "Gobo 1",
+        "Gobo 1 rotation",
+        "Gobo 2",
+        "Shutter",
+        "Dimmer",
+        "Focus",
+        "Prism",
+        "Iris",
+        "Special",
+        "Movement",
+        "Movement speed"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      425,
+      508,
+      394
+    ],
+    "weight": 19,
+    "power": 700,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "HTI 575W",
+      "colorTemperature": 7200,
+      "lumens": 43000
+    },
+    "lens": {
+      "degrees": [
+        15,
+        18
+      ]
+    },
+    "panMax": 530,
+    "tiltMax": 280
+  },
   "source": "qlcplus"
 }

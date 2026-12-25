@@ -5,8 +5,33 @@
   "modes": [
     {
       "name": "2ch",
-      "channels": 2
+      "channels": 2,
+      "channelNames": [
+        "Fan Speed",
+        "Haze Output"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      495,
+      235,
+      405
+    ],
+    "weight": 16.7,
+    "power": 1100,
+    "dmxConnector": "3-pin and 5-pin"
+  },
+  "links": {
+    "manual": [
+      "https://www.musicstore.com/INTERSHOP/web/WFS/MusicStore-MusicStoreShop-Site/en_US/ms-us/USD/ViewProductAttachment-ResolveManualURL?File=EN_LIG0015638-000.pdf"
+    ],
+    "productPage": [
+      "https://www.musicstore.com/en_US/USD/lightmaXX-Vector-Haze-1-0/art-LIG0015638-000"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=MAu3bCSxxIo"
+    ]
+  },
   "source": "ofl"
 }

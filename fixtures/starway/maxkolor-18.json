@@ -5,12 +5,57 @@
   "modes": [
     {
       "name": "16 Bit",
-      "channels": 11
+      "channels": 11,
+      "channelNames": [
+        "Macros",
+        "Red",
+        "Green",
+        "Blue",
+        "Strobe/Macro Speed",
+        "Dimmer",
+        "Pan",
+        "Tilt",
+        "Pan/Tilt Speed",
+        "Pan Fine",
+        "Tilt Fine"
+      ]
     },
     {
       "name": "8 Bit",
-      "channels": 9
+      "channels": 9,
+      "channelNames": [
+        "Macros",
+        "Red",
+        "Green",
+        "Blue",
+        "Strobe/Macro Speed",
+        "Dimmer",
+        "Pan",
+        "Tilt",
+        "Pan/Tilt Speed"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      250,
+      220,
+      376
+    ],
+    "weight": 7,
+    "power": 102,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        23,
+        23
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 230
+  },
   "source": "qlcplus"
 }

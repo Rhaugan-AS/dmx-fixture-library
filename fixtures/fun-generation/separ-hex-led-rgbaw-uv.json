@@ -5,16 +5,79 @@
   "modes": [
     {
       "name": "6ch",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber",
+        "UV"
+      ]
     },
     {
       "name": "8ch",
-      "channels": 8
+      "channels": 8,
+      "channelNames": [
+        "Intensity",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber",
+        "UV",
+        "Strobe"
+      ]
     },
     {
       "name": "10ch",
-      "channels": 10
+      "channels": 10,
+      "channelNames": [
+        "Intensity",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber",
+        "UV",
+        "Program",
+        "Speed / Color Presets / Sound Sensitivit",
+        "Strobe"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      180,
+      175,
+      115
+    ],
+    "weight": 1.1,
+    "power": 21,
+    "dmxConnector": "3-pin",
+    "powerConnectors": [
+      "IEC C13 in/out"
+    ],
+    "bulb": {
+      "type": "5x 8W RGBAW UV LEDs"
+    },
+    "lens": {
+      "degrees": [
+        20,
+        20
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://images.static-thomann.de/pics/atg/atgdata/document/manual/c_440827_v2_en_online.pdf"
+    ],
+    "productPage": [
+      "https://www.thomann.de/intl/fun_generation_separ_hex_led_rgbaw_uv_ir.htm"
+    ],
+    "video": [
+      "https://video2.thomann.de/vidiot/02591c1c/video_i7285p10_yd59vqpa.mp4"
+    ]
+  },
   "source": "ofl"
 }

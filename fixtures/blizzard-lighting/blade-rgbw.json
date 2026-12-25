@@ -5,12 +5,64 @@
   "modes": [
     {
       "name": "15 Channel",
-      "channels": 15
+      "channels": 15,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "X-Axis Trim",
+        "Y-Axis Trim",
+        "Pan/Tilt Speed (Fast-Slow)",
+        "Red Intensity",
+        "Green Intensity",
+        "Blue Intensity",
+        "White Intensity",
+        "Custom Color",
+        "Strobe",
+        "Dimmer",
+        "Programs",
+        "Effects",
+        "Fixture ID"
+      ]
     },
     {
       "name": "11 Channel",
-      "channels": 11
+      "channels": 11,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "X-Axis Trim",
+        "Y-Axis Trim",
+        "Pan/Tilt Speed (Fast-Slow)",
+        "Red Intensity",
+        "Green Intensity",
+        "Blue Intensity",
+        "White Intensity",
+        "Dimmer",
+        "Custom Color"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      240,
+      375,
+      340
+    ],
+    "weight": 5.2,
+    "power": 148,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "name": "Fresnel",
+      "degrees": [
+        1,
+        8
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 90
+  },
   "source": "qlcplus"
 }

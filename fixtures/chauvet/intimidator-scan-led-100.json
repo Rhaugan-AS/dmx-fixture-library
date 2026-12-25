@@ -5,8 +5,38 @@
   "modes": [
     {
       "name": "6 Channel",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "Dimmer",
+        "Strobe",
+        "Pan",
+        "Tilt",
+        "Operating Mode",
+        "Gobo Wheel Rotate"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      172,
+      300,
+      145
+    ],
+    "weight": 3,
+    "power": 25,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "lumens": 9000
+    },
+    "lens": {
+      "degrees": [
+        15,
+        15
+      ]
+    },
+    "panMax": 180,
+    "tiltMax": 90
+  },
   "source": "qlcplus"
 }

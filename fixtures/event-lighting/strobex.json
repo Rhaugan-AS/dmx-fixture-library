@@ -5,32 +5,97 @@
   "modes": [
     {
       "name": "1 Channel",
-      "channels": 1
+      "channels": 1,
+      "channelNames": [
+        "Strobe Speed"
+      ]
     },
     {
       "name": "2 Channel",
-      "channels": 2
+      "channels": 2,
+      "channelNames": [
+        "Master Dimmer",
+        "Strobe Speed"
+      ]
     },
     {
       "name": "3 Channel",
-      "channels": 3
+      "channels": 3,
+      "channelNames": [
+        "Master Dimmer",
+        "Intensity",
+        "Strobe Speed"
+      ]
     },
     {
       "name": "S4 Channel",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "Block 1 Strobe",
+        "Block 2 Strobe",
+        "Block 3 Strobe",
+        "Block 4 Strobe"
+      ]
     },
     {
       "name": "D4 Channel",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "Block 1 Dimmer",
+        "Block 2 Dimmer",
+        "Block 3 Dimmer",
+        "Block 4 Dimmer"
+      ]
     },
     {
       "name": "6 Channel",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "Master Dimmer",
+        "Strobe On Duration",
+        "Strobe Speed",
+        "Strobe Effect",
+        "Run Mode",
+        "Auto Run Speed"
+      ]
     },
     {
       "name": "10 Channel",
-      "channels": 10
+      "channels": 10,
+      "channelNames": [
+        "Master Dimmer",
+        "Block 1 Dimmer",
+        "Block 2 Dimmer",
+        "Block 3 Dimmer",
+        "Block 4 Dimmer",
+        "Strobe On Duration",
+        "Strobe Speed",
+        "Strobe Effect",
+        "Auto Mode",
+        "Auto Run Speed"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      425,
+      215,
+      125
+    ],
+    "weight": 6,
+    "power": 480,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 6500,
+      "lumens": 41000
+    },
+    "lens": {
+      "degrees": [
+        120,
+        120
+      ]
+    }
+  },
   "source": "qlcplus"
 }

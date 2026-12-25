@@ -5,24 +5,92 @@
   "modes": [
     {
       "name": "10-Channel",
-      "channels": 10
+      "channels": 10,
+      "channelNames": [
+        "Master Dimming",
+        "Red Dimming",
+        "Green Dimming",
+        "Blue Dimming",
+        "Amber Dimming",
+        "White Dimming",
+        "Ultraviolet Dimming",
+        "Flash/Strobe",
+        "Built-in Programs",
+        "Program Speed"
+      ]
     },
     {
       "name": "6-Channel",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "Red Dimming",
+        "Green Dimming",
+        "Blue Dimming",
+        "White Dimming",
+        "Amber Dimming",
+        "Ultraviolet Dimming"
+      ]
     },
     {
       "name": "11-Channel",
-      "channels": 11
+      "channels": 11,
+      "channelNames": [
+        "Master Dimming",
+        "Red Dimming",
+        "Green Dimming",
+        "Blue Dimming",
+        "Amber Dimming",
+        "White Dimming",
+        "Ultraviolet Dimming",
+        "Flash/Strobe",
+        "Built-in Programs",
+        "Program Speed",
+        "nodE dim"
+      ]
     },
     {
       "name": "8-Channel",
-      "channels": 8
+      "channels": 8,
+      "channelNames": [
+        "Master Dimming",
+        "Red Dimming",
+        "Green Dimming",
+        "Blue Dimming",
+        "Amber Dimming",
+        "White Dimming",
+        "Ultraviolet Dimming",
+        "Flash/Strobe"
+      ]
     },
     {
       "name": "3-Channel",
-      "channels": 3
+      "channels": 3,
+      "channelNames": [
+        "RGB Colour Mixing",
+        "Ultraviolet Dimming",
+        "Master Dimming"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      176,
+      120,
+      188
+    ],
+    "weight": 2.3,
+    "power": 84,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "lumens": 1520
+    },
+    "lens": {
+      "degrees": [
+        45,
+        45
+      ]
+    }
+  },
   "source": "qlcplus"
 }

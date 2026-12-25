@@ -5,8 +5,29 @@
   "modes": [
     {
       "name": "1ch",
-      "channels": 1
+      "channels": 1,
+      "channelNames": [
+        "Fan"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      385,
+      385,
+      515
+    ],
+    "weight": 8.6,
+    "power": 250,
+    "dmxConnector": "3-pin and 5-pin"
+  },
+  "links": {
+    "manual": [
+      "https://adamhall.s3.amazonaws.com/media/MARKEN/CAMEO/CLIA2000PRO/CLIA2000PRO_Cameo_Bedienungsanleitung_EN_DE_FR_ES_PL_IT.pdf"
+    ],
+    "productPage": [
+      "https://www.cameolight.com/en/solutions/rental/fog-effect-machines/wind-machines/20175/instant-air-2000-pro"
+    ]
+  },
   "source": "ofl"
 }

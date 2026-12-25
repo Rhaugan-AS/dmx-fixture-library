@@ -5,12 +5,47 @@
   "modes": [
     {
       "name": "4 Channel (d001)",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "#1 Cool Light Dimmer",
+        "#2 Cool Light Dimmer",
+        "#1 Warm Light COB Dimmer",
+        "#2 Warm Light COB Dimmer"
+      ]
     },
     {
       "name": "8 Channel (a001)",
-      "channels": 8
+      "channels": 8,
+      "channelNames": [
+        "Total Dimmer",
+        "#1 Cool Light Dimmer",
+        "#2 Cool Light Dimmer",
+        "#1 Warm Light COB Dimmer",
+        "#2 Warm Light COB Dimmer",
+        "Strobe",
+        "Color macro",
+        "Effect Speed Slow => Fast"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      360,
+      260,
+      240
+    ],
+    "weight": 2.4,
+    "power": 200,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        60,
+        75
+      ]
+    }
+  },
   "source": "qlcplus"
 }

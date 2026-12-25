@@ -5,8 +5,47 @@
   "modes": [
     {
       "name": "7ch",
-      "channels": 7
+      "channels": 7,
+      "channelNames": [
+        "Master Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "Strobe",
+        "Mode",
+        "Hue Selection / Speed"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      180,
+      180,
+      100
+    ],
+    "weight": 0.48,
+    "power": 36,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        30,
+        30
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://web.archive.org/web/20240517212018id_/https://www.uking-online.com/wp-content/uploads/2020/10/ZQ-B262.pdf"
+    ],
+    "productPage": [
+      "https://web.archive.org/web/20231208101416/https://www.uking-online.com/product/par-can-b262-36w-36led-rgb-par-light-uking/"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=P78wPS66ASM"
+    ]
+  },
   "source": "ofl"
 }

@@ -5,8 +5,27 @@
   "modes": [
     {
       "name": "00",
-      "channels": 3
+      "channels": 3,
+      "channelNames": [
+        "Page",
+        "Bank",
+        "Button"
+      ]
     }
+  ],
+  "links": {
+    "manual": [
+      "https://user.bitfocus.io/docs/companion"
+    ],
+    "productPage": [
+      "https://bitfocus.io/companion"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=jjbxzVrAG4M"
+    ]
+  },
+  "images": [
+    "https://bitfocus.io/og?v=1&title=Versatile+shotbox+for+everybody&url=bitfocus.io%2Fcompanion&s=zG_K25Z4ZKb_1tEgT5fl8A"
   ],
   "source": "ofl"
 }

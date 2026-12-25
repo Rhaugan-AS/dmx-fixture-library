@@ -5,8 +5,27 @@
   "modes": [
     {
       "name": "Mode 1",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "Colour",
+        "Prism rotation",
+        "Shutter, strobe",
+        "Auto program"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      300,
+      290,
+      360
+    ],
+    "weight": 10,
+    "power": 375,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "HSD 250W"
+    }
+  },
   "source": "qlcplus"
 }

@@ -5,8 +5,34 @@
   "modes": [
     {
       "name": "5 Channel",
-      "channels": 5
+      "channels": 5,
+      "channelNames": [
+        "Auto Programs",
+        "Strobe",
+        "Auto Program Speed",
+        "Rotation",
+        "Dimmer"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      272,
+      254,
+      272
+    ],
+    "weight": 2.9,
+    "power": 38,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        360,
+        360
+      ]
+    }
+  },
   "source": "qlcplus"
 }

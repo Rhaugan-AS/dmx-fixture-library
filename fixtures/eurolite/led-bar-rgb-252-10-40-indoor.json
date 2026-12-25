@@ -5,8 +5,42 @@
   "modes": [
     {
       "name": "Mode 1",
-      "channels": 12
+      "channels": 12,
+      "channelNames": [
+        "Mode",
+        "No function 2",
+        "No function 3",
+        "No function 4",
+        "No function 5",
+        "No function 6",
+        "No function 7",
+        "No function 8",
+        "No function 9",
+        "No function 10",
+        "No function 11",
+        "No function 12"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      1070,
+      90,
+      65
+    ],
+    "weight": 2.5,
+    "power": 50,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 4500
+    },
+    "lens": {
+      "degrees": [
+        40,
+        40
+      ]
+    }
+  },
   "source": "qlcplus"
 }

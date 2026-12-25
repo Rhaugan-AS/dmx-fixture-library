@@ -5,8 +5,46 @@
   "modes": [
     {
       "name": "15 channel",
-      "channels": 15
+      "channels": 15,
+      "channelNames": [
+        "Horizontal Movement (Pan)",
+        "Pan-Movement with 16-bit resolution",
+        "Vertical Movement (Tilt)",
+        "Tilt-Movement with 16-bit resolution",
+        "PAN/TILT Movement",
+        "Shutter, Strobe",
+        "Dimmer intensity",
+        "Colour Wheel",
+        "Gobo-wheel, Gobo-Shake",
+        "Focus",
+        "Prism",
+        "Rotating prism index, prism rotation",
+        "Frost",
+        "Macros / step response",
+        "Reset"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      235,
+      400,
+      325
+    ],
+    "weight": 10.4,
+    "power": 175,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        45,
+        55
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 280
+  },
   "source": "qlcplus"
 }

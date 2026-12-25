@@ -5,8 +5,30 @@
   "modes": [
     {
       "name": "8 Channel",
-      "channels": 8
+      "channels": 8,
+      "channelNames": [
+        "Operating Mode",
+        "Pattern Selection",
+        "Zoom",
+        "Y Axis Rotation",
+        "X Axis Rotation",
+        "Z Axis Rotation",
+        "X-Axis Moving",
+        "Y-Axis Moving"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      155,
+      85,
+      145
+    ],
+    "weight": 1.26,
+    "power": 12,
+    "dmxConnector": "3-pin",
+    "panMax": 360,
+    "tiltMax": 360
+  },
   "source": "qlcplus"
 }

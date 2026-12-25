@@ -5,12 +5,48 @@
   "modes": [
     {
       "name": "Mode 1",
-      "channels": 5
+      "channels": 5,
+      "channelNames": [
+        "Function",
+        "Color Head 1",
+        "Color Head 2",
+        "Color Head 3",
+        "Color Head 4"
+      ]
     },
     {
       "name": "Mode 2",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "Function",
+        "Color Head 1",
+        "Color Head 2",
+        "Color Head 3",
+        "Color Head 4",
+        "Color Speed"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      300,
+      267,
+      208
+    ],
+    "weight": 6.5,
+    "power": 150,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "HTI 150W",
+      "colorTemperature": 5000,
+      "lumens": 900
+    },
+    "lens": {
+      "degrees": [
+        17,
+        17
+      ]
+    }
+  },
   "source": "qlcplus"
 }

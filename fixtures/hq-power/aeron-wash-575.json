@@ -5,12 +5,70 @@
   "modes": [
     {
       "name": "16 channel (16 bit)",
-      "channels": 16
+      "channels": 16,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Pan/Tilt Speed",
+        "Control",
+        "Colours",
+        "Yellow",
+        "Magenta",
+        "Cyan",
+        "Speed CMY/Dimmer",
+        "Color Macros",
+        "Beam",
+        "Zoom 28°-7°",
+        "Shutter",
+        "Dimmer"
+      ]
     },
     {
       "name": "14 channel (8 bit)",
-      "channels": 14
+      "channels": 14,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Pan/Tilt Speed",
+        "Control",
+        "Colours",
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "Speed CMY/Dimmer",
+        "Color Macros",
+        "Beam",
+        "Zoom 28°-7°",
+        "Shutter",
+        "Dimmer"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      449,
+      583,
+      467
+    ],
+    "weight": 32,
+    "power": 575,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "MSR 575W",
+      "colorTemperature": 5500,
+      "lumens": 49000
+    },
+    "lens": {
+      "name": "Fresnel",
+      "degrees": [
+        7,
+        28
+      ]
+    },
+    "panMax": 530,
+    "tiltMax": 280
+  },
   "source": "qlcplus"
 }

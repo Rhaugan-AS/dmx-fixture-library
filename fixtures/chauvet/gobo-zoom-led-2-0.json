@@ -5,8 +5,25 @@
   "modes": [
     {
       "name": "DMX 2-Channel",
-      "channels": 2
+      "channels": 2,
+      "channelNames": [
+        "Dimmer",
+        "Gobo Rotation (clockwise only)"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      229,
+      185,
+      183
+    ],
+    "weight": 2,
+    "power": 34,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    }
+  },
   "source": "qlcplus"
 }

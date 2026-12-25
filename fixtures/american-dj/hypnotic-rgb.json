@@ -5,8 +5,25 @@
   "modes": [
     {
       "name": "DMX",
-      "channels": 2
+      "channels": 2,
+      "channelNames": [
+        "Colors",
+        "Rotation"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      235,
+      121,
+      268
+    ],
+    "weight": 3.4,
+    "power": 13,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    }
+  },
   "source": "qlcplus"
 }

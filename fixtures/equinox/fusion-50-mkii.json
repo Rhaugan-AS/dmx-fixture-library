@@ -5,12 +5,54 @@
   "modes": [
     {
       "name": "9 Channel",
-      "channels": 9
+      "channels": 9,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Master Dimmer 0-100% / Strobe/Strobe Spe",
+        "Red 0-100%",
+        "Green 0-100%",
+        "Blue 0-100%",
+        "White 0-100%",
+        "Pan/Tilt Speed",
+        "Reset"
+      ]
     },
     {
       "name": "14 Channel",
-      "channels": 14
+      "channels": 14,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Pan/Tilt Speed",
+        "Master Dimmer 0-100% / Strobe/Strobe Spe",
+        "Red 0-100%",
+        "Green 0-100%",
+        "Blue 0-100%",
+        "White 0-100%",
+        "Colour Change",
+        "Colour Change Speed",
+        "Auto/Sound Active",
+        "Reset"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      175,
+      245,
+      180
+    ],
+    "weight": 2.8,
+    "power": 85,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "panMax": 540,
+    "tiltMax": 180
+  },
   "source": "qlcplus"
 }

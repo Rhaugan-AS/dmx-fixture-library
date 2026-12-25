@@ -5,24 +5,103 @@
   "modes": [
     {
       "name": "3ch",
-      "channels": 3
+      "channels": 3,
+      "channelNames": [
+        "Auto Modes",
+        "Sound Sensitivity / Auto Mode Speed",
+        "Dimmer"
+      ]
     },
     {
       "name": "6ch",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Head Speed",
+        "Dimmer",
+        "Strobe",
+        "Color Macros"
+      ]
     },
     {
       "name": "9ch",
-      "channels": 9
+      "channels": 9,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Head Speed",
+        "Dimmer",
+        "Strobe",
+        "Red",
+        "Green",
+        "Blue",
+        "White"
+      ]
     },
     {
       "name": "12ch",
-      "channels": 12
+      "channels": 12,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Head Speed",
+        "Dimmer",
+        "Strobe",
+        "Color Macros",
+        "Red",
+        "Green",
+        "Blue",
+        "White"
+      ]
     },
     {
       "name": "14ch",
-      "channels": 14
+      "channels": 14,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Head Speed",
+        "Dimmer",
+        "Strobe",
+        "Color Macros",
+        "Auto Modes",
+        "Sound Sensitivity / Auto Mode Speed",
+        "Red",
+        "Green",
+        "Blue",
+        "White"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      160,
+      240,
+      100
+    ],
+    "weight": 1.9,
+    "power": 20,
+    "dmxConnector": "3-pin",
+    "lens": {
+      "degrees": [
+        4.5,
+        4.5
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://adamhall.s3.amazonaws.com/media/MARKEN/CAMEO/CLHB100RGBW/CLHB100RGBW_CAMEO_Bedienungsanleitung_EN_DE_FR_ES_PL_IT.pdf"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=DqHGJd3NUJg",
+      "https://www.youtube.com/watch?v=5_bVB5iqG5s"
+    ]
+  },
   "source": "ofl"
 }

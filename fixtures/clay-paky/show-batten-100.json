@@ -5,16 +5,175 @@
   "modes": [
     {
       "name": "18ch",
-      "channels": 18
+      "channels": 18,
+      "channelNames": [
+        "Red",
+        "Red fine",
+        "Green",
+        "Green fine",
+        "Blue",
+        "Blue fine",
+        "White",
+        "White fine",
+        "CTO",
+        "Color Macro",
+        "Shutter / Strobe",
+        "Dimmer",
+        "Dimmer fine",
+        "Zoom",
+        "Tilt",
+        "Tilt fine",
+        "Function",
+        "Reset"
+      ]
     },
     {
       "name": "48ch",
-      "channels": 48
+      "channels": 48,
+      "channelNames": [
+        "Red",
+        "Red fine",
+        "Green",
+        "Green fine",
+        "Blue",
+        "Blue fine",
+        "White",
+        "White fine",
+        "CTO",
+        "Color Macro",
+        "Shutter / Strobe",
+        "Dimmer",
+        "Dimmer fine",
+        "Zoom",
+        "Tilt",
+        "Tilt fine",
+        "Function",
+        "Reset",
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "Red 2",
+        "Green 2",
+        "Blue 2",
+        "Red 3",
+        "Green 3",
+        "Blue 3",
+        "Red 4",
+        "Green 4",
+        "Blue 4",
+        "Red 5",
+        "Green 5",
+        "Blue 5",
+        "Red 6",
+        "Green 6",
+        "Blue 6",
+        "Red 7",
+        "Green 7",
+        "Blue 7",
+        "Red 8",
+        "Green 8",
+        "Blue 8",
+        "Red 9",
+        "Green 9",
+        "Blue 9",
+        "Red 10",
+        "Green 10",
+        "Blue 10"
+      ]
     },
     {
       "name": "58ch",
-      "channels": 58
+      "channels": 58,
+      "channelNames": [
+        "Red",
+        "Red fine",
+        "Green",
+        "Green fine",
+        "Blue",
+        "Blue fine",
+        "White",
+        "White fine",
+        "CTO",
+        "Color Macro",
+        "Shutter / Strobe",
+        "Dimmer",
+        "Dimmer fine",
+        "Zoom",
+        "Tilt",
+        "Tilt fine",
+        "Function",
+        "Reset",
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "White 1",
+        "Red 2",
+        "Green 2",
+        "Blue 2",
+        "White 2",
+        "Red 3",
+        "Green 3",
+        "Blue 3",
+        "White 3",
+        "Red 4",
+        "Green 4",
+        "Blue 4",
+        "White 4",
+        "Red 5",
+        "Green 5",
+        "Blue 5",
+        "White 5",
+        "Red 6",
+        "Green 6",
+        "Blue 6",
+        "White 6",
+        "Red 7",
+        "Green 7",
+        "Blue 7",
+        "White 7",
+        "Red 8",
+        "Green 8",
+        "Blue 8",
+        "White 8",
+        "Red 9",
+        "Green 9",
+        "Blue 9",
+        "White 9",
+        "Red 10",
+        "Green 10",
+        "Blue 10",
+        "White 10"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      1000,
+      100,
+      186
+    ],
+    "weight": 10,
+    "power": 170,
+    "dmxConnector": "5-pin",
+    "bulb": {
+      "type": "10x 15W RGBW LED (Osram Ostar SMT LE RTD",
+      "colorTemperature": 6000,
+      "lumens": 6800
+    },
+    "lens": {
+      "degrees": [
+        10,
+        43
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://www.manualslib.com/manual/1424682/Clay-Paky-Show-Batten-100.html"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=2n3CmtSITH0"
+    ]
+  },
   "source": "ofl"
 }

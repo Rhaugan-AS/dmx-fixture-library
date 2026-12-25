@@ -5,8 +5,35 @@
   "modes": [
     {
       "name": "7ch",
-      "channels": 7
+      "channels": 7,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Program",
+        "Function speed"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      118,
+      105,
+      114
+    ],
+    "weight": 0.35,
+    "power": 36,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "3× 10W RGBW LEDs"
+    }
+  },
+  "links": {
+    "productPage": [
+      "https://www.tiptopstagelight.com/products/triangle-led-par-light/"
+    ]
+  },
   "source": "ofl"
 }

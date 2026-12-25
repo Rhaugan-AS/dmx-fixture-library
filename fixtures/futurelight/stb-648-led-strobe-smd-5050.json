@@ -5,8 +5,33 @@
   "modes": [
     {
       "name": "2ch",
-      "channels": 2
+      "channels": 2,
+      "channelNames": [
+        "Strobe",
+        "Brightness"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      420,
+      225,
+      165
+    ],
+    "weight": 4.5,
+    "power": 160,
+    "dmxConnector": "3-pin and 5-pin",
+    "bulb": {
+      "type": "648x SMD 5050 LEDs"
+    }
+  },
+  "links": {
+    "manual": [
+      "https://www.steinigke.de/download/51841370-Manual-68855-1.00-futurelight-stb-648-led-strobe-smd-5050-de_en.pdf"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=M_syNbUd4iY"
+    ]
+  },
   "source": "ofl"
 }

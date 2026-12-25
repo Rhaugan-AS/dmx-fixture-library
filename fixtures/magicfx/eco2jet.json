@@ -5,12 +5,31 @@
   "modes": [
     {
       "name": "Standard Personality",
-      "channels": 2
+      "channels": 2,
+      "channelNames": [
+        "Enable",
+        "Effect"
+      ]
     },
     {
       "name": "Extended Personality",
-      "channels": 3
+      "channels": 3,
+      "channelNames": [
+        "Enable",
+        "Effect",
+        "Heater"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      291,
+      468,
+      407
+    ],
+    "weight": 30.5,
+    "power": 3500,
+    "dmxConnector": "5-pin"
+  },
   "source": "qlcplus"
 }

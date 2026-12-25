@@ -5,8 +5,50 @@
   "modes": [
     {
       "name": "18 Channel",
-      "channels": 18
+      "channels": 18,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Lamp, reset",
+        "Shutter",
+        "Dimmer",
+        "Beam shape",
+        "Zoom",
+        "Colour macro CMY",
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "Beamshape rotation",
+        "Colour wheel",
+        "Pan/Tilt speed",
+        "Effects speed",
+        "Blackout move / Blink mode"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      389,
+      559,
+      320
+    ],
+    "weight": 21,
+    "power": 250,
+    "dmxConnector": "5-pin",
+    "bulb": {
+      "type": "OSRAM Baby-SharXS - HTI 250W/D5/80",
+      "lumens": 10000
+    },
+    "lens": {
+      "degrees": [
+        1,
+        1
+      ]
+    },
+    "panMax": 430,
+    "tiltMax": 270
+  },
   "source": "qlcplus"
 }

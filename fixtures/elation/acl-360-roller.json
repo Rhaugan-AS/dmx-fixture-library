@@ -5,16 +5,180 @@
   "modes": [
     {
       "name": "bas",
-      "channels": 17
+      "channels": 17,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Pan Continuous",
+        "Tilt Continuous",
+        "Red Master",
+        "Green Master",
+        "Blue Master",
+        "White Master",
+        "Color Macros",
+        "Strobe",
+        "Dimmer",
+        "Dimmer fine",
+        "Auto Programs",
+        "Auto Program Speed",
+        "Dimmer Curve Mode",
+        "Pan/Tilt Speed",
+        "Reset / Internal Programs"
+      ]
     },
     {
       "name": "std",
-      "channels": 19
+      "channels": 19,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan Continuous",
+        "Tilt Continuous",
+        "Red Master",
+        "Green Master",
+        "Blue Master",
+        "White Master",
+        "Color Macros",
+        "Strobe",
+        "Dimmer",
+        "Dimmer fine",
+        "Auto Programs",
+        "Auto Program Speed",
+        "Dimmer Curve Mode",
+        "Pan/Tilt Speed",
+        "Reset / Internal Programs"
+      ]
     },
     {
       "name": "ext",
-      "channels": 95
+      "channels": 95,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan Continuous",
+        "Tilt Continuous",
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "White 1",
+        "Red 2",
+        "Green 2",
+        "Blue 2",
+        "White 2",
+        "Red 3",
+        "Green 3",
+        "Blue 3",
+        "White 3",
+        "Red 4",
+        "Green 4",
+        "Blue 4",
+        "White 4",
+        "Red 5",
+        "Green 5",
+        "Blue 5",
+        "White 5",
+        "Red 6",
+        "Green 6",
+        "Blue 6",
+        "White 6",
+        "Red 7",
+        "Green 7",
+        "Blue 7",
+        "White 7",
+        "Red 8",
+        "Green 8",
+        "Blue 8",
+        "White 8",
+        "Red 9",
+        "Green 9",
+        "Blue 9",
+        "White 9",
+        "Red 10",
+        "Green 10",
+        "Blue 10",
+        "White 10",
+        "Red 11",
+        "Green 11",
+        "Blue 11",
+        "White 11",
+        "Red 12",
+        "Green 12",
+        "Blue 12",
+        "White 12",
+        "Red 13",
+        "Green 13",
+        "Blue 13",
+        "White 13",
+        "Red 14",
+        "Green 14",
+        "Blue 14",
+        "White 14",
+        "Red 15",
+        "Green 15",
+        "Blue 15",
+        "White 15",
+        "Red 16",
+        "Green 16",
+        "Blue 16",
+        "White 16",
+        "Red 17",
+        "Green 17",
+        "Blue 17",
+        "White 17",
+        "Red 18",
+        "Green 18",
+        "Blue 18",
+        "White 18",
+        "Red 19",
+        "Green 19",
+        "Blue 19",
+        "White 19",
+        "Red 20",
+        "Green 20",
+        "Blue 20",
+        "White 20",
+        "Color Macros",
+        "Dimmer",
+        "Dimmer fine",
+        "Auto Programs",
+        "Auto Program Speed",
+        "Dimmer Curve Mode",
+        "Pan/Tilt Speed",
+        "Reset / Internal Programs",
+        "Strobe"
+      ]
     }
+  ],
+  "physical": {
+    "dimensions": [
+      480.7,
+      541,
+      260
+    ],
+    "weight": 20,
+    "power": 280,
+    "dmxConnector": "3-pin and 5-pin",
+    "bulb": {
+      "type": "20x 15W RGBW LEDs"
+    }
+  },
+  "links": {
+    "manual": [
+      "https://cdb.s3.amazonaws.com/ItemRelatedFiles/9806/ACL%20360%20ROLLER%20-%20User%20Manual.pdf"
+    ],
+    "productPage": [
+      "https://www.elationlighting.com/products/acl-360-roller"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=t_pz58uvfCs"
+    ]
+  },
+  "images": [
+    "https://www.elationlighting.com/cdn/shop/files/90cccfb647d300997be9d9708d914105b1b4f46e_ACL059__IMG__001__838b91637724.jpg?crop=center&height=1200&v=1776815895&width=1200"
   ],
   "source": "ofl"
 }

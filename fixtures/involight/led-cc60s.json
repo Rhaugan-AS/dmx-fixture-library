@@ -5,12 +5,57 @@
   "modes": [
     {
       "name": "11 Channel",
-      "channels": 11
+      "channels": 11,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Colour Wheel",
+        "Shutter",
+        "Dimmer",
+        "Gobo Wheel",
+        "Gobo Rotation",
+        "Prism",
+        "Focus",
+        "Channel function",
+        "Built-In Programs"
+      ]
     },
     {
       "name": "8 Channel",
-      "channels": 8
+      "channels": 8,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Colour Wheel",
+        "Shutter",
+        "Gobo Wheel",
+        "Gobo Rotation",
+        "Prism",
+        "Focus"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      300,
+      580,
+      260
+    ],
+    "weight": 7,
+    "power": 127,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "lumens": 15100
+    },
+    "lens": {
+      "degrees": [
+        18.5,
+        18.5
+      ]
+    },
+    "panMax": 180,
+    "tiltMax": 90
+  },
   "source": "qlcplus"
 }

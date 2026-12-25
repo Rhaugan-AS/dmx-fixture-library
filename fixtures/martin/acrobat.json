@@ -5,16 +5,49 @@
   "modes": [
     {
       "name": "1-Channel",
-      "channels": 1
+      "channels": 1,
+      "channelNames": [
+        "Stand-alone"
+      ]
     },
     {
       "name": "6-Channel",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "Dimmer, Strobe, Reset",
+        "Parabolic Reflector",
+        "Color / Gobo Wheel",
+        "Mirror Drum Swivel",
+        "Mirror Drum Rotation",
+        "Mirror Swivel Speed"
+      ]
     },
     {
       "name": "7-Channel",
-      "channels": 7
+      "channels": 7,
+      "channelNames": [
+        "Dimmer, Strobe, Reset",
+        "Parabolic Reflector",
+        "Color / Gobo Wheel",
+        "Mirror Drum Swivel",
+        "Mirror Drum Rotation",
+        "Mirror Swivel Speed",
+        "Color / Gobo Speed"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      490,
+      190,
+      165
+    ],
+    "weight": 8,
+    "power": 275,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "ELC 250W"
+    }
+  },
   "source": "qlcplus"
 }

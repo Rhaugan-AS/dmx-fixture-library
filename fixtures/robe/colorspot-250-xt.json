@@ -5,16 +5,89 @@
   "modes": [
     {
       "name": "Mode 1",
-      "channels": 16
+      "channels": 16,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Pan Fine",
+        "Tilt Fine",
+        "Speed Movement",
+        "Control",
+        "Colours",
+        "No function",
+        "Effect Wheel",
+        "Prism Rotation",
+        "Gobos",
+        "Gobo Rotation",
+        "No Funtion",
+        "Focus",
+        "Shutter",
+        "Dimmer"
+      ]
     },
     {
       "name": "Mode 2",
-      "channels": 16
+      "channels": 16,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Speed Movement",
+        "Control",
+        "Colours",
+        "No function",
+        "Effect Wheel",
+        "Prism Rotation",
+        "Gobos",
+        "Gobo Rotation",
+        "No Funtion",
+        "Focus",
+        "Shutter",
+        "Dimmer"
+      ]
     },
     {
       "name": "Mode 3",
-      "channels": 14
+      "channels": 14,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Speed Movement",
+        "Control",
+        "Colours",
+        "No function",
+        "Effect Wheel",
+        "Prism Rotation",
+        "Gobos",
+        "Gobo Rotation",
+        "No Funtion",
+        "Focus",
+        "Shutter",
+        "Dimmer"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      428,
+      476,
+      379
+    ],
+    "weight": 18.5,
+    "power": 300,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "MSD 250W"
+    },
+    "lens": {
+      "degrees": [
+        15,
+        15
+      ]
+    },
+    "panMax": 530,
+    "tiltMax": 280
+  },
   "source": "qlcplus"
 }

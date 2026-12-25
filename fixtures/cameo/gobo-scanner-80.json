@@ -5,12 +5,64 @@
   "modes": [
     {
       "name": "12ch",
-      "channels": 12
+      "channels": 12,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Dimmer",
+        "Strobe",
+        "Flash Duration",
+        "Color Wheel",
+        "Gobo Wheel",
+        "Pan/Tilt Macros",
+        "Pan/Tilt Speed",
+        "Settings"
+      ]
     },
     {
       "name": "9ch",
-      "channels": 9
+      "channels": 9,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Dimmer",
+        "Strobe",
+        "Flash Duration",
+        "Color Wheel",
+        "Gobo Wheel",
+        "Pan/Tilt Macros",
+        "Settings"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      190,
+      150,
+      450
+    ],
+    "weight": 4.9,
+    "power": 130,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "80 W cool white LED"
+    },
+    "lens": {
+      "degrees": [
+        12,
+        12
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://adamhall.s3.amazonaws.com/media/MARKEN/CAMEO/CLSCAN80W/CLSCAN80W_Cameo_Bedienungsanleitung_EN_DE_FR_ES_PL_IT.pdf"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=QebhUtJIB78"
+    ]
+  },
   "source": "ofl"
 }

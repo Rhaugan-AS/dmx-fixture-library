@@ -5,8 +5,31 @@
   "modes": [
     {
       "name": "Mode 1",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "Colour",
+        "Effect",
+        "Shutter, strobe",
+        "Dimmer"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      300,
+      390,
+      290
+    ],
+    "weight": 11,
+    "power": 440,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "MSD 250W",
+      "colorTemperature": 8500
+    },
+    "lens": {
+      "name": "PC"
+    }
+  },
   "source": "qlcplus"
 }

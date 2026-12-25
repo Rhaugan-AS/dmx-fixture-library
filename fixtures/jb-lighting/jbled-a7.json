@@ -5,20 +5,112 @@
   "modes": [
     {
       "name": "S8",
-      "channels": 16
+      "channels": 16,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Control",
+        "Shutter",
+        "Dimmer",
+        "Zoom",
+        "Red",
+        "Green",
+        "Blue",
+        "CTC",
+        "Virtual Color Wheel",
+        "Pan/Tilt Speed",
+        "Effects Delay",
+        "Blackout Move"
+      ]
     },
     {
       "name": "S16",
-      "channels": 19
+      "channels": 19,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Control",
+        "Shutter",
+        "Dimmer",
+        "Zoom",
+        "Red",
+        "Red fine",
+        "Green",
+        "Green fine",
+        "Blue",
+        "Blue fine",
+        "CTC",
+        "Virtual Color Wheel",
+        "Pan/Tilt Speed",
+        "Effects Delay",
+        "Blackout Move"
+      ]
     },
     {
       "name": "C8",
-      "channels": 12
+      "channels": 12,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Control",
+        "Shutter",
+        "Dimmer",
+        "Zoom",
+        "Red",
+        "Green",
+        "Blue",
+        "CTC"
+      ]
     },
     {
       "name": "C16",
-      "channels": 15
+      "channels": 15,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Control",
+        "Shutter",
+        "Dimmer",
+        "Zoom",
+        "Red",
+        "Red fine",
+        "Green",
+        "Green fine",
+        "Blue",
+        "Blue fine",
+        "CTC"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      315,
+      388,
+      200
+    ],
+    "weight": 8.9,
+    "power": 350,
+    "dmxConnector": "3-pin and 5-pin",
+    "bulb": {
+      "type": "LED"
+    }
+  },
+  "links": {
+    "manual": [
+      "https://www.jb-lighting.de/download/Handbuch/JBLED_A7_Manual.pdf"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=OBVMcR1yKqw",
+      "https://www.youtube.com/watch?v=T8IXQbxDiQI"
+    ]
+  },
   "source": "ofl"
 }

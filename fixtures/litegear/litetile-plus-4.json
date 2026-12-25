@@ -5,20 +5,71 @@
   "modes": [
     {
       "name": "1x8bit",
-      "channels": 2
+      "channels": 2,
+      "channelNames": [
+        "Dimmer",
+        "Color Temperature"
+      ]
     },
     {
       "name": "1x16bit",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer fine",
+        "Color Temperature",
+        "Color Temperature fine"
+      ]
     },
     {
       "name": "2x8bit",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "Dimmer",
+        "Color Temperature",
+        "Dimmer 2",
+        "Color Temperature 2"
+      ]
     },
     {
       "name": "2x16bit",
-      "channels": 8
+      "channels": 8,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer fine",
+        "Color Temperature",
+        "Color Temperature fine",
+        "Dimmer 2",
+        "Dimmer 2 fine",
+        "Color Temperature 2",
+        "Color Temperature 2 fine"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      1182,
+      610,
+      14
+    ],
+    "weight": 2,
+    "power": 200,
+    "bulb": {
+      "type": "LED",
+      "lumens": 10192
+    }
+  },
+  "links": {
+    "manual": [
+      "https://www.litegear.com/download/301/litetile/10008/litetile-plus-4-data-sheet.pdf",
+      "https://www.litegear.com/download/340/litedimmer-plus-duo/3042/litedimmer-plus-dc200-ac400-user-guide-2.pdf"
+    ],
+    "productPage": [
+      "https://www.litegear.com/litetile/"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=-pmiFjAFt_U"
+    ]
+  },
   "source": "ofl"
 }

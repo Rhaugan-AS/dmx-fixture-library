@@ -5,12 +5,62 @@
   "modes": [
     {
       "name": "4ch",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Amber"
+      ]
     },
     {
       "name": "8ch",
-      "channels": 8
+      "channels": 8,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "Strobe",
+        "Auto Program",
+        "Auto Program Speed",
+        "Dimmer"
+      ]
     }
+  ],
+  "physical": {
+    "dimensions": [
+      275,
+      74,
+      279
+    ],
+    "weight": 1.5,
+    "power": 48,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "12x 3.5W RGBA LED",
+      "lumens": 895
+    },
+    "lens": {
+      "degrees": [
+        18,
+        35
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://www.chauvetdj.com/wp-content/uploads/2018/03/SlimPAR_Q12_BT_UM_Rev2_WO.pdf"
+    ],
+    "productPage": [
+      "https://www.chauvetdj.com/products/slimpar-q12-bt/"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=CGcSKuTsEzA"
+    ]
+  },
+  "images": [
+    "https://www.chauvetdj.com/wp-content/uploads/2017/12/cat-SlimPAR-Q12-BT.jpg"
   ],
   "source": "ofl"
 }

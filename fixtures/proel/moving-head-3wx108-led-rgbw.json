@@ -5,8 +5,40 @@
   "modes": [
     {
       "name": "Default",
-      "channels": 15
+      "channels": 15,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Strobe",
+        "Colour change",
+        "Colours Macro",
+        "Automatic Colours Macro",
+        "Pan",
+        "Tilt",
+        "Pan Fine",
+        "Tilt Fine",
+        "Pan Tilt Speed",
+        "Reset"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      300,
+      430,
+      210
+    ],
+    "weight": 7.8,
+    "power": 330,
+    "dmxConnector": "3-pin and 5-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "panMax": 540,
+    "tiltMax": 270
+  },
   "source": "qlcplus"
 }

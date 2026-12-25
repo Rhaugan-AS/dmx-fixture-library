@@ -5,8 +5,32 @@
   "modes": [
     {
       "name": "1ch",
-      "channels": 1
+      "channels": 1,
+      "channelNames": [
+        "Haze"
+      ]
     }
+  ],
+  "physical": {
+    "dimensions": [
+      150,
+      223,
+      278
+    ],
+    "weight": 3.3,
+    "power": 303,
+    "dmxConnector": "3-pin"
+  },
+  "links": {
+    "manual": [
+      "https://www.chauvetdj.com/wp-content/uploads/2017/01/Hurricane_Haze_1DX_UM_Rev3.pdf"
+    ],
+    "productPage": [
+      "https://www.chauvetdj.com/products/hurricane-haze-1dx/"
+    ]
+  },
+  "images": [
+    "https://www.chauvetdj.com/wp-content/uploads/2016/12/wsi-imageoptim-cat-Hurricane-Haze-1DX-.jpg"
   ],
   "source": "ofl"
 }

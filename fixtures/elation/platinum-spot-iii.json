@@ -5,16 +5,109 @@
   "modes": [
     {
       "name": "Basic",
-      "channels": 18
+      "channels": 18,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Color wheel",
+        "Rotating gobos",
+        "Index gobos",
+        "Fixed gobos",
+        "3 facet rotating prism",
+        "Prism rotation",
+        "Focus",
+        "Zoom",
+        "Shutter",
+        "Dimmer",
+        "Dimmer mode",
+        "Frost",
+        "Iris",
+        "Bi-directional animation wheel",
+        "Pan tilt movement speed",
+        "Special function"
+      ]
     },
     {
       "name": "Standard",
-      "channels": 20
+      "channels": 20,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt fine",
+        "Color wheel",
+        "Rotating gobos",
+        "Index gobos",
+        "Fixed gobos",
+        "3 facet rotating prism",
+        "Prism rotation",
+        "Focus",
+        "Zoom",
+        "Shutter",
+        "Dimmer",
+        "Dimmer mode",
+        "Frost",
+        "Iris",
+        "Bi-directional animation wheel",
+        "Pan tilt movement speed",
+        "Special function"
+      ]
     },
     {
       "name": "Extended",
-      "channels": 27
+      "channels": 27,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt fine",
+        "Color wheel",
+        "Color wheel fine",
+        "Rotating gobos",
+        "Index gobos",
+        "Rotating gobos fine",
+        "Fixed gobos",
+        "3 facet rotating prism",
+        "Prism rotation",
+        "Prism fine",
+        "Focus",
+        "Focus fine",
+        "Zoom",
+        "Zoom fine",
+        "Shutter",
+        "Dimmer",
+        "Dimmer fine",
+        "Dimmer mode",
+        "Frost",
+        "Iris",
+        "Iris fine",
+        "Bi-directional animation wheel",
+        "Pan tilt movement speed",
+        "Special function"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      384,
+      601,
+      375
+    ],
+    "weight": 20.8,
+    "power": 350,
+    "dmxConnector": "3-pin and 5-pin",
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 6500
+    },
+    "lens": {
+      "degrees": [
+        16,
+        32
+      ]
+    },
+    "panMax": 630,
+    "tiltMax": 270
+  },
   "source": "qlcplus"
 }

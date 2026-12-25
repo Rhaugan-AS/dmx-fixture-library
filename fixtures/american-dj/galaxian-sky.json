@@ -5,8 +5,28 @@
   "modes": [
     {
       "name": "DMX Mode",
-      "channels": 5
+      "channels": 5,
+      "channelNames": [
+        "Laser On/Off",
+        "Patterns",
+        "Movement",
+        "Rotation",
+        "Zoom"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      194,
+      206,
+      299
+    ],
+    "weight": 3.5,
+    "power": 17,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    }
+  },
   "source": "qlcplus"
 }

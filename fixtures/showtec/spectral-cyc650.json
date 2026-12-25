@@ -5,24 +5,92 @@
   "modes": [
     {
       "name": "Pixel",
-      "channels": 24
+      "channels": 24,
+      "channelNames": [
+        "Pixel 1 Red",
+        "Pixel 1 Green",
+        "Pixel 1 Blue",
+        "Pixel 2 Red",
+        "Pixel 2 Green",
+        "Pixel 2 Blue",
+        "Pixel 3 Red",
+        "Pixel 3 Green",
+        "Pixel 3 Blue",
+        "Pixel 4 Red",
+        "Pixel 4 Green",
+        "Pixel 4 Blue",
+        "Pixel 5 Red",
+        "Pixel 5 Green",
+        "Pixel 5 Blue",
+        "Pixel 6 Red",
+        "Pixel 6 Green",
+        "Pixel 6 Blue",
+        "Pixel 7 Red",
+        "Pixel 7 Green",
+        "Pixel 7 Blue",
+        "Pixel 8 Red",
+        "Pixel 8 Green",
+        "Pixel 8 Blue"
+      ]
     },
     {
       "name": "Tour",
-      "channels": 10
+      "channels": 10,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "Color Macro",
+        "Strobe",
+        "Auto - Prog - Controls",
+        "Auto Speed",
+        "Dimmer Speed",
+        "Block"
+      ]
     },
     {
       "name": "ARC 1",
-      "channels": 3
+      "channels": 3,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue"
+      ]
     },
     {
       "name": "ARC 1+D",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue"
+      ]
     },
     {
       "name": "HSV",
-      "channels": 3
+      "channels": 3,
+      "channelNames": [
+        "Hue",
+        "Saturation",
+        "Value"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      500,
+      80,
+      190
+    ],
+    "weight": 3.2,
+    "power": 65,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "lumens": 640
+    }
+  },
   "source": "qlcplus"
 }

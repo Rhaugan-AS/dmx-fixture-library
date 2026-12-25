@@ -5,16 +5,128 @@
   "modes": [
     {
       "name": "15 Channel",
-      "channels": 15
+      "channels": 15,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Color Temperature",
+        "Color selection",
+        "Strobe",
+        "Dimmer",
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Zoom",
+        "Bee Eye",
+        "Reset"
+      ]
     },
     {
       "name": "21 Channel",
-      "channels": 21
+      "channels": 21,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt speed",
+        "Zoom",
+        "Bee Eye",
+        "Dimmer",
+        "Strobe",
+        "Foreground Red",
+        "Foreground Green",
+        "Foreground Blue",
+        "Foreground White",
+        "Color Temperature",
+        "LED Effect",
+        "LED Effect Speed",
+        "Background Color Red",
+        "Background Color Green",
+        "Background Color Blue",
+        "Background Color White",
+        "Reset"
+      ]
     },
     {
       "name": "49 Channel",
-      "channels": 49
+      "channels": 49,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt speed",
+        "Zoom",
+        "Bee Eye",
+        "Dimmer",
+        "Strobe",
+        "Foreground Red",
+        "Foreground Green",
+        "Foreground Blue",
+        "Foreground White",
+        "Color Temperature",
+        "LED Effect",
+        "LED Effect Speed",
+        "Background Color Red",
+        "Background Color Green",
+        "Background Color Blue",
+        "Background Color White",
+        "Reset",
+        "LED 1 Red",
+        "LED 1 Green",
+        "LED 1 Blue",
+        "LED 1 White",
+        "LED 2 Red",
+        "LED 2 Green",
+        "LED 2 Blue",
+        "LED 2 White",
+        "LED 3 Red",
+        "LED 3 Green",
+        "LED 3 Blue",
+        "LED 3 White",
+        "LED 4 Red",
+        "LED 4 Green",
+        "LED 4 Blue",
+        "LED 4 White",
+        "LED 5 Red",
+        "LED 5 Green",
+        "LED 5 Blue",
+        "LED 5 White",
+        "LED 6 Red",
+        "LED 6 Green",
+        "LED 6 Blue",
+        "LED 6 White",
+        "LED 7 Red",
+        "LED 7 Green",
+        "LED 7 Blue",
+        "LED 7 White"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      265,
+      396,
+      176
+    ],
+    "weight": 6,
+    "power": 140,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        4.5,
+        45
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 240
+  },
   "source": "qlcplus"
 }

@@ -5,12 +5,80 @@
   "modes": [
     {
       "name": "29 Channel",
-      "channels": 29
+      "channels": 29,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Pan fine",
+        "Tilt fine",
+        "Pan/Tilt Speed",
+        "Red 1 - top+topright",
+        "Green 1 - top+topright",
+        "Blue 1 - top+topright",
+        "White 1 - top+topright",
+        "Red 2 - bottom+bottomright",
+        "Green 2 - bottom+bottomright",
+        "Blue 2 - bottom+bottomright",
+        "White 2 - bottom+bottomright",
+        "Red 3 - lefttop+leftbottom",
+        "Green 3 - lefttop+leftbottom",
+        "Blue 3 - lefttop+leftbottom",
+        "White 3 - lefttop+leftbottom",
+        "Red 4 - middle",
+        "Green 4 - middle",
+        "Blue 4 - middle",
+        "White 4 - middle",
+        "Built-in Colors",
+        "Built-in LED",
+        "Built-in Speed",
+        "Dimmer",
+        "Shutter/Strobe",
+        "Zoom",
+        "Channel Functions",
+        "Built-in Programs"
+      ]
     },
     {
       "name": "14 Channel",
-      "channels": 14
+      "channels": 14,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Pan/Tilt Speed",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Built-in LED",
+        "Built-in Speed",
+        "Dimmer",
+        "Shutter/Strobe",
+        "Zoom",
+        "Channel Functions",
+        "Built-in Programs"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      290,
+      388,
+      204
+    ],
+    "weight": 8,
+    "power": 240,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        7,
+        50
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 270
+  },
   "source": "qlcplus"
 }

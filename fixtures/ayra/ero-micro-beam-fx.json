@@ -5,12 +5,56 @@
   "modes": [
     {
       "name": "9 Channel",
-      "channels": 9
+      "channels": 9,
+      "channelNames": [
+        "Master dimmer",
+        "Strobe",
+        "Pan",
+        "Tilt",
+        "Pan/Tilt speed",
+        "Red",
+        "Green",
+        "Blue",
+        "White"
+      ]
     },
     {
       "name": "16 Channel",
-      "channels": 16
+      "channels": 16,
+      "channelNames": [
+        "Master dimmer",
+        "Strobe",
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt speed",
+        "Red Beam",
+        "Green Beam",
+        "Blue Beam",
+        "White",
+        "Red Ring",
+        "Green Ring",
+        "Blue Ring",
+        "DMX Mode",
+        "Auto Show Speed"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      200,
+      140,
+      240
+    ],
+    "weight": 2.6,
+    "power": 35,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "panMax": 540,
+    "tiltMax": 270
+  },
   "source": "qlcplus"
 }

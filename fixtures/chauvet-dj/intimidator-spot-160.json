@@ -5,12 +5,65 @@
   "modes": [
     {
       "name": "11ch",
-      "channels": 11
+      "channels": 11,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt Speed",
+        "Color Wheel",
+        "Gobo Wheel",
+        "Dimmer",
+        "Shutter",
+        "Control",
+        "Movement Macros"
+      ]
     },
     {
       "name": "5ch",
-      "channels": 5
+      "channels": 5,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Color Wheel",
+        "Gobo Wheel",
+        "Shutter"
+      ]
     }
+  ],
+  "physical": {
+    "dimensions": [
+      207,
+      149,
+      308
+    ],
+    "weight": 4,
+    "power": 60,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "1× 32W cool white LED"
+    },
+    "lens": {
+      "degrees": [
+        17,
+        17
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://www.chauvetdj.com/wp-content/uploads/2019/09/Intimidator_Spot_160_UM_Rev3.pdf"
+    ],
+    "productPage": [
+      "https://www.chauvetdj.com/products/intimidator-spot-160/"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=CBd1M3tfjuo"
+    ]
+  },
+  "images": [
+    "https://www.chauvetdj.com/wp-content/uploads/2019/09/cat-Intimidator-Spot-160.jpg"
   ],
   "source": "ofl"
 }

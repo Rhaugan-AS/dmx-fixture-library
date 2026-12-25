@@ -5,16 +5,76 @@
   "modes": [
     {
       "name": "5ch",
-      "channels": 5
+      "channels": 5,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Motor Running Speed",
+        "Color Wheel",
+        "Dimmer"
+      ]
     },
     {
       "name": "9ch",
-      "channels": 9
+      "channels": 9,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Pan fine",
+        "Tilt fine",
+        "Motor Running Speed",
+        "Color Wheel",
+        "Gobo Wheel",
+        "Dimmer",
+        "Strobe"
+      ]
     },
     {
       "name": "11ch",
-      "channels": 11
+      "channels": 11,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Pan fine",
+        "Tilt fine",
+        "Motor Running Speed",
+        "Color Wheel",
+        "Gobo Wheel",
+        "Dimmer",
+        "Strobe",
+        "Program",
+        "Program Speed / Mic Sensitivity"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      159,
+      265,
+      147
+    ],
+    "weight": 2.6,
+    "power": 40,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "12 W CREE LED",
+      "lumens": 428
+    },
+    "lens": {
+      "degrees": [
+        13,
+        13
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://adamhall.s3.amazonaws.com/media/MARKEN/CAMEO/CLNS120/CLNS120_Cameo_Bedienungsanleitung_EN_DE_FR_ES_PL_IT.PDF"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=zwyYO-s_3PI",
+      "https://www.youtube.com/watch?v=_FvgGrI6pe4&t=1m16s"
+    ]
+  },
   "source": "ofl"
 }

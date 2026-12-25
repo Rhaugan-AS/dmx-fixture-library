@@ -5,12 +5,62 @@
   "modes": [
     {
       "name": "Basic",
-      "channels": 9
+      "channels": 9,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Dimming / Strobe",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Pan/Tilt speed",
+        "Reset"
+      ]
     },
     {
       "name": "Advanced",
-      "channels": 14
+      "channels": 14,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt speed",
+        "Dimming / Strobe",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Color Choose",
+        "Color Speed",
+        "Auto",
+        "Reset"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      175,
+      235,
+      175
+    ],
+    "weight": 3.5,
+    "power": 100,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 4000,
+      "lumens": 3920
+    },
+    "lens": {
+      "degrees": [
+        36,
+        36
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 180
+  },
   "source": "qlcplus"
 }

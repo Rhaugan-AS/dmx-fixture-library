@@ -5,12 +5,42 @@
   "modes": [
     {
       "name": "1-CH Mode",
-      "channels": 1
+      "channels": 1,
+      "channelNames": [
+        "Show Modes"
+      ]
     },
     {
       "name": "6-CH Mode",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "Dimmer / Strobe (Mirror 1)",
+        "Colors (Mirror 1)",
+        "Barrel Rotation (Mirror 1)",
+        "Dimmer / Strobe (Mirror 2)",
+        "Colors (Mirror 2)",
+        "Barrel Rotation (Mirror 2)"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      478,
+      134,
+      195
+    ],
+    "weight": 4.5,
+    "power": 40,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        150,
+        150
+      ]
+    }
+  },
   "source": "qlcplus"
 }

@@ -5,16 +5,69 @@
   "modes": [
     {
       "name": "12 Channel",
-      "channels": 12
+      "channels": 12,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "White",
+        "Purple",
+        "Strobe",
+        "Color",
+        "Auto",
+        "Auto Speed / Sound Sensivity",
+        "Dimmer Mode"
+      ]
     },
     {
       "name": "8 Channel",
-      "channels": 8
+      "channels": 8,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "White",
+        "Purple",
+        "Strobe"
+      ]
     },
     {
       "name": "6 Channel",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "White",
+        "Purple"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      138,
+      184,
+      145
+    ],
+    "weight": 3.4,
+    "power": 45,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 10000,
+      "lumens": 810
+    },
+    "lens": {
+      "degrees": [
+        25,
+        25
+      ]
+    }
+  },
   "source": "qlcplus"
 }

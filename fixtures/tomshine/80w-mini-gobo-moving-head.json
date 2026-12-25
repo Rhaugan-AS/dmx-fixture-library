@@ -5,16 +5,74 @@
   "modes": [
     {
       "name": "11ch",
-      "channels": 11
+      "channels": 11,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt Speed",
+        "Dimmer",
+        "Strobe",
+        "Color Wheel",
+        "Gobo Wheel",
+        "Sound Mode",
+        "Reset"
+      ]
     },
     {
       "name": "9ch (2022)",
-      "channels": 9
+      "channels": 9,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Color Wheel",
+        "Gobo Wheel",
+        "Strobe",
+        "Dimmer",
+        "Pan/Tilt Speed",
+        "Function",
+        "Dimmer Curve"
+      ]
     },
     {
       "name": "11ch (2022)",
-      "channels": 11
+      "channels": 11,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Color Wheel",
+        "Gobo Wheel",
+        "Strobe",
+        "Dimmer",
+        "Pan/Tilt Speed",
+        "Function",
+        "Dimmer Curve"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      200,
+      260,
+      147
+    ],
+    "weight": 3.1,
+    "power": 80,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    }
+  },
+  "links": {
+    "manual": [
+      "https://m.media-amazon.com/images/I/91yl8pOcIML.pdf"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=e8dZjDtsZp4"
+    ]
+  },
   "source": "ofl"
 }

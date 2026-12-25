@@ -5,12 +5,72 @@
   "modes": [
     {
       "name": "17-channel",
-      "channels": 17
+      "channels": 17,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Pan - Tilt Time",
+        "Colour Wheel",
+        "Strobe effect",
+        "Dimmer",
+        "Gobos",
+        "Frost",
+        "Reset",
+        "Focus",
+        "Lamp Control",
+        "Prism",
+        "Prism Rotation",
+        "Prism zoom",
+        "Without function"
+      ]
     },
     {
       "name": "16-channel",
-      "channels": 16
+      "channels": 16,
+      "channelNames": [
+        "Colour Wheel",
+        "Strobe effect",
+        "Dimmer",
+        "Gobos",
+        "Prism",
+        "Prism Rotation",
+        "Prism zoom",
+        "Frost",
+        "Focus",
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Without function",
+        "Reset",
+        "Lamp Control"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      390,
+      485,
+      330
+    ],
+    "weight": 19,
+    "power": 230,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "MSD 200W",
+      "colorTemperature": 8000,
+      "lumens": 7950
+    },
+    "lens": {
+      "degrees": [
+        3.8,
+        3.8
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 270
+  },
   "source": "qlcplus"
 }

@@ -5,8 +5,33 @@
   "modes": [
     {
       "name": "3 Channel aaa",
-      "channels": 3
+      "channels": 3,
+      "channelNames": [
+        "Dimmer",
+        "Effect",
+        "Colour"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      226,
+      191,
+      279
+    ],
+    "weight": 4,
+    "power": 80,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 6500
+    },
+    "lens": {
+      "degrees": [
+        34,
+        60
+      ]
+    }
+  },
   "source": "qlcplus"
 }

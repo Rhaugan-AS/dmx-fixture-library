@@ -5,12 +5,123 @@
   "modes": [
     {
       "name": "Standard",
-      "channels": 40
+      "channels": 40,
+      "channelNames": [
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "CTO",
+        "Color Wheel",
+        "Stopper / Strobe",
+        "Dimmer",
+        "Dimmer Fine",
+        "Iris",
+        "Animation Disc Insertion",
+        "Animation Disc Rotation",
+        "Rotating Gobo Change",
+        "Gobo Rotation",
+        "Fine Gobo Rotation",
+        "Prism Insertion",
+        "Prism Rotation",
+        "Light Frost",
+        "Blade 1A",
+        "Blade 1B",
+        "Blade 2A",
+        "Blade 2B",
+        "Blade 3A",
+        "Blade 3B",
+        "Blade 4A",
+        "Blade 4B",
+        "Framing Rotation",
+        "Focus",
+        "Focus Fine",
+        "Zoom",
+        "Autofocus Distance",
+        "Autofocus Adjustment",
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Function",
+        "Reset",
+        "Lamp Control",
+        "Heavy Frost",
+        "Uniform Beam Field"
+      ]
     },
     {
       "name": "Vector",
-      "channels": 44
+      "channels": 44,
+      "channelNames": [
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "CTO",
+        "Color Wheel",
+        "Stopper / Strobe",
+        "Dimmer",
+        "Dimmer Fine",
+        "Iris",
+        "Animation Disc Insertion",
+        "Animation Disc Rotation",
+        "Rotating Gobo Change",
+        "Gobo Rotation",
+        "Fine Gobo Rotation",
+        "Prism Insertion",
+        "Prism Rotation",
+        "Light Frost",
+        "Blade 1A",
+        "Blade 1B",
+        "Blade 2A",
+        "Blade 2B",
+        "Blade 3A",
+        "Blade 3B",
+        "Blade 4A",
+        "Blade 4B",
+        "Framing Rotation",
+        "Focus",
+        "Focus Fine",
+        "Zoom",
+        "Autofocus Distance",
+        "Autofocus Adjustment",
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Function",
+        "Reset",
+        "Lamp Control",
+        "Heavy Frost",
+        "Uniform Beam Field",
+        "Pan-Tilt Time",
+        "Color Time",
+        "Beam Time",
+        "Rotating Gobo Time"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      360,
+      803,
+      410
+    ],
+    "weight": 45.6,
+    "power": 1200,
+    "dmxConnector": "5-pin",
+    "bulb": {
+      "type": "OSRAM Lok-it! HTI 1400/PS",
+      "colorTemperature": 6000,
+      "lumens": 120000
+    },
+    "lens": {
+      "degrees": [
+        5,
+        55
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 270
+  },
   "source": "qlcplus"
 }

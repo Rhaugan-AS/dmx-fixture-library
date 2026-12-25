@@ -5,8 +5,38 @@
   "modes": [
     {
       "name": "Normal",
-      "channels": 13
+      "channels": 13,
+      "channelNames": [
+        "Modes",
+        "Effect Modes",
+        "Colours",
+        "Pattern Selection",
+        "Y-Movement",
+        "X-Movement",
+        "X-Axis-Rotation",
+        "Y-Axis-Rotation",
+        "Circle Rotation",
+        "Zoom",
+        "Pattern Size/Zoom",
+        "Dot Effect",
+        "Drawing"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      190,
+      160,
+      270
+    ],
+    "weight": 4.3,
+    "power": 50,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "panMax": 90,
+    "tiltMax": 90
+  },
   "source": "qlcplus"
 }

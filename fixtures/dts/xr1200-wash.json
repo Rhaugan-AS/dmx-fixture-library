@@ -5,12 +5,70 @@
   "modes": [
     {
       "name": "Fresnel",
-      "channels": 16
+      "channels": 16,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Movement Speed",
+        "Dimmer",
+        "Shutter",
+        "Color Wheel",
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "Speed CMY / Dimmer",
+        "Macro CMY / Color",
+        "Effects",
+        "Zoom",
+        "Lamp / Reset"
+      ]
     },
     {
       "name": "PC",
-      "channels": 16
+      "channels": 16,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Movement Speed",
+        "Dimmer",
+        "Shutter",
+        "Color Wheel",
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "Speed CMY / Dimmer",
+        "Macro CMY / Color",
+        "Effects",
+        "Zoom",
+        "Lamp / Reset"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      490,
+      685,
+      500
+    ],
+    "weight": 38,
+    "power": 1320,
+    "dmxConnector": "3-pin and 5-pin",
+    "bulb": {
+      "type": "Phililps MSR Gold 1200 Fastfit",
+      "lumens": 50000
+    }
+  },
+  "links": {
+    "manual": [
+      "https://dts-lighting.it/download/xr1200-wash/"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=uu0jVaHAUXU"
+    ]
+  },
   "source": "ofl"
 }

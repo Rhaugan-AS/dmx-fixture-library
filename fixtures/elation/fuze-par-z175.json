@@ -5,52 +5,203 @@
   "modes": [
     {
       "name": "14Ch-RGBW",
-      "channels": 14
+      "channels": 14,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Color presets",
+        "Shuter/Strobe",
+        "Dimmer Intensity",
+        "Dimmer Intensity Fine",
+        "Zoom",
+        "Program Macros",
+        "Program macro speed",
+        "Program Macro Fade",
+        "Dimming Curve Modes",
+        "Special Functions"
+      ]
     },
     {
       "name": "13Ch-sRGBWI",
-      "channels": 13
+      "channels": 13,
+      "channelNames": [
+        "Shuter/Strobe",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Intensity",
+        "Color presets",
+        "Zoom",
+        "Program Macros",
+        "Program macro speed",
+        "Program Macro Fade",
+        "Dimming Curve Modes",
+        "Special Functions"
+      ]
     },
     {
       "name": "11Ch-HSI",
-      "channels": 11
+      "channels": 11,
+      "channelNames": [
+        "Shuter/Strobe",
+        "Hue",
+        "Saturation",
+        "Intensity",
+        "Color presets",
+        "Zoom",
+        "Program Macros",
+        "Program macro speed",
+        "Program Macro Fade",
+        "Dimming Curve Modes",
+        "Special Functions"
+      ]
     },
     {
       "name": "11Ch-16bit",
-      "channels": 11
+      "channels": 11,
+      "channelNames": [
+        "Red",
+        "Red fine",
+        "Green",
+        "Green fine",
+        "Blue",
+        "Blue fine",
+        "White",
+        "White fine",
+        "Zoom",
+        "Zoom fine",
+        "Special Functions"
+      ]
     },
     {
       "name": "10Ch-RGBW",
-      "channels": 10
+      "channels": 10,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Shuter/Strobe",
+        "Dimmer Intensity",
+        "Dimmer Intensity Fine",
+        "Zoom",
+        "Dimming Curve Modes",
+        "Special Functions"
+      ]
     },
     {
       "name": "9Ch-RGBW",
-      "channels": 9
+      "channels": 9,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Shuter/Strobe",
+        "Dimmer Intensity",
+        "Dimmer Intensity Fine",
+        "Zoom",
+        "Special Functions"
+      ]
     },
     {
       "name": "8Ch-RGBW",
-      "channels": 8
+      "channels": 8,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Dimmer Intensity",
+        "Dimmer Intensity Fine",
+        "Zoom",
+        "Special Functions"
+      ]
     },
     {
       "name": "8Ch-sRGBWI",
-      "channels": 8
+      "channels": 8,
+      "channelNames": [
+        "Shuter/Strobe",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Intensity",
+        "Zoom",
+        "Special Functions"
+      ]
     },
     {
       "name": "7Ch-RGBW",
-      "channels": 7
+      "channels": 7,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Dimmer Intensity",
+        "Zoom",
+        "Special Functions"
+      ]
     },
     {
       "name": "6Ch-HSI",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "Hue",
+        "Saturation",
+        "Intensity",
+        "Zoom",
+        "Dimming Curve Modes",
+        "Special Functions"
+      ]
     },
     {
       "name": "5Ch-HSI",
-      "channels": 5
+      "channels": 5,
+      "channelNames": [
+        "Hue",
+        "Saturation",
+        "Intensity",
+        "Zoom",
+        "Special Functions"
+      ]
     },
     {
       "name": "4Ch-RGBW",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      411,
+      430,
+      462
+    ],
+    "weight": 9.07,
+    "power": 200,
+    "dmxConnector": "5-pin",
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 6500,
+      "lumens": 15026
+    },
+    "lens": {
+      "degrees": [
+        8,
+        35
+      ]
+    }
+  },
   "source": "qlcplus"
 }

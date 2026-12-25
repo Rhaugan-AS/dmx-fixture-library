@@ -5,8 +5,46 @@
   "modes": [
     {
       "name": "8ch",
-      "channels": 8
+      "channels": 8,
+      "channelNames": [
+        "Fog",
+        "Red",
+        "Green",
+        "Blue",
+        "Color Mixing",
+        "Auto Speed",
+        "Strobe",
+        "Dimmer"
+      ]
     }
+  ],
+  "physical": {
+    "dimensions": [
+      375,
+      250,
+      510
+    ],
+    "weight": 9.6,
+    "power": 1500,
+    "dmxConnector": "3-pin and 5-pin",
+    "bulb": {
+      "type": "21× 3W LEDs (7× red, 7× green, 7× blue)"
+    }
+  },
+  "links": {
+    "manual": [
+      "https://www.chauvetdj.com/wp-content/uploads/2015/12/GeyserRGB_UM_Rev8_WO-1.pdf"
+    ],
+    "productPage": [
+      "https://www.chauvetdj.com/products/geyser-rgb/"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=hQXFyo28Ndc",
+      "https://www.youtube.com/watch?v=pq10ol45HNE"
+    ]
+  },
+  "images": [
+    "https://www.chauvetdj.com/wp-content/uploads/2015/12/geyser-rgb-cat.jpg"
   ],
   "source": "ofl"
 }

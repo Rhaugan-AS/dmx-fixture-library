@@ -5,20 +5,102 @@
   "modes": [
     {
       "name": "4 Channel",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Zoom",
+        "Master dimmer"
+      ]
     },
     {
       "name": "9 Channel",
-      "channels": 9
+      "channels": 9,
+      "channelNames": [
+        "Pan",
+        "Pan (fine)",
+        "Tilt",
+        "Tilt (fine)",
+        "Motor speed",
+        "Zoom",
+        "Master dimmer",
+        "Function",
+        "Speed / Sensitivity"
+      ]
     },
     {
       "name": "14 Channel",
-      "channels": 14
+      "channels": 14,
+      "channelNames": [
+        "Pan",
+        "Pan (fine)",
+        "Tilt",
+        "Tilt (fine)",
+        "Motor speed",
+        "Zoom",
+        "Master dimmer",
+        "Strobe",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Function",
+        "Speed / Sensitivity"
+      ]
     },
     {
       "name": "26 Channel",
-      "channels": 26
+      "channels": 26,
+      "channelNames": [
+        "Pan",
+        "Pan (fine)",
+        "Tilt",
+        "Tilt (fine)",
+        "Motor speed",
+        "Zoom",
+        "Master dimmer",
+        "Strobe",
+        "LED 1 Red",
+        "LED 1 Green",
+        "LED 1 Blue",
+        "LED 1 White",
+        "LED 2 Red",
+        "LED 2 Green",
+        "LED 2 Blue",
+        "LED 2 White",
+        "LED 3 Red",
+        "LED 3 Green",
+        "LED 3 Blue",
+        "LED 3 White",
+        "LED 4 Red",
+        "LED 4 Green",
+        "LED 4 Blue",
+        "LED 4 White",
+        "Function",
+        "Speed / Sensitivity"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      174,
+      247,
+      147
+    ],
+    "weight": 3.2,
+    "power": 67,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        10,
+        60
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 180
+  },
   "source": "qlcplus"
 }

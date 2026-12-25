@@ -5,8 +5,29 @@
   "modes": [
     {
       "name": "Alm",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Patterne/Chase",
+        "Strobe"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      117,
+      140,
+      420
+    ],
+    "weight": 3,
+    "power": 40,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "panMax": 180,
+    "tiltMax": 45
+  },
   "source": "qlcplus"
 }

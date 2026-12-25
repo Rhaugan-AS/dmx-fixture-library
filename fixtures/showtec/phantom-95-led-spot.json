@@ -5,12 +5,63 @@
   "modes": [
     {
       "name": "15 Channels",
-      "channels": 15
+      "channels": 15,
+      "channelNames": [
+        "Horizontal Movement (Pan)",
+        "Vertical Movement (Tilt)",
+        "Pan Fine 16-bit",
+        "Tilt Fine 16-bit",
+        "Pan/Tilt Speed",
+        "Color wheel",
+        "Shutter/Strobe (Dimmer Must be Open)",
+        "Dimmer",
+        "Rotating Gobo-wheel + Gobo Shake",
+        "Gobo Rotation",
+        "Channel Functions",
+        "Built-in Programs + Sound-controlled Pro",
+        "Prism",
+        "Focus",
+        "Zoom"
+      ]
     },
     {
       "name": "9 Channels",
-      "channels": 9
+      "channels": 9,
+      "channelNames": [
+        "Horizontal Movement (Pan)",
+        "Vertical Movement (Tilt)",
+        "Color wheel",
+        "Shutter/Strobe (Dimmer Must be Open)",
+        "Rotating Gobo-wheel + Gobo Shake",
+        "Gobo Rotation",
+        "Prism",
+        "Focus",
+        "Zoom"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      250,
+      480,
+      335
+    ],
+    "weight": 12.64,
+    "power": 253,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 6500,
+      "lumens": 1868
+    },
+    "lens": {
+      "degrees": [
+        9,
+        16.5
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 270
+  },
   "source": "qlcplus"
 }

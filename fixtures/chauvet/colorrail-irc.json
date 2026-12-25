@@ -5,28 +5,110 @@
   "modes": [
     {
       "name": "26 Channel",
-      "channels": 26
+      "channels": 26,
+      "channelNames": [
+        "Master Dimmer",
+        "Red (section 1)",
+        "Green (section 1)",
+        "Blue (section 1)",
+        "Red (section 2)",
+        "Green (section 2)",
+        "Blue (section 2)",
+        "Red (section 3)",
+        "Green (section 3)",
+        "Blue (section 3)",
+        "Red (section 4)",
+        "Green (section 4)",
+        "Blue (section 4)",
+        "Red (section 5)",
+        "Green (section 5)",
+        "Blue (section 5)",
+        "Red (section 6)",
+        "Green (section 6)",
+        "Blue (section 6)",
+        "Red (section 7)",
+        "Green (section 7)",
+        "Blue (section 7)",
+        "Red (section 8)",
+        "Green (section 8)",
+        "Blue (section 8)",
+        "Strobe"
+      ]
     },
     {
       "name": "14 Channel",
-      "channels": 14
+      "channels": 14,
+      "channelNames": [
+        "Master Dimmer",
+        "Red (section 1)",
+        "Green (section 1)",
+        "Blue (section 1)",
+        "Red (section 2)",
+        "Green (section 2)",
+        "Blue (section 2)",
+        "Red (section 3)",
+        "Green (section 3)",
+        "Blue (section 3)",
+        "Red (section 4)",
+        "Green (section 4)",
+        "Blue (section 4)",
+        "Strobe"
+      ]
     },
     {
       "name": "7 Channel",
-      "channels": 7
+      "channels": 7,
+      "channelNames": [
+        "Master Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "Color Macro",
+        "Auto Program Speed (When CH.5 is between",
+        "Strobe"
+      ]
     },
     {
       "name": "4 Channel",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "Master Dimmer",
+        "Red",
+        "Green",
+        "Blue"
+      ]
     },
     {
       "name": "3 Channel",
-      "channels": 3
+      "channels": 3,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue"
+      ]
     },
     {
       "name": "2 Channel",
-      "channels": 2
+      "channels": 2,
+      "channelNames": [
+        "Color Macro",
+        "Auto Program Speed (When CH.1 is between"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      1062,
+      90,
+      88
+    ],
+    "weight": 2.8,
+    "power": 52,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "lumens": 1043
+    }
+  },
   "source": "qlcplus"
 }

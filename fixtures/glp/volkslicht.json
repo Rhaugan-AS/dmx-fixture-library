@@ -5,8 +5,44 @@
   "modes": [
     {
       "name": "Normal",
-      "channels": 13
+      "channels": 13,
+      "channelNames": [
+        "Pan coarse",
+        "Pan fine",
+        "Tilt coarse",
+        "Tilt fine",
+        "Colour",
+        "Red coarse",
+        "Green coarse",
+        "Blue coarse",
+        "Shutter",
+        "Dimmer coarse",
+        "Special",
+        "Movement",
+        "Movement speed"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      285,
+      356,
+      242
+    ],
+    "weight": 7.8,
+    "power": 180,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        10,
+        10
+      ]
+    },
+    "panMax": 660,
+    "tiltMax": 300
+  },
   "source": "qlcplus"
 }

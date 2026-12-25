@@ -5,12 +5,41 @@
   "modes": [
     {
       "name": "8 Channel",
-      "channels": 8
+      "channels": 8,
+      "channelNames": [
+        "Master dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "UV",
+        "Strobe",
+        "Function Choice",
+        "Function Speed"
+      ]
     },
     {
       "name": "4 Channel",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "UV"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      276,
+      266,
+      120
+    ],
+    "weight": 2.98,
+    "power": 200,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    }
+  },
   "source": "qlcplus"
 }

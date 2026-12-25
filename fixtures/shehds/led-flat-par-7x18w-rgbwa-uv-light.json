@@ -5,16 +5,69 @@
   "modes": [
     {
       "name": "6ch",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber",
+        "Violet"
+      ]
     },
     {
       "name": "9ch",
-      "channels": 9
+      "channels": 9,
+      "channelNames": [
+        "Master dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber",
+        "Violet",
+        "Function",
+        "Function Speed / Color Presets"
+      ]
     },
     {
       "name": "10ch",
-      "channels": 10
+      "channels": 10,
+      "channelNames": [
+        "Master dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber",
+        "Violet",
+        "Strobe",
+        "Function",
+        "Function Speed / Color Presets"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      176,
+      178,
+      113
+    ],
+    "weight": 0.9,
+    "power": 126,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    }
+  },
+  "links": {
+    "manual": [
+      "https://web.archive.org/web/20221023054132/https://www.shehds.com/u_file/1907/file/45918ab3df.pdf",
+      "https://github.com/user-attachments/files/19477036/SHEHDS.LED.Flat.Par.7x18W.RGBWA%2BUV.Light.pdf"
+    ],
+    "productPage": [
+      "https://shehds.com/products/led-flat-par-7x12w-7x18w-rgbwauv-lighting"
+    ]
+  },
   "source": "ofl"
 }

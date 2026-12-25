@@ -5,16 +5,55 @@
   "modes": [
     {
       "name": "3 Channel",
-      "channels": 3
+      "channels": 3,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue"
+      ]
     },
     {
       "name": "4 Channel",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Control for 4 channel mode"
+      ]
     },
     {
       "name": "6 Channel",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "Master dimmer",
+        "Strobe",
+        "Effect",
+        "Red",
+        "Green",
+        "Blue"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      202,
+      120,
+      224
+    ],
+    "weight": 2,
+    "power": 40,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "name": "Fresnel",
+      "degrees": [
+        15,
+        100
+      ]
+    }
+  },
   "source": "qlcplus"
 }

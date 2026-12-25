@@ -5,8 +5,67 @@
   "modes": [
     {
       "name": "Extended",
-      "channels": 33
+      "channels": 33,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Speed Pan/Tilt movement",
+        "Pan Motor continuous rotation",
+        "Tilt Motor continuous rotation",
+        "Shutter, strobe",
+        "Dimmer intensity",
+        "Fine Dimmer intensity",
+        "Focus",
+        "Focus Fine",
+        "Color Wheel",
+        "Color Wheel Fine",
+        "Cyan Color",
+        "Cyan Color Fine",
+        "Magenta Color",
+        "Magenta Color Fine",
+        "Yellow Color",
+        "Yellow Color Fine",
+        "Blanking Zone Number (different zone)",
+        "Blanking Zone Settings (4 points)",
+        "Reserved",
+        "Fixed Gobo",
+        "Prism1",
+        "Rotating prism index, rotating prism rot",
+        "Rotating prism indexing Fine 1",
+        "Prism 2",
+        "Rotating prism index, rotating prism rot",
+        "Rotating prism indexing Fine 2",
+        "Frost1",
+        "Frost2",
+        "Control, reset, internal programs"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      265,
+      430,
+      265
+    ],
+    "weight": 14.5,
+    "power": 200,
+    "dmxConnector": "5-pin",
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 9000,
+      "lumens": 400000
+    },
+    "lens": {
+      "name": "PC",
+      "degrees": [
+        1,
+        1
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 270
+  },
   "source": "qlcplus"
 }

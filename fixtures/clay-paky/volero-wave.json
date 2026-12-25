@@ -5,20 +5,158 @@
   "modes": [
     {
       "name": "Standard",
-      "channels": 23
+      "channels": 23,
+      "channelNames": [
+        "Red",
+        "Red fine",
+        "Green",
+        "Green fine",
+        "Blue",
+        "Blue fine",
+        "White",
+        "White fine",
+        "CTO Calibrated White mode",
+        "Color macro",
+        "Strobe",
+        "Dimmer",
+        "Dimmer fine",
+        "Tilt 1",
+        "Tilt 2",
+        "Tilt 3",
+        "Tilt 4",
+        "Tilt 5",
+        "Tilt 6",
+        "Tilt 7",
+        "Tilt 8",
+        "Function",
+        "Reset"
+      ]
     },
     {
       "name": "Shape",
-      "channels": 29
+      "channels": 29,
+      "channelNames": [
+        "Red",
+        "Red fine",
+        "Green",
+        "Green fine",
+        "Blue",
+        "Blue fine",
+        "White",
+        "White fine",
+        "CTO Calibrated White mode",
+        "Color macro",
+        "Strobe",
+        "Dimmer",
+        "Dimmer fine",
+        "Tilt 1",
+        "Tilt 2",
+        "Tilt 3",
+        "Tilt 4",
+        "Tilt 5",
+        "Tilt 6",
+        "Tilt 7",
+        "Tilt 8",
+        "Function",
+        "Reset",
+        "Pixel Macro",
+        "Pixel speed",
+        "Pixel offset",
+        "Mirror Macro",
+        "Mirror speed",
+        "Mirror offset"
+      ]
     },
     {
       "name": "Pixel RGB",
-      "channels": 24
+      "channels": 24,
+      "channelNames": [
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "Red 2",
+        "Green 2",
+        "Blue 2",
+        "Red 3",
+        "Green 3",
+        "Blue 3",
+        "Red 4",
+        "Green 4",
+        "Blue 4",
+        "Red 5",
+        "Green 5",
+        "Blue 5",
+        "Red 6",
+        "Green 6",
+        "Blue 6",
+        "Red 7",
+        "Green 7",
+        "Blue 7",
+        "Red 8",
+        "Green 8",
+        "Blue 8"
+      ]
     },
     {
       "name": "Pixel RGBW",
-      "channels": 32
+      "channels": 32,
+      "channelNames": [
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "White 1",
+        "Red 2",
+        "Green 2",
+        "Blue 2",
+        "White 2",
+        "Red 3",
+        "Green 3",
+        "Blue 3",
+        "White 3",
+        "Red 4",
+        "Green 4",
+        "Blue 4",
+        "White 4",
+        "Red 5",
+        "Green 5",
+        "Blue 5",
+        "White 5",
+        "Red 6",
+        "Green 6",
+        "Blue 6",
+        "White 6",
+        "Red 7",
+        "Green 7",
+        "Blue 7",
+        "White 7",
+        "Red 8",
+        "Green 8",
+        "Blue 8",
+        "White 8"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      1000,
+      329,
+      182
+    ],
+    "weight": 20.8,
+    "power": 320,
+    "dmxConnector": "5-pin",
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 8600,
+      "lumens": 2386
+    },
+    "lens": {
+      "degrees": [
+        2.9,
+        2.9
+      ]
+    },
+    "tiltMax": 220
+  },
   "source": "qlcplus"
 }

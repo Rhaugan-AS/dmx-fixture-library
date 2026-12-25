@@ -5,8 +5,38 @@
   "modes": [
     {
       "name": "7ch",
-      "channels": 7
+      "channels": 7,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Macro",
+        "Speed / Strobe",
+        "Mode",
+        "Dimmer"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      225,
+      270,
+      190
+    ],
+    "weight": 1.2,
+    "power": 15,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "151× 10mm LEDs (50× red, 50× green, 51×"
+    }
+  },
+  "links": {
+    "manual": [
+      "https://images.static-thomann.de/pics/atg/atgdata/document/manual/115012_c_115012_115025_215918_115048_215926_115050_v3_en_online.pdf"
+    ],
+    "productPage": [
+      "https://www.thomann.de/intl/stairville_led_par_56_10_mm_black_rgb.htm"
+    ]
+  },
   "source": "ofl"
 }

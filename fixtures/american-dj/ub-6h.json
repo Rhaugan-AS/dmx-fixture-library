@@ -5,20 +5,87 @@
   "modes": [
     {
       "name": "6 channel",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber",
+        "UV"
+      ]
     },
     {
       "name": "10 channel",
-      "channels": 10
+      "channels": 10,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber",
+        "UV",
+        "Colour macros",
+        "Strobe",
+        "Master Dimmer",
+        "Dimmer curves"
+      ]
     },
     {
       "name": "18 channel",
-      "channels": 18
+      "channels": 18,
+      "channelNames": [
+        "Red Head 1",
+        "Green Head 1",
+        "Blue Head 1",
+        "White Head 1",
+        "Amber Head 1",
+        "UV Head 1",
+        "Red Head 2",
+        "Green Head 2",
+        "Blue Head 2",
+        "White Head 2",
+        "Amber Head 2",
+        "UV Head 2",
+        "Red Head 3",
+        "Green Head 3",
+        "Blue Head 3",
+        "White Head 3",
+        "Amber Head 3",
+        "UV Head 3"
+      ]
     },
     {
       "name": "12 channel",
-      "channels": 12
+      "channels": 12,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber",
+        "UV",
+        "Colour macros",
+        "Programs",
+        "Program Speed",
+        "Strobe",
+        "Master Dimmer",
+        "Dimmer curves"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      560,
+      63,
+      90
+    ],
+    "weight": 1.6,
+    "power": 30,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    }
+  },
   "source": "qlcplus"
 }

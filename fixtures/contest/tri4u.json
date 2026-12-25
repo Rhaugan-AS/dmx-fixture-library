@@ -5,36 +5,128 @@
   "modes": [
     {
       "name": "2 Ch Mode",
-      "channels": 2
+      "channels": 2,
+      "channelNames": [
+        "Mode",
+        "Dimmer / Speed / Audio"
+      ]
     },
     {
       "name": "3 Ch Mode",
-      "channels": 3
+      "channels": 3,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue"
+      ]
     },
     {
       "name": "4 Ch mode",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Dimmer & Strobe"
+      ]
     },
     {
       "name": "5 Ch mode",
-      "channels": 5
+      "channels": 5,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Dimmer",
+        "Strobe"
+      ]
     },
     {
       "name": "6 Ch mode",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "Red (ch 6 < 11)",
+        "Green (ch 6 < 11)",
+        "Blue (ch 6 < 11)",
+        "Dim (ch 6 <= 10) / Dim & Speed (ch 6 > 1",
+        "Strobe (6 ch)",
+        "Mode"
+      ]
     },
     {
       "name": "12 Ch mode",
-      "channels": 12
+      "channels": 12,
+      "channelNames": [
+        "Red #1",
+        "Green #1",
+        "Blue #1",
+        "Red #2",
+        "Green #2",
+        "Blue #2",
+        "Red #3",
+        "Green #3",
+        "Blue #3",
+        "Red #4",
+        "Green #4",
+        "Blue #4"
+      ]
     },
     {
       "name": "15 Ch mode",
-      "channels": 15
+      "channels": 15,
+      "channelNames": [
+        "Red #1",
+        "Green #1",
+        "Blue #1",
+        "Red #2",
+        "Green #2",
+        "Blue #2",
+        "Red #3",
+        "Green #3",
+        "Blue #3",
+        "Red #4",
+        "Green #4",
+        "Blue #4",
+        "Dimmer & Strobe",
+        "Mode",
+        "Speed / Audio"
+      ]
     },
     {
       "name": "16 Ch mode",
-      "channels": 16
+      "channels": 16,
+      "channelNames": [
+        "Red #1",
+        "Green #1",
+        "Blue #1",
+        "Dimmer & Strobe #1",
+        "Red #2",
+        "Green #2",
+        "Blue #2",
+        "Dimmer & Strobe #2",
+        "Red #3",
+        "Green #3",
+        "Blue #3",
+        "Dimmer & Strobe #3",
+        "Red #4",
+        "Green #4",
+        "Blue #4",
+        "Dimmer & Strobe #4"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      375,
+      160,
+      60
+    ],
+    "weight": 2.5,
+    "power": 50,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    }
+  },
   "source": "qlcplus"
 }

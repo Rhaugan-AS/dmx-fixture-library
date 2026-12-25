@@ -5,12 +5,66 @@
   "modes": [
     {
       "name": "9ch",
-      "channels": 9
+      "channels": 9,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Color Wheel",
+        "Gobo Wheel",
+        "Shutter/Strobe",
+        "Dimmer",
+        "Pan/Tilt Speed",
+        "Blackout/Reset",
+        "Dimmer Curves"
+      ]
     },
     {
       "name": "11ch",
-      "channels": 11
+      "channels": 11,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Color Wheel",
+        "Gobo Wheel",
+        "Shutter/Strobe",
+        "Dimmer",
+        "Pan/Tilt Speed",
+        "Blackout/Reset",
+        "Dimmer Curves"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      159,
+      147,
+      265
+    ],
+    "weight": 3,
+    "power": 27,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "1× 12W White LED"
+    },
+    "lens": {
+      "degrees": [
+        13,
+        13
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://d295jznhem2tn9.cloudfront.net/ItemRelatedFiles/6902/inno_pocket_spot.pdf"
+    ],
+    "productPage": [
+      "https://www.adj.com/products/inno-pocket-spot"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=eLkPO3C_jVQ"
+    ]
+  },
   "source": "ofl"
 }

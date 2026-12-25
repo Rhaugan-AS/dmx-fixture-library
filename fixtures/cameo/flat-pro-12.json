@@ -5,24 +5,74 @@
   "modes": [
     {
       "name": "2 Channel Macro",
-      "channels": 2
+      "channels": 2,
+      "channelNames": [
+        "Master Dimmer",
+        "Colour Macros"
+      ]
     },
     {
       "name": "3 Channel Macro",
-      "channels": 3
+      "channels": 3,
+      "channelNames": [
+        "Master Dimmer",
+        "Stroboscobe",
+        "Colour Macros"
+      ]
     },
     {
       "name": "3 Channel RGB",
-      "channels": 3
+      "channels": 3,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue"
+      ]
     },
     {
       "name": "5 Channel RGBWA",
-      "channels": 5
+      "channels": 5,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber"
+      ]
     },
     {
       "name": "8 Channel",
-      "channels": 8
+      "channels": 8,
+      "channelNames": [
+        "Master Dimmer",
+        "Stroboscobe",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber",
+        "Colour Macros"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      230,
+      230,
+      135
+    ],
+    "weight": 5,
+    "power": 140,
+    "dmxConnector": "3-pin and 5-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        30,
+        30
+      ]
+    }
+  },
   "source": "qlcplus"
 }

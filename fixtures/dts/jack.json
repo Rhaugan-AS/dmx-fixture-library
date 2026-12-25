@@ -5,12 +5,81 @@
   "modes": [
     {
       "name": "25 Channel",
-      "channels": 25
+      "channels": 25,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Pan/Tilt speed",
+        "Pan Far",
+        "Dimmer",
+        "Shutter",
+        "Colour",
+        "Colour Mode",
+        "Gobo",
+        "Gobo Mode",
+        "Gobo Rotation",
+        "Gobo Index Fine",
+        "Gobo Shake",
+        "Fixed Gobo",
+        "Fixed Gobo Shake",
+        "Iris",
+        "Macros",
+        "Macros Mode",
+        "Prism",
+        "Focus",
+        "Focus Fine",
+        "Zoom",
+        "Reset + Lamp"
+      ]
     },
     {
       "name": "17 Channel",
-      "channels": 17
+      "channels": 17,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Pan/Tilt speed",
+        "Pan Far",
+        "Dimmer",
+        "Shutter",
+        "Colour",
+        "Gobo",
+        "Gobo Rotation",
+        "Fixed Gobo",
+        "Iris",
+        "Prism",
+        "Focus",
+        "Zoom",
+        "Reset + Lamp"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      370,
+      560,
+      350
+    ],
+    "weight": 12,
+    "power": 230,
+    "dmxConnector": "3-pin and 5-pin",
+    "bulb": {
+      "type": "MSD 200W",
+      "colorTemperature": 8000,
+      "lumens": 7950
+    },
+    "lens": {
+      "degrees": [
+        2,
+        46
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 270
+  },
   "source": "qlcplus"
 }

@@ -5,8 +5,37 @@
   "modes": [
     {
       "name": "DMX",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "Color Wheel",
+        "Gobo Wheel",
+        "Shutter / Strobe",
+        "Pan",
+        "Tilt",
+        "Dimmer"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      546,
+      267,
+      203
+    ],
+    "weight": 8.2,
+    "power": 250,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "EL C 24V 250W (Halogen)"
+    }
+  },
+  "links": {
+    "manual": [
+      "https://web.archive.org/web/20120510033723/http://www.visualeffectsinc.com/visualeffectsweb/products/manuals/novascan250_1.html"
+    ],
+    "productPage": [
+      "https://web.archive.org/web/20120418190450/http://www.visualeffectsinc.com/visualeffectsweb/products/annex/v250_1_nova.html"
+    ]
+  },
   "source": "ofl"
 }

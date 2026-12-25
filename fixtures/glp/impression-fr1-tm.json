@@ -5,8 +5,47 @@
   "modes": [
     {
       "name": "8 Channel",
-      "channels": 16
+      "channels": 16,
+      "channelNames": [
+        "Pan Coarse",
+        "Pan Fine",
+        "Tilt coarse",
+        "Tilt fine",
+        "Color Presets (virtual color wheel)",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Shutter/ Strobe",
+        "Dimmer coarse",
+        "Dimmer fine",
+        "CTC",
+        "Settings",
+        "Zoom",
+        "Endless pan rotation"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      190,
+      264,
+      140
+    ],
+    "weight": 4,
+    "power": 85,
+    "dmxConnector": "5-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        3.7,
+        35
+      ]
+    },
+    "panMax": 629,
+    "tiltMax": 210
+  },
   "source": "qlcplus"
 }

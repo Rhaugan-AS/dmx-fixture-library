@@ -5,12 +5,49 @@
   "modes": [
     {
       "name": "4 Channel",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Strobe"
+      ]
     },
     {
       "name": "10 Channel",
-      "channels": 10
+      "channels": 10,
+      "channelNames": [
+        "Master dimmer",
+        "Strobe (with Sound Active)",
+        "LED 1 Red",
+        "LED 1 Green",
+        "LED 1 Blue",
+        "LED 2 Red",
+        "LED 2 Green",
+        "LED 2 Blue",
+        "Mode",
+        "Speed"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      240,
+      108,
+      150
+    ],
+    "weight": 2.2,
+    "power": 24,
+    "dmxConnector": "5-pin",
+    "bulb": {
+      "type": "COB LED"
+    },
+    "lens": {
+      "degrees": [
+        42,
+        42
+      ]
+    }
+  },
   "source": "qlcplus"
 }

@@ -5,20 +5,100 @@
   "modes": [
     {
       "name": "Standard 16bit",
-      "channels": 12
+      "channels": 12,
+      "channelNames": [
+        "Dimmer",
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Blue",
+        "Amber",
+        "Magenta",
+        "Color Wheel",
+        "Diffusion",
+        "Strobe",
+        "Control"
+      ]
     },
     {
       "name": "Standard 8bit",
-      "channels": 10
+      "channels": 10,
+      "channelNames": [
+        "Dimmer",
+        "Pan",
+        "Tilt",
+        "Blue",
+        "Amber",
+        "Magenta",
+        "Color Wheel",
+        "Diffusion",
+        "Strobe",
+        "Control"
+      ]
     },
     {
       "name": "Enhanced 16bit",
-      "channels": 15
+      "channels": 15,
+      "channelNames": [
+        "Dimmer",
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Blue",
+        "Amber",
+        "Magenta",
+        "Color Wheel",
+        "Diffusion",
+        "Strobe",
+        "Focus Timing",
+        "Color Timing",
+        "Beam Timing",
+        "Control"
+      ]
     },
     {
       "name": "Enhanced 8bit",
-      "channels": 13
+      "channels": 13,
+      "channelNames": [
+        "Dimmer",
+        "Pan",
+        "Tilt",
+        "Blue",
+        "Amber",
+        "Magenta",
+        "Color Wheel",
+        "Diffusion",
+        "Strobe",
+        "Focus Timing",
+        "Color Timing",
+        "Beam Timing",
+        "Control"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      470,
+      645,
+      470
+    ],
+    "weight": 25,
+    "power": 1000,
+    "dmxConnector": "5-pin",
+    "bulb": {
+      "type": "MSR 700W",
+      "colorTemperature": 5600
+    },
+    "lens": {
+      "degrees": [
+        6.5,
+        32.5
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 270
+  },
   "source": "qlcplus"
 }

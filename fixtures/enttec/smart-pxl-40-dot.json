@@ -5,12 +5,45 @@
   "modes": [
     {
       "name": "8-bit - RGB",
-      "channels": 3
+      "channels": 3,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue"
+      ]
     },
     {
       "name": "16-bit - RGB",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "Red",
+        "Red fine",
+        "Green",
+        "Green fine",
+        "Blue",
+        "Blue fine"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      77,
+      57,
+      31
+    ],
+    "weight": 0.07,
+    "power": 2,
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 3000,
+      "lumens": 33
+    },
+    "lens": {
+      "degrees": [
+        180,
+        180
+      ]
+    }
+  },
   "source": "qlcplus"
 }

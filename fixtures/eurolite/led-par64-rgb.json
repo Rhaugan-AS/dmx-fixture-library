@@ -5,8 +5,35 @@
   "modes": [
     {
       "name": "Normal",
-      "channels": 5
+      "channels": 5,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Dimmer",
+        "Strobe"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      265,
+      240,
+      340
+    ],
+    "weight": 2.4,
+    "power": 32,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "lumens": 396
+    },
+    "lens": {
+      "degrees": [
+        36,
+        36
+      ]
+    }
+  },
   "source": "qlcplus"
 }

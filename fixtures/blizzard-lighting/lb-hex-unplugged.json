@@ -5,12 +5,57 @@
   "modes": [
     {
       "name": "8 Channel",
-      "channels": 8
+      "channels": 8,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "UV",
+        "White",
+        "Strobe"
+      ]
     },
     {
       "name": "13 Channel",
-      "channels": 13
+      "channels": 13,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "UV",
+        "White",
+        "Strobe",
+        "Color Macros",
+        "Color Presets",
+        "Auto / Sound Active",
+        "Auto Speed",
+        "Dimming Curves"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      141,
+      211,
+      177
+    ],
+    "weight": 2.2,
+    "power": 21,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "lumens": 4319
+    },
+    "lens": {
+      "degrees": [
+        25,
+        25
+      ]
+    }
+  },
   "source": "qlcplus"
 }

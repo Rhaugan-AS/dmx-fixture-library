@@ -5,8 +5,43 @@
   "modes": [
     {
       "name": "Laserworld RS400G",
-      "channels": 14
+      "channels": 14,
+      "channelNames": [
+        "Control",
+        "Colour",
+        "Pattern group",
+        "Pattern",
+        "Speed",
+        "Rotation",
+        "Dot rotation",
+        "Move",
+        "Extend",
+        "Zoom",
+        "Drawing Speed",
+        "Scan speed",
+        "Colour Speed",
+        "Size"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      550,
+      310,
+      320
+    ],
+    "weight": 15,
+    "power": 120,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "Laser"
+    },
+    "lens": {
+      "degrees": [
+        40,
+        60
+      ]
+    }
+  },
   "source": "qlcplus"
 }

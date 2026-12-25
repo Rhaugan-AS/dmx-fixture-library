@@ -5,8 +5,37 @@
   "modes": [
     {
       "name": "Default",
-      "channels": 8
+      "channels": 8,
+      "channelNames": [
+        "Mode",
+        "Sequence",
+        "Speed",
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "White"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      115,
+      115,
+      90
+    ],
+    "weight": 0.42,
+    "power": 15,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        25,
+        25
+      ]
+    }
+  },
   "source": "qlcplus"
 }

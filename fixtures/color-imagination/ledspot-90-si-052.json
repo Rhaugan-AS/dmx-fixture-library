@@ -5,8 +5,47 @@
   "modes": [
     {
       "name": "15 Channel",
-      "channels": 15
+      "channels": 15,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Color",
+        "Gobo 1",
+        "Gobo 1 Rotation",
+        "Gobo 2",
+        "Shutter",
+        "Dimmer",
+        "Focus",
+        "Prism",
+        "Iris",
+        "Speed",
+        "Special"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      301,
+      471,
+      291
+    ],
+    "weight": 12,
+    "power": 170,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "lumens": 2700
+    },
+    "lens": {
+      "degrees": [
+        15,
+        15
+      ]
+    },
+    "panMax": 630,
+    "tiltMax": 270
+  },
   "source": "qlcplus"
 }

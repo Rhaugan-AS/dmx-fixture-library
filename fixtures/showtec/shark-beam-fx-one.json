@@ -5,12 +5,61 @@
   "modes": [
     {
       "name": "8 Channel",
-      "channels": 8
+      "channels": 8,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Dimmer",
+        "Strobe/Shutter",
+        "Color Macros",
+        "Zoom",
+        "Beam",
+        "Functions"
+      ]
     },
     {
       "name": "16 Channel",
-      "channels": 16
+      "channels": 16,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt speed",
+        "Dimmer",
+        "Strobe/Shutter",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Color Temperature",
+        "Color Macros",
+        "Zoom",
+        "Beam",
+        "Functions"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      175,
+      355,
+      255
+    ],
+    "weight": 5.8,
+    "power": 135,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        4,
+        60
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 270
+  },
   "source": "qlcplus"
 }

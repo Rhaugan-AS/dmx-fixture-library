@@ -5,40 +5,151 @@
   "modes": [
     {
       "name": "4ch",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White"
+      ]
     },
     {
       "name": "5ch",
-      "channels": 5
+      "channels": 5,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "White"
+      ]
     },
     {
       "name": "6ch",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber",
+        "UV"
+      ]
     },
     {
       "name": "7ch",
-      "channels": 7
+      "channels": 7,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber",
+        "UV"
+      ]
     },
     {
       "name": "8ch",
-      "channels": 8
+      "channels": 8,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber",
+        "UV",
+        "Strobe"
+      ]
     },
     {
       "name": "11ch",
-      "channels": 11
+      "channels": 11,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Strobe",
+        "Color Temperature",
+        "Color Wheel Effect",
+        "Auto Programs",
+        "Speed",
+        "Fixture Control Settings"
+      ]
     },
     {
       "name": "13ch",
-      "channels": 13
+      "channels": 13,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber",
+        "UV",
+        "Strobe",
+        "Color Temperature",
+        "Color Wheel Effect",
+        "Auto Programs",
+        "Speed",
+        "Fixture Control Settings"
+      ]
     },
     {
       "name": "HSV",
-      "channels": 3
+      "channels": 3,
+      "channelNames": [
+        "Hue",
+        "Saturation",
+        "Value"
+      ]
     },
     {
       "name": "HSI",
-      "channels": 3
+      "channels": 3,
+      "channelNames": [
+        "Hue",
+        "Saturation",
+        "Intensity"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      260,
+      290,
+      180
+    ],
+    "weight": 3.8,
+    "power": 121,
+    "dmxConnector": "5-pin",
+    "powerConnectors": [
+      "powerCON TRUE1 in/out"
+    ],
+    "bulb": {
+      "type": "12× RGBWAUV LEDs"
+    },
+    "lens": {
+      "degrees": [
+        30,
+        30
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://www.clf-lighting.com/wp-content/uploads/CLF_HERA_Manual.pdf"
+    ],
+    "productPage": [
+      "https://www.clf-lighting.com/product/hera/"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=lxO2bXqmgJE"
+    ]
+  },
   "source": "ofl"
 }

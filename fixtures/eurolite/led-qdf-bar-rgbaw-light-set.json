@@ -5,16 +5,71 @@
   "modes": [
     {
       "name": "23 Channel",
-      "channels": 23
+      "channels": 23,
+      "channelNames": [
+        "Amber (Spot1)",
+        "White (Spot1)",
+        "Red (Spot1)",
+        "Green (Spot1)",
+        "Blue (Spot1)",
+        "Amber (Spot2)",
+        "White (Spot2)",
+        "Red (Spot2)",
+        "Green (Spot2)",
+        "Blue (Spot2)",
+        "Amber (Spot3)",
+        "White (Spot3)",
+        "Red (Spot3)",
+        "Green (Spot3)",
+        "Blue (Spot3)",
+        "Amber (Spot4)",
+        "White (Spot4)",
+        "Red (Spot4)",
+        "Green (Spot4)",
+        "Blue (Spot4)",
+        "Strobe",
+        "Programs via DMX",
+        "Speed"
+      ]
     },
     {
       "name": "4 Channel",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "Colors",
+        "Strobe",
+        "Programs via DMX",
+        "Speed"
+      ]
     },
     {
       "name": "7 Channel",
-      "channels": 7
+      "channels": 7,
+      "channelNames": [
+        "Colors - Spot 1",
+        "Colors - Spot 2",
+        "Colors - Spot 3",
+        "Colors - Spot 4",
+        "Strobe",
+        "Programs via DMX",
+        "Speed"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      850,
+      110,
+      310
+    ],
+    "weight": 4.5,
+    "power": 20,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "panMax": 180,
+    "tiltMax": 180
+  },
   "source": "qlcplus"
 }

@@ -5,12 +5,61 @@
   "modes": [
     {
       "name": "6ch",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber",
+        "UV"
+      ]
     },
     {
       "name": "10ch",
-      "channels": 10
+      "channels": 10,
+      "channelNames": [
+        "Dimmer",
+        "Strobe",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber",
+        "UV",
+        "Mode",
+        "Color / Program Speed"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      170,
+      230,
+      170
+    ],
+    "weight": 2.4,
+    "power": 110,
+    "bulb": {
+      "type": "6× 15W RGBWA+UV LEDs"
+    },
+    "lens": {
+      "degrees": [
+        30,
+        35
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://www.phocealight.fr/index.php?controller=attachment&id_attachment=6"
+    ],
+    "productPage": [
+      "https://www.phocealight.fr/pars-leds-batterie/25-77-box-batterie-6x15w.html#/30-couleur-noir"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=RMeX3Y-FwzA"
+    ]
+  },
   "source": "ofl"
 }

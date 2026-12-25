@@ -5,8 +5,42 @@
   "modes": [
     {
       "name": "11 channel",
-      "channels": 11
+      "channels": 11,
+      "channelNames": [
+        "Mode",
+        "Patterns",
+        "Circular Movement",
+        "Y Rotation",
+        "X Rotation",
+        "Horizontal movement",
+        "Vertical movement",
+        "Zoom",
+        "Pattern Buildup (drawing)",
+        "Dot Effect with Strobe",
+        "Color Seletion"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      330,
+      170,
+      310
+    ],
+    "weight": 7,
+    "power": 50,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "RGB Laser"
+    },
+    "lens": {
+      "degrees": [
+        40,
+        40
+      ]
+    },
+    "panMax": 40,
+    "tiltMax": 40
+  },
   "source": "qlcplus"
 }

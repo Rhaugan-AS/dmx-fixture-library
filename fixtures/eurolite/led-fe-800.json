@@ -5,8 +5,33 @@
   "modes": [
     {
       "name": "4 Channel",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "Colour",
+        "Program Speed",
+        "Strobe",
+        "Rotation"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      320,
+      310,
+      175
+    ],
+    "weight": 3.5,
+    "power": 25,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        140,
+        140
+      ]
+    }
+  },
   "source": "qlcplus"
 }

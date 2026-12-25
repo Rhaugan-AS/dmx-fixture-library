@@ -5,12 +5,73 @@
   "modes": [
     {
       "name": "16 Channel",
-      "channels": 16
+      "channels": 16,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "CTO",
+        "Macro",
+        "Strobe",
+        "Master dimmer",
+        "Master dimmer fine",
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Zoom",
+        "Function",
+        "Reset"
+      ]
     },
     {
       "name": "20 Channel",
-      "channels": 20
+      "channels": 20,
+      "channelNames": [
+        "Red",
+        "Red fine",
+        "Green",
+        "Green fine",
+        "Blue",
+        "Blue fine",
+        "White",
+        "White fine",
+        "CTO",
+        "Macro",
+        "Strobe",
+        "Master dimmer",
+        "Master dimmer fine",
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Zoom",
+        "Function",
+        "Reset"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      249,
+      183,
+      345
+    ],
+    "weight": 6.6,
+    "power": 310,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        4,
+        57
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 270
+  },
   "source": "qlcplus"
 }

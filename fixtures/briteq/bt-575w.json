@@ -5,12 +5,63 @@
   "modes": [
     {
       "name": "16 Channel",
-      "channels": 16
+      "channels": 16,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Pan/Tilt Speed",
+        "Dimmer",
+        "Shutter",
+        "Color",
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "CMY Mix Macro",
+        "CMY Speed",
+        "Effect",
+        "Zoom",
+        "Pan Fine",
+        "Tilt Fine",
+        "Lamp On/Off/Reset"
+      ]
     },
     {
       "name": "8 Channel",
-      "channels": 8
+      "channels": 8,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Shutter",
+        "Effect",
+        "Color",
+        "CMY Mix Macro",
+        "Dimmer",
+        "Zoom"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      428,
+      387,
+      491
+    ],
+    "weight": 30.5,
+    "power": 800,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "MSR 575W",
+      "lumens": 28000
+    },
+    "lens": {
+      "name": "Fresnel",
+      "degrees": [
+        11,
+        28
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 270
+  },
   "source": "qlcplus"
 }

@@ -5,8 +5,45 @@
   "modes": [
     {
       "name": "8ch",
-      "channels": 8
+      "channels": 8,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Color Macros",
+        "Internal Programs",
+        "Shutter / Strobe",
+        "Dimmer / Program Speed",
+        "Zoom"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      79,
+      76.5,
+      60
+    ],
+    "weight": 7,
+    "power": 120,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "36× 3W LEDs (10× red, 16× green, 10× blu"
+    },
+    "lens": {
+      "degrees": [
+        7,
+        49
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://cdb.s3.amazonaws.com/ItemRelatedFiles/10094/elation_design_par_led_zoom_user_manual.pdf"
+    ],
+    "productPage": [
+      "https://www.elationlighting.com/products/design-led-par-zoom"
+    ]
+  },
   "source": "ofl"
 }

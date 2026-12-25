@@ -5,8 +5,39 @@
   "modes": [
     {
       "name": "9 Channel",
-      "channels": 9
+      "channels": 9,
+      "channelNames": [
+        "Master Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber",
+        "Strobe",
+        "Auto Show",
+        "Speed Auto Show"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      205,
+      150,
+      205
+    ],
+    "weight": 2,
+    "power": 100,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "lumens": 5000
+    },
+    "lens": {
+      "degrees": [
+        45,
+        45
+      ]
+    }
+  },
   "source": "qlcplus"
 }

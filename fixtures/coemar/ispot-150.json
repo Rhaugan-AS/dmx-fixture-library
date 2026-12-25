@@ -5,8 +5,40 @@
   "modes": [
     {
       "name": "13 Channel",
-      "channels": 13
+      "channels": 13,
+      "channelNames": [
+        "Base (pan) coarse",
+        "Base (pan) fine",
+        "Yoke (tilt) coarse",
+        "Yoke (tilt) fine",
+        "Movement Speed",
+        "Shutter, Strobe",
+        "Focus",
+        "Rotating gobos, selection",
+        "Gobo 360° positiong",
+        "Gobo rotation",
+        "Colours",
+        "Gobo shake and black-out effect",
+        "Lamp ON, motor reset"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      350,
+      470,
+      335
+    ],
+    "weight": 17.5,
+    "power": 150,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 4200,
+      "lumens": 12900
+    },
+    "panMax": 538,
+    "tiltMax": 252
+  },
   "source": "qlcplus"
 }

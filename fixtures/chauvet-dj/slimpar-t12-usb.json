@@ -5,12 +5,60 @@
   "modes": [
     {
       "name": "3ch",
-      "channels": 3
+      "channels": 3,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue"
+      ]
     },
     {
       "name": "8ch",
-      "channels": 8
+      "channels": 8,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Color Macros",
+        "Strobe / Speed / Sensitivity",
+        "Mode",
+        "Dimmer",
+        "Dimmer Speed"
+      ]
     }
+  ],
+  "physical": {
+    "dimensions": [
+      227,
+      84,
+      252
+    ],
+    "weight": 1.8,
+    "power": 39,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "12× 3W RGB LED"
+    },
+    "lens": {
+      "degrees": [
+        15,
+        15
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://www.chauvetdj.com/wp-content/uploads/2015/12/SlimPAR_T12_USB_UM_Rev1_WO.pdf"
+    ],
+    "productPage": [
+      "https://www.chauvetdj.com/products/slimpar-t12-usb/"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=Qav_XTa3I68"
+    ]
+  },
+  "images": [
+    "https://www.chauvetdj.com/wp-content/uploads/2015/12/slimpar-t12-usb-cat_rev.jpg"
   ],
   "source": "ofl"
 }

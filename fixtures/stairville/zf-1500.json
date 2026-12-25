@@ -5,8 +5,24 @@
   "modes": [
     {
       "name": "Normal",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "On-Off",
+        "Intensity",
+        "Sleep interval",
+        "Spraying duration"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      300,
+      210,
+      620
+    ],
+    "weight": 15,
+    "power": 1500,
+    "dmxConnector": "5-pin"
+  },
   "source": "qlcplus"
 }

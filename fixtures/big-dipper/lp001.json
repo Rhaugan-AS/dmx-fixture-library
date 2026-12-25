@@ -5,8 +5,39 @@
   "modes": [
     {
       "name": "8ch",
-      "channels": 8
+      "channels": 8,
+      "channelNames": [
+        "Intensity",
+        "Strobe",
+        "Color Macros",
+        "Color Presets",
+        "Red",
+        "Green",
+        "Blue",
+        "White"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      255,
+      255,
+      365
+    ],
+    "weight": 2.8,
+    "power": 180,
+    "bulb": {
+      "type": "54× 3W LEDs (12 red, 18 green, 18 blue,"
+    }
+  },
+  "links": {
+    "manual": [
+      "https://www.manualslib.com/manual/1407632/Big-Dipper-Lp001.html"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=8HeYSPE-Ejk",
+      "https://www.youtube.com/watch?v=EfBSQLccAHE"
+    ]
+  },
   "source": "ofl"
 }

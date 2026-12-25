@@ -5,8 +5,27 @@
   "modes": [
     {
       "name": "4 Channel",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "Sound to Light",
+        "Color",
+        "Strobe",
+        "Dimmer"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      300,
+      230,
+      230
+    ],
+    "weight": 2.5,
+    "power": 25,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    }
+  },
   "source": "qlcplus"
 }

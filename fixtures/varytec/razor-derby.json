@@ -5,12 +5,40 @@
   "modes": [
     {
       "name": "2 Channel",
-      "channels": 2
+      "channels": 2,
+      "channelNames": [
+        "Automatic Show",
+        "Speed/Sound Control"
+      ]
     },
     {
       "name": "9 Channel",
-      "channels": 9
+      "channels": 9,
+      "channelNames": [
+        "Automatic Show",
+        "Speed/Sound Control",
+        "Derby Color",
+        "Derby Strobe",
+        "Derby Motor",
+        "Pattern",
+        "Laser",
+        "Laser Strobe",
+        "Laser Rotation"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      200,
+      142,
+      185
+    ],
+    "weight": 1.94,
+    "power": 46,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    }
+  },
   "source": "qlcplus"
 }

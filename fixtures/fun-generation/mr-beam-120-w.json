@@ -5,20 +5,146 @@
   "modes": [
     {
       "name": "15 Channel",
-      "channels": 15
+      "channels": 15,
+      "channelNames": [
+        "Master dimmer",
+        "Strobe",
+        "Pan",
+        "Tilt",
+        "Increasing motor speed",
+        "Intensity Prism",
+        "Colour macro",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Movement Pattern",
+        "Increasing running speed movement patter",
+        "Colour Effect",
+        "Increasing running speed colour effect"
+      ]
     },
     {
       "name": "16 Channel",
-      "channels": 16
+      "channels": 16,
+      "channelNames": [
+        "Master dimmer",
+        "Strobe",
+        "Pan",
+        "Fine adjustment rotation (pan)",
+        "Tilt",
+        "Fine adjustment inclination (tilt)",
+        "Increasing motor speed",
+        "Intensity Prism",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Movement Pattern",
+        "Increasing running speed movement patter",
+        "Colour Effect",
+        "Increasing running speed colour effect"
+      ]
     },
     {
       "name": "26 Channel",
-      "channels": 26
+      "channels": 26,
+      "channelNames": [
+        "Master dimmer",
+        "Strobe",
+        "Pan Head 1",
+        "Tilt Head 1",
+        "Increasing speed Head 1",
+        "Intensity Prism Head 1",
+        "Colour macro Head 1",
+        "Pan Head 2",
+        "Tilt Head 2",
+        "Increasing speed Head 2",
+        "Intensity Prism Head 2",
+        "Colour macro Head 2",
+        "Pan Head 3",
+        "Tilt Head 3",
+        "Increasing speed Head 3",
+        "Intensity Prism Head 3",
+        "Colour macro Head 3",
+        "Pan Head 4",
+        "Tilt Head 4",
+        "Increasing speed Head 4",
+        "Intensity Prism Head 4",
+        "Colour macro Head 4",
+        "Movement Pattern",
+        "Increasing running speed movement patter",
+        "Colour Effect",
+        "Increasing running speed colour effect"
+      ]
     },
     {
       "name": "46 Channel",
-      "channels": 46
+      "channels": 46,
+      "channelNames": [
+        "Master dimmer",
+        "Strobe",
+        "Pan Head 1",
+        "Fine adjustment rotation (pan) Head 1",
+        "Tilt Head 1",
+        "Fine adjustment inclination (tilt) Head",
+        "Increasing speed Head 1",
+        "Intensity Prism Head 1",
+        "Red Head 1",
+        "Green Head 1",
+        "Blue Head 1",
+        "White Head 1",
+        "Pan Head 2",
+        "Fine adjustment rotation (pan) Head 2",
+        "Tilt Head 2",
+        "Fine adjustment inclination (tilt) Head",
+        "Increasing speed Head 2",
+        "Intensity Prism Head 2",
+        "Red Head 2",
+        "Green Head 2",
+        "Blue Head 2",
+        "White Head 2",
+        "Pan Head 3",
+        "Fine adjustment rotation (pan) Head 3",
+        "Tilt Head 3",
+        "Fine adjustment inclination (tilt) Head",
+        "Increasing speed Head 3",
+        "Intensity Prism Head 3",
+        "Red Head 3",
+        "Green Head 3",
+        "Blue Head 3",
+        "White Head 3",
+        "Pan Head 4",
+        "Fine adjustment rotation (pan) Head 4",
+        "Tilt Head 4",
+        "Fine adjustment inclination (tilt) Head",
+        "Increasing speed Head 4",
+        "Intensity Prism Head 4",
+        "Red Head 4",
+        "Green Head 4",
+        "Blue Head 4",
+        "White Head 4",
+        "Movement Pattern",
+        "Increasing running speed movement patter",
+        "Colour Effect",
+        "Increasing running speed colour effect"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      1015,
+      310,
+      85
+    ],
+    "weight": 11.8,
+    "power": 180,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "panMax": 540,
+    "tiltMax": 230
+  },
   "source": "qlcplus"
 }

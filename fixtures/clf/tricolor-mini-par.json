@@ -5,16 +5,58 @@
   "modes": [
     {
       "name": "3 channel",
-      "channels": 3
+      "channels": 3,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue"
+      ]
     },
     {
       "name": "4 channel",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "Dimming",
+        "Red",
+        "Green",
+        "Blue"
+      ]
     },
     {
       "name": "10 channel",
-      "channels": 10
+      "channels": 10,
+      "channelNames": [
+        "Dimming",
+        "Red",
+        "Green",
+        "Blue",
+        "Macro color control",
+        "Strobe",
+        "Auto & Custom program",
+        "Auto speed",
+        "Dimming speed",
+        "ID"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      200,
+      240,
+      178
+    ],
+    "weight": 2,
+    "power": 35,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        20,
+        40
+      ]
+    }
+  },
   "source": "qlcplus"
 }

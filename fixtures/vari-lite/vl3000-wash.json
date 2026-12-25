@@ -5,8 +5,49 @@
   "modes": [
     {
       "name": "Standard",
-      "channels": 16
+      "channels": 16,
+      "channelNames": [
+        "Intensity",
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Edge",
+        "CTO Mixer",
+        "Blue Mixer",
+        "Amber Mixer",
+        "Magenta Mixer",
+        "Color Wheel",
+        "Strobe",
+        "Focus Time",
+        "Color Time",
+        "Beam Time",
+        "Control"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      457,
+      802,
+      368
+    ],
+    "weight": 34,
+    "power": 1500,
+    "dmxConnector": "5-pin",
+    "bulb": {
+      "type": "HMI 1200W",
+      "colorTemperature": 6000,
+      "lumens": 35000
+    },
+    "lens": {
+      "degrees": [
+        7.5,
+        30.5
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 270
+  },
   "source": "qlcplus"
 }

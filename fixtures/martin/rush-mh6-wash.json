@@ -5,8 +5,46 @@
   "modes": [
     {
       "name": "Standard",
-      "channels": 14
+      "channels": 14,
+      "channelNames": [
+        "Strobe",
+        "Dimmer",
+        "Dimmer fine",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Color presets",
+        "Zoom",
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Fixture control"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      418,
+      588,
+      328
+    ],
+    "weight": 18,
+    "power": 300,
+    "dmxConnector": "3-pin and 5-pin",
+    "bulb": {
+      "type": "LED",
+      "lumens": 7100
+    },
+    "lens": {
+      "degrees": [
+        16,
+        16
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 270
+  },
   "source": "qlcplus"
 }

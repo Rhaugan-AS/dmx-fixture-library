@@ -5,8 +5,29 @@
   "modes": [
     {
       "name": "4 channel",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "pan",
+        "tilt",
+        "gobo",
+        "color"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      152,
+      562,
+      152
+    ],
+    "weight": 4.53,
+    "power": 250,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "HTI 250W"
+    },
+    "panMax": 170,
+    "tiltMax": 110
+  },
   "source": "qlcplus"
 }

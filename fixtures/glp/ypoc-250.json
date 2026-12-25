@@ -5,8 +5,48 @@
   "modes": [
     {
       "name": "Mode 1",
-      "channels": 15
+      "channels": 15,
+      "channelNames": [
+        "Pan coarse",
+        "Pan fine",
+        "Tilt coarse",
+        "Tilt fine",
+        "Colour",
+        "Gobo",
+        "Gobo rotation",
+        "Prism",
+        "Shutter",
+        "Dimmer",
+        "Focus",
+        "Special",
+        "Movement",
+        "Movement speed",
+        "Laser"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      380,
+      500,
+      380
+    ],
+    "weight": 23,
+    "power": 500,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "MSD 250W",
+      "colorTemperature": 8500,
+      "lumens": 18000
+    },
+    "lens": {
+      "degrees": [
+        12,
+        18
+      ]
+    },
+    "panMax": 530,
+    "tiltMax": 280
+  },
   "source": "qlcplus"
 }

@@ -5,12 +5,49 @@
   "modes": [
     {
       "name": "6 ch",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Master dimmer",
+        "Effect"
+      ]
     },
     {
       "name": "8 ch",
-      "channels": 8
+      "channels": 8,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Macro colours",
+        "Strobe Speed",
+        "Color Effect",
+        "Master dimmer"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      230,
+      180,
+      295
+    ],
+    "weight": 1.25,
+    "power": 18,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        6,
+        6
+      ]
+    }
+  },
   "source": "qlcplus"
 }

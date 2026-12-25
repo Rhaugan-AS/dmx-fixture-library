@@ -5,8 +5,39 @@
   "modes": [
     {
       "name": "10 Channel",
-      "channels": 10
+      "channels": 10,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber",
+        "Indigo",
+        "Strobe",
+        "Step Motor Rotation",
+        "Mode Auto / Sound",
+        "Speed Auto / Sound"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      305,
+      290,
+      265
+    ],
+    "weight": 3,
+    "power": 23,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        115,
+        115
+      ]
+    }
+  },
   "source": "qlcplus"
 }

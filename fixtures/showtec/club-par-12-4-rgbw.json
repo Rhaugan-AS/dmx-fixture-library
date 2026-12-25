@@ -5,12 +5,60 @@
   "modes": [
     {
       "name": "rgbw",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White"
+      ]
     },
     {
       "name": "drgbw-strb-prg",
-      "channels": 9
+      "channels": 9,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Strobe",
+        "Built in programs",
+        "Program Speed",
+        "Fade Time"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      288,
+      170,
+      113
+    ],
+    "weight": 2.2,
+    "power": 77,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "12x 8W RGBW LEDs",
+      "lumens": 3200
+    },
+    "lens": {
+      "degrees": [
+        25,
+        25
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://www.highlite.com/media/attachments/MANUAL/42650_MANUAL_GB_V1.pdf"
+    ],
+    "productPage": [
+      "https://www.highlite.com/en/42650-club-par-12-4-rgbw.html"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=9CTsLX5hNuU"
+    ]
+  },
   "source": "ofl"
 }

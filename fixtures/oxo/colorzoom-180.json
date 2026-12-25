@@ -5,16 +5,70 @@
   "modes": [
     {
       "name": "6 Channel",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Zoom"
+      ]
     },
     {
       "name": "9 Channel",
-      "channels": 9
+      "channels": 9,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Shutter",
+        "Color macro",
+        "Macro Speed",
+        "Zoom"
+      ]
     },
     {
       "name": "14 Channel",
-      "channels": 14
+      "channels": 14,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer fine",
+        "Red",
+        "Red fine",
+        "Green",
+        "Green fine",
+        "Blue",
+        "Blue fine",
+        "White",
+        "White fine",
+        "Shutter",
+        "Color macro",
+        "Macro Speed",
+        "Zoom"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      440,
+      360,
+      300
+    ],
+    "weight": 8.5,
+    "power": 220,
+    "dmxConnector": "3-pin and 5-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        10,
+        53
+      ]
+    }
+  },
   "source": "qlcplus"
 }

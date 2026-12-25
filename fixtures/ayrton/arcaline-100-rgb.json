@@ -5,28 +5,94 @@
   "modes": [
     {
       "name": "Mode 6",
-      "channels": 9
+      "channels": 9,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Red 2",
+        "Green 2",
+        "Blue 2",
+        "Strobe",
+        "Macro Color",
+        "Dimmer"
+      ]
     },
     {
       "name": "Mode 5",
-      "channels": 7
+      "channels": 7,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Red 2",
+        "Green 2",
+        "Blue 2",
+        "Dimmer"
+      ]
     },
     {
       "name": "Mode 4",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Red 2",
+        "Green 2",
+        "Blue 2"
+      ]
     },
     {
       "name": "Mode 3",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Strobe",
+        "Macro Color",
+        "Dimmer"
+      ]
     },
     {
       "name": "Mode 2",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Dimmer"
+      ]
     },
     {
       "name": "Mode 1",
-      "channels": 3
+      "channels": 3,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      740,
+      500,
+      560
+    ],
+    "weight": 2.7,
+    "power": 100,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        11,
+        11
+      ]
+    }
+  },
   "source": "qlcplus"
 }

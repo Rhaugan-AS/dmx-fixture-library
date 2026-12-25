@@ -5,12 +5,56 @@
   "modes": [
     {
       "name": "10 Channel",
-      "channels": 10
+      "channels": 10,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Strobe",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Auto/Sound Mode",
+        "Pan/Tilt speed",
+        "Reset"
+      ]
     },
     {
       "name": "15 Channel",
-      "channels": 15
+      "channels": 15,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt speed",
+        "Master dimmer",
+        "Strobe",
+        "Color Function",
+        "Color jump speed",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Auto/Sound Mode",
+        "Reset"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      170,
+      237,
+      170
+    ],
+    "weight": 3,
+    "power": 84,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "panMax": 540,
+    "tiltMax": 180
+  },
   "source": "qlcplus"
 }

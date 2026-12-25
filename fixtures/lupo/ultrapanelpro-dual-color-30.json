@@ -5,20 +5,67 @@
   "modes": [
     {
       "name": "CCT 8bit",
-      "channels": 2
+      "channels": 2,
+      "channelNames": [
+        "Dimmer",
+        "CCT"
+      ]
     },
     {
       "name": "CCT + Strobe 8bit",
-      "channels": 3
+      "channels": 3,
+      "channelNames": [
+        "Dimmer",
+        "CCT",
+        "Strobe"
+      ]
     },
     {
       "name": "CCT 16bit",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer fine",
+        "CCT",
+        "CCT fine"
+      ]
     },
     {
       "name": "CCT + Strobe 16bit",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer fine",
+        "CCT",
+        "CCT fine",
+        "Strobe",
+        "Strobe 16bit fine"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      350,
+      353,
+      117
+    ],
+    "weight": 4.9,
+    "power": 220,
+    "dmxConnector": "5-pin",
+    "bulb": {
+      "type": "LED"
+    }
+  },
+  "links": {
+    "manual": [
+      "https://www.lupo.it/download-file?id=1UphgNNR7MiMnJ9WUS9wugAt1K3Ve_F-J"
+    ],
+    "productPage": [
+      "https://www.lupo.it/en/video/ultrapanelpro-30-dual-color-hard"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=hMF79NyyIS4"
+    ]
+  },
   "source": "ofl"
 }

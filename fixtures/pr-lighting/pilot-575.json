@@ -5,8 +5,51 @@
   "modes": [
     {
       "name": "19 Channel",
-      "channels": 19
+      "channels": 19,
+      "channelNames": [
+        "Strobe",
+        "Dimmer",
+        "Iris",
+        "Fixed Gobos",
+        "Pan rotation",
+        "Tilt rotation",
+        "Focus",
+        "Zoom",
+        "Colour Wheel 1",
+        "Colour Wheel 2",
+        "Rotating Gobo Wheel",
+        "Gobo Rotation",
+        "Prisms",
+        "Prism Rotation",
+        "Pan & Tilt Speed (Extended Function)",
+        "Pan Fine (16-bit Extended Function)",
+        "Tile Fine (16-bit Extended Function)",
+        "Gobo Rotation Fine (16-bit Extended Func",
+        "Control (When Extended functions are Inv"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      510,
+      730,
+      500
+    ],
+    "weight": 39,
+    "power": 780,
+    "dmxConnector": "3-pin and 5-pin",
+    "bulb": {
+      "type": "MSR 575W",
+      "colorTemperature": 7200
+    },
+    "lens": {
+      "degrees": [
+        22,
+        22
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 270
+  },
   "source": "qlcplus"
 }

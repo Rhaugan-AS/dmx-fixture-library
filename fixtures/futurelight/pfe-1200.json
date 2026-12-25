@@ -5,8 +5,32 @@
   "modes": [
     {
       "name": "Mode 1",
-      "channels": 9
+      "channels": 9,
+      "channelNames": [
+        "Colour 1",
+        "Static gobo",
+        "Rotating gobo",
+        "Rotating gobo index, rotation",
+        "Prism",
+        "Prism rotation",
+        "Shutter, strobe",
+        "Dimmer intensity",
+        "Lamp switch, reset, programs"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      410,
+      240,
+      690
+    ],
+    "weight": 37,
+    "power": 1725,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "HMI 1200W"
+    }
+  },
   "source": "qlcplus"
 }

@@ -5,28 +5,108 @@
   "modes": [
     {
       "name": "2ch",
-      "channels": 2
+      "channels": 2,
+      "channelNames": [
+        "Dimmer",
+        "Color Macros"
+      ]
     },
     {
       "name": "3ch1",
-      "channels": 3
+      "channels": 3,
+      "channelNames": [
+        "Dimmer",
+        "Strobe",
+        "Color Macros"
+      ]
     },
     {
       "name": "3ch2",
-      "channels": 3
+      "channels": 3,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue"
+      ]
     },
     {
       "name": "6ch",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber",
+        "UV"
+      ]
     },
     {
       "name": "9ch",
-      "channels": 9
+      "channels": 9,
+      "channelNames": [
+        "Dimmer",
+        "Strobe",
+        "Flash Duration",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber",
+        "UV"
+      ]
     },
     {
       "name": "11ch",
-      "channels": 11
+      "channels": 11,
+      "channelNames": [
+        "Dimmer",
+        "Strobe",
+        "Flash Duration",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber",
+        "UV",
+        "Color Macros",
+        "Color Temperature"
+      ]
     }
+  ],
+  "physical": {
+    "dimensions": [
+      180,
+      180,
+      120
+    ],
+    "weight": 4,
+    "power": 90,
+    "dmxConnector": "3-pin XLR IP65",
+    "bulb": {
+      "type": "9× 12W RGBWAUV 6in1 LEDs",
+      "lumens": 2119
+    },
+    "lens": {
+      "degrees": [
+        40,
+        40
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://www.cameolight.com/en/downloads/file/id/1131938970"
+    ],
+    "productPage": [
+      "https://www.cameolight.com/en/solutions/dj-musicians/static-lighting/blacklights/9564/flood-600-ip65"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=Pg6MJoBzkoI"
+    ]
+  },
+  "images": [
+    "https://cdn.adamhall.com/media/article/productbrand_cameo/CLFLOOD600IP65/CLFLOOD600IP65_1.jpg"
   ],
   "source": "ofl"
 }

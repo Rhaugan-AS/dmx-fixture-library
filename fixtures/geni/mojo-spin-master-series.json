@@ -5,16 +5,44 @@
   "modes": [
     {
       "name": "Master I",
-      "channels": 3
+      "channels": 3,
+      "channelNames": [
+        "Effect",
+        "Angle and rotation",
+        "Micro Adjustment"
+      ]
     },
     {
       "name": "Master II",
-      "channels": 2
+      "channels": 2,
+      "channelNames": [
+        "Effect",
+        "Rotation"
+      ]
     },
     {
       "name": "Master III",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "Effect",
+        "Rotation",
+        "Angle and rotation",
+        "Micro Adjustment"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      475,
+      220,
+      160
+    ],
+    "weight": 7.5,
+    "power": 300,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "GX5.3 24V/250W"
+    }
+  },
   "source": "qlcplus"
 }

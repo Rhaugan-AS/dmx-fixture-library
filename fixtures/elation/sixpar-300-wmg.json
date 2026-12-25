@@ -5,20 +5,92 @@
   "modes": [
     {
       "name": "6ch",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber",
+        "UV"
+      ]
     },
     {
       "name": "7ch",
-      "channels": 7
+      "channels": 7,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber",
+        "UV",
+        "Dimmer"
+      ]
     },
     {
       "name": "8ch",
-      "channels": 8
+      "channels": 8,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "White",
+        "UV",
+        "Dimmer",
+        "Strobe"
+      ]
     },
     {
       "name": "12ch",
-      "channels": 12
+      "channels": 12,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "White",
+        "UV",
+        "Dimmer",
+        "Strobe",
+        "Color Macros",
+        "Color Chase Macros",
+        "Color Chase Speed",
+        "Dimming Modes"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      365,
+      365,
+      157
+    ],
+    "weight": 8.7,
+    "power": 220,
+    "dmxConnector": "3-pin XLR IP65",
+    "bulb": {
+      "type": "18x12W RGBAWUV LEDs"
+    },
+    "lens": {
+      "degrees": [
+        23,
+        23
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://cdb.s3.amazonaws.com/ItemRelatedFiles/11388/ELATION%20SIXPAR%20SERIES%20-%20DMX%20TRAITS.pdf"
+    ],
+    "productPage": [
+      "https://www.elationlighting.com/products/sixpar-300wmg"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=vLJvunbVWIU",
+      "https://www.youtube.com/watch?v=oZdkqF0vT1I"
+    ]
+  },
   "source": "ofl"
 }

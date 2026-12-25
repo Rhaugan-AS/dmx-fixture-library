@@ -27,6 +27,10 @@ time someone updates their library.
    }
    ```
 
+   That is enough. If you have the manual open, adding more helps everyone: the
+   channel names of each mode (`channelNames`), weight, power and the other fields in
+   the [format table](README.md#format), and links to the manual and product page.
+
 5. Click **Commit changes → Propose changes**, then **Create pull request**. GitHub
    makes a copy (a fork) for you on the way. That is expected.
 6. In the pull request, paste a link to the **user manual** (or the manufacturer's DMX
@@ -50,6 +54,10 @@ One pull request may hold many fixtures.
 - **Category**, if you set one, is one of: `Barrel Scanner`, `Blinder`, `Color Changer`,
   `Dimmer`, `Effect`, `Fan`, `Flower`, `Hazer`, `Laser`, `Matrix`, `Moving Head`,
   `Other`, `Pixel Bar`, `Scanner`, `Smoke`, `Stand`, `Strobe`.
+- **Pictures:** only links to pictures on the manufacturer's own website, in `images`.
+  Never add image files, and never link to shops, forums or image hosts.
+- **channelNames** must have exactly as many names as `channels`, in the manual's
+  order. Use the manual's wording, short (`Pan fine`, `Dimmer`, `Color wheel`).
 - Keep `"source": "community"`. Imports from Open Fixture Library and QLC+ never
   overwrite or delete a `community` file.
 - **Fixing an imported fixture** (`"source": "ofl"` or `"qlcplus"`): change `source` to

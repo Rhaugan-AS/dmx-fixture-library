@@ -5,12 +5,58 @@
   "modes": [
     {
       "name": "12 Channel (Advanced)",
-      "channels": 12
+      "channels": 12,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Pan/Tilt Speed",
+        "Colour wheel",
+        "Static Gobo-wheel + Gobo Shake",
+        "Dimmer intensity",
+        "Shutter/Strobe",
+        "Channel Functions",
+        "Built-In Programs + Sound-controlled Pro",
+        "Speed"
+      ]
     },
     {
       "name": "8 Channel (Basic)",
-      "channels": 9
+      "channels": 9,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Colour wheel",
+        "Shutter/Strobe",
+        "Dimmer intensity",
+        "Static Gobo-wheel + Gobo Shake",
+        "Channel Functions",
+        "Built-In Programs + Sound-controlled Pro",
+        "Speed"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      205,
+      273,
+      214
+    ],
+    "weight": 47,
+    "power": 65,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        5,
+        5
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 270
+  },
   "source": "qlcplus"
 }

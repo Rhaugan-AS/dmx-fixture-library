@@ -5,16 +5,79 @@
   "modes": [
     {
       "name": "11ch",
-      "channels": 11
+      "channels": 11,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "Color Macros",
+        "Strobe",
+        "Auto Programs",
+        "Program Speed / Sound Sensitivity",
+        "Dimmer Speed",
+        "Zoom"
+      ]
     },
     {
       "name": "6ch",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "Strobe"
+      ]
     },
     {
       "name": "5ch",
-      "channels": 5
+      "channels": 5,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "Zoom"
+      ]
     }
+  ],
+  "physical": {
+    "dimensions": [
+      234,
+      269,
+      318
+    ],
+    "weight": 4.6,
+    "dmxConnector": "3-pin and 5-pin",
+    "powerConnectors": [
+      "powerCON in/out"
+    ],
+    "bulb": {
+      "type": "12x 10W RGBA LEDs"
+    },
+    "lens": {
+      "degrees": [
+        10,
+        50
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://www.chauvetdj.com/wp-content/uploads/2017/10/SlimPAR_Pro_QZ12_USB_UM_Rev1_WO.pdf"
+    ],
+    "productPage": [
+      "https://www.chauvetdj.com/products/slimpar-pro-qz12-usb/"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=elPlzmj5CrI"
+    ]
+  },
+  "images": [
+    "https://www.chauvetdj.com/wp-content/uploads/2017/10/slimpar_pro_qz12_feature.jpg"
   ],
   "source": "ofl"
 }

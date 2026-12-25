@@ -5,36 +5,129 @@
   "modes": [
     {
       "name": "3 channel",
-      "channels": 3
+      "channels": 3,
+      "channelNames": [
+        "Color macro",
+        "Shutter / Strobe",
+        "Master dimmer"
+      ]
     },
     {
       "name": "4 channel",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Amber"
+      ]
     },
     {
       "name": "6 channel",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "Master dimmer",
+        "Master dimmer fine"
+      ]
     },
     {
       "name": "7 channel",
-      "channels": 7
+      "channels": 7,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "Shutter / Strobe",
+        "Master dimmer",
+        "Master dimmer fine"
+      ]
     },
     {
       "name": "8 channel",
-      "channels": 8
+      "channels": 8,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "Shutter / Strobe",
+        "Master dimmer",
+        "Master dimmer fine",
+        "Dimming Modes"
+      ]
     },
     {
       "name": "8A channel",
-      "channels": 8
+      "channels": 8,
+      "channelNames": [
+        "Red",
+        "Red fine",
+        "Green",
+        "Green fine",
+        "Blue",
+        "Blue fine",
+        "Amber",
+        "Amber fine"
+      ]
     },
     {
       "name": "10 channel",
-      "channels": 10
+      "channels": 10,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "Shutter / Strobe",
+        "Master dimmer",
+        "Master dimmer fine",
+        "Program Selection Mode",
+        "Color Jump/Color Dream/Sound Active",
+        "Speed / Sensitivity"
+      ]
     },
     {
       "name": "11 channel",
-      "channels": 11
+      "channels": 11,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "Shutter / Strobe",
+        "Master dimmer",
+        "Master dimmer fine",
+        "Program Selection Mode",
+        "Color Jump/Color Dream/Sound Active",
+        "Speed / Sensitivity",
+        "Dimming Modes"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      190,
+      190,
+      218
+    ],
+    "weight": 4.1,
+    "power": 148,
+    "dmxConnector": "3-pin and 5-pin",
+    "bulb": {
+      "type": "LED",
+      "lumens": 3
+    },
+    "lens": {
+      "degrees": [
+        40,
+        80
+      ]
+    }
+  },
   "source": "qlcplus"
 }

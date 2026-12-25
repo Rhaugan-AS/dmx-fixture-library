@@ -5,8 +5,31 @@
   "modes": [
     {
       "name": "Standard",
-      "channels": 8
+      "channels": 8,
+      "channelNames": [
+        "Pod 1",
+        "Pod 2",
+        "Pod 3",
+        "Pod 4",
+        "Pod 5",
+        "Pod 6",
+        "Strobe",
+        "Mode"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      902,
+      165,
+      56
+    ],
+    "weight": 4.6,
+    "power": 55,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    }
+  },
   "source": "qlcplus"
 }

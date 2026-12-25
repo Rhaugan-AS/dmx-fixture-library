@@ -5,16 +5,62 @@
   "modes": [
     {
       "name": "Single channel mode",
-      "channels": 1
+      "channels": 1,
+      "channelNames": [
+        "Mode"
+      ]
     },
     {
       "name": "9 channel mode",
-      "channels": 9
+      "channels": 9,
+      "channelNames": [
+        "Mode",
+        "Total dimmer",
+        "Strobe",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "X-axis position",
+        "Y-axis position"
+      ]
     },
     {
       "name": "15 channel mode",
-      "channels": 15
+      "channels": 15,
+      "channelNames": [
+        "Mode",
+        "Total dimmer",
+        "Strobe",
+        "Light 1 - static colours",
+        "Light 2 - static colours",
+        "Light 3 - static colours",
+        "Light 4 - static colours",
+        "Light 1 - X-axis position",
+        "Light 1 - Y-axis position",
+        "Light 2 - X-axis position",
+        "Light 2 - Y-axis position",
+        "Light 3 - X-axis position",
+        "Light 3 - Y-axis position",
+        "Light 4 - X-axis position",
+        "Light 4 - Y-axis position"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      544,
+      175,
+      496
+    ],
+    "weight": 9,
+    "power": 90,
+    "dmxConnector": "5-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "panMax": 170,
+    "tiltMax": 170
+  },
   "source": "qlcplus"
 }

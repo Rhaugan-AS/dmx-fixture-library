@@ -5,8 +5,38 @@
   "modes": [
     {
       "name": "Normal",
-      "channels": 5
+      "channels": 5,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Colour",
+        "Gobo",
+        "Shutter, strobe"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      285,
+      555,
+      270
+    ],
+    "weight": 8,
+    "power": 250,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "ELC 250W",
+      "colorTemperature": 3200,
+      "lumens": 5000
+    },
+    "lens": {
+      "degrees": [
+        18,
+        18
+      ]
+    },
+    "panMax": 180,
+    "tiltMax": 90
+  },
   "source": "qlcplus"
 }

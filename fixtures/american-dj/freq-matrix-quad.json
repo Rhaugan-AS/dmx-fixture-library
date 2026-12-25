@@ -5,20 +5,136 @@
   "modes": [
     {
       "name": "18 channel",
-      "channels": 18
+      "channels": 18,
+      "channelNames": [
+        "Red (Top Row)",
+        "Green (Top Row)",
+        "Blue (Top Row)",
+        "White (Top Row)",
+        "Red (2nd Row)",
+        "Green (2nd Row)",
+        "Blue (2nd Row)",
+        "White (2nd Row)",
+        "Red (3rd Row)",
+        "Green (3rd Row)",
+        "Blue (3rd Row)",
+        "White (3rd Row)",
+        "Red (4th Row)",
+        "Green (4th Row)",
+        "Blue (4th Row)",
+        "White (4th Row)",
+        "Master Dimmer",
+        "Strobing"
+      ]
     },
     {
       "name": "5 channel",
-      "channels": 5
+      "channels": 5,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Strobing"
+      ]
     },
     {
       "name": "2 channel",
-      "channels": 2
+      "channels": 2,
+      "channelNames": [
+        "Dimmer",
+        "Strobing 2ch"
+      ]
     },
     {
       "name": "64 channel",
-      "channels": 64
+      "channels": 64,
+      "channelNames": [
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "White 1",
+        "Red 2",
+        "Green 2",
+        "Blue 2",
+        "White 2",
+        "Red 3",
+        "Green 3",
+        "Blue 3",
+        "White 3",
+        "Red 4",
+        "Green 4",
+        "Blue 4",
+        "White 4",
+        "Red 5",
+        "Green 5",
+        "Blue 5",
+        "White 5",
+        "Red 6",
+        "Green 6",
+        "Blue 6",
+        "White 6",
+        "Red 7",
+        "Green 7",
+        "Blue 7",
+        "White 7",
+        "Red 8",
+        "Green 8",
+        "Blue 8",
+        "White 8",
+        "Red 9",
+        "Green 9",
+        "Blue 9",
+        "White 9",
+        "Red 10",
+        "Green 10",
+        "Blue 10",
+        "White 10",
+        "Red 11",
+        "Green 11",
+        "Blue 11",
+        "White 11",
+        "Red 12",
+        "Green 12",
+        "Blue 12",
+        "White 12",
+        "Red 13",
+        "Green 13",
+        "Blue 13",
+        "White 13",
+        "Red 14",
+        "Green 14",
+        "Blue 14",
+        "White 14",
+        "Red 15",
+        "Green 15",
+        "Blue 15",
+        "White 15",
+        "Red 16",
+        "Green 16",
+        "Blue 16",
+        "White 16"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      310,
+      334,
+      163
+    ],
+    "weight": 6.6,
+    "power": 152,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        120,
+        120
+      ]
+    }
+  },
   "source": "qlcplus"
 }

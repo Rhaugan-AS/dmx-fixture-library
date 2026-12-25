@@ -5,28 +5,175 @@
   "modes": [
     {
       "name": "32 Channel",
-      "channels": 32
+      "channels": 32,
+      "channelNames": [
+        "Warm white Segment 1",
+        "Warm white Segment 2",
+        "Warm white Segment 3",
+        "Warm white Segment 4",
+        "Cold white Segment 1",
+        "Cold white Segment 2",
+        "Cold white Segment 3",
+        "Cold white Segment 4",
+        "Red Segment 1",
+        "Green Segment 1",
+        "Blue Segment 1",
+        "Red Segment 2",
+        "Green Segment 2",
+        "Blue Segment 2",
+        "Red Segment 3",
+        "Green Segment 3",
+        "Blue Segment 3",
+        "Red Segment 4",
+        "Green Segment 4",
+        "Blue Segment 4",
+        "Red Segment 5",
+        "Green Segment 5",
+        "Blue Segment 5",
+        "Red Segment 6",
+        "Green Segment 6",
+        "Blue Segment 6",
+        "Red Segment 7",
+        "Green Segment 7",
+        "Blue Segment 7",
+        "Red Segment 8",
+        "Green Segment 8",
+        "Blue Segment 8"
+      ]
     },
     {
       "name": "25 Channel",
-      "channels": 25
+      "channels": 25,
+      "channelNames": [
+        "Red Segement 1 + 2",
+        "Green Segement 1 + 2",
+        "Blue Segement 1 + 2",
+        "Warm white Segment 1",
+        "Cold white Segment 1",
+        "Red Segement 3 + 4",
+        "Green Segement 3 + 4",
+        "Blue Segement 3 + 4",
+        "Warm white Segment 2",
+        "Cold white Segment 2",
+        "Red Segement 5 + 6",
+        "Green Segement 5 + 6",
+        "Blue Segement 5 + 6",
+        "Warm white Segment 3",
+        "Cold white Segment 3",
+        "Red Segement 7 + 8",
+        "Green Segement 7 + 8",
+        "Blue Segement 7 + 8",
+        "Warm white Segment 4",
+        "Cold white Segment 4",
+        "Strobe",
+        "Auto Programs White",
+        "Speed (White)",
+        "Auto Programs RGB",
+        "Speed (RGB)"
+      ]
     },
     {
       "name": "24 Channel",
-      "channels": 24
+      "channels": 24,
+      "channelNames": [
+        "Red Segement 1 + 2",
+        "Green Segement 1 + 2",
+        "Blue Segement 1 + 2",
+        "Warm white Segment 1",
+        "Cold white Segment 1",
+        "Red Segement 3 + 4",
+        "Green Segement 3 + 4",
+        "Blue Segement 3 + 4",
+        "Warm white Segment 2",
+        "Cold white Segment 2",
+        "Red Segement 5 + 6",
+        "Green Segement 5 + 6",
+        "Blue Segement 5 + 6",
+        "Warm white Segment 3",
+        "Cold white Segment 3",
+        "Red Segement 7 + 8",
+        "Green Segement 7 + 8",
+        "Blue Segement 7 + 8",
+        "Warm white Segment 4",
+        "Cold white Segment 4",
+        "Strobe",
+        "Auto Programs White",
+        "Auto Programs RGB",
+        "Speed (White / RGB)"
+      ]
     },
     {
       "name": "18 Channel",
-      "channels": 18
+      "channels": 18,
+      "channelNames": [
+        "Master dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "Cold white",
+        "Warm white",
+        "W-CTO",
+        "Auto Programs White",
+        "Speed (White)",
+        "Strobe white",
+        "Strobe Effects White",
+        "Auto Programs RGB",
+        "Speed (RGB)",
+        "Strobe RGB",
+        "Background Red",
+        "Background Green",
+        "Background Blue",
+        "Direction"
+      ]
     },
     {
       "name": "10 Channel",
-      "channels": 10
+      "channels": 10,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Warm white",
+        "Cold white",
+        "Strobe",
+        "Auto Programs White",
+        "Speed (White)",
+        "Auto Programs RGB",
+        "Speed (RGB)"
+      ]
     },
     {
       "name": "6 Channel",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Warm white",
+        "Cold white",
+        "Strobe"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      380,
+      176,
+      108
+    ],
+    "weight": 3.73,
+    "power": 180,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "lumens": 10000
+    },
+    "lens": {
+      "degrees": [
+        120,
+        120
+      ]
+    }
+  },
   "source": "qlcplus"
 }

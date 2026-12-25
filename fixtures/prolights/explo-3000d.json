@@ -5,16 +5,43 @@
   "modes": [
     {
       "name": "Ch3 Mode",
-      "channels": 3
+      "channels": 3,
+      "channelNames": [
+        "Flash Intensity",
+        "Flash Duration (0-650 ms @ 50Hz or 0-530",
+        "Flash Rate"
+      ]
     },
     {
       "name": "Ch4 Mode",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "Flash Intensity",
+        "Flash Duration (0-650 ms @ 50Hz or 0-530",
+        "Flash Rate",
+        "Build-In Effect"
+      ]
     },
     {
       "name": "Ch1 Mode",
-      "channels": 1
+      "channels": 1,
+      "channelNames": [
+        "Flash Rate"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      472,
+      255,
+      152
+    ],
+    "weight": 6.7,
+    "power": 3000,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "colorTemperature": 5600
+    }
+  },
   "source": "qlcplus"
 }

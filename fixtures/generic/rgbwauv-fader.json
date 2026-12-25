@@ -5,11 +5,33 @@
   "modes": [
     {
       "name": "8bit",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber",
+        "UV"
+      ]
     },
     {
       "name": "16bit",
-      "channels": 12
+      "channels": 12,
+      "channelNames": [
+        "Red",
+        "Red fine",
+        "Green",
+        "Green fine",
+        "Blue",
+        "Blue fine",
+        "White",
+        "White fine",
+        "Amber",
+        "Amber fine",
+        "UV",
+        "UV fine"
+      ]
     }
   ],
   "source": "ofl"

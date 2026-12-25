@@ -5,12 +5,42 @@
   "modes": [
     {
       "name": "2 Channel",
-      "channels": 2
+      "channels": 2,
+      "channelNames": [
+        "Mode Selection",
+        "Mode Options"
+      ]
     },
     {
       "name": "5 Channel",
-      "channels": 5
+      "channels": 5,
+      "channelNames": [
+        "Colour Selection",
+        "Mirror Rotation",
+        "Stroboscope",
+        "Dimmer",
+        "Colour Change Speed"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      360,
+      225,
+      300
+    ],
+    "weight": 6.1,
+    "power": 50,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        145,
+        145
+      ]
+    }
+  },
   "source": "qlcplus"
 }

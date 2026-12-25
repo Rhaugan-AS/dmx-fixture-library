@@ -5,12 +5,64 @@
   "modes": [
     {
       "name": "7 channel",
-      "channels": 7
+      "channels": 7,
+      "channelNames": [
+        "Master dimmer",
+        "Strobe",
+        "Colour and programs",
+        "Program speed",
+        "All red",
+        "All green",
+        "All blue"
+      ]
     },
     {
       "name": "28 channel",
-      "channels": 28
+      "channels": 28,
+      "channelNames": [
+        "Master dimmer",
+        "Strobe",
+        "Colour and programs",
+        "Program speed",
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "Red2",
+        "Green 2",
+        "Blue 2",
+        "Red 3",
+        "Green 3",
+        "Blue 3",
+        "Red 4",
+        "Green 4",
+        "Blue 4",
+        "Red 5",
+        "Green 5",
+        "Blue 5",
+        "Red 6",
+        "Green 6",
+        "Blue 6",
+        "Red 7",
+        "Green 7",
+        "Blue 7",
+        "Red 8",
+        "Green 8",
+        "Blue 8"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      271,
+      178,
+      61
+    ],
+    "weight": 1.2,
+    "power": 34,
+    "dmxConnector": "3-pin and 5-pin",
+    "bulb": {
+      "type": "LED"
+    }
+  },
   "source": "qlcplus"
 }

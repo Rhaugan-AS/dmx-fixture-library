@@ -5,12 +5,63 @@
   "modes": [
     {
       "name": "19 Channel",
-      "channels": 19
+      "channels": 19,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt speed",
+        "Dimmer",
+        "Stroboscope",
+        "Color wheel",
+        "Static Gobo wheel",
+        "Focus",
+        "Circular prism",
+        "Circular Prism rotation",
+        "Linear Prism",
+        "Linear prism rotation",
+        "Frost Filter",
+        "7 colours effect wheel",
+        "Preprogrammed automatic shows",
+        "Pan-Tilt auto programs",
+        "Reset"
+      ]
     },
     {
       "name": "6 Channel",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Dimmer",
+        "Stroboscope",
+        "Preprogrammed automatic shows",
+        "Pan-Tilt auto programs"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      303,
+      465,
+      188
+    ],
+    "weight": 13,
+    "power": 150,
+    "dmxConnector": "3-pin and 5-pin",
+    "bulb": {
+      "type": "LED",
+      "lumens": 80000
+    },
+    "lens": {
+      "degrees": [
+        2.5,
+        2.5
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 250
+  },
   "source": "qlcplus"
 }

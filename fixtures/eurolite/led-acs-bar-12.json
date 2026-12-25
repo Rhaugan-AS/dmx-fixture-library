@@ -5,12 +5,43 @@
   "modes": [
     {
       "name": "3 channel",
-      "channels": 3
+      "channels": 3,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue"
+      ]
     },
     {
       "name": "5 channel",
-      "channels": 5
+      "channels": 5,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Dimmer",
+        "Function"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      285,
+      130,
+      80
+    ],
+    "weight": 1.4,
+    "power": 12,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        16,
+        16
+      ]
+    }
+  },
   "source": "qlcplus"
 }

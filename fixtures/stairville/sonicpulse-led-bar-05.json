@@ -5,24 +5,117 @@
   "modes": [
     {
       "name": "4ch",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "Red Master",
+        "Green Master",
+        "Blue Master",
+        "White Master"
+      ]
     },
     {
       "name": "5ch",
-      "channels": 5
+      "channels": 5,
+      "channelNames": [
+        "Dimmer",
+        "Auto Mode",
+        "Effect Selection",
+        "Sound Mode Selection",
+        "Effect Parameter"
+      ]
     },
     {
       "name": "6ch",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "Dimmer",
+        "Shutter / Strobe",
+        "Red Master",
+        "Green Master",
+        "Blue Master",
+        "White Master"
+      ]
     },
     {
       "name": "11ch",
-      "channels": 11
+      "channels": 11,
+      "channelNames": [
+        "Dimmer",
+        "Shutter / Strobe",
+        "Mode Selection",
+        "Color Presets",
+        "Effect Selection",
+        "Sound Mode Selection",
+        "Effect Speed / Sound Sensitivity",
+        "Red Master",
+        "Green Master",
+        "Blue Master",
+        "White Master"
+      ]
     },
     {
       "name": "23ch",
-      "channels": 23
+      "channels": 23,
+      "channelNames": [
+        "Dimmer",
+        "Shutter / Strobe",
+        "Mode Selection",
+        "Color Presets",
+        "Effect Selection",
+        "Sound Mode Selection",
+        "Effect Speed / Sound Sensitivity",
+        "Red Segment 1",
+        "Green Segment 1",
+        "Blue Segment 1",
+        "White Segment 1",
+        "Red Segment 2",
+        "Green Segment 2",
+        "Blue Segment 2",
+        "White Segment 2",
+        "Red Segment 3",
+        "Green Segment 3",
+        "Blue Segment 3",
+        "White Segment 3",
+        "Red Segment 4",
+        "Green Segment 4",
+        "Blue Segment 4",
+        "White Segment 4"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      572,
+      165,
+      65
+    ],
+    "weight": 1.4,
+    "power": 29,
+    "dmxConnector": "3-pin",
+    "powerConnectors": [
+      "powerCON in/out"
+    ],
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 3000
+    },
+    "lens": {
+      "degrees": [
+        9,
+        9
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://fast-images.static-thomann.de/pics/atg/atgdata/document/manual/580867_c_580867_580868_v2_en_online.pdf"
+    ],
+    "productPage": [
+      "https://www.thomann.de/de/stairville_sonicpulse_led_bar_05.htm"
+    ],
+    "video": [
+      "https://video1.thomann.de/vidiot/02591c1c/video_i11891p10_yd59vqpa.mp4"
+    ]
+  },
   "source": "ofl"
 }

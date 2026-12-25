@@ -5,8 +5,29 @@
   "modes": [
     {
       "name": "Mode 1",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "Pan",
+        "Cylinder rotation",
+        "Color",
+        "Gobo"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      300,
+      150,
+      525
+    ],
+    "weight": 15,
+    "power": 500,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "HSD 250W"
+    },
+    "panMax": 180,
+    "tiltMax": 90
+  },
   "source": "qlcplus"
 }

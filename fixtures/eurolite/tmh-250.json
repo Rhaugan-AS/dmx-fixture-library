@@ -5,12 +5,48 @@
   "modes": [
     {
       "name": "8bit",
-      "channels": 7
+      "channels": 7,
+      "channelNames": [
+        "Pan coarse",
+        "Tilt coarse",
+        "Colour",
+        "Gobo rotation",
+        "Gobo",
+        "Shutter",
+        "Dimmer"
+      ]
     },
     {
       "name": "16bit",
-      "channels": 9
+      "channels": 9,
+      "channelNames": [
+        "Pan coarse",
+        "Tilt coarse",
+        "Colour",
+        "Gobo rotation",
+        "Gobo",
+        "Shutter",
+        "Dimmer",
+        "Pan fine",
+        "Tilt fine"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      300,
+      420,
+      300
+    ],
+    "weight": 13,
+    "power": 335,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "ELC 250W",
+      "colorTemperature": 3200
+    },
+    "panMax": 360,
+    "tiltMax": 250
+  },
   "source": "qlcplus"
 }

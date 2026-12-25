@@ -5,20 +5,92 @@
   "modes": [
     {
       "name": "2ch",
-      "channels": 2
+      "channels": 2,
+      "channelNames": [
+        "Programs",
+        "Show Speed / Sound Sensitivity"
+      ]
     },
     {
       "name": "3ch",
-      "channels": 3
+      "channels": 3,
+      "channelNames": [
+        "Red Master",
+        "Green Master",
+        "Blue Master"
+      ]
     },
     {
       "name": "5ch",
-      "channels": 5
+      "channels": 5,
+      "channelNames": [
+        "Red Master",
+        "Green Master",
+        "Blue Master",
+        "Dimmer",
+        "Strobe"
+      ]
     },
     {
       "name": "24ch",
-      "channels": 24
+      "channels": 24,
+      "channelNames": [
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "Red 2",
+        "Green 2",
+        "Blue 2",
+        "Red 3",
+        "Green 3",
+        "Blue 3",
+        "Red 4",
+        "Green 4",
+        "Blue 4",
+        "Red 5",
+        "Green 5",
+        "Blue 5",
+        "Red 6",
+        "Green 6",
+        "Blue 6",
+        "Red 7",
+        "Green 7",
+        "Blue 7",
+        "Red 8",
+        "Green 8",
+        "Blue 8"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      1064,
+      65,
+      88
+    ],
+    "weight": 2.6,
+    "power": 36,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "240× 10mm LEDs (96× red, 72× green, 72×"
+    },
+    "lens": {
+      "degrees": [
+        30,
+        30
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://images.static-thomann.de/pics/atg/atgdata/document/manual/294835_c_294835_v3_r3_en_online.pdf"
+    ],
+    "productPage": [
+      "https://www.thomann.de/intl/stairville_led_bar_2408_rgb_dmx_30.htm"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=n5rRgpYDY7M"
+    ]
+  },
   "source": "ofl"
 }

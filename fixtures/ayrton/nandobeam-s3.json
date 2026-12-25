@@ -5,16 +5,110 @@
   "modes": [
     {
       "name": "Extended",
-      "channels": 28
+      "channels": 28,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Speed Pan/Tilt movement",
+        "Red LED Array 1",
+        "Green LED Array 1",
+        "Blue LED Array 1",
+        "White LED Array 1",
+        "Red LED Array 2",
+        "Green LED Array 2",
+        "Blue LED Array 2",
+        "White LED Array 2",
+        "Red LED Array 3",
+        "Green LED Array 3",
+        "Blue LED Array 3",
+        "White LED Array 3",
+        "Shutter",
+        "Master dimmer",
+        "Color macro",
+        "Color Presets",
+        "Color Presets Dimmer",
+        "Chase Patterns",
+        "Chase Speed",
+        "Chase Fade",
+        "Zoom",
+        "Zoom fine",
+        "Reset, internal programs 1"
+      ]
     },
     {
       "name": "Basic",
-      "channels": 17
+      "channels": 17,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Speed Pan/Tilt movement",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Shutter",
+        "Master dimmer",
+        "Color macro",
+        "Color Presets",
+        "Color Presets Dimmer",
+        "Chase Patterns",
+        "Chase Speed",
+        "Chase Fade",
+        "Zoom",
+        "Reset, internal programs 1"
+      ]
     },
     {
       "name": "Standard",
-      "channels": 20
+      "channels": 20,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Speed Pan/Tilt movement",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Shutter",
+        "Master dimmer",
+        "Color macro",
+        "Color Presets",
+        "Color Presets Dimmer",
+        "Chase Patterns",
+        "Chase Speed",
+        "Chase Fade",
+        "Zoom",
+        "Zoom fine",
+        "Reset, internal programs 1"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      288,
+      380,
+      220
+    ],
+    "weight": 9.1,
+    "power": 300,
+    "dmxConnector": "5-pin",
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 3000,
+      "lumens": 4000
+    },
+    "lens": {
+      "degrees": [
+        8,
+        40
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 270
+  },
   "source": "qlcplus"
 }

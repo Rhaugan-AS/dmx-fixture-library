@@ -5,12 +5,56 @@
   "modes": [
     {
       "name": "7ch",
-      "channels": 7
+      "channels": 7,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Color Macros",
+        "Strobe / Effect Speed",
+        "Operating Mode",
+        "Dimmer"
+      ]
     },
     {
       "name": "3ch",
-      "channels": 3
+      "channels": 3,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue"
+      ]
     }
+  ],
+  "physical": {
+    "dimensions": [
+      302,
+      251,
+      383
+    ],
+    "weight": 2.9,
+    "power": 60,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "18× 3W RGB LED"
+    },
+    "lens": {
+      "degrees": [
+        22,
+        22
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://www.chauvetdj.com/wp-content/uploads/2016/02/LED_PAR_64_Tri-B_-_UM_Rev4_WO-1.pdf"
+    ],
+    "productPage": [
+      "https://www.chauvetdj.com/products/led-par-64-tri-b/"
+    ]
+  },
+  "images": [
+    "https://www.chauvetdj.com/wp-content/uploads/2016/02/cat-LED-PAR-64-Tri-B.jpg"
   ],
   "source": "ofl"
 }

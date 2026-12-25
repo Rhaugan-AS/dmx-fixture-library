@@ -5,20 +5,146 @@
   "modes": [
     {
       "name": "11ch",
-      "channels": 11
+      "channels": 11,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt Speed",
+        "Shutter",
+        "Hue",
+        "Saturation",
+        "Dimmer",
+        "Zoom",
+        "Control"
+      ]
     },
     {
       "name": "14ch",
-      "channels": 14
+      "channels": 14,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Hue",
+        "Red All",
+        "Green All",
+        "Blue All",
+        "White All",
+        "Shutter",
+        "Dimmer",
+        "Zoom",
+        "Control",
+        "Macros"
+      ]
     },
     {
       "name": "18ch",
-      "channels": 18
+      "channels": 18,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt Speed",
+        "Dimmer",
+        "Shutter",
+        "Red All",
+        "Green All",
+        "Blue All",
+        "White All",
+        "CTO",
+        "Hue",
+        "Shutter Macros",
+        "Shutter Macro Speed",
+        "Shutter Macro Background Color",
+        "Zoom",
+        "Control"
+      ]
     },
     {
       "name": "38ch",
-      "channels": 38
+      "channels": 38,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt Speed",
+        "Dimmer",
+        "Dimmer fine",
+        "Shutter",
+        "Zoom",
+        "Control",
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "White 1",
+        "Red 2",
+        "Green 2",
+        "Blue 2",
+        "White 2",
+        "Red 3",
+        "Green 3",
+        "Blue 3",
+        "White 3",
+        "Red 4",
+        "Green 4",
+        "Blue 4",
+        "White 4",
+        "Red 5",
+        "Green 5",
+        "Blue 5",
+        "White 5",
+        "Red 6",
+        "Green 6",
+        "Blue 6",
+        "White 6",
+        "Red 7",
+        "Green 7",
+        "Blue 7",
+        "White 7"
+      ]
     }
+  ],
+  "physical": {
+    "dimensions": [
+      324,
+      229,
+      394
+    ],
+    "weight": 8.6,
+    "power": 376,
+    "dmxConnector": "3-pin and 5-pin",
+    "powerConnectors": [
+      "powerCON in/out"
+    ],
+    "bulb": {
+      "type": "7x Osram RGBW 40W LED"
+    },
+    "lens": {
+      "degrees": [
+        9,
+        44
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://www.mega.lighting/_files/ugd/21ff82_e921a48d91974862860f4e5f05ed7f30.pdf"
+    ],
+    "productPage": [
+      "https://www.mega.lighting/mw1"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=StuUWiJoji8",
+      "https://www.youtube.com/watch?v=pS-_VBK4j8k"
+    ]
+  },
+  "images": [
+    "https://static.wixstatic.com/media/5c1991_d1b11ee0d170413c88c32c47d333fc79%7Emv2.png/v1/fit/w_2500,h_1330,al_c/5c1991_d1b11ee0d170413c88c32c47d333fc79%7Emv2.png"
   ],
   "source": "ofl"
 }

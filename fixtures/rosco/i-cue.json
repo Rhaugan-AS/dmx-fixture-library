@@ -5,12 +5,34 @@
   "modes": [
     {
       "name": "2 channel",
-      "channels": 2
+      "channels": 2,
+      "channelNames": [
+        "Pan - coarse",
+        "Tilt - coarse"
+      ]
     },
     {
       "name": "4 channel",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "Pan - coarse",
+        "Pan - fine",
+        "Tilt - coarse",
+        "Tilt - fine"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      160,
+      260,
+      265
+    ],
+    "weight": 1.6,
+    "power": 17,
+    "dmxConnector": "3-pin",
+    "panMax": 230,
+    "tiltMax": 57
+  },
   "source": "qlcplus"
 }

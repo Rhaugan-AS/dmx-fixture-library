@@ -5,12 +5,59 @@
   "modes": [
     {
       "name": "Advanced",
-      "channels": 13
+      "channels": 13,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Pan Fine",
+        "Tilt Fine",
+        "Pan/Tilt Speed",
+        "Dimmer intensity",
+        "Shutter/Strobe",
+        "Color",
+        "Gobo wheel",
+        "Gobo Rotation",
+        "Prism",
+        "Control",
+        "Built-In Programs"
+      ]
     },
     {
       "name": "Basic",
-      "channels": 8
+      "channels": 8,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Dimmer intensity",
+        "Shutter/Strobe",
+        "Color",
+        "Gobo wheel",
+        "Gobo Rotation",
+        "Prism"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      200,
+      365,
+      230
+    ],
+    "weight": 6.2,
+    "power": 125,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "lumens": 18700
+    },
+    "lens": {
+      "degrees": [
+        16,
+        16
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 270
+  },
   "source": "qlcplus"
 }

@@ -5,16 +5,71 @@
   "modes": [
     {
       "name": "15Ch mode",
-      "channels": 15
+      "channels": 15,
+      "channelNames": [
+        "Internal Programs, Auto Mode and Sound C",
+        "Master Dimmer",
+        "Strobe",
+        "Spot 1: red",
+        "Spot 1: green",
+        "Spot 1: blue",
+        "Spot 2: red",
+        "Spot 2: green",
+        "Spot 2: blue",
+        "Spot 3: red",
+        "Spot 3: green",
+        "Spot 3: blue",
+        "Spot 4: red",
+        "Spot 4: green",
+        "Spot 4: blue"
+      ]
     },
     {
       "name": "9Ch mode",
-      "channels": 9
+      "channels": 9,
+      "channelNames": [
+        "Internal Programs, Auto Mode and Sound C",
+        "Master Dimmer",
+        "Strobe",
+        "Spot 1&2: red",
+        "Spot 1&2: green",
+        "Spot 1&2: blue",
+        "Spot 3&4: red",
+        "Spot 3&4: green",
+        "Spot 3&4: blue"
+      ]
     },
     {
       "name": "6Ch mode",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "Internal Programs, Auto Mode and Sound C",
+        "Master Dimmer",
+        "Strobe",
+        "red",
+        "green",
+        "blue"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      1110,
+      295,
+      55
+    ],
+    "weight": 8,
+    "power": 70,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        25,
+        25
+      ]
+    }
+  },
   "source": "qlcplus"
 }

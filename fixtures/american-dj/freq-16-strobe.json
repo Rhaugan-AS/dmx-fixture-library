@@ -5,20 +5,78 @@
   "modes": [
     {
       "name": "18 Channels",
-      "channels": 18
+      "channels": 18,
+      "channelNames": [
+        "Dimmer 1",
+        "Dimmer 2",
+        "Dimmer 3",
+        "Dimmer 4",
+        "Dimmer 5",
+        "Dimmer 6",
+        "Dimmer 7",
+        "Dimmer 8",
+        "Dimmer 9",
+        "Dimmer 10",
+        "Dimmer 11",
+        "Dimmer 12",
+        "Dimmer 13",
+        "Dimmer 14",
+        "Dimmer 15",
+        "Dimmer 16",
+        "Master Dimmer",
+        "Strobing"
+      ]
     },
     {
       "name": "16 Channel",
-      "channels": 16
+      "channels": 16,
+      "channelNames": [
+        "Dimmer 1",
+        "Dimmer 2",
+        "Dimmer 3",
+        "Dimmer 4",
+        "Dimmer 5",
+        "Dimmer 6",
+        "Dimmer 7",
+        "Dimmer 8",
+        "Dimmer 9",
+        "Dimmer 10",
+        "Dimmer 11",
+        "Dimmer 12",
+        "Dimmer 13",
+        "Dimmer 14",
+        "Dimmer 15",
+        "Dimmer 16"
+      ]
     },
     {
       "name": "2 Channel",
-      "channels": 2
+      "channels": 2,
+      "channelNames": [
+        "Master Dimmer",
+        "Strobing simple"
+      ]
     },
     {
       "name": "1 Channel",
-      "channels": 1
+      "channels": 1,
+      "channelNames": [
+        "Shows"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      1025,
+      65,
+      88
+    ],
+    "weight": 3.6,
+    "power": 30,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    }
+  },
   "source": "qlcplus"
 }

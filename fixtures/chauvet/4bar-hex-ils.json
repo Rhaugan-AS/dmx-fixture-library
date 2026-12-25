@@ -5,16 +5,83 @@
   "modes": [
     {
       "name": "6 Channel",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "Amber 1",
+        "White 1",
+        "UV 1"
+      ]
     },
     {
       "name": "8 Channel",
-      "channels": 8
+      "channels": 8,
+      "channelNames": [
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "Amber 1",
+        "White 1",
+        "UV 1",
+        "Dimmer",
+        "Strobe"
+      ]
     },
     {
       "name": "27 Channel",
-      "channels": 27
+      "channels": 27,
+      "channelNames": [
+        "Automatic Program",
+        "Dimmer",
+        "Strobe",
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "Amber 1",
+        "White 1",
+        "UV 1",
+        "Red 2",
+        "Green 2",
+        "Blue 2",
+        "Amber 2",
+        "White 2",
+        "UV 2",
+        "Red 3",
+        "Green 3",
+        "Blue 3",
+        "Amber 3",
+        "White 3",
+        "UV 3",
+        "Red 4",
+        "Green 4",
+        "Blue 4",
+        "Amber 4",
+        "White 4",
+        "UV 4"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      1186,
+      305,
+      51
+    ],
+    "weight": 5.5,
+    "power": 94,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "lumens": 2635
+    },
+    "lens": {
+      "degrees": [
+        16,
+        16
+      ]
+    }
+  },
   "source": "qlcplus"
 }

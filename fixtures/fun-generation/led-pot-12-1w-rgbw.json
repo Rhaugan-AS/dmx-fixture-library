@@ -5,16 +5,70 @@
   "modes": [
     {
       "name": "4ch",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White"
+      ]
     },
     {
       "name": "6ch",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Shutter / Strobe"
+      ]
     },
     {
       "name": "8ch",
-      "channels": 8
+      "channels": 8,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Program",
+        "Color Presets / Program Speed",
+        "Shutter / Strobe"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      172,
+      130,
+      168
+    ],
+    "weight": 0.76,
+    "power": 15,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "12× 1W TrueColour LED (3× red, 3× green,"
+    },
+    "lens": {
+      "degrees": [
+        25,
+        25
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://images.static-thomann.de/pics/atg/atgdata/document/manual/377666_c_377666_r4_en_online.pdf"
+    ],
+    "productPage": [
+      "https://www.thomann.de/intl/fun_generation_led_pot_12x1w_rgbw.htm"
+    ],
+    "video": [
+      "https://video2.thomann.de/vidiot/02591c1c/video_i4829p10_yd59vqpa.mp4"
+    ]
+  },
   "source": "ofl"
 }

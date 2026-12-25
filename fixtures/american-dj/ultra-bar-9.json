@@ -5,32 +5,108 @@
   "modes": [
     {
       "name": "3 Channels mode",
-      "channels": 3
+      "channels": 3,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue"
+      ]
     },
     {
       "name": "5 Channels mode",
-      "channels": 5
+      "channels": 5,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Strobing",
+        "Master dimmer"
+      ]
     },
     {
       "name": "6 Channels mode",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Color macros",
+        "Strobing",
+        "Master dimmer"
+      ]
     },
     {
       "name": "7 Channels mode",
-      "channels": 7
+      "channels": 7,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Master dimmer",
+        "Strobing/Program speed/Sound sensitivity",
+        "Dimming/Color macro/Program mode/Sound a",
+        "Programs"
+      ]
     },
     {
       "name": "8 Channels mode",
-      "channels": 8
+      "channels": 8,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Color macros",
+        "Programs 2",
+        "Program speed / Sound sensitive",
+        "Strobing",
+        "Master dimmer"
+      ]
     },
     {
       "name": "9 Channels mode",
-      "channels": 9
+      "channels": 9,
+      "channelNames": [
+        "Red 1-3",
+        "Green 1-3",
+        "Blue 1-3",
+        "Red 4-6",
+        "Green 4-6",
+        "Blue 4-6",
+        "Red 7-9",
+        "Green 7-9",
+        "Blue 7-9"
+      ]
     },
     {
       "name": "11 Channels mode",
-      "channels": 11
+      "channels": 11,
+      "channelNames": [
+        "Red 1-3",
+        "Green 1-3",
+        "Blue 1-3",
+        "Red 4-6",
+        "Green 4-6",
+        "Blue 4-6",
+        "Red 7-9",
+        "Green 7-9",
+        "Blue 7-9",
+        "Strobing",
+        "Master dimmer"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      1060,
+      90,
+      63
+    ],
+    "weight": 2.6,
+    "power": 35,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    }
+  },
   "source": "qlcplus"
 }

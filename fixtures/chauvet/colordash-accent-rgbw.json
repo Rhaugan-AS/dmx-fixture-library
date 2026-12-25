@@ -5,16 +5,52 @@
   "modes": [
     {
       "name": "STAGE 1",
-      "channels": 9
+      "channels": 9,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Color Macro + White Balance",
+        "Strobe",
+        "Program Selection",
+        "Program Speed"
+      ]
     },
     {
       "name": "ARC 1",
-      "channels": 3
+      "channels": 3,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue"
+      ]
     },
     {
       "name": "ARC 2",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      108,
+      65,
+      174
+    ],
+    "weight": 0.6,
+    "power": 10,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "lumens": 153
+    }
+  },
   "source": "qlcplus"
 }

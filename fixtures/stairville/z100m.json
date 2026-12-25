@@ -5,16 +5,48 @@
   "modes": [
     {
       "name": "1-Channel",
-      "channels": 1
+      "channels": 1,
+      "channelNames": [
+        "Dimmer"
+      ]
     },
     {
       "name": "2-Channel",
-      "channels": 2
+      "channels": 2,
+      "channelNames": [
+        "Dimmer",
+        "Stroboscope"
+      ]
     },
     {
       "name": "3-Channel",
-      "channels": 3
+      "channels": 3,
+      "channelNames": [
+        "Dimmer",
+        "Fine Dimmer",
+        "Stroboscope"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      275,
+      224,
+      491
+    ],
+    "weight": 3.4,
+    "power": 115,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 3000
+    },
+    "lens": {
+      "degrees": [
+        11,
+        35
+      ]
+    }
+  },
   "source": "qlcplus"
 }

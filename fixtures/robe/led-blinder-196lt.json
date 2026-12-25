@@ -5,20 +5,83 @@
   "modes": [
     {
       "name": "15 Channel",
-      "channels": 15
+      "channels": 15,
+      "channelNames": [
+        "Red LEDs Zone 1",
+        "Green LEDs Zone 1",
+        "Blue LEDs Zone 1",
+        "Red LEDs Zone 2",
+        "Green LEDs Zone 2",
+        "Blue LEDs Zone 2",
+        "Red LEDs Zone 3",
+        "Green LEDs Zone 3",
+        "Blue LEDs Zone 3",
+        "Red LEDs Zone 4",
+        "Green LEDs Zone 4",
+        "Blue LEDs Zone 4",
+        "Macro Selection",
+        "Shutter / Strobe",
+        "Dimmer"
+      ]
     },
     {
       "name": "12 Channels",
-      "channels": 12
+      "channels": 12,
+      "channelNames": [
+        "Red LEDs Zone 1",
+        "Green LEDs Zone 1",
+        "Blue LEDs Zone 1",
+        "Red LEDs Zone 2",
+        "Green LEDs Zone 2",
+        "Blue LEDs Zone 2",
+        "Red LEDs Zone 3",
+        "Green LEDs Zone 3",
+        "Blue LEDs Zone 3",
+        "Red LEDs Zone 4",
+        "Green LEDs Zone 4",
+        "Blue LEDs Zone 4"
+      ]
     },
     {
       "name": "6 Channel",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "Red Leds",
+        "Green LEDs",
+        "Blue LEDs",
+        "Macro Selection",
+        "Shutter / Strobe",
+        "Dimmer"
+      ]
     },
     {
       "name": "3 Channel",
-      "channels": 3
+      "channels": 3,
+      "channelNames": [
+        "Red Leds",
+        "Green LEDs",
+        "Blue LEDs"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      433,
+      810,
+      190
+    ],
+    "weight": 18,
+    "power": 140,
+    "dmxConnector": "3-pin and 5-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        25,
+        25
+      ]
+    }
+  },
   "source": "qlcplus"
 }

@@ -5,20 +5,147 @@
   "modes": [
     {
       "name": "1 - 27-Channel",
-      "channels": 27
+      "channels": 27,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Pan/Tilt Speed, Pan/Tilt Time",
+        "Power/Special Functions",
+        "Colour Wheel 1",
+        "Colour Wheel 1 - Fine Positioning",
+        "Colour Wheel 2",
+        "Colour Wheel 2 - Fine Positioning",
+        "Static Gobo Wheel",
+        "Fine Static Gobo Wheel",
+        "Rotating Gobo Wheel",
+        "Gobo Indexing and Rotation",
+        "Gobo Fine Indexing",
+        "Prism",
+        "Prism Rotation",
+        "Frost",
+        "Frost Fine",
+        "Iris",
+        "Iris Fine",
+        "Zoom",
+        "Focus",
+        "Focus Fine",
+        "Shutter, Strobe",
+        "Dimmer",
+        "Dimmer Fine"
+      ]
     },
     {
       "name": "2 - 19-Channel",
-      "channels": 19
+      "channels": 19,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Pan/Tilt Speed, Pan/Tilt Time",
+        "Power/Special Functions",
+        "Colour Wheel 1",
+        "Colour Wheel 2",
+        "Static Gobo Wheel",
+        "Rotating Gobo Wheel",
+        "Gobo Indexing and Rotation",
+        "Prism",
+        "Prism Rotation",
+        "Frost",
+        "Iris",
+        "Zoom",
+        "Focus",
+        "Shutter, Strobe",
+        "Dimmer"
+      ]
     },
     {
       "name": "3 - 29-Channel",
-      "channels": 29
+      "channels": 29,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Pan/Tilt Speed, Pan/Tilt Time",
+        "Power/Special Functions",
+        "Pan/Tilt Macro Selection",
+        "Pan/Tilt Macro Speed",
+        "Colour Wheel 1",
+        "Colour Wheel 1 - Fine Positioning",
+        "Colour Wheel 2",
+        "Colour Wheel 2 - Fine Positioning",
+        "Static Gobo Wheel",
+        "Fine Static Gobo Wheel",
+        "Rotating Gobo Wheel",
+        "Gobo Indexing and Rotation",
+        "Gobo Fine Indexing",
+        "Prism",
+        "Prism Rotation",
+        "Frost",
+        "Frost Fine",
+        "Iris",
+        "Iris Fine",
+        "Zoom",
+        "Focus",
+        "Focus Fine",
+        "Shutter, Strobe",
+        "Dimmer",
+        "Dimmer Fine"
+      ]
     },
     {
       "name": "4 - 21-Channel",
-      "channels": 21
+      "channels": 21,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Pan/Tilt Speed, Pan/Tilt Time",
+        "Power/Special Functions",
+        "Pan/Tilt Macro Selection",
+        "Pan/Tilt Macro Speed",
+        "Colour Wheel 1",
+        "Colour Wheel 2",
+        "Static Gobo Wheel",
+        "Rotating Gobo Wheel",
+        "Gobo Indexing and Rotation",
+        "Prism",
+        "Prism Rotation",
+        "Frost",
+        "Iris",
+        "Zoom",
+        "Focus",
+        "Shutter, Strobe",
+        "Dimmer"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      470,
+      558,
+      446
+    ],
+    "weight": 32,
+    "power": 760,
+    "dmxConnector": "3-pin and 5-pin",
+    "bulb": {
+      "type": "MSR 575W",
+      "colorTemperature": 7200,
+      "lumens": 49000
+    },
+    "lens": {
+      "degrees": [
+        15,
+        22
+      ]
+    },
+    "panMax": 530,
+    "tiltMax": 280
+  },
   "source": "qlcplus"
 }

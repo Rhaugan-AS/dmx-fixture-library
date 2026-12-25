@@ -5,12 +5,77 @@
   "modes": [
     {
       "name": "18 Channel",
-      "channels": 18
+      "channels": 18,
+      "channelNames": [
+        "Pan",
+        "Pan (Fine)",
+        "Tilt",
+        "Tilt (Fine)",
+        "Pan/Tilt Speed",
+        "Dimmer",
+        "Shutter",
+        "Color Wheel 1",
+        "Color Wheel 2",
+        "Gobo Wheel 1",
+        "Gobo Wheel 1 Rotate",
+        "Gobo Wheel 2",
+        "Focus",
+        "Prism",
+        "Prism Rotate",
+        "Iris",
+        "Frost",
+        "Control"
+      ]
     },
     {
       "name": "21 Channel",
-      "channels": 21
+      "channels": 21,
+      "channelNames": [
+        "Pan",
+        "Pan (Fine)",
+        "Tilt",
+        "Tilt (Fine)",
+        "Pan/Tilt Speed",
+        "Dimmer",
+        "Dimmer (Fine)",
+        "Shutter",
+        "Color Wheel 1",
+        "Color Wheel 2",
+        "Gobo Wheel 1",
+        "Gobo Wheel 1 Rotate",
+        "Gobo Wheel 2",
+        "Focus",
+        "Prism",
+        "Prism Rotate",
+        "Iris",
+        "Frost",
+        "Movement Macros",
+        "Movement Macro Speed",
+        "Control"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      343,
+      489,
+      409
+    ],
+    "weight": 21.2,
+    "power": 310,
+    "dmxConnector": "3-pin and 5-pin",
+    "bulb": {
+      "type": "LED",
+      "lumens": 36328
+    },
+    "lens": {
+      "degrees": [
+        16.5,
+        16.5
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 250
+  },
   "source": "qlcplus"
 }

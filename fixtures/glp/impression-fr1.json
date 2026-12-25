@@ -5,8 +5,62 @@
   "modes": [
     {
       "name": "Normal",
-      "channels": 16
+      "channels": 16,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Color Presets",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Shutter / Strobe",
+        "Dimmer",
+        "Dimmer fine",
+        "CTC",
+        "Settings",
+        "Zoom",
+        "Pan Continuous"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      190,
+      355,
+      140
+    ],
+    "weight": 4,
+    "power": 80,
+    "dmxConnector": "5-pin",
+    "powerConnectors": [
+      "powerCON in/out"
+    ],
+    "bulb": {
+      "type": "Osram Ostar RGBW LED"
+    },
+    "lens": {
+      "name": "Micro-Fresnel",
+      "degrees": [
+        3.7,
+        35
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://glp.de/files/products/impression-fr1-product-data/GLP_impression_FR1_User_Manual_EN_Rev_G_20201208.pdf"
+    ],
+    "productPage": [
+      "https://glp.de/en/products/single-source-moving-lights/impression-fr1"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=m7rz8ALXmkc",
+      "https://www.youtube.com/watch?v=zP2-DSfA1y4",
+      "https://www.youtube.com/watch?v=OobOrRDEdDo"
+    ]
+  },
   "source": "ofl"
 }

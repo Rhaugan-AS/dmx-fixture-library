@@ -5,12 +5,48 @@
   "modes": [
     {
       "name": "3ch",
-      "channels": 3
+      "channels": 3,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue"
+      ]
     },
     {
       "name": "5ch",
-      "channels": 5
+      "channels": 5,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Dimmer",
+        "Sound / Strobe"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      240,
+      195,
+      390
+    ],
+    "weight": 2.6,
+    "power": 120,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED Array Cluster"
+    },
+    "lens": {
+      "degrees": [
+        30,
+        30
+      ]
+    }
+  },
+  "links": {
+    "productPage": [
+      "https://www.musicstore.com/en_OE/EUR/lightmaXX-LED-PAR-64-COB-100W-RGB-polish/art-LIG0010192-000"
+    ]
+  },
   "source": "ofl"
 }

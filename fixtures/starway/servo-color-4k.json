@@ -5,12 +5,78 @@
   "modes": [
     {
       "name": "15ch",
-      "channels": 15
+      "channels": 15,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt Speed",
+        "Dimmer",
+        "Shutter / Strobe",
+        "Zoom",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Virtual Color Wheel",
+        "Effect Speed",
+        "Control"
+      ]
     },
     {
       "name": "20ch",
-      "channels": 20
+      "channels": 20,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt Speed",
+        "Dimmer",
+        "Dimmer fine",
+        "Shutter / Strobe",
+        "Zoom",
+        "Red",
+        "Red fine",
+        "Green",
+        "Green fine",
+        "Blue",
+        "Blue fine",
+        "White",
+        "White fine",
+        "Virtual Color Wheel",
+        "Effect Speed",
+        "Control"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      314,
+      370,
+      222
+    ],
+    "weight": 9,
+    "power": 300,
+    "dmxConnector": "3-pin and 5-pin",
+    "bulb": {
+      "type": "19× 15W RGBW LEDs"
+    },
+    "lens": {
+      "degrees": [
+        10,
+        48
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://en.starway.eu/telechargements/?doc=474030"
+    ],
+    "productPage": [
+      "https://en.starway.eu/servo-color-4k-conditionne-en-carton-wash-19x15w-rgbw-2"
+    ]
+  },
   "source": "ofl"
 }

@@ -5,16 +5,77 @@
   "modes": [
     {
       "name": "5ch",
-      "channels": 5
+      "channels": 5,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Pan/Tilt Speed",
+        "Color Wheel",
+        "Dimmer"
+      ]
     },
     {
       "name": "9ch",
-      "channels": 9
+      "channels": 9,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Pan fine",
+        "Tilt fine",
+        "Pan/Tilt Speed",
+        "Color Wheel",
+        "Gobo Wheel",
+        "Dimmer",
+        "Shutter / Strobe"
+      ]
     },
     {
       "name": "11ch",
-      "channels": 11
+      "channels": 11,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Pan fine",
+        "Tilt fine",
+        "Pan/Tilt Speed",
+        "Color Wheel",
+        "Gobo Wheel",
+        "Dimmer",
+        "Shutter / Strobe",
+        "Program",
+        "Program Speed"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      162,
+      242,
+      174
+    ],
+    "weight": 3,
+    "power": 35,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "12W white CREE LED"
+    },
+    "lens": {
+      "degrees": [
+        13,
+        13
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://images.static-thomann.de/pics/atg/atgdata/document/manual/372642_c_372642_r3_en_online.pdf"
+    ],
+    "productPage": [
+      "https://www.thomann.de/intl/fun_generation_picospot_20_led.htm"
+    ],
+    "video": [
+      "https://video1.thomann.de//vidiot/02591c1c/video_i4640p10_yd59vqpa.mp4"
+    ]
+  },
   "source": "ofl"
 }

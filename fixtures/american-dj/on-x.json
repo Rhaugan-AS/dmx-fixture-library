@@ -5,24 +5,105 @@
   "modes": [
     {
       "name": "2 Channel",
-      "channels": 2
+      "channels": 2,
+      "channelNames": [
+        "Shows",
+        "Show Speed/Sound Sensitivity"
+      ]
     },
     {
       "name": "9 Channel",
-      "channels": 9
+      "channels": 9,
+      "channelNames": [
+        "Head 1 Tilt",
+        "Head 2 Tilt",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Strobe",
+        "Master Dimmer",
+        "Special Functions"
+      ]
     },
     {
       "name": "11 Channel",
-      "channels": 11
+      "channels": 11,
+      "channelNames": [
+        "Head 1 Tilt",
+        "Head 2 Tilt",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Shows",
+        "Show Speed/Sound Sensitivity",
+        "Strobe",
+        "Master Dimmer",
+        "Special Functions"
+      ]
     },
     {
       "name": "12 Channel",
-      "channels": 12
+      "channels": 12,
+      "channelNames": [
+        "Head 1 Tilt",
+        "Head 2 Tilt",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Shows",
+        "Show Speed/Sound Sensitivity",
+        "Strobe",
+        "Master Dimmer",
+        "Dimmer Mode",
+        "Special Functions"
+      ]
     },
     {
       "name": "16 Channel",
-      "channels": 16
+      "channels": 16,
+      "channelNames": [
+        "Head 1 Tilt",
+        "Head 2 Tilt",
+        "Red LED 1",
+        "Green LED 1",
+        "Blue LED 1",
+        "White LED 1",
+        "Red LED 2",
+        "Green LED 2",
+        "Blue LED 2",
+        "White LED 2",
+        "Shows",
+        "Show Speed/Sound Sensitivity",
+        "Strobe",
+        "Master Dimmer",
+        "Dimmer Mode",
+        "Special Functions"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      151,
+      147,
+      283
+    ],
+    "weight": 2.5,
+    "power": 46,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "lumens": 185
+    },
+    "lens": {
+      "degrees": [
+        4,
+        4
+      ]
+    },
+    "tiltMax": 270
+  },
   "source": "qlcplus"
 }

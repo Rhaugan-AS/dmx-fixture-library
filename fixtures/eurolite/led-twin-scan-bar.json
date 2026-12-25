@@ -5,24 +5,92 @@
   "modes": [
     {
       "name": "2 Channel",
-      "channels": 2
+      "channels": 2,
+      "channelNames": [
+        "Internal programs",
+        "Master Dimmer"
+      ]
     },
     {
       "name": "5 Channel",
-      "channels": 5
+      "channels": 5,
+      "channelNames": [
+        "Master Dimmer",
+        "Strobe effects",
+        "Scanner Gobos",
+        "Scanner color wheel",
+        "PAN/TILT programs"
+      ]
     },
     {
       "name": "7 Channel",
-      "channels": 7
+      "channels": 7,
+      "channelNames": [
+        "Horizontal Movement (PAN)",
+        "Vertical Movement (TILT)",
+        "Speed PAN-/TILT-Movement",
+        "Scanner color wheel",
+        "Scanner Gobos",
+        "Master Dimmer",
+        "Strobe effects"
+      ]
     },
     {
       "name": "8 Channel",
-      "channels": 8
+      "channels": 8,
+      "channelNames": [
+        "Horizontal Movement (PAN)",
+        "Vertical Movement (TILT)",
+        "Speed PAN-/TILT-Movement",
+        "Scanner color wheel",
+        "Scanner Gobos",
+        "Master Dimmer",
+        "Strobe effects",
+        "Pan / Tilt"
+      ]
     },
     {
       "name": "14 Channel",
-      "channels": 14
+      "channels": 14,
+      "channelNames": [
+        "Horizontal Movement (PAN) [Scanner 1]",
+        "Vertical Movement (TILT) [Scanner 1]",
+        "Speed PAN-/TILT-Movement [Scanner 1]",
+        "Scanner color wheel [Scanner 1]",
+        "Scanner Gobos [Scanner 1]",
+        "Scanner Dimmer [Scanner 1]",
+        "Strobe effects [Scanner 1]",
+        "Horizontal Movement (PAN) [Scanner 2]",
+        "Vertical Movement (TILT) [Scanner 2]",
+        "Speed PAN-/TILT-Movement [Scanner 2]",
+        "Scanner color wheel [Scanner 2]",
+        "Scanner Gobos [Scanner 2]",
+        "Scanner Dimmer [Scanner 2]",
+        "Strobe effects [Scanner 2]"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      118,
+      285,
+      600
+    ],
+    "weight": 6,
+    "power": 125,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 8500
+    },
+    "lens": {
+      "degrees": [
+        12,
+        12
+      ]
+    },
+    "panMax": 150,
+    "tiltMax": 70
+  },
   "source": "qlcplus"
 }

@@ -5,12 +5,84 @@
   "modes": [
     {
       "name": "22ch",
-      "channels": 22
+      "channels": 22,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Pan/Tilt Speed",
+        "Dimmer",
+        "Shutter / Gobo Shake",
+        "Color Wheel 1",
+        "Color Wheel 2",
+        "Gobo Wheel 1",
+        "Gobo Wheel 1 Rotation",
+        "Gobo Wheel 2",
+        "No Function",
+        "Prism",
+        "Prism Rotation",
+        "Focus",
+        "Iris",
+        "Reset / Lamp Control",
+        "Pan fine",
+        "Tilt fine",
+        "Pan/Tilt Macros",
+        "Pan/Tilt Movement Size",
+        "Iris Effect",
+        "Dimmer Effect"
+      ]
     },
     {
       "name": "16ch",
-      "channels": 16
+      "channels": 16,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Pan/Tilt Speed",
+        "Dimmer",
+        "Shutter / Gobo Shake",
+        "Color Wheel 1",
+        "Color Wheel 2",
+        "Gobo Wheel 1",
+        "Gobo Wheel 1 Rotation",
+        "Gobo Wheel 2",
+        "No Function",
+        "Prism",
+        "Prism Rotation",
+        "Focus",
+        "Iris",
+        "Reset / Lamp Control"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      465,
+      685,
+      465
+    ],
+    "weight": 32.6,
+    "power": 850,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "MSR 700W",
+      "colorTemperature": 7500,
+      "lumens": 56000
+    },
+    "lens": {
+      "name": "PC",
+      "degrees": [
+        15,
+        15
+      ]
+    }
+  },
+  "links": {
+    "productPage": [
+      "https://www.musiclights.it/product/V700SPOT"
+    ],
+    "other": [
+      "https://personalities.avolites.com/?mainPage=ViewPersonality.aspx&FileID=27856"
+    ]
+  },
   "source": "ofl"
 }

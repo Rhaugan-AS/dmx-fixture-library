@@ -5,12 +5,60 @@
   "modes": [
     {
       "name": "Basic",
-      "channels": 14
+      "channels": 14,
+      "channelNames": [
+        "Shutter",
+        "Master dimmer",
+        "Master dimmer fine",
+        "Red",
+        "Red fine",
+        "Green",
+        "Green fine",
+        "Blue",
+        "Blue fine",
+        "CTC",
+        "Color wheel effects",
+        "Zoom",
+        "Zoom fine",
+        "Control"
+      ]
     },
     {
       "name": "Compact",
-      "channels": 9
+      "channels": 9,
+      "channelNames": [
+        "Shutter",
+        "Master dimmer",
+        "Master dimmer fine",
+        "Red",
+        "Green",
+        "Blue",
+        "CTC",
+        "Zoom",
+        "Zoom fine"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      287,
+      401,
+      312
+    ],
+    "weight": 7.8,
+    "power": 320,
+    "dmxConnector": "5-pin",
+    "bulb": {
+      "type": "LED",
+      "lumens": 3500
+    },
+    "lens": {
+      "name": "Fresnel",
+      "degrees": [
+        4.2,
+        35.4
+      ]
+    }
+  },
   "source": "qlcplus"
 }

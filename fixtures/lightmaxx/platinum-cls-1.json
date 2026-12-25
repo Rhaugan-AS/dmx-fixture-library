@@ -5,16 +5,65 @@
   "modes": [
     {
       "name": "6 channel",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "Macro",
+        "Master Dimmer",
+        "Strobe",
+        "Red",
+        "Green",
+        "Blue"
+      ]
     },
     {
       "name": "9 channel",
-      "channels": 9
+      "channels": 9,
+      "channelNames": [
+        "Macro",
+        "Master Dimmer",
+        "Strobe",
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "Red 2",
+        "Green 2",
+        "Blue 2"
+      ]
     },
     {
       "name": "15 channel",
-      "channels": 15
+      "channels": 15,
+      "channelNames": [
+        "Macro",
+        "Master Dimmer",
+        "Strobe",
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "Red 2",
+        "Green 2",
+        "Blue 2",
+        "Red 3",
+        "Green 3",
+        "Blue 3",
+        "Red 4",
+        "Green 4",
+        "Blue 4"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      1030,
+      100,
+      290
+    ],
+    "weight": 5,
+    "power": 50,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    }
+  },
   "source": "qlcplus"
 }

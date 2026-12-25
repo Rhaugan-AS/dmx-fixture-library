@@ -5,8 +5,34 @@
   "modes": [
     {
       "name": "2ch",
-      "channels": 2
+      "channels": 2,
+      "channelNames": [
+        "Pump",
+        "Heat"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      230,
+      240,
+      470
+    ],
+    "weight": 8.6,
+    "power": 1300,
+    "dmxConnector": "5-pin"
+  },
+  "links": {
+    "manual": [
+      "https://www.looksolutions.com/uploads/pdf/bed_vipernt_1d.pdf"
+    ],
+    "productPage": [
+      "https://www.looksolutions.com/produkte/viper_nt/2.html"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=uw4HNAFkKgQ",
+      "https://www.youtube.com/watch?v=QYufuVasJWc"
+    ]
+  },
   "source": "ofl"
 }

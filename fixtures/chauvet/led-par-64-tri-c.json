@@ -5,12 +5,46 @@
   "modes": [
     {
       "name": "7 Channels",
-      "channels": 7
+      "channels": 7,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Color Macros",
+        "Speed/Strobe",
+        "Operating Mode",
+        "Dimmer"
+      ]
     },
     {
       "name": "3 Channels",
-      "channels": 3
+      "channels": 3,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      440,
+      508,
+      298
+    ],
+    "weight": 3.4,
+    "power": 132,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "lumens": 497
+    },
+    "lens": {
+      "degrees": [
+        22,
+        22
+      ]
+    }
+  },
   "source": "qlcplus"
 }

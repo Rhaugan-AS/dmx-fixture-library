@@ -5,12 +5,56 @@
   "modes": [
     {
       "name": "6ch",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Color",
+        "Shutter",
+        "Gobo",
+        "Gobo rotation"
+      ]
     },
     {
       "name": "12ch",
-      "channels": 12
+      "channels": 12,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Pan fine",
+        "Tilt fine",
+        "Pan/Tilt Speed",
+        "Color",
+        "Shutter",
+        "Dimmer",
+        "Gobo",
+        "Gobo rotation",
+        "Special functions",
+        "Programs"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      240,
+      370,
+      280
+    ],
+    "weight": 10.3,
+    "power": 102,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "4x LED (all white)"
+    }
+  },
+  "links": {
+    "manual": [
+      "https://images.thomann.de/pics/prod/c_238185_en_online.pdf"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=QmIARRiHV48",
+      "https://www.youtube.com/watch?v=ecWyJqRIWAs"
+    ]
+  },
   "source": "ofl"
 }

@@ -5,20 +5,67 @@
   "modes": [
     {
       "name": "1ch",
-      "channels": 1
+      "channels": 1,
+      "channelNames": [
+        "Intensity All"
+      ]
     },
     {
       "name": "2ch",
-      "channels": 2
+      "channels": 2,
+      "channelNames": [
+        "Intensity Left",
+        "Intensity Right"
+      ]
     },
     {
       "name": "5ch",
-      "channels": 5
+      "channels": 5,
+      "channelNames": [
+        "Intensity Group 1",
+        "Intensity Group 2",
+        "Intensity Group 3",
+        "Intensity Group 4",
+        "Intensity Group 5"
+      ]
     },
     {
       "name": "10ch",
-      "channels": 10
+      "channels": 10,
+      "channelNames": [
+        "Intensity 1",
+        "Intensity 2",
+        "Intensity 3",
+        "Intensity 4",
+        "Intensity 5",
+        "Intensity 6",
+        "Intensity 7",
+        "Intensity 8",
+        "Intensity 9",
+        "Intensity 10"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      140,
+      78,
+      1000
+    ],
+    "weight": 5.4,
+    "power": 750,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "Halogen"
+    }
+  },
+  "links": {
+    "manual": [
+      "https://images.thomann.de/pics/atg/atgdata/document/manual/319794_c_319794_de_online.pdf"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=jWxoSHw4zek"
+    ]
+  },
   "source": "ofl"
 }

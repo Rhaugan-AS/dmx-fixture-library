@@ -5,12 +5,36 @@
   "modes": [
     {
       "name": "DMX 1 mode",
-      "channels": 5
+      "channels": 5,
+      "channelNames": [
+        "Mode selection",
+        "Patten rotation",
+        "Vibration",
+        "Red Laser",
+        "Green Laser"
+      ]
     },
     {
       "name": "DMX 2 mode",
-      "channels": 5
+      "channels": 5,
+      "channelNames": [
+        "Mode selection",
+        "Patten rotation",
+        "Vibration",
+        "Colour selection",
+        "Strobing (strobe effect)"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      145,
+      80,
+      160
+    ],
+    "weight": 1.8,
+    "power": 15,
+    "dmxConnector": "3-pin"
+  },
   "source": "qlcplus"
 }

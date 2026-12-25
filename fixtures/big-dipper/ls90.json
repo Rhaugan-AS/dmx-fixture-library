@@ -5,8 +5,52 @@
   "modes": [
     {
       "name": "16ch",
-      "channels": 16
+      "channels": 16,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Dimmer",
+        "Strobe",
+        "Color Wheel",
+        "Glass Gobo Wheel",
+        "Glass Gobo Rotation",
+        "Glass Gobo Shake",
+        "Metal Gobo Wheel",
+        "Metal Gobo Shake",
+        "Focus",
+        "Prism",
+        "Pan/Tilt Speed",
+        "Pan fine",
+        "Tilt fine",
+        "Reset"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      245,
+      235,
+      350
+    ],
+    "weight": 7,
+    "power": 150,
+    "dmxConnector": "3-pin XLR IP65",
+    "bulb": {
+      "type": "90W LED",
+      "colorTemperature": 8000,
+      "lumens": 4500
+    }
+  },
+  "links": {
+    "manual": [
+      "https://www.manualslib.com/manual/899141/Big-Dipper-Led-Spot-Light-Ls90.html"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=TM9r-1u0gyI"
+    ],
+    "other": [
+      "https://www.qlcplus.org/forum/viewtopic.php?t=12338"
+    ]
+  },
   "source": "ofl"
 }

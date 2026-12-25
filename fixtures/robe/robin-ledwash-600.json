@@ -5,28 +5,218 @@
   "modes": [
     {
       "name": "1st",
-      "channels": 37
+      "channels": 37,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt Speed",
+        "Special Functions",
+        "Red Inner",
+        "Red Inner fine",
+        "Green Inner",
+        "Green Inner fine",
+        "Blue Inner",
+        "Blue Inner fine",
+        "White Inner",
+        "White Inner fine",
+        "Red Middle",
+        "Red Middle fine",
+        "Green Middle",
+        "Green Middle fine",
+        "Blue Middle",
+        "Blue Middle fine",
+        "White Middle",
+        "White Middle fine",
+        "Red Outer",
+        "Red Outer fine",
+        "Green Outer",
+        "Green Outer fine",
+        "Blue Outer",
+        "Blue Outer fine",
+        "White Outer",
+        "White Outer fine",
+        "CTC",
+        "Virtual Color Wheel",
+        "Zoom",
+        "Zoom fine",
+        "Shutter / Strobe",
+        "Dimmer",
+        "Dimmer fine"
+      ]
     },
     {
       "name": "2nd",
-      "channels": 21
+      "channels": 21,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt Speed",
+        "Special Functions",
+        "Red All Zones",
+        "Red All Zones fine",
+        "Green All Zones",
+        "Green All Zones fine",
+        "Blue All Zones",
+        "Blue All Zones fine",
+        "White All Zones",
+        "White All Zones fine",
+        "CTC",
+        "Virtual Color Wheel",
+        "Zoom",
+        "Zoom fine",
+        "Shutter / Strobe",
+        "Dimmer",
+        "Dimmer fine"
+      ]
     },
     {
       "name": "3rd",
-      "channels": 15
+      "channels": 15,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt Speed",
+        "Special Functions",
+        "Red All Zones",
+        "Green All Zones",
+        "Blue All Zones",
+        "White All Zones",
+        "CTC",
+        "Virtual Color Wheel",
+        "Zoom",
+        "Shutter / Strobe",
+        "Dimmer"
+      ]
     },
     {
       "name": "4th",
-      "channels": 10
+      "channels": 10,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt Speed",
+        "Special Functions",
+        "Virtual Color Wheel",
+        "Zoom",
+        "Shutter / Strobe",
+        "Dimmer"
+      ]
     },
     {
       "name": "5th",
-      "channels": 37
+      "channels": 37,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt Speed",
+        "Special Functions",
+        "Zoom",
+        "Zoom fine",
+        "Shutter / Strobe",
+        "Dimmer",
+        "Dimmer fine",
+        "CTC",
+        "Virtual Color Wheel",
+        "Red Inner",
+        "Red Inner fine",
+        "Green Inner",
+        "Green Inner fine",
+        "Blue Inner",
+        "Blue Inner fine",
+        "White Inner",
+        "White Inner fine",
+        "Red Middle",
+        "Red Middle fine",
+        "Green Middle",
+        "Green Middle fine",
+        "Blue Middle",
+        "Blue Middle fine",
+        "White Middle",
+        "White Middle fine",
+        "Red Outer",
+        "Red Outer fine",
+        "Green Outer",
+        "Green Outer fine",
+        "Blue Outer",
+        "Blue Outer fine",
+        "White Outer",
+        "White Outer fine"
+      ]
     },
     {
       "name": "6th",
-      "channels": 24
+      "channels": 24,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt Speed",
+        "Special Functions",
+        "Red Inner",
+        "Green Inner",
+        "Blue Inner",
+        "White Inner",
+        "Red Middle",
+        "Green Middle",
+        "Blue Middle",
+        "White Middle",
+        "Red Outer",
+        "Green Outer",
+        "Blue Outer",
+        "White Outer",
+        "CTC",
+        "Virtual Color Wheel",
+        "Zoom",
+        "Shutter / Strobe",
+        "Dimmer",
+        "Dimmer fine"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      343,
+      444,
+      203
+    ],
+    "weight": 10.6,
+    "dmxConnector": "3-pin and 5-pin",
+    "bulb": {
+      "type": "37x Cree RGBW LEDs",
+      "lumens": 4820
+    },
+    "lens": {
+      "degrees": [
+        15,
+        63
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://www.robe.cz/res/downloads/user_manuals/User_manual_Robin_600_LEDWash.pdf"
+    ],
+    "productPage": [
+      "https://www.robe.cz/ledwash-600"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=Q-vweXSfuUg"
+    ]
+  },
+  "rdm": {
+    "manufacturerId": 21075,
+    "modelId": 118
+  },
   "source": "ofl"
 }

@@ -5,16 +5,59 @@
   "modes": [
     {
       "name": "4 Channel",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White"
+      ]
     },
     {
       "name": "6 Channels",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "Mode Selection - 6 Channels",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Effects speed"
+      ]
     },
     {
       "name": "8 Channels",
-      "channels": 8
+      "channels": 8,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Fixed colour pattern",
+        "Strobe effect",
+        "Mode selection",
+        "Dimmer"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      195,
+      140,
+      230
+    ],
+    "weight": 1.9,
+    "power": 36,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        25,
+        25
+      ]
+    }
+  },
   "source": "qlcplus"
 }

@@ -5,8 +5,46 @@
   "modes": [
     {
       "name": "XP575 Wash",
-      "channels": 13
+      "channels": 13,
+      "channelNames": [
+        "Dimmer",
+        "Shutter",
+        "Colour",
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "Colour Macro",
+        "Beam",
+        "Zoom",
+        "Pan",
+        "Tilt",
+        "Controls",
+        "LampSwitch"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      405,
+      550,
+      395
+    ],
+    "weight": 28.5,
+    "power": 800,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "HTI 575W",
+      "colorTemperature": 5600
+    },
+    "lens": {
+      "name": "Fresnel",
+      "degrees": [
+        10,
+        30
+      ]
+    },
+    "panMax": 570,
+    "tiltMax": 270
+  },
   "source": "qlcplus"
 }

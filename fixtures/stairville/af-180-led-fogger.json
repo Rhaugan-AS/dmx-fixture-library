@@ -5,8 +5,41 @@
   "modes": [
     {
       "name": "7ch",
-      "channels": 7
+      "channels": 7,
+      "channelNames": [
+        "Fog",
+        "Dimmer",
+        "Color Presets",
+        "Strobe",
+        "Red",
+        "Green",
+        "Blue"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      340,
+      190,
+      300
+    ],
+    "weight": 8.9,
+    "power": 850,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED (3× red, 3× green, 3× blue)"
+    }
+  },
+  "links": {
+    "manual": [
+      "https://images.thomann.de/pics/atg/atgdata/document/manual/c_334044_en_online.pdf"
+    ],
+    "productPage": [
+      "https://www.thomann.de/intl/stairville_af_180_led_fogger_co2_fx_dmx.htm"
+    ],
+    "video": [
+      "https://video2.thomann.de/vidiot/02591c1c/video_i2656p10_yd59vqpa.mp4"
+    ]
+  },
   "source": "ofl"
 }

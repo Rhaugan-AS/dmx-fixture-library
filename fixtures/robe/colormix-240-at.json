@@ -5,12 +5,55 @@
   "modes": [
     {
       "name": "Mode 1",
-      "channels": 11
+      "channels": 11,
+      "channelNames": [
+        "Lamp On/Off, Control of Fans",
+        "No function 2",
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "Speed of CMY and Dimmer",
+        "Colour Macros",
+        "No function 8",
+        "No function 9",
+        "Shutter",
+        "Dimmer"
+      ]
     },
     {
       "name": "Mode 2",
-      "channels": 8
+      "channels": 8,
+      "channelNames": [
+        "Lamp On/Off, Control of Fans",
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "Speed of CMY and Dimmer",
+        "Colour Macros",
+        "Shutter",
+        "Dimmer"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      316,
+      250,
+      321
+    ],
+    "weight": 13.5,
+    "power": 390,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "MSD 250W"
+    },
+    "lens": {
+      "name": "Fresnel",
+      "degrees": [
+        8,
+        22
+      ]
+    }
+  },
   "source": "qlcplus"
 }

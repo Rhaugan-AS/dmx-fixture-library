@@ -5,32 +5,152 @@
   "modes": [
     {
       "name": "2 Channel",
-      "channels": 2
+      "channels": 2,
+      "channelNames": [
+        "Blackout / Automatic Mode Speed / Sound",
+        "Strobe Control"
+      ]
     },
     {
       "name": "3 Channel",
-      "channels": 3
+      "channels": 3,
+      "channelNames": [
+        "Preset Programs / Sound Control",
+        "Master Dimmer",
+        "Running Speed"
+      ]
     },
     {
       "name": "4 Channel",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "Spot 1",
+        "Spot 2",
+        "Spot 3",
+        "Spot 4"
+      ]
     },
     {
       "name": "7 Channel",
-      "channels": 7
+      "channels": 7,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "White",
+        "Master Dimmer",
+        "Sound Control / Strobe Control"
+      ]
     },
     {
       "name": "20 Channel",
-      "channels": 20
+      "channels": 20,
+      "channelNames": [
+        "Red (Spot 1)",
+        "Green (Spot 1)",
+        "Blue (Spot 1)",
+        "Amber (Spot 1)",
+        "White (Spot 1)",
+        "Red (Spot 2)",
+        "Green (Spot 2)",
+        "Blue (Spot 2)",
+        "Amber (Spot 2)",
+        "White (Spot 2)",
+        "Red (Spot 3)",
+        "Green (Spot 3)",
+        "Blue (Spot 3)",
+        "Amber (Spot 3)",
+        "White (Spot 3)",
+        "Red (Spot 4)",
+        "Green (Spot 4)",
+        "Blue (Spot 4)",
+        "Amber (Spot 4)",
+        "White (Spot 4)"
+      ]
     },
     {
       "name": "23 Channel",
-      "channels": 23
+      "channels": 23,
+      "channelNames": [
+        "Preset Programs / Sound Control",
+        "Master Dimmer",
+        "Strobe Control",
+        "Red (Spot 1)",
+        "Green (Spot 1)",
+        "Blue (Spot 1)",
+        "Amber (Spot 1)",
+        "White (Spot 1)",
+        "Red (Spot 2)",
+        "Green (Spot 2)",
+        "Blue (Spot 2)",
+        "Amber (Spot 2)",
+        "White (Spot 2)",
+        "Red (Spot 3)",
+        "Green (Spot 3)",
+        "Blue (Spot 3)",
+        "Amber (Spot 3)",
+        "White (Spot 3)",
+        "Red (Spot 4)",
+        "Green (Spot 4)",
+        "Blue (Spot 4)",
+        "Amber (Spot 4)",
+        "White (Spot 4)"
+      ]
     },
     {
       "name": "28 Channel",
-      "channels": 28
+      "channels": 28,
+      "channelNames": [
+        "Red (Spot 1)",
+        "Green (Spot 1)",
+        "Blue (Spot 1)",
+        "Amber (Spot 1)",
+        "White (Spot 1)",
+        "Dimmer (Spot 1)",
+        "Sound Control / Strobe Control (Spot 1)",
+        "Red (Spot 2)",
+        "Green (Spot 2)",
+        "Blue (Spot 2)",
+        "Amber (Spot 2)",
+        "White (Spot 2)",
+        "Dimmer (Spot 2)",
+        "Sound Control / Strobe Control (Spot 2)",
+        "Red (Spot 3)",
+        "Green (Spot 3)",
+        "Blue (Spot 3)",
+        "Amber (Spot 3)",
+        "White (Spot 3)",
+        "Dimmer (Spot 3)",
+        "Sound Control / Strobe Control (Spot 3)",
+        "Red (Spot 4)",
+        "Green (Spot 4)",
+        "Blue (Spot 4)",
+        "Amber (Spot 4)",
+        "White (Spot 4)",
+        "Dimmer (Spot 4)",
+        "Sound Control / Strobe Control (Spot 4)"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      1160,
+      320,
+      60
+    ],
+    "weight": 12,
+    "power": 190,
+    "dmxConnector": "3-pin and 5-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        28,
+        28
+      ]
+    }
+  },
   "source": "qlcplus"
 }

@@ -5,8 +5,62 @@
   "modes": [
     {
       "name": "Standard",
-      "channels": 29
+      "channels": 29,
+      "channelNames": [
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "CTO",
+        "Color Function",
+        "Color Wheel",
+        "Strobe",
+        "Dimmer",
+        "Dimmer Fine",
+        "Iris",
+        "Rotating Gobo 1 change",
+        "Gobo 1 Rotation",
+        "Fine Gobo 1 Rotation",
+        "Rotating Gobo 2 Change",
+        "Gobo 2 Rotation",
+        "Fine Gobo 2 Rotation",
+        "Prism Insertion",
+        "Prism rotation",
+        "Effect Wheel Insertion",
+        "Effect Wheel Rotation",
+        "Frost",
+        "Focus",
+        "Zoom",
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Reset",
+        "Function"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      360,
+      593,
+      250
+    ],
+    "weight": 23.7,
+    "power": 740,
+    "dmxConnector": "5-pin",
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 6000,
+      "lumens": 22000
+    },
+    "lens": {
+      "degrees": [
+        6.2,
+        48.8
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 270
+  },
   "source": "qlcplus"
 }

@@ -5,8 +5,39 @@
   "modes": [
     {
       "name": "Mode 1",
-      "channels": 14
+      "channels": 14,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Pan/tilt speed",
+        "Colour",
+        "Static gobo",
+        "Rotating gobo",
+        "Rotating gobo index, rotation",
+        "Effect",
+        "Focus",
+        "Shutter, strobe",
+        "Dimmer intensity",
+        "Lamp switch, reset, programs",
+        "Pan fine",
+        "Tilt fine"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      340,
+      215,
+      650
+    ],
+    "weight": 20,
+    "power": 400,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "HSD 250W"
+    },
+    "panMax": 180,
+    "tiltMax": 50
+  },
   "source": "qlcplus"
 }

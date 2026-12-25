@@ -5,8 +5,35 @@
   "modes": [
     {
       "name": "Default",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "Dimmer",
+        "Zoom",
+        "Strobe Speed",
+        "Dimmer speed"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      31,
+      34,
+      256
+    ],
+    "weight": 8,
+    "power": 160,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 3200,
+      "lumens": 2780
+    },
+    "lens": {
+      "degrees": [
+        28,
+        70
+      ]
+    }
+  },
   "source": "qlcplus"
 }

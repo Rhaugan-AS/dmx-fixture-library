@@ -5,8 +5,40 @@
   "modes": [
     {
       "name": "Mode 1",
-      "channels": 9
+      "channels": 9,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Color-wheel",
+        "Gobo-wheel, gobo shake",
+        "Gobo rotation",
+        "Shutter, strobe",
+        "Dimmer intensity",
+        "Motion macros",
+        "Speed Motion macros"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      205,
+      300,
+      390
+    ],
+    "weight": 6,
+    "power": 70,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        13,
+        13
+      ]
+    },
+    "panMax": 13,
+    "tiltMax": 13
+  },
   "source": "qlcplus"
 }

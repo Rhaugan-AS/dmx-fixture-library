@@ -5,16 +5,69 @@
   "modes": [
     {
       "name": "12ch",
-      "channels": 12
+      "channels": 12,
+      "channelNames": [
+        "Dimmer",
+        "Strobe",
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "White",
+        "Color Snap",
+        "Color Snap Speed",
+        "Color Fade",
+        "Color Fade Speed",
+        "Sound Control"
+      ]
     },
     {
       "name": "5ch",
-      "channels": 5
+      "channels": 5,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "White"
+      ]
     },
     {
       "name": "3ch",
-      "channels": 3
+      "channels": 3,
+      "channelNames": [
+        "Dimmer",
+        "Strobe",
+        "Color Macros"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      210,
+      210,
+      63.5
+    ],
+    "weight": 1.8,
+    "power": 20,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "198x 10mm RGBWA LEDs"
+    },
+    "lens": {
+      "degrees": [
+        21,
+        32
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://cdn.shopify.com/s/files/1/1741/5055/files/puck-rgbaw-couch-potato-series_manual_rev_c.pdf"
+    ],
+    "other": [
+      "https://github.com/OpenLightingProject/open-fixture-library/pull/462"
+    ]
+  },
   "source": "ofl"
 }

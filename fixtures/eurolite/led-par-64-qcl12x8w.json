@@ -5,28 +5,88 @@
   "modes": [
     {
       "name": "2 channel",
-      "channels": 2
+      "channels": 2,
+      "channelNames": [
+        "Dimmer",
+        "Color Presets"
+      ]
     },
     {
       "name": "3 channel",
-      "channels": 3
+      "channels": 3,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue"
+      ]
     },
     {
       "name": "4 channel",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White"
+      ]
     },
     {
       "name": "5 channel",
-      "channels": 5
+      "channels": 5,
+      "channelNames": [
+        "Dimmer",
+        "Strobe",
+        "Color Presets",
+        "Internal programs",
+        "Color temperature"
+      ]
     },
     {
       "name": "6 channel",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Dimmer",
+        "Strobe"
+      ]
     },
     {
       "name": "9 channel",
-      "channels": 9
+      "channels": 9,
+      "channelNames": [
+        "Dimmer",
+        "Strobe",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Color Presets",
+        "Internal programs",
+        "Color temperature"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      296,
+      340,
+      273
+    ],
+    "weight": 2.4,
+    "power": 70,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        14,
+        14
+      ]
+    }
+  },
   "source": "qlcplus"
 }

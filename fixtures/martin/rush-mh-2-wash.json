@@ -5,8 +5,44 @@
   "modes": [
     {
       "name": "std",
-      "channels": 12
+      "channels": 12,
+      "channelNames": [
+        "Electronic Shutter Effect",
+        "Dimmer",
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Fixture Control Settings",
+        "Color Wheel Effect",
+        "Red",
+        "Green",
+        "Blue",
+        "White"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      258,
+      305,
+      156
+    ],
+    "weight": 5.7,
+    "power": 125,
+    "dmxConnector": "3-pin and 5-pin",
+    "bulb": {
+      "type": "7 x 10 W RGBW Cree MC-E LEDs"
+    }
+  },
+  "links": {
+    "manual": [
+      "https://www.martin.com/files/files/productdocuments/11_MANUALS/999/UM_RUSHMH2Wash_EN_G.pdf"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=hJ8CK0FpmNA",
+      "https://www.youtube.com/watch?v=YQTK6GbHbSg"
+    ]
+  },
   "source": "ofl"
 }

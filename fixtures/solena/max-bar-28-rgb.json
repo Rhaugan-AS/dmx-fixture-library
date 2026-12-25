@@ -5,12 +5,65 @@
   "modes": [
     {
       "name": "6 Channel",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "Red Brightness",
+        "Green Brightness",
+        "Blue Brightness",
+        "Color Selection",
+        "Flash Control",
+        "Section Control"
+      ]
     },
     {
       "name": "24 Channel",
-      "channels": 24
+      "channels": 24,
+      "channelNames": [
+        "Section 1, Red",
+        "Section 1, Green",
+        "Section 1, Blue",
+        "Section 2, Red",
+        "Section 2, Green",
+        "Section 2, Blue",
+        "Section 3, Red",
+        "Section 3, Green",
+        "Section 3, Blue",
+        "Section 4, Red",
+        "Section 4, Green",
+        "Section 4, Blue",
+        "Section 5, Red",
+        "Section 5, Green",
+        "Section 5, Blue",
+        "Section 6, Red",
+        "Section 6, Green",
+        "Section 6, Blue",
+        "Section 7, Red",
+        "Section 7, Green",
+        "Section 7, Blue",
+        "Section 8, Red",
+        "Section 8, Green",
+        "Section 8, Blue"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      1095,
+      115,
+      120
+    ],
+    "weight": 2.5,
+    "power": 28,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        30,
+        30
+      ]
+    }
+  },
   "source": "qlcplus"
 }

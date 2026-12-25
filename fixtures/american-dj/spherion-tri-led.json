@@ -5,12 +5,33 @@
   "modes": [
     {
       "name": "1 Ch. [Default]",
-      "channels": 1
+      "channels": 1,
+      "channelNames": [
+        "Shows"
+      ]
     },
     {
       "name": "3 Ch",
-      "channels": 3
+      "channels": 3,
+      "channelNames": [
+        "Rotation",
+        "Shutter",
+        "Color Macros"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      190,
+      422,
+      320
+    ],
+    "weight": 5,
+    "power": 27,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    }
+  },
   "source": "qlcplus"
 }

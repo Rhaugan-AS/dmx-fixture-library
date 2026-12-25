@@ -5,8 +5,43 @@
   "modes": [
     {
       "name": "5ch",
-      "channels": 5
+      "channels": 5,
+      "channelNames": [
+        "Power",
+        "Haze / Fog",
+        "Fog output",
+        "Fog on/off",
+        "External Fan"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      250,
+      610,
+      300
+    ],
+    "weight": 23,
+    "power": 1480,
+    "dmxConnector": "5-pin",
+    "powerConnectors": [
+      "IEC C19 in"
+    ]
+  },
+  "links": {
+    "manual": [
+      "https://mdgfog.s3.amazonaws.com/uploads/docs/theONE-User-Guide-Rev-Af.pdf"
+    ],
+    "productPage": [
+      "https://www.mdgfog.com/en/theone"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=Fa6w-k2p6l8"
+    ]
+  },
+  "rdm": {
+    "manufacturerId": 19780,
+    "modelId": 1
+  },
   "source": "ofl"
 }

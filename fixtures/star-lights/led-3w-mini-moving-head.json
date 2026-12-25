@@ -5,8 +5,45 @@
   "modes": [
     {
       "name": "13 channels",
-      "channels": 13
+      "channels": 13,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Pan fine 16 bit",
+        "Tilt fine 16 bit",
+        "XY-Speed",
+        "Flash",
+        "Dimmer",
+        "Color Mixing",
+        "Color Mixing Speed",
+        "Red",
+        "Green",
+        "Blue",
+        "Reset Channel"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      350,
+      450,
+      350
+    ],
+    "weight": 6,
+    "power": 150,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "lumens": 1600
+    },
+    "lens": {
+      "degrees": [
+        45,
+        45
+      ]
+    },
+    "panMax": 450,
+    "tiltMax": 270
+  },
   "source": "qlcplus"
 }

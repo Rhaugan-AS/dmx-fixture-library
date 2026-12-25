@@ -5,40 +5,114 @@
   "modes": [
     {
       "name": "01",
-      "channels": 2
+      "channels": 2,
+      "channelNames": [
+        "Dimmer",
+        "CTC"
+      ]
     },
     {
       "name": "02",
-      "channels": 3
+      "channels": 3,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer 16bit",
+        "CTC"
+      ]
     },
     {
       "name": "03",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "Dimmer",
+        "CTC",
+        "Strobe",
+        "Macro"
+      ]
     },
     {
       "name": "04",
-      "channels": 5
+      "channels": 5,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer 16bit",
+        "CTC",
+        "Strobe",
+        "Macro"
+      ]
     },
     {
       "name": "05",
-      "channels": 7
+      "channels": 7,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer 16bit",
+        "CTC",
+        "2200K",
+        "5200K",
+        "Strobe",
+        "Macro"
+      ]
     },
     {
       "name": "06",
-      "channels": 3
+      "channels": 3,
+      "channelNames": [
+        "Dimmer",
+        "2200K",
+        "5200K"
+      ]
     },
     {
       "name": "07",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer 16bit",
+        "2200K",
+        "5200K"
+      ]
     },
     {
       "name": "08",
-      "channels": 2
+      "channels": 2,
+      "channelNames": [
+        "2200K",
+        "5200K"
+      ]
     },
     {
       "name": "09",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "2200K",
+        "2200K 16bit",
+        "5200K",
+        "5200K 16bit"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      270,
+      300,
+      130
+    ],
+    "weight": 3.6,
+    "power": 250,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 3200,
+      "lumens": 30000
+    },
+    "lens": {
+      "name": "PC",
+      "degrees": [
+        37,
+        37
+      ]
+    }
+  },
   "source": "qlcplus"
 }

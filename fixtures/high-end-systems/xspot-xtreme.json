@@ -5,8 +5,71 @@
   "modes": [
     {
       "name": "38 Channels",
-      "channels": 38
+      "channels": 38,
+      "channelNames": [
+        "Pan Coarse",
+        "Pan Fine",
+        "Tillt Coarse",
+        "Tilt Fine",
+        "Lamp Function",
+        "Shutter Functions",
+        "Dim",
+        "Frost",
+        "Focus Function",
+        "Focus",
+        "Zoom",
+        "MSpeed",
+        "Macro",
+        "Control",
+        "Static Color Function",
+        "Static Color Position",
+        "Mix Color Fuction",
+        "Red",
+        "Green",
+        "Blue",
+        "Color Temp Orange",
+        "Color Temp Blue",
+        "Gobo 1 Function",
+        "Gobo 1 Position",
+        "Gobo 1 Rotate Function",
+        "Gobo 1 Rotate Coarse",
+        "Gobo 1 Rotate Fine",
+        "Effects Function",
+        "Effects Position",
+        "Effects Rotate Function",
+        "Effects Rotate Coarse",
+        "Effects Rotate Fine",
+        "Gobo 2 Function",
+        "Gobo 2 Position",
+        "Gobo 2 Rotate Function",
+        "Gobo 2 Rotate Coarse",
+        "Gobo 2 Rotate Fine",
+        "Iris"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      523,
+      825,
+      521
+    ],
+    "weight": 32,
+    "power": 1200,
+    "dmxConnector": "3-pin and 5-pin",
+    "bulb": {
+      "type": "MSR 700W",
+      "colorTemperature": 5500,
+      "lumens": 16000
+    },
+    "lens": {
+      "degrees": [
+        12,
+        48
+      ]
+    },
+    "panMax": 630,
+    "tiltMax": 240
+  },
   "source": "qlcplus"
 }

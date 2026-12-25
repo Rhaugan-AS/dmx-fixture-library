@@ -5,16 +5,80 @@
   "modes": [
     {
       "name": "8ch",
-      "channels": 8
+      "channels": 8,
+      "channelNames": [
+        "Dimmer",
+        "Strobe",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber",
+        "UV"
+      ]
     },
     {
       "name": "10ch1",
-      "channels": 10
+      "channels": 10,
+      "channelNames": [
+        "Dimmer",
+        "Strobe",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber",
+        "UV",
+        "Macro",
+        "Color Change"
+      ]
     },
     {
       "name": "10ch2",
-      "channels": 10
+      "channels": 10,
+      "channelNames": [
+        "Dimmer",
+        "Strobe",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Macro",
+        "Color Change",
+        "Amber",
+        "UV"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      270,
+      280,
+      240
+    ],
+    "weight": 3.4,
+    "power": 354,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "300W COB RGBAUV LED"
+    },
+    "lens": {
+      "degrees": [
+        37,
+        37
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://flash-butrym.pl/en_US/p/file/cd8d1457c24013dd694ecd6d9294b1bd/P7100400-LED-PAR-COB-300W-RGBWA-UV.pdf"
+    ],
+    "productPage": [
+      "https://flash-butrym.pl/en_US/p/LED-PAR-64-300W-6in1-COB-RGBWA-UV-BARNDOOR/406"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=TJtqvw6y7ss"
+    ]
+  },
   "source": "ofl"
 }

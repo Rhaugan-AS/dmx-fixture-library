@@ -5,8 +5,34 @@
   "modes": [
     {
       "name": "Standard",
-      "channels": 3
+      "channels": 3,
+      "channelNames": [
+        "Dimmer/ Strobe",
+        "Pan",
+        "Tilt"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      230,
+      230,
+      325
+    ],
+    "weight": 5.8,
+    "power": 150,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "EFR 100W"
+    },
+    "lens": {
+      "degrees": [
+        2.5,
+        2.5
+      ]
+    },
+    "panMax": 360,
+    "tiltMax": 227
+  },
   "source": "qlcplus"
 }

@@ -5,12 +5,65 @@
   "modes": [
     {
       "name": "9 Channel",
-      "channels": 9
+      "channels": 9,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Master dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Strobe",
+        "Pan/Tilt speed"
+      ]
     },
     {
       "name": "16 Channel",
-      "channels": 16
+      "channels": 16,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Master dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Strobe",
+        "Pan/Tilt speed",
+        "RGB mixer",
+        "RGB Mixer Speed Control",
+        "Default",
+        "Default Speed",
+        "Pan fine",
+        "Tilt fine",
+        "Reset"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      250,
+      150,
+      310
+    ],
+    "weight": 4.6,
+    "power": 144,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 7000,
+      "lumens": 10000
+    },
+    "lens": {
+      "name": "Fresnel",
+      "degrees": [
+        8,
+        8
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 270
+  },
   "source": "qlcplus"
 }

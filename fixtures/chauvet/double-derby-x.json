@@ -5,8 +5,25 @@
   "modes": [
     {
       "name": "Standard",
-      "channels": 2
+      "channels": 2,
+      "channelNames": [
+        "Control/Operating Mode",
+        "Motor Rotation"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      283,
+      264,
+      297
+    ],
+    "weight": 2.7,
+    "power": 30,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    }
+  },
   "source": "qlcplus"
 }

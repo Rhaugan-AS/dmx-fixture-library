@@ -5,20 +5,85 @@
   "modes": [
     {
       "name": "d-p1 (4 CHS)",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "Master Dimmer",
+        "Red",
+        "Green",
+        "Blue"
+      ]
     },
     {
       "name": "d-p2 (13 CHS)",
-      "channels": 13
+      "channels": 13,
+      "channelNames": [
+        "Master Dimmer",
+        "Red 1/4",
+        "Green 1/4",
+        "Blue 1/4",
+        "Red 2/4",
+        "Green 2/4",
+        "Blue 2/4",
+        "Red 3/4",
+        "Green 3/4",
+        "Blue 3/4",
+        "Red 4/4",
+        "Green 4/4",
+        "Blue 4/4"
+      ]
     },
     {
       "name": "d-p3 (25 CHS)",
-      "channels": 25
+      "channels": 25,
+      "channelNames": [
+        "Master Dimmer",
+        "Red 1/8",
+        "Red 2/8",
+        "Red 3/8",
+        "Red 4/8",
+        "Red 5/8",
+        "Red 6/8",
+        "Red 7/8",
+        "Red 8/8",
+        "Green 1/8",
+        "Green 2/8",
+        "Green 3/8",
+        "Green 4/8",
+        "Green 5/8",
+        "Green 6/8",
+        "Green 7/8",
+        "Green 8/8",
+        "Blue 1/8",
+        "Blue 2/8",
+        "Blue 3/8",
+        "Blue 4/8",
+        "Blue 5/8",
+        "Blue 6/8",
+        "Blue 7/8",
+        "Blue 8/8"
+      ]
     },
     {
       "name": "d-p4 (2 CHS)",
-      "channels": 2
+      "channels": 2,
+      "channelNames": [
+        "Function",
+        "Adjust"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      1000,
+      60,
+      60
+    ],
+    "weight": 1.5,
+    "power": 30,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    }
+  },
   "source": "qlcplus"
 }

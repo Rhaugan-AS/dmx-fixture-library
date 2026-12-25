@@ -5,12 +5,52 @@
   "modes": [
     {
       "name": "8ch",
-      "channels": 8
+      "channels": 8,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Strobe",
+        "Mode",
+        "Color Presets / Effect Speed / Sound Col"
+      ]
     },
     {
       "name": "RGBW",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      180,
+      180,
+      110
+    ],
+    "weight": 2,
+    "power": 90,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "7×10W RGBW LEDs"
+    },
+    "lens": {
+      "degrees": [
+        25,
+        25
+      ]
+    }
+  },
+  "links": {
+    "productPage": [
+      "https://fractallights.com/en/par-led-7-x-10w/"
+    ]
+  },
   "source": "ofl"
 }

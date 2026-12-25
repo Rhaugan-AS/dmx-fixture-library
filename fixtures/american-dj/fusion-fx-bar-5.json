@@ -5,8 +5,30 @@
   "modes": [
     {
       "name": "Normal",
-      "channels": 7
+      "channels": 7,
+      "channelNames": [
+        "White Dimmer / Strobe",
+        "Moon Flower Dimmer / Strobe",
+        "Moon Flower Color",
+        "Moon Flower Rotation",
+        "Red Laser",
+        "Green Laser",
+        "Laser Rotation"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      542,
+      178,
+      143
+    ],
+    "weight": 4.7,
+    "power": 32,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    }
+  },
   "source": "qlcplus"
 }

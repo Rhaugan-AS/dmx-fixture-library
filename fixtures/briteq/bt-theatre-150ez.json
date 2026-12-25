@@ -5,28 +5,74 @@
   "modes": [
     {
       "name": "1 Channel DIM 8bit",
-      "channels": 1
+      "channels": 1,
+      "channelNames": [
+        "Master dimmer"
+      ]
     },
     {
       "name": "2 Channel D+S 8bit",
-      "channels": 2
+      "channels": 2,
+      "channelNames": [
+        "Master dimmer",
+        "Strobe"
+      ]
     },
     {
       "name": "3 Channel D+S+F 8bit",
-      "channels": 3
+      "channels": 3,
+      "channelNames": [
+        "Master dimmer",
+        "Strobe",
+        "Focus"
+      ]
     },
     {
       "name": "2 Channel DIM 16bit",
-      "channels": 2
+      "channels": 2,
+      "channelNames": [
+        "Master dimmer",
+        "Master dimmer fine"
+      ]
     },
     {
       "name": "3 Channel D+S 16bit",
-      "channels": 3
+      "channels": 3,
+      "channelNames": [
+        "Master dimmer",
+        "Master dimmer fine",
+        "Strobe"
+      ]
     },
     {
       "name": "4 Channel D+S+F 16bit",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "Master dimmer",
+        "Master dimmer fine",
+        "Strobe",
+        "Focus"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      250,
+      399,
+      447
+    ],
+    "weight": 9,
+    "power": 160,
+    "dmxConnector": "5-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        10,
+        50
+      ]
+    }
+  },
   "source": "qlcplus"
 }

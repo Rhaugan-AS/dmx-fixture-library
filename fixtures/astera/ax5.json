@@ -5,60 +5,182 @@
   "modes": [
     {
       "name": "1: RGB (Pixel=1, Strobe=Off)",
-      "channels": 3
+      "channels": 3,
+      "channelNames": [
+        "Intensity Red",
+        "Intensity Green",
+        "Intensity Blue"
+      ]
     },
     {
       "name": "2: RGBW (Pixel=1, Strobe=Off)",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "Intensity Red",
+        "Intensity Green",
+        "Intensity Blue",
+        "Intensity Emulated White"
+      ]
     },
     {
       "name": "3: RGBAW (Pixel=1, Strobe=Off)",
-      "channels": 5
+      "channels": 5,
+      "channelNames": [
+        "Intensity Red",
+        "Intensity Green",
+        "Intensity Blue",
+        "Intensity Amber",
+        "Intensity Emulated White"
+      ]
     },
     {
       "name": "4: DIM RGB (Pixel=1, Strobe=Off)",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "Dimmer",
+        "Intensity Red",
+        "Intensity Green",
+        "Intensity Blue"
+      ]
     },
     {
       "name": "5: DIM RGBW (Pixel=1, Strobe=Off)",
-      "channels": 5
+      "channels": 5,
+      "channelNames": [
+        "Dimmer",
+        "Intensity Red",
+        "Intensity Green",
+        "Intensity Blue",
+        "Intensity Emulated White"
+      ]
     },
     {
       "name": "6: DIM RGBAW (Pixel=1, Strobe=Off)",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "Dimmer",
+        "Intensity Red",
+        "Intensity Green",
+        "Intensity Blue",
+        "Intensity Amber",
+        "Intensity Emulated White"
+      ]
     },
     {
       "name": "7: RGB CCT DIM IND (Pixel=1, Strobe=Off)",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "Intensity Red",
+        "Intensity Green",
+        "Intensity Blue",
+        "Color Temperature (CCT)",
+        "Dimmer",
+        "Index Colors"
+      ]
     },
     {
       "name": "8: RGB S (Pixel=1, Strobe=On)",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "Intensity Red",
+        "Intensity Green",
+        "Intensity Blue",
+        "Strobe"
+      ]
     },
     {
       "name": "9: RGBW S (Pixel=1, Strobe=On)",
-      "channels": 5
+      "channels": 5,
+      "channelNames": [
+        "Intensity Red",
+        "Intensity Green",
+        "Intensity Blue",
+        "Intensity Emulated White",
+        "Strobe"
+      ]
     },
     {
       "name": "10: RGBAW S (Pixel=1, Strobe=On)",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "Intensity Red",
+        "Intensity Green",
+        "Intensity Blue",
+        "Intensity Amber",
+        "Intensity Emulated White",
+        "Strobe"
+      ]
     },
     {
       "name": "11: DIM RGB S (Pixel=1, Strobe=On)",
-      "channels": 5
+      "channels": 5,
+      "channelNames": [
+        "Dimmer",
+        "Intensity Red",
+        "Intensity Green",
+        "Intensity Blue",
+        "Strobe"
+      ]
     },
     {
       "name": "12: DIM RGBW S (Pixel=1, Strobe=On)",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "Dimmer",
+        "Intensity Red",
+        "Intensity Green",
+        "Intensity Blue",
+        "Intensity Emulated White",
+        "Strobe"
+      ]
     },
     {
       "name": "13: DIM RGBAW S (Pixel=1, Strobe=On)",
-      "channels": 7
+      "channels": 7,
+      "channelNames": [
+        "Dimmer",
+        "Intensity Red",
+        "Intensity Green",
+        "Intensity Blue",
+        "Intensity Amber",
+        "Intensity Emulated White",
+        "Strobe"
+      ]
     },
     {
       "name": "14: RGB CCT DIM IND S (Pixel=1, Strobe=On)",
-      "channels": 7
+      "channels": 7,
+      "channelNames": [
+        "Intensity Red",
+        "Intensity Green",
+        "Intensity Blue",
+        "Color Temperature (CCT)",
+        "Dimmer",
+        "Index Colors",
+        "Strobe"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      193,
+      213,
+      148
+    ],
+    "weight": 3.4,
+    "power": 230,
+    "dmxConnector": "5-pin",
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 3200,
+      "lumens": 1080
+    },
+    "lens": {
+      "degrees": [
+        13,
+        13
+      ]
+    }
+  },
   "source": "qlcplus"
 }

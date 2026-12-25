@@ -5,16 +5,94 @@
   "modes": [
     {
       "name": "12 Channel",
-      "channels": 12
+      "channels": 12,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Spot: Dimmer",
+        "Spot: Stroboscope",
+        "Focus",
+        "Wash: Dimmer",
+        "Wash: Stroboscope",
+        "Colour temperature",
+        "Color macro",
+        "Colour Sequences",
+        "Automatic Shows",
+        "Reset"
+      ]
     },
     {
       "name": "16 Channel",
-      "channels": 16
+      "channels": 16,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Spot: Dimmer",
+        "Spot: Stroboscope",
+        "Color wheel",
+        "Static gobo",
+        "Gobo wheel",
+        "Gobo rotation",
+        "Focus",
+        "Prism",
+        "Wash: Dimmer",
+        "Wash: Stroboscope",
+        "Red",
+        "Green",
+        "Blue",
+        "White"
+      ]
     },
     {
       "name": "23 Channel",
-      "channels": 23
+      "channels": 23,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt speed",
+        "Spot: Dimmer",
+        "Spot: Stroboscope",
+        "Color wheel",
+        "Static gobo",
+        "Gobo wheel",
+        "Gobo rotation",
+        "Focus",
+        "Prism",
+        "Wash: Dimmer",
+        "Wash: Stroboscope",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Colour temperature",
+        "Color macro",
+        "Colour Sequences",
+        "Automatic Shows & Reset"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      255,
+      187,
+      380
+    ],
+    "weight": 8.5,
+    "power": 170,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        18,
+        18
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 190
+  },
   "source": "qlcplus"
 }

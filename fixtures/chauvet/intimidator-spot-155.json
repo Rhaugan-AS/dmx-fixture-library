@@ -5,12 +5,54 @@
   "modes": [
     {
       "name": "Advanced",
-      "channels": 11
+      "channels": 11,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Fine Pan",
+        "Fine Tilt",
+        "Speed",
+        "Color Wheel",
+        "Shutter",
+        "Dimmer",
+        "Gobo Wheel",
+        "Control Functions",
+        "Movement Macros"
+      ]
     },
     {
       "name": "Basic",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Color Wheel",
+        "Shutter",
+        "Dimmer",
+        "Gobo Wheel"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      205,
+      287,
+      236
+    ],
+    "weight": 5.7,
+    "power": 157,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED 50W"
+    },
+    "lens": {
+      "degrees": [
+        17,
+        17
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 270
+  },
   "source": "qlcplus"
 }

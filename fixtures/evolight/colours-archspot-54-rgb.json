@@ -5,28 +5,95 @@
   "modes": [
     {
       "name": "HSV-4ch",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "Hue",
+        "Saturation",
+        "Intensity",
+        "Strobe"
+      ]
     },
     {
       "name": "RGB-6ch",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "Red Master",
+        "Green Master",
+        "Blue Master",
+        "Strobe",
+        "Rainbow",
+        "Intensity"
+      ]
     },
     {
       "name": "RGB-12ch",
-      "channels": 12
+      "channels": 12,
+      "channelNames": [
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "Red 2",
+        "Green 2",
+        "Blue 2",
+        "Red 3",
+        "Green 3",
+        "Blue 3",
+        "Strobe",
+        "Rainbow",
+        "Intensity"
+      ]
     },
     {
       "name": "HSVW-5ch",
-      "channels": 5
+      "channels": 5,
+      "channelNames": [
+        "Hue",
+        "Saturation",
+        "Intensity",
+        "Strobe",
+        "White"
+      ]
     },
     {
       "name": "RGB-3ch",
-      "channels": 3
+      "channels": 3,
+      "channelNames": [
+        "Red Master",
+        "Green Master",
+        "Blue Master"
+      ]
     },
     {
       "name": "RGB-CTO-7ch",
-      "channels": 7
+      "channels": 7,
+      "channelNames": [
+        "Red Master",
+        "Green Master",
+        "Blue Master",
+        "Strobe",
+        "Rainbow",
+        "Intensity",
+        "CTO"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      260,
+      220,
+      230
+    ],
+    "weight": 4,
+    "power": 58,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "18x3W RGB LEDs"
+    }
+  },
+  "links": {
+    "manual": [
+      "https://www.gemmiluci.it/download/Manuali%20test%20Mobili%20e%20Led/ParLed54%20Evolight.pdf"
+    ]
+  },
   "source": "ofl"
 }

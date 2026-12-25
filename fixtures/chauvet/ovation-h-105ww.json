@@ -5,16 +5,49 @@
   "modes": [
     {
       "name": "1 Channel",
-      "channels": 1
+      "channels": 1,
+      "channelNames": [
+        "Dimmer"
+      ]
     },
     {
       "name": "2 Channel",
-      "channels": 2
+      "channels": 2,
+      "channelNames": [
+        "Dimmer",
+        "Fine Dimmer"
+      ]
     },
     {
       "name": "4 Channel",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "Dimmer",
+        "Fine Dimmer",
+        "Strobe Speed",
+        "Strobe"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      162,
+      372,
+      162
+    ],
+    "weight": 6.5,
+    "power": 100,
+    "dmxConnector": "5-pin",
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 3048
+    },
+    "lens": {
+      "degrees": [
+        15,
+        60
+      ]
+    }
+  },
   "source": "qlcplus"
 }

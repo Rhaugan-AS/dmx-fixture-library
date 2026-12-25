@@ -5,32 +5,136 @@
   "modes": [
     {
       "name": "3ch",
-      "channels": 3
+      "channels": 3,
+      "channelNames": [
+        "Dimmer",
+        "Color Temperature",
+        "Zoom"
+      ]
     },
     {
       "name": "4ch",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "Dimmer",
+        "Strobe",
+        "Color Macros",
+        "Zoom"
+      ]
     },
     {
       "name": "5ch",
-      "channels": 5
+      "channels": 5,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Zoom"
+      ]
     },
     {
       "name": "9ch",
-      "channels": 9
+      "channels": 9,
+      "channelNames": [
+        "Dimmer",
+        "Strobe",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Color Macros",
+        "Zoom",
+        "Settings"
+      ]
     },
     {
       "name": "10ch",
-      "channels": 10
+      "channels": 10,
+      "channelNames": [
+        "Red",
+        "Red fine",
+        "Green",
+        "Green fine",
+        "Blue",
+        "Blue fine",
+        "White",
+        "White fine",
+        "Zoom",
+        "Zoom fine"
+      ]
     },
     {
       "name": "11ch",
-      "channels": 11
+      "channels": 11,
+      "channelNames": [
+        "Dimmer",
+        "Strobe",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Color Macros",
+        "Color Temperature",
+        "Zoom",
+        "Dimmer Curve",
+        "Settings"
+      ]
     },
     {
       "name": "17ch",
-      "channels": 17
+      "channels": 17,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer fine",
+        "Strobe",
+        "Red",
+        "Red fine",
+        "Green",
+        "Green fine",
+        "Blue",
+        "Blue fine",
+        "White",
+        "White fine",
+        "Color Macros",
+        "Color Temperature",
+        "Zoom",
+        "Zoom fine",
+        "Dimmer Curve",
+        "Settings"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      230,
+      230,
+      300
+    ],
+    "weight": 8.3,
+    "power": 180,
+    "dmxConnector": "5-pin",
+    "powerConnectors": [
+      "powerCON TRUE1 in/out"
+    ],
+    "bulb": {
+      "type": "1× RGBW LED",
+      "lumens": 2117
+    },
+    "lens": {
+      "degrees": [
+        7,
+        55
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://www.adamhall.com/shop/gr-en/downloads/file/id/864775656"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=q3aCVNj3t7M"
+    ]
+  },
   "source": "ofl"
 }

@@ -5,16 +5,98 @@
   "modes": [
     {
       "name": "Short Mode",
-      "channels": 14
+      "channels": 14,
+      "channelNames": [
+        "Strobe",
+        "Dimmer",
+        "Colour Wheel",
+        "Iris",
+        "Fixed Gobo Wheel",
+        "Rotating Gobo Wheel",
+        "Gobo Rotation",
+        "Prism/Frost",
+        "Prism rotation",
+        "Focus",
+        "Zoom",
+        "Pan",
+        "Tilt",
+        "Control"
+      ]
     },
     {
       "name": "Standard Mode",
-      "channels": 18
+      "channels": 18,
+      "channelNames": [
+        "Strobe",
+        "Dimmer",
+        "Colour Wheel",
+        "Iris",
+        "Fixed Gobo Wheel",
+        "Rotating Gobo Wheel",
+        "Gobo Rotation",
+        "Gobo Rotation Fine",
+        "Prism/Frost",
+        "Prism rotation",
+        "Focus",
+        "Zoom",
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Pan and Tilt Speed",
+        "Control"
+      ]
     },
     {
       "name": "Extended Mode",
-      "channels": 22
+      "channels": 22,
+      "channelNames": [
+        "Strobe",
+        "Dimmer",
+        "Dimmer Fine",
+        "Colour Wheel",
+        "Iris",
+        "Iris Fine",
+        "Fixed Gobo Wheel",
+        "Rotating Gobo Wheel",
+        "Gobo Rotation",
+        "Gobo Rotation Fine",
+        "Prism/Frost",
+        "Prism rotation",
+        "Focus",
+        "Focus Fine",
+        "Zoom",
+        "Zoom Fine",
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Pan and Tilt Speed",
+        "Control"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      363,
+      564,
+      386
+    ],
+    "weight": 23,
+    "power": 410,
+    "dmxConnector": "3-pin and 5-pin",
+    "bulb": {
+      "type": "Various",
+      "lumens": 6441
+    },
+    "lens": {
+      "degrees": [
+        14,
+        22
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 270
+  },
   "source": "qlcplus"
 }

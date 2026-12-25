@@ -5,24 +5,93 @@
   "modes": [
     {
       "name": "3 channel",
-      "channels": 3
+      "channels": 3,
+      "channelNames": [
+        "Color Hue",
+        "Saturation",
+        "Brightness"
+      ]
     },
     {
       "name": "6 channel",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "Intensity red",
+        "Intensity green",
+        "Intensity blue",
+        "Intensity white",
+        "Intensity amber",
+        "Intensity UV"
+      ]
     },
     {
       "name": "8 channel",
-      "channels": 8
+      "channels": 8,
+      "channelNames": [
+        "Brightness",
+        "Intensity red",
+        "Intensity green",
+        "Intensity blue",
+        "Intensity white",
+        "Intensity amber",
+        "Intensity UV",
+        "Dimmer curves with afterglow effect"
+      ]
     },
     {
       "name": "10 channel",
-      "channels": 10
+      "channels": 10,
+      "channelNames": [
+        "Brightness",
+        "Intensity red",
+        "Intensity green",
+        "Intensity blue",
+        "Intensity white",
+        "Intensity amber",
+        "Intensity UV",
+        "Color selection",
+        "Color macros",
+        "Strobe effect"
+      ]
     },
     {
       "name": "13 channel",
-      "channels": 13
+      "channels": 13,
+      "channelNames": [
+        "Brightness",
+        "Intensity red",
+        "Intensity green",
+        "Intensity blue",
+        "Intensity white",
+        "Intensity amber",
+        "Intensity UV",
+        "Automatic colour transition",
+        "Process Speed or Strobe Speed",
+        "Auto Show",
+        "Process speed",
+        "Dimmer curves with afterglow effect",
+        "ID Assignment"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      305,
+      143,
+      288
+    ],
+    "weight": 4.54,
+    "power": 120,
+    "dmxConnector": "3-pin IP65",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        15,
+        15
+      ]
+    }
+  },
   "source": "qlcplus"
 }

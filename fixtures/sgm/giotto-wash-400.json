@@ -5,8 +5,51 @@
   "modes": [
     {
       "name": "Mode 1",
-      "channels": 18
+      "channels": 18,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Color",
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "Dimmer",
+        "Shutter",
+        "Zoom",
+        "Movement speed",
+        "Reset",
+        "Linear CTO",
+        "Colour Map",
+        "Macro",
+        "Beam shaper",
+        "Beam shaper indexing"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      360,
+      681,
+      412
+    ],
+    "weight": 24.8,
+    "power": 520,
+    "dmxConnector": "5-pin",
+    "bulb": {
+      "type": "MSD 400",
+      "colorTemperature": 6000,
+      "lumens": 32000
+    },
+    "lens": {
+      "degrees": [
+        9,
+        24
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 270
+  },
   "source": "qlcplus"
 }

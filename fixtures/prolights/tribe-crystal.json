@@ -5,20 +5,108 @@
   "modes": [
     {
       "name": "Basic, 8bit",
-      "channels": 11
+      "channels": 11,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "P/T Speed",
+        "Shutter",
+        "Dimmer",
+        "Colour Basic",
+        "Gobo Basic",
+        "Gobo Rot Basic",
+        "Prism",
+        "Focus",
+        "Control"
+      ]
     },
     {
       "name": "Basic, 16bit",
-      "channels": 13
+      "channels": 13,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "P/T Speed",
+        "Shutter",
+        "Dimmer",
+        "Colour Basic",
+        "Gobo Basic",
+        "Gobo Rot Basic",
+        "Prism",
+        "Focus",
+        "Control"
+      ]
     },
     {
       "name": "Standard",
-      "channels": 15
+      "channels": 15,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "P/T Speed",
+        "Shutter Func",
+        "Shutter",
+        "Dimmer",
+        "Colour Function",
+        "Colour",
+        "Rot Gobo Function",
+        "Rot Gobo",
+        "Gobo Rot Func",
+        "Gobo Rot Continuous",
+        "Prism",
+        "Focus",
+        "Control"
+      ]
     },
     {
       "name": "Extended",
-      "channels": 18
+      "channels": 18,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "P/T Speed",
+        "P/T Function",
+        "Shutter Func",
+        "Shutter",
+        "Dimmer",
+        "Colour Function",
+        "Colour",
+        "Rot Gobo Function",
+        "Rot Gobo",
+        "Gobo Rot Func",
+        "Gobo Rot Continuous",
+        "Prism",
+        "Focus",
+        "Control"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      294,
+      432,
+      200
+    ],
+    "weight": 9,
+    "power": 125,
+    "dmxConnector": "3-pin and 5-pin",
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 7000,
+      "lumens": 3000
+    },
+    "lens": {
+      "degrees": [
+        10,
+        15
+      ]
+    },
+    "panMax": 630,
+    "tiltMax": 265
+  },
   "source": "qlcplus"
 }

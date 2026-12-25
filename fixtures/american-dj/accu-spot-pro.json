@@ -5,12 +5,59 @@
   "modes": [
     {
       "name": "14 Channel",
-      "channels": 14
+      "channels": 14,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Colour",
+        "Rotating Gobos",
+        "Rotating Gobo Index",
+        "Fixed Gobos",
+        "Rotating Prism",
+        "Focus",
+        "Shutter & Strobe",
+        "Dimmer",
+        "Speed Pan Tilt",
+        "Lamp on/off, Reset, internal Programs"
+      ]
     },
     {
       "name": "14 Channel 540 deg",
-      "channels": 14
+      "channels": 14,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Colour",
+        "Rotating Gobos",
+        "Rotating Gobo Index",
+        "Fixed Gobos",
+        "Rotating Prism",
+        "Focus",
+        "Shutter & Strobe",
+        "Dimmer",
+        "Speed Pan Tilt",
+        "Lamp on/off, Reset, internal Programs"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      450,
+      560,
+      380
+    ],
+    "weight": 23,
+    "power": 350,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "MSD 250W"
+    },
+    "panMax": 630,
+    "tiltMax": 265
+  },
   "source": "qlcplus"
 }

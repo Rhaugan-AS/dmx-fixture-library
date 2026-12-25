@@ -5,16 +5,52 @@
   "modes": [
     {
       "name": "Uno",
-      "channels": 1
+      "channels": 1,
+      "channelNames": [
+        "Dimmer"
+      ]
     },
     {
       "name": "Dos",
-      "channels": 2
+      "channels": 2,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer Fine"
+      ]
     },
     {
       "name": "Std.P",
-      "channels": 5
+      "channels": 5,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer Fine",
+        "Strobe",
+        "Zoom",
+        "Motor Reset"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      417,
+      261,
+      284
+    ],
+    "weight": 6.6,
+    "power": 170,
+    "dmxConnector": "3-pin and 5-pin",
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 3184,
+      "lumens": 6481
+    },
+    "lens": {
+      "name": "Fresnel",
+      "degrees": [
+        14,
+        55
+      ]
+    }
+  },
   "source": "qlcplus"
 }

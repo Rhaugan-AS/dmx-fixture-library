@@ -5,36 +5,133 @@
   "modes": [
     {
       "name": "3 Channel",
-      "channels": 3
+      "channels": 3,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue"
+      ]
     },
     {
       "name": "4 Channel",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "Colour Macro 1",
+        "Colour Macro 2",
+        "Colour Macro 3",
+        "Colour Macro 4"
+      ]
     },
     {
       "name": "5 Channel",
-      "channels": 5
+      "channels": 5,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Power Out 1",
+        "Power Out 2"
+      ]
     },
     {
       "name": "6 Channel",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "Red 1 + 2",
+        "Green 1 + 2",
+        "Blue 1 + 2",
+        "Red 3 + 4",
+        "Green 3 + 4",
+        "Blue 3 + 4"
+      ]
     },
     {
       "name": "7 Channel",
-      "channels": 7
+      "channels": 7,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Master Dimmer",
+        "Music Control/Strobe",
+        "Power Out 1",
+        "Power Out 2"
+      ]
     },
     {
       "name": "8 Channel",
-      "channels": 8
+      "channels": 8,
+      "channelNames": [
+        "Programs",
+        "Master Dimmer/Speed/Sensitivity",
+        "Strobe",
+        "Red/Colour Variations",
+        "Green/Colour Variations",
+        "Blue",
+        "Power Out 1",
+        "Power Out 2"
+      ]
     },
     {
       "name": "12 Channel",
-      "channels": 12
+      "channels": 12,
+      "channelNames": [
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "Red 2",
+        "Green 2",
+        "Blue 2",
+        "Red 3",
+        "Green 3",
+        "Blue 3",
+        "Red 4",
+        "Green 4",
+        "Blue 4"
+      ]
     },
     {
       "name": "17 Channel",
-      "channels": 17
+      "channels": 17,
+      "channelNames": [
+        "Programs",
+        "Master Dimmer/Speed/Sensitivity",
+        "Strobe",
+        "Red/Colour Variations",
+        "Green/Colour Variations",
+        "Blue 1",
+        "Red 2",
+        "Green 2",
+        "Blue 2",
+        "Red 3",
+        "Green 3",
+        "Blue 3",
+        "Red 4",
+        "Green 4",
+        "Blue 4",
+        "Power Out 1",
+        "Power Out 2"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      1005,
+      285,
+      80
+    ],
+    "weight": 8.8,
+    "power": 55,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        50,
+        50
+      ]
+    }
+  },
   "source": "qlcplus"
 }

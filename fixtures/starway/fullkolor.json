@@ -5,12 +5,51 @@
   "modes": [
     {
       "name": "Tour 10 Chanels",
-      "channels": 10
+      "channels": 10,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "Color Macro",
+        "Strobe",
+        "Auto",
+        "Auto Speed",
+        "Dimmer Speed",
+        "ID Address"
+      ]
     },
     {
       "name": "Ar1.S 5 Chanels",
-      "channels": 5
+      "channels": 5,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "Strobe"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      245,
+      205,
+      245
+    ],
+    "weight": 4.8,
+    "power": 73,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "lumens": 800
+    },
+    "lens": {
+      "degrees": [
+        16,
+        16
+      ]
+    }
+  },
   "source": "qlcplus"
 }

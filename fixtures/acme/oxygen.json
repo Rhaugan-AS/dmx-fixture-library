@@ -5,12 +5,92 @@
   "modes": [
     {
       "name": "17 Channel",
-      "channels": 17
+      "channels": 17,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Zoom",
+        "Dimmer",
+        "Dimmer fine",
+        "Strobe",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "CTO",
+        "Color macro",
+        "Pixel select",
+        "Pixel rotation",
+        "Function"
+      ]
     },
     {
       "name": "37 Channel",
-      "channels": 37
+      "channels": 37,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Zoom",
+        "Dimmer",
+        "Dimmer fine",
+        "Strobe",
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "White 1",
+        "Red 2",
+        "Green 2",
+        "Blue 2",
+        "White 2",
+        "Red 3",
+        "Green 3",
+        "Blue 3",
+        "White 3",
+        "Red 4",
+        "Green 4",
+        "Blue 4",
+        "White 4",
+        "Red 5",
+        "Green 5",
+        "Blue 5",
+        "White 5",
+        "Red 6",
+        "Green 6",
+        "Blue 6",
+        "White 6",
+        "Red 7",
+        "Green 7",
+        "Blue 7",
+        "White 7",
+        "Function"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      216,
+      343,
+      165
+    ],
+    "weight": 5.3,
+    "power": 340,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "lumens": 4200
+    },
+    "lens": {
+      "degrees": [
+        6,
+        40
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 230
+  },
   "source": "qlcplus"
 }

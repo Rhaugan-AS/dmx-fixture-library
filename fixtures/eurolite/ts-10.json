@@ -5,8 +5,39 @@
   "modes": [
     {
       "name": "Normal",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Colour",
+        "Gobo",
+        "Gobo rotation",
+        "Shutter, strobe"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      290,
+      540,
+      150
+    ],
+    "weight": 14,
+    "power": 550,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "MSD 250W",
+      "colorTemperature": 8000,
+      "lumens": 18000
+    },
+    "lens": {
+      "degrees": [
+        18,
+        18
+      ]
+    },
+    "panMax": 180,
+    "tiltMax": 90
+  },
   "source": "qlcplus"
 }

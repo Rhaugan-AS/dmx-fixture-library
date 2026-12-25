@@ -5,12 +5,59 @@
   "modes": [
     {
       "name": "7 Channel",
-      "channels": 7
+      "channels": 7,
+      "channelNames": [
+        "X-axis",
+        "Y-axis",
+        "Functions control",
+        "Red light dimming",
+        "Green light dimming",
+        "Blue light dimming",
+        "White light dimming"
+      ]
     },
     {
       "name": "14 Channels",
-      "channels": 14
+      "channels": 14,
+      "channelNames": [
+        "X-axis",
+        "X-fine (16-bit)",
+        "Y-axis",
+        "Y-fine (16-bit)",
+        "Speed",
+        "Functions control",
+        "Red light dimming",
+        "Green light dimming",
+        "Blue light dimming",
+        "White light dimming",
+        "Color macros",
+        "not used",
+        "Auto programs",
+        "Reset"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      175,
+      241,
+      178
+    ],
+    "weight": 3.3,
+    "power": 80,
+    "dmxConnector": "5-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "name": "PC",
+      "degrees": [
+        25,
+        25
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 270
+  },
   "source": "qlcplus"
 }

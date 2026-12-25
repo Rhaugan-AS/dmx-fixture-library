@@ -5,12 +5,44 @@
   "modes": [
     {
       "name": "Simple",
-      "channels": 5
+      "channels": 5,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Gobo & effect",
+        "Colour",
+        "Dimmer/Shutter"
+      ]
     },
     {
       "name": "Advanced",
-      "channels": 8
+      "channels": 8,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Gobo",
+        "Colour",
+        "Dimmer/Shutter",
+        "No function 6",
+        "No function 7",
+        "Effect"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      244,
+      500,
+      172
+    ],
+    "weight": 12,
+    "power": 740,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "MSD 250W"
+    },
+    "panMax": 170,
+    "tiltMax": 110
+  },
   "source": "qlcplus"
 }

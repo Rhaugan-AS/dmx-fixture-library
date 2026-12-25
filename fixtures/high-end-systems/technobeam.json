@@ -5,8 +5,45 @@
   "modes": [
     {
       "name": "Technobeam 18 channel indexed mode",
-      "channels": 18
+      "channels": 18,
+      "channelNames": [
+        "Pan Coarse",
+        "Pan Fine",
+        "Tilt Coarse",
+        "Tilt Fine",
+        "Color Function",
+        "Color Wheel Position",
+        "Litho Wheel Function",
+        "Litho Wheel Position",
+        "Litho Wheel Rotation (H) indexed",
+        "Litho Wheel 1 Rotation",
+        "Effects Wheel",
+        "Effects Rotate Variable",
+        "Focus",
+        "Shutter",
+        "Dimmer",
+        "Mspeed",
+        "Macros / LAD",
+        "Control"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      322,
+      241,
+      825
+    ],
+    "weight": 16,
+    "power": 375,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "MSD 250W",
+      "colorTemperature": 6500,
+      "lumens": 18000
+    },
+    "panMax": 180,
+    "tiltMax": 95
+  },
   "source": "qlcplus"
 }

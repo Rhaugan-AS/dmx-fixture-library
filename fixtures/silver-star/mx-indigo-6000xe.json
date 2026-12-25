@@ -5,12 +5,67 @@
   "modes": [
     {
       "name": "15ch",
-      "channels": 15
+      "channels": 15,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt Speed",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber",
+        "Color Macros",
+        "Dimmer",
+        "Strobe",
+        "Zoom",
+        "Control"
+      ]
     },
     {
       "name": "12ch",
-      "channels": 12
+      "channels": 12,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber",
+        "Color Macros",
+        "Dimmer",
+        "Strobe",
+        "Zoom",
+        "Control"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      339,
+      433,
+      252
+    ],
+    "weight": 11,
+    "power": 330,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "91 LEDs (22× red, 23× green, 22× blue, 1"
+    }
+  },
+  "links": {
+    "manual": [
+      "https://file001.shop-pro.jp/PA01017/727/silverstar/ss_indg6000xe_mnl.pdf"
+    ],
+    "productPage": [
+      "https://www.show-light.ru/svetovoe-oborudovanie/svetodiodnye-oborydovanie-led/pribory-polnogo-vrashcheniya-led/silver-star-yg-led621xwa-mx-indigo-6000-xe-povorotnaya-golova-detail"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=5PMrgbFYnJo"
+    ]
+  },
   "source": "ofl"
 }

@@ -5,20 +5,59 @@
   "modes": [
     {
       "name": "1 Channel",
-      "channels": 1
+      "channels": 1,
+      "channelNames": [
+        "Tungsten lamp white intensity"
+      ]
     },
     {
       "name": "2 Channel",
-      "channels": 2
+      "channels": 2,
+      "channelNames": [
+        "Tungsten lamp white intensity",
+        "Preset colors All LEDs"
+      ]
     },
     {
       "name": "4 Channel",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "Tungsten lamp white intensity",
+        "Red LED strip",
+        "Green LED strip",
+        "Blue LED strip"
+      ]
     },
     {
       "name": "11 Channel",
-      "channels": 11
+      "channels": 11,
+      "channelNames": [
+        "Tungsten lamp white intensity",
+        "Red LED strip",
+        "Green LED strip",
+        "Blue LED strip",
+        "Strobe LED strip",
+        "Red LED center",
+        "Green LED center",
+        "Blue LED center",
+        "Strobe LED center",
+        "Master dimmer",
+        "Preset colors All LEDs"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      650,
+      435,
+      505
+    ],
+    "weight": 9.75,
+    "power": 760,
+    "dmxConnector": "3-pin and 5-pin",
+    "bulb": {
+      "type": "LED"
+    }
+  },
   "source": "qlcplus"
 }

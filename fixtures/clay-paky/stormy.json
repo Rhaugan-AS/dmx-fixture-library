@@ -5,12 +5,44 @@
   "modes": [
     {
       "name": "Xenon",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "Dimmer",
+        "Duration",
+        "Rate",
+        "Macro"
+      ]
     },
     {
       "name": "Standard",
-      "channels": 3
+      "channels": 3,
+      "channelNames": [
+        "Dimmer",
+        "Duration",
+        "Rate"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      482,
+      305,
+      182
+    ],
+    "weight": 7.5,
+    "power": 800,
+    "dmxConnector": "5-pin",
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 5700,
+      "lumens": 80000
+    },
+    "lens": {
+      "degrees": [
+        42,
+        130
+      ]
+    }
+  },
   "source": "qlcplus"
 }

@@ -5,11 +5,19 @@
   "modes": [
     {
       "name": "Frequency + Dimmer",
-      "channels": 2
+      "channels": 2,
+      "channelNames": [
+        "Frequency",
+        "Dimmer"
+      ]
     },
     {
       "name": "Dimmer + Frequency",
-      "channels": 2
+      "channels": 2,
+      "channelNames": [
+        "Dimmer",
+        "Frequency"
+      ]
     }
   ],
   "source": "ofl"

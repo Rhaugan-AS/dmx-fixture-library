@@ -5,12 +5,65 @@
   "modes": [
     {
       "name": "16 Channel",
-      "channels": 16
+      "channels": 16,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Continuous Pan",
+        "Continuous Tilt",
+        "Pan/Tilt Speed",
+        "Shutter Strobe",
+        "Dimmer",
+        "Virtual Color Wheel Control",
+        "Virtual Color Wheel",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Control"
+      ]
     },
     {
       "name": "12 Channel",
-      "channels": 12
+      "channels": 12,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Pan/Tilt Speed",
+        "Shutter Strobe",
+        "Dimmer",
+        "Virtual Color Wheel Control",
+        "Virtual Color Wheel",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Control"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      149,
+      320,
+      224
+    ],
+    "weight": 5.1,
+    "power": 89,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        3,
+        3
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 260
+  },
   "source": "qlcplus"
 }

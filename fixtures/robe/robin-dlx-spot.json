@@ -5,16 +5,127 @@
   "modes": [
     {
       "name": "35-channel",
-      "channels": 35
+      "channels": 35,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Pan/Tilt Speed, Pan/Tilt Time",
+        "Power/Special Functions",
+        "Virtual Colour Wheel",
+        "Red/Cyan (8-Bit)",
+        "Red/Cyan (16-Bit)",
+        "Green/Magenta (8-Bit)",
+        "Green/Magenta (16-Bit)",
+        "Blue/Yellow (8-Bit)",
+        "Blue/Yellow (16-Bit)",
+        "White (8-Bit)",
+        "White (16-Bit)",
+        "CTC",
+        "Speed of Rotating Gobo Selection",
+        "Static Gobo Wheel",
+        "Static Gobo Wheel - Fine",
+        "Rotating Gobo Wheel",
+        "Rotating Gobo Indexing and Rotation",
+        "Rotating Gobo Indexing/Rotation Fine",
+        "Prism",
+        "Prism Rotation",
+        "Frost",
+        "Iris",
+        "Iris - Fine",
+        "Zoom",
+        "Zoom - Fine",
+        "Focus",
+        "Focus - Fine",
+        "Autofocus (Priority & Distance Selection",
+        "Shutter/Strobe",
+        "Dimmer Intensity",
+        "Dimmer Intensity - Fine"
+      ]
     },
     {
       "name": "25-channel",
-      "channels": 25
+      "channels": 25,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Pan/Tilt Speed, Pan/Tilt Time",
+        "Power/Special Functions",
+        "Virtual Colour Wheel",
+        "Red/Cyan (8-Bit)",
+        "Green/Magenta (8-Bit)",
+        "Blue/Yellow (8-Bit)",
+        "White (8-Bit)",
+        "CTC",
+        "Speed of Rotating Gobo Selection",
+        "Static Gobo Wheel",
+        "Rotating Gobo Wheel",
+        "Rotating Gobo Indexing and Rotation",
+        "Prism",
+        "Prism Rotation",
+        "Frost",
+        "Iris",
+        "Zoom",
+        "Focus",
+        "Autofocus (Priority & Distance Selection",
+        "Shutter/Strobe",
+        "Dimmer Intensity"
+      ]
     },
     {
       "name": "23-channel",
-      "channels": 23
+      "channels": 23,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Pan/Tilt Speed, Pan/Tilt Time",
+        "Power/Special Functions",
+        "Virtual Colour Wheel",
+        "Red/Cyan (8-Bit)",
+        "Green/Magenta (8-Bit)",
+        "Blue/Yellow (8-Bit)",
+        "White (8-Bit)",
+        "CTC",
+        "Speed of Rotating Gobo Selection",
+        "Static Gobo Wheel",
+        "Rotating Gobo Wheel",
+        "Rotating Gobo Indexing and Rotation",
+        "Prism",
+        "Prism Rotation",
+        "Frost",
+        "Iris",
+        "Zoom",
+        "Focus",
+        "Autofocus (Priority & Distance Selection",
+        "Shutter/Strobe",
+        "Dimmer Intensity"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      433,
+      517,
+      480
+    ],
+    "weight": 20.8,
+    "power": 550,
+    "dmxConnector": "3-pin and 5-pin",
+    "bulb": {
+      "type": "LED",
+      "lumens": 5370
+    },
+    "lens": {
+      "degrees": [
+        10,
+        45
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 280
+  },
   "source": "qlcplus"
 }

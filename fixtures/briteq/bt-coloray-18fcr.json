@@ -5,16 +5,72 @@
   "modes": [
     {
       "name": "4ch",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Dimmer / Strobe"
+      ]
     },
     {
       "name": "6ch",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Dimmer",
+        "Strobe"
+      ]
     },
     {
       "name": "7ch",
-      "channels": 7
+      "channels": 7,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Dimmer",
+        "Strobe",
+        "Dimmer Speed"
+      ]
     }
+  ],
+  "physical": {
+    "dimensions": [
+      273,
+      305,
+      192
+    ],
+    "weight": 5.28,
+    "power": 123,
+    "dmxConnector": "3-pin",
+    "powerConnectors": [
+      "powerCON TRUE1 in/out"
+    ],
+    "bulb": {
+      "type": "18x 8W RGBW LED"
+    },
+    "lens": {
+      "degrees": [
+        20,
+        20
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://briteq-lighting.com/fileuploader/download/download/?d=0&file=custom%2Fupload%2FFile-1550743398.pdf"
+    ],
+    "productPage": [
+      "https://briteq-lighting.com/bt-coloray-18fcr"
+    ]
+  },
+  "images": [
+    "https://briteq-lighting.com/media/catalog/product/b/t/bt-coloray-18fcr_1.jpg"
   ],
   "source": "ofl"
 }

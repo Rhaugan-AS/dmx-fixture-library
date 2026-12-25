@@ -5,32 +5,124 @@
   "modes": [
     {
       "name": "P1",
-      "channels": 3
+      "channels": 3,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue"
+      ]
     },
     {
       "name": "P2",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Dimmer"
+      ]
     },
     {
       "name": "P3",
-      "channels": 8
+      "channels": 8,
+      "channelNames": [
+        "Red 1/2",
+        "Green 1/2",
+        "Blue 1/2",
+        "Red 2/2",
+        "Green 2/2",
+        "Blue 2/2",
+        "Strobe",
+        "Dimmer"
+      ]
     },
     {
       "name": "P4",
-      "channels": 14
+      "channels": 14,
+      "channelNames": [
+        "Red 1/4",
+        "Green 1/4",
+        "Blue 1/4",
+        "Red 2/4",
+        "Green 2/4",
+        "Blue 2/4",
+        "Red 3/4",
+        "Green 3/4",
+        "Blue 3/4",
+        "Red 4/4",
+        "Green 4/4",
+        "Blue 4/4",
+        "Strobe",
+        "Dimmer"
+      ]
     },
     {
       "name": "P5",
-      "channels": 2
+      "channels": 2,
+      "channelNames": [
+        "Color Programs",
+        "Program Speed / Mic Sensitivity"
+      ]
     },
     {
       "name": "P6",
-      "channels": 15
+      "channels": 15,
+      "channelNames": [
+        "Operation Mode",
+        "Dimmer",
+        "Strobe",
+        "Red 1/4",
+        "Green 1/4",
+        "Blue 1/4",
+        "Red 2/4",
+        "Green 2/4",
+        "Blue 2/4",
+        "Red 3/4",
+        "Green 3/4",
+        "Blue 3/4",
+        "Red 4/4",
+        "Green 4/4",
+        "Blue 4/4"
+      ]
     },
     {
       "name": "P7",
-      "channels": 7
+      "channels": 7,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Color Programs",
+        "Program Speed / Mic Sensitivity",
+        "Strobe",
+        "Dimmer"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      1070,
+      65,
+      88
+    ],
+    "weight": 1.68,
+    "power": 70,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "name": "Other",
+      "degrees": [
+        40,
+        40
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://www.highlite.com/media/attachments/MANUAL/42202_MANUAL_GB_V3.pdf"
+    ]
+  },
   "source": "ofl"
 }

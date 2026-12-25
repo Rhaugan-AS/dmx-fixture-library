@@ -5,24 +5,173 @@
   "modes": [
     {
       "name": "17-Channel",
-      "channels": 17
+      "channels": 17,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Pan/Tilt Speed, Pan/Tilt Time",
+        "Power/Special Functions",
+        "Colour Wheel 1",
+        "Colour Wheel 2",
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "Conversion Temperature Filter 3200K",
+        "Effect Speed",
+        "Fresnels Opening",
+        "Zoom",
+        "Shutter, Strobe",
+        "Dimmer Intensity"
+      ]
     },
     {
       "name": "23-Channel",
-      "channels": 23
+      "channels": 23,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Pan/Tilt Speed, Pan/Tilt Time",
+        "Power/Special Functions",
+        "Colour Wheel 1",
+        "Colour Wheel 1 - Fine Positioning",
+        "Colour Wheel 2",
+        "Colour Wheel 2 - Fine Positioning",
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "Conversion Temperature Filter 3200K",
+        "CMY Colour Macros",
+        "Effect Speed",
+        "Effect Speed Assigning",
+        "Fresnels Opening",
+        "Zoom",
+        "Zoom Fine",
+        "Shutter, Strobe",
+        "Dimmer Intensity",
+        "Dimmer Intensity Fine"
+      ]
     },
     {
       "name": "24-Channel",
-      "channels": 24
+      "channels": 24,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Pan/Tilt Speed, Pan/Tilt Time",
+        "Power/Special Functions",
+        "Pan/Tilt Macro Selection",
+        "Pan/Tilt Macro Speed",
+        "Colour Wheel 1",
+        "Colour Wheel 2",
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "Conversion Temperature Filter 3200K",
+        "Effect Speed",
+        "Barn Door 1-Upper",
+        "Barn Door 2-Lower",
+        "Barn Door 3-Left",
+        "Barn Door 4-Right",
+        "Barn Doors Rotation",
+        "Fresnels Opening",
+        "Zoom",
+        "Shutter, Strobe",
+        "Dimmer Intensity"
+      ]
     },
     {
       "name": "30-Channel",
-      "channels": 30
+      "channels": 30,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Pan/Tilt Speed, Pan/Tilt Time",
+        "Power/Special Functions",
+        "Pan/Tilt Macro Selection",
+        "Pan/Tilt Macro Speed",
+        "Colour Wheel 1",
+        "Colour Wheel 1 - Fine Positioning",
+        "Colour Wheel 2",
+        "Colour Wheel 2 - Fine Positioning",
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "Conversion Temperature Filter 3200K",
+        "CMY Colour Macros",
+        "Effect Speed",
+        "Effect Speed Assigning",
+        "Barn Door 1-Upper",
+        "Barn Door 2-Lower",
+        "Barn Door 3-Left",
+        "Barn Door 4-Right",
+        "Barn Doors Rotation",
+        "Fresnels Opening",
+        "Zoom",
+        "Zoom Fine",
+        "Shutter, Strobe",
+        "Dimmer Intensity",
+        "Dimmer Intensity Fine"
+      ]
     },
     {
       "name": "21-Channel",
-      "channels": 21
+      "channels": 21,
+      "channelNames": [
+        "Shutter, Strobe",
+        "Dimmer Intensity",
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "Conversion Temperature Filter 3200K",
+        "Colour Wheel 1",
+        "Colour Wheel 2",
+        "Zoom",
+        "Barn Door 1-Upper",
+        "Barn Door 2-Lower",
+        "Barn Door 3-Left",
+        "Barn Door 4-Right",
+        "Barn Doors Rotation",
+        "No function",
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Pan/Tilt Speed, Pan/Tilt Time",
+        "Power/Special Functions"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      536,
+      641,
+      545
+    ],
+    "weight": 40.8,
+    "power": 1500,
+    "dmxConnector": "3-pin and 5-pin",
+    "bulb": {
+      "type": "MSR 1200W",
+      "colorTemperature": 5600,
+      "lumens": 110000
+    },
+    "lens": {
+      "name": "Fresnel",
+      "degrees": [
+        10,
+        87
+      ]
+    },
+    "panMax": 530,
+    "tiltMax": 280
+  },
   "source": "qlcplus"
 }

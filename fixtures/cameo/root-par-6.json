@@ -5,60 +5,216 @@
   "modes": [
     {
       "name": "2ch",
-      "channels": 2
+      "channels": 2,
+      "channelNames": [
+        "Dimmer",
+        "Color Preset"
+      ]
     },
     {
       "name": "4ch1",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "Dimmer",
+        "Strobe Multifunctional",
+        "Color Preset",
+        "Sound Control"
+      ]
     },
     {
       "name": "4ch2",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White"
+      ]
     },
     {
       "name": "5ch",
-      "channels": 5
+      "channels": 5,
+      "channelNames": [
+        "Dimmer",
+        "Strobe",
+        "Chase",
+        "Color Preset 1",
+        "Color Preset 2"
+      ]
     },
     {
       "name": "6ch",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber",
+        "UV"
+      ]
     },
     {
       "name": "8ch",
-      "channels": 8
+      "channels": 8,
+      "channelNames": [
+        "Dimmer",
+        "Strobe",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber",
+        "UV"
+      ]
     },
     {
       "name": "11ch",
-      "channels": 11
+      "channels": 11,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer fine",
+        "Strobe Multifunctional",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber",
+        "UV",
+        "Color Preset",
+        "Sound Control"
+      ]
     },
     {
       "name": "D3ch",
-      "channels": 3
+      "channels": 3,
+      "channelNames": [
+        "Dimmer",
+        "Color Preset",
+        "DMX Delay"
+      ]
     },
     {
       "name": "D5ch1",
-      "channels": 5
+      "channels": 5,
+      "channelNames": [
+        "Dimmer",
+        "Strobe Multifunctional",
+        "Color Preset",
+        "Sound Control",
+        "DMX Delay"
+      ]
     },
     {
       "name": "D5ch2",
-      "channels": 5
+      "channels": 5,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "DMX Delay"
+      ]
     },
     {
       "name": "D6ch",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "Dimmer",
+        "Strobe",
+        "Chase",
+        "Color Preset 1",
+        "Color Preset 2",
+        "DMX Delay"
+      ]
     },
     {
       "name": "D7ch",
-      "channels": 7
+      "channels": 7,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber",
+        "UV",
+        "DMX Delay"
+      ]
     },
     {
       "name": "D9ch",
-      "channels": 9
+      "channels": 9,
+      "channelNames": [
+        "Dimmer",
+        "Strobe",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber",
+        "UV",
+        "DMX Delay"
+      ]
     },
     {
       "name": "D12ch",
-      "channels": 12
+      "channels": 12,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer fine",
+        "Strobe Multifunctional",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber",
+        "UV",
+        "Color Preset",
+        "Sound Control",
+        "DMX Delay"
+      ]
     }
+  ],
+  "physical": {
+    "dimensions": [
+      195,
+      133,
+      195
+    ],
+    "weight": 1.975,
+    "power": 58,
+    "dmxConnector": "3-pin",
+    "powerConnectors": [
+      "powerCON in/out"
+    ],
+    "bulb": {
+      "type": "LED",
+      "lumens": 1800
+    },
+    "lens": {
+      "degrees": [
+        20.5,
+        20.5
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://www.cameolight.com/en/downloads/file/id/-1174744700"
+    ],
+    "productPage": [
+      "https://www.cameolight.com/en/solutions/dj-musicians/static-lighting/blacklights/20729/root-par-6"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=Y_CseMylQAQ"
+    ],
+    "other": [
+      "https://www.cameolight.com/en/downloads/file/id/61822611",
+      "https://www.cameolight.com/en/downloads/file/id/638981581"
+    ]
+  },
+  "images": [
+    "https://cdn.adamhall.com/media/article/productbrand_cameo/CLROOTPAR6/CLROOTPAR6_1.jpg"
   ],
   "source": "ofl"
 }

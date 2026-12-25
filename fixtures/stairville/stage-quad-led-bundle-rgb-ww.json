@@ -5,28 +5,106 @@
   "modes": [
     {
       "name": "2 Channel",
-      "channels": 2
+      "channels": 2,
+      "channelNames": [
+        "Operation Mode",
+        "Function depending on setting of channel"
+      ]
     },
     {
       "name": "4 Channel",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "Red intensity",
+        "Green intensity",
+        "Blue intensity",
+        "White intensity"
+      ]
     },
     {
       "name": "5 Channel",
-      "channels": 5
+      "channels": 5,
+      "channelNames": [
+        "Red intensity",
+        "Green intensity",
+        "Blue intensity",
+        "White intensity",
+        "Dimmer"
+      ]
     },
     {
       "name": "8 Channel",
-      "channels": 8
+      "channels": 8,
+      "channelNames": [
+        "Dimmer",
+        "Red intensity",
+        "Green intensity",
+        "Blue intensity",
+        "White intensity",
+        "Operation Mode 2",
+        "Function depending on setting of channel",
+        "Strobe"
+      ]
     },
     {
       "name": "10 Channel",
-      "channels": 10
+      "channels": 10,
+      "channelNames": [
+        "Dimmer",
+        "Red intensity Spots 1 + 2",
+        "Green intensity Spots 1 + 2",
+        "Blue intensity Spots 1 + 2",
+        "White intensity Spots 1 + 2",
+        "Red intensity Spots 3 + 4",
+        "Green intensity Spots 3 + 4",
+        "Blue intensity Spots 3 + 4",
+        "White intensity Spots 3 + 4",
+        "Strobe"
+      ]
     },
     {
       "name": "18 Channel",
-      "channels": 18
+      "channels": 18,
+      "channelNames": [
+        "Dimmer",
+        "Red intensity Spot 1",
+        "Green intensity Spot 1",
+        "Blue intensity Spot 1",
+        "White intensity Spot 1",
+        "Red intensity Spot 2",
+        "Green intensity Spot 2",
+        "Blue intensity Spot 2",
+        "White intensity Spot 2",
+        "Red intensity Spot 3",
+        "Green intensity Spot 3",
+        "Blue intensity Spot 3",
+        "White intensity Spot 3",
+        "Red intensity Spot 4",
+        "Green intensity Spot 4",
+        "Blue intensity Spot 4",
+        "White intensity Spot 4",
+        "Strobe"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      1200,
+      330,
+      70
+    ],
+    "weight": 12.5,
+    "power": 110,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        40,
+        40
+      ]
+    }
+  },
   "source": "qlcplus"
 }

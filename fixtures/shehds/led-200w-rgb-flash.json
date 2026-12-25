@@ -5,16 +5,78 @@
   "modes": [
     {
       "name": "9 channels",
-      "channels": 9
+      "channels": 9,
+      "channelNames": [
+        "Master dimmer",
+        "Strobe",
+        "Color macro",
+        "Color macro speed",
+        "Red",
+        "Green",
+        "Blue",
+        "Background Color",
+        "Background dimming"
+      ]
     },
     {
       "name": "3 Channel",
-      "channels": 3
+      "channels": 3,
+      "channelNames": [
+        "Red dimmer",
+        "Green dimmer",
+        "Blue dimmer"
+      ]
     },
     {
       "name": "24 Channel",
-      "channels": 24
+      "channels": 24,
+      "channelNames": [
+        "Red 24 1#",
+        "Green 24 1#",
+        "Blue 24 1#",
+        "Red 24 2#",
+        "Green 24 2#",
+        "Blue 24 2#",
+        "Red 24 3#",
+        "Green 24 3#",
+        "Blue 24 3#",
+        "Red 24 4#",
+        "Green 24 4#",
+        "Blue 24 4#",
+        "Red 24 5#",
+        "Green 24 5#",
+        "Blue 24 5#",
+        "Red 24 6#",
+        "Green 24 6#",
+        "Blue 24 6#",
+        "Red 24 7#",
+        "Green 24 7#",
+        "Blue 24 7#",
+        "Red 24 8#",
+        "Green 24 8#",
+        "Blue 24 8#"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      401,
+      216,
+      99
+    ],
+    "weight": 2.95,
+    "power": 216,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "lumens": 25
+    },
+    "lens": {
+      "degrees": [
+        40,
+        40
+      ]
+    }
+  },
   "source": "qlcplus"
 }

@@ -5,28 +5,77 @@
   "modes": [
     {
       "name": "1 Channel Dimmer",
-      "channels": 1
+      "channels": 1,
+      "channelNames": [
+        "Dimmer"
+      ]
     },
     {
       "name": "2 Channel Dimmer + Strobe",
-      "channels": 2
+      "channels": 2,
+      "channelNames": [
+        "Dimmer",
+        "Strobe"
+      ]
     },
     {
       "name": "3 Channel Dimmer + Strobe + Focus",
-      "channels": 3
+      "channels": 3,
+      "channelNames": [
+        "Dimmer",
+        "Strobe",
+        "Focus"
+      ]
     },
     {
       "name": "2 Channel Dimmer 16 bit",
-      "channels": 2
+      "channels": 2,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer fine"
+      ]
     },
     {
       "name": "3 Channel Dimmer 16 bit + Strobe",
-      "channels": 3
+      "channels": 3,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer fine",
+        "Strobe"
+      ]
     },
     {
       "name": "4 Channel Dimmer 16 bit + Strobe + Focus",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer fine",
+        "Strobe",
+        "Focus"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      336,
+      297,
+      458
+    ],
+    "weight": 9,
+    "power": 250,
+    "dmxConnector": "3-pin and 5-pin",
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 3200,
+      "lumens": 14000
+    },
+    "lens": {
+      "name": "Fresnel",
+      "degrees": [
+        10,
+        50
+      ]
+    }
+  },
   "source": "qlcplus"
 }

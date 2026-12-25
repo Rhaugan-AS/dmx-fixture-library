@@ -5,8 +5,28 @@
   "modes": [
     {
       "name": "8 Channel",
-      "channels": 8
+      "channels": 8,
+      "channelNames": [
+        "Master dimmer",
+        "Strobe",
+        "Macro",
+        "Macro Speed",
+        "LED 1",
+        "LED 2",
+        "LED 3",
+        "LED 4"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      275,
+      275,
+      125
+    ],
+    "weight": 2.85,
+    "power": 200,
+    "dmxConnector": "3-pin"
+  },
   "source": "qlcplus"
 }

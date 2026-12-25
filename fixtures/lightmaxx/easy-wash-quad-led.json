@@ -5,12 +5,61 @@
   "modes": [
     {
       "name": "8ch",
-      "channels": 8
+      "channels": 8,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Shutter / Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Pan/Tilt Speed"
+      ]
     },
     {
       "name": "13ch",
-      "channels": 13
+      "channels": 13,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt Speed",
+        "Shutter / Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Color Macros",
+        "Color Speed",
+        "Effects"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      225,
+      270,
+      225
+    ],
+    "weight": 4.2,
+    "power": 90,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "7x 10W RGBW LEDs"
+    }
+  },
+  "links": {
+    "manual": [
+      "https://forum.malighting.com/attachment/475-lightmaxx-easy-wash-quad-led-7x10w-rgbw-pdf/"
+    ],
+    "productPage": [
+      "https://www.musicstore.com/en_RS/EUR/lightmaXX-Easy-Wash-Quad-Moving-Head-LED/art-LIG0009642-000"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=7gJw-aAvHPg"
+    ]
+  },
   "source": "ofl"
 }

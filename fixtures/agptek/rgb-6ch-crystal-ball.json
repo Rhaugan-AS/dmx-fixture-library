@@ -5,8 +5,32 @@
   "modes": [
     {
       "name": "6 channel",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "strobe",
+        "red/white",
+        "green/orange",
+        "blue",
+        "movement",
+        "program"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      123,
+      123,
+      134
+    ],
+    "weight": 1.3,
+    "power": 20,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 2000,
+      "lumens": 5
+    },
+    "panMax": 360
+  },
   "source": "qlcplus"
 }

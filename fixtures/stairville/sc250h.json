@@ -5,8 +5,40 @@
   "modes": [
     {
       "name": "7ch colour split",
-      "channels": 7
+      "channels": 7,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Shutter/Strobe",
+        "Gobo",
+        "Colour",
+        "No function",
+        "Dimmer"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      270,
+      555,
+      285
+    ],
+    "weight": 10,
+    "power": 300,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "ELC 250W",
+      "colorTemperature": 3200,
+      "lumens": 800
+    },
+    "lens": {
+      "degrees": [
+        18,
+        18
+      ]
+    },
+    "panMax": 180,
+    "tiltMax": 90
+  },
   "source": "qlcplus"
 }

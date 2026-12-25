@@ -5,8 +5,45 @@
   "modes": [
     {
       "name": "Mode 1",
-      "channels": 14
+      "channels": 14,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Pan/tilt speed",
+        "Colour",
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "Effect",
+        "Zoom",
+        "Shutter, strobe",
+        "Dimmer intensity",
+        "Lamp switch, reset, programs",
+        "Pan fine",
+        "Tilt fine"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      390,
+      520,
+      400
+    ],
+    "weight": 20,
+    "power": 400,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "HSD 250W"
+    },
+    "lens": {
+      "degrees": [
+        7,
+        28
+      ]
+    },
+    "panMax": 630,
+    "tiltMax": 265
+  },
   "source": "qlcplus"
 }

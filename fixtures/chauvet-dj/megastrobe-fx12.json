@@ -5,16 +5,67 @@
   "modes": [
     {
       "name": "2ch",
-      "channels": 2
+      "channels": 2,
+      "channelNames": [
+        "Shutter Basic",
+        "Dimmer"
+      ]
     },
     {
       "name": "5ch",
-      "channels": 5
+      "channels": 5,
+      "channelNames": [
+        "Dimmer",
+        "Shutter",
+        "Shutter Speed / Sound Sensitivity",
+        "Pixels / Program Speed / Sound Sensitivi",
+        "Auto Programs"
+      ]
     },
     {
       "name": "8ch",
-      "channels": 8
+      "channels": 8,
+      "channelNames": [
+        "Dimmer 1",
+        "Dimmer 2",
+        "Dimmer 3",
+        "Dimmer 4",
+        "Dimmer 5",
+        "Dimmer 6",
+        "Shutter Effects",
+        "Shutter Effect Speed"
+      ]
     }
+  ],
+  "physical": {
+    "dimensions": [
+      350,
+      171,
+      98
+    ],
+    "weight": 1.9,
+    "power": 66,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    }
+  },
+  "links": {
+    "manual": [
+      "https://www.chauvetdj.com/wp-content/uploads/2016/02/MegaStrobe-_FX12_UM_Rev2_WO-1.pdf"
+    ],
+    "productPage": [
+      "https://www.chauvetdj.com/products/megastrobe-fx12/"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=gEhNeplETGI"
+    ],
+    "other": [
+      "https://www.chauvetdj.com/wp-content/uploads/2016/02/MegaStrobe_FX12_QRG_Rev3_ML_WO.pdf"
+    ]
+  },
+  "images": [
+    "https://www.chauvetdj.com/wp-content/uploads/2016/02/cat-Mega-Strobe-FX12.jpg"
   ],
   "source": "ofl"
 }

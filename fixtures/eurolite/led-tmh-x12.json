@@ -5,12 +5,77 @@
   "modes": [
     {
       "name": "13ch",
-      "channels": 13
+      "channels": 13,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Pan/Tilt Speed",
+        "Shutter / Strobe",
+        "Dimmer",
+        "Color Wheel",
+        "Gobo Wheel",
+        "Gobo Stencil Rotation",
+        "Focus",
+        "Prism",
+        "Prism Rotation",
+        "Internal Programs",
+        "Reset"
+      ]
     },
     {
       "name": "15ch",
-      "channels": 15
+      "channels": 15,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Pan/Tilt Speed",
+        "Shutter / Strobe",
+        "Dimmer",
+        "Color Wheel",
+        "Gobo Wheel",
+        "Gobo Stencil Rotation",
+        "Focus",
+        "Prism",
+        "Prism Rotation",
+        "Internal Programs",
+        "Reset",
+        "Pan fine",
+        "Tilt fine"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      320,
+      400,
+      330
+    ],
+    "weight": 10.5,
+    "power": 170,
+    "dmxConnector": "3-pin",
+    "powerConnectors": [
+      "powerCON in/out"
+    ],
+    "bulb": {
+      "type": "120W white COB LED"
+    },
+    "lens": {
+      "degrees": [
+        12,
+        12
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://www.steinigke.de/download/51785992-Manual-137908-1.200-eurolite-led-tmh-x12-moving-head-spot-Version-ab-22022-de_en.pdf"
+    ],
+    "productPage": [
+      "https://www.steinigke.de/en/mpn51785992-eurolite-led-tmh-x12-moving-head-spot.html"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=-jWRxuu8q6U"
+    ]
+  },
   "source": "ofl"
 }

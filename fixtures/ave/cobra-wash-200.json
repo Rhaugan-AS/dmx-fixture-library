@@ -5,12 +5,55 @@
   "modes": [
     {
       "name": "5 Channel",
-      "channels": 5
+      "channels": 5,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Pan-Tilt Speed",
+        "Dimmer-Strobe 5ch",
+        "Color-Jump 5ch"
+      ]
     },
     {
       "name": "13 Channel",
-      "channels": 13
+      "channels": 13,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Pan-Tilt Speed",
+        "Dimmer-Strobe 13ch",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Color-Jump 13ch",
+        "Auto Modes",
+        "Machine Restoration"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      177,
+      240,
+      177
+    ],
+    "weight": 2.8,
+    "power": 75,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        45,
+        45
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 270
+  },
   "source": "qlcplus"
 }

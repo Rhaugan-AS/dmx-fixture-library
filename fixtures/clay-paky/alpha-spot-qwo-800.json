@@ -5,12 +5,115 @@
   "modes": [
     {
       "name": "32ch",
-      "channels": 32
+      "channels": 32,
+      "channelNames": [
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "CTO",
+        "Color Wheel",
+        "Color Macros",
+        "Shutter / Strobe",
+        "Dimmer",
+        "Dimmer fine",
+        "Iris",
+        "Static Gobo Wheel",
+        "Rotating Gobo Wheel",
+        "Gobo Rotation",
+        "Gobo Rotation fine",
+        "Prism",
+        "Prism Rotation",
+        "Frost",
+        "Animation Disk",
+        "Animation Disk Rotation",
+        "Focus",
+        "Focus fine",
+        "Zoom",
+        "Autofocus Distance",
+        "Autofocus Adjust",
+        "Effects",
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Function",
+        "Reset",
+        "Lamp Control"
+      ]
     },
     {
       "name": "36ch",
-      "channels": 36
+      "channels": 36,
+      "channelNames": [
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "CTO",
+        "Color Wheel",
+        "Color Macros",
+        "Shutter / Strobe",
+        "Dimmer",
+        "Dimmer fine",
+        "Iris",
+        "Static Gobo Wheel",
+        "Rotating Gobo Wheel",
+        "Gobo Rotation",
+        "Gobo Rotation fine",
+        "Prism",
+        "Prism Rotation",
+        "Frost",
+        "Animation Disk",
+        "Animation Disk Rotation",
+        "Focus",
+        "Focus fine",
+        "Zoom",
+        "Autofocus Distance",
+        "Autofocus Adjust",
+        "Effects",
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Function",
+        "Reset",
+        "Lamp Control",
+        "Pan/Tilt Time",
+        "Color Time",
+        "Beam Time",
+        "Gobo Time"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      385,
+      405,
+      650
+    ],
+    "weight": 30,
+    "power": 1200,
+    "dmxConnector": "3-pin and 5-pin",
+    "bulb": {
+      "type": "MSR Platinum 35 discharge lamp",
+      "colorTemperature": 7750,
+      "lumens": 54500
+    },
+    "lens": {
+      "degrees": [
+        11,
+        55
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://www.manualslib.com/manual/1065438/Clay-Paky-Alpha-Spot-Qwo-800.html"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=yNq1_7DnGjQ",
+      "https://www.youtube.com/watch?v=539x-P1G4Bo",
+      "https://www.youtube.com/watch?v=GHIqWbGhKKA"
+    ]
+  },
   "source": "ofl"
 }

@@ -5,8 +5,32 @@
   "modes": [
     {
       "name": "3 Channel",
-      "channels": 3
+      "channels": 3,
+      "channelNames": [
+        "Color Selection (no dimming)",
+        "Strobe",
+        "Rotation"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      308,
+      348,
+      269
+    ],
+    "weight": 3.6,
+    "power": 16,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        155,
+        155
+      ]
+    }
+  },
   "source": "qlcplus"
 }

@@ -5,12 +5,43 @@
   "modes": [
     {
       "name": "10 Channel",
-      "channels": 10
+      "channels": 10,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber",
+        "UV",
+        "Dimming",
+        "Strobe",
+        "Mode",
+        "Speed"
+      ]
     },
     {
       "name": "4 Channel",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "Colour",
+        "Strobe",
+        "Mode",
+        "Speed"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      147,
+      205,
+      160
+    ],
+    "weight": 1.85,
+    "power": 72,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    }
+  },
   "source": "qlcplus"
 }

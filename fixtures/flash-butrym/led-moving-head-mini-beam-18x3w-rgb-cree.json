@@ -5,8 +5,43 @@
   "modes": [
     {
       "name": "Full, 11 channel",
-      "channels": 11
+      "channels": 11,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "Color Macro",
+        "Shutter",
+        "auto movement/color"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      190,
+      270,
+      190
+    ],
+    "weight": 2.75,
+    "power": 90,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "name": "PC",
+      "degrees": [
+        14,
+        35
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 270
+  },
   "source": "qlcplus"
 }

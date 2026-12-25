@@ -5,20 +5,137 @@
   "modes": [
     {
       "name": "1-16bitRGBW",
-      "channels": 22
+      "channels": 22,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt Speed",
+        "Special Functions",
+        "Virtual Color Wheel",
+        "Red",
+        "Red fine",
+        "Green",
+        "Green fine",
+        "Blue",
+        "Blue fine",
+        "White",
+        "White fine",
+        "CTC",
+        "Color Mix Control",
+        "Zoom",
+        "Zoom fine",
+        "Shutter / Strobe",
+        "Dimmer",
+        "Dimmer fine"
+      ]
     },
     {
       "name": "2-8bitRGBW",
-      "channels": 15
+      "channels": 15,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt Speed",
+        "Special Functions",
+        "Virtual Color Wheel",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "CTC",
+        "Color Mix Control",
+        "Zoom",
+        "Dimmer"
+      ]
     },
     {
       "name": "1-16bitCMY",
-      "channels": 22
+      "channels": 22,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt Speed",
+        "Special Functions",
+        "Virtual Color Wheel",
+        "Cyan",
+        "Cyan fine",
+        "Magenta",
+        "Magenta fine",
+        "Yellow",
+        "Yellow fine",
+        "No function",
+        "No function",
+        "CTC",
+        "Color Mix Control",
+        "Zoom",
+        "Zoom fine",
+        "Shutter / Strobe",
+        "Dimmer",
+        "Dimmer fine"
+      ]
     },
     {
       "name": "2-8bitCMY",
-      "channels": 16
+      "channels": 16,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt Speed",
+        "Special Functions",
+        "Virtual Color Wheel",
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "No function",
+        "CTC",
+        "Color Mix Control",
+        "Zoom",
+        "Shutter / Strobe",
+        "Dimmer"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      244,
+      329,
+      190.3
+    ],
+    "weight": 5.7,
+    "power": 220,
+    "dmxConnector": "5-pin",
+    "powerConnectors": [
+      "powerCON TRUE1 in/out"
+    ],
+    "bulb": {
+      "type": "7x RGBW LEDs",
+      "lumens": 1380
+    },
+    "lens": {
+      "degrees": [
+        3.8,
+        60
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://www.robe.cz/res/downloads/user_manuals/User_manual_Robin_LEDBeam_150_FW_Robin_LEDBeam_150_FWQ.pdf"
+    ],
+    "productPage": [
+      "https://www.robe.cz/ledbeam-150"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=ud5DeYkEJsk"
+    ]
+  },
   "source": "ofl"
 }

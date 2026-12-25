@@ -5,12 +5,51 @@
   "modes": [
     {
       "name": "3ch",
-      "channels": 3
+      "channels": 3,
+      "channelNames": [
+        "Dimmer",
+        "Strobe",
+        "Dimmer Curve"
+      ]
     },
     {
       "name": "1ch",
-      "channels": 1
+      "channels": 1,
+      "channelNames": [
+        "Dimmer"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      265,
+      335,
+      370
+    ],
+    "weight": 6,
+    "power": 120,
+    "dmxConnector": "3-pin and 5-pin",
+    "powerConnectors": [
+      "powerCON in/out"
+    ],
+    "bulb": {
+      "type": "COB warm white 100W LED",
+      "colorTemperature": 3200
+    },
+    "lens": {
+      "degrees": [
+        6,
+        31
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://www.steinigke.de/download/41602126-Manual-106094-1.00-eurolite-led-tha-100f-mk2-theater-spot-en_de.pdf"
+    ],
+    "productPage": [
+      "https://www.steinigke.de/en/mpn41602126-eurolite-led-tha-100f-mk2-theater-spot.html"
+    ]
+  },
   "source": "ofl"
 }

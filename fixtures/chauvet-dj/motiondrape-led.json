@@ -5,8 +5,45 @@
   "modes": [
     {
       "name": "8ch",
-      "channels": 8
+      "channels": 8,
+      "channelNames": [
+        "Dimmer",
+        "Strobe",
+        "Red",
+        "Green",
+        "Blue",
+        "Program 1-15",
+        "Program 16-30",
+        "Effect Speed"
+      ]
     }
+  ],
+  "physical": {
+    "dimensions": [
+      135,
+      50,
+      243
+    ],
+    "weight": 4.4,
+    "power": 54,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "176× LED"
+    }
+  },
+  "links": {
+    "manual": [
+      "https://www.chauvetdj.com/wp-content/uploads/2015/12/MotionDrapeLED_UM_Rev9_WO.pdf"
+    ],
+    "productPage": [
+      "https://www.chauvetdj.com/products/motiondrape-led/"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=K0w2q8dIJHg"
+    ]
+  },
+  "images": [
+    "https://www.chauvetdj.com/wp-content/uploads/2015/12/motion-drape-cat.jpg"
   ],
   "source": "ofl"
 }

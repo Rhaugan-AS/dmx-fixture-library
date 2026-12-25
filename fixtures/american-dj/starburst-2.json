@@ -5,8 +5,41 @@
   "modes": [
     {
       "name": "DMX Values & Traits",
-      "channels": 12
+      "channels": 12,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Yellow",
+        "Purple",
+        "Strobing",
+        "Master Dimmer",
+        "Rotation",
+        "Color Macros",
+        "Pan/Color Macros",
+        "Reset"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      318,
+      4125,
+      318
+    ],
+    "weight": 3.65,
+    "power": 55,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        1,
+        1
+      ]
+    }
+  },
   "source": "qlcplus"
 }

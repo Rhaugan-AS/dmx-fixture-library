@@ -5,24 +5,68 @@
   "modes": [
     {
       "name": "5 Channel",
-      "channels": 5
+      "channels": 5,
+      "channelNames": [
+        "Dimmer",
+        "Strobe",
+        "Section 1 UV Intensity",
+        "Section 2 UV Intensity",
+        "Color Temperature"
+      ]
     },
     {
       "name": "4 Channel",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "Dimmer",
+        "Strobe",
+        "Section 1 UV Intensity",
+        "Section 2 UV Intensity"
+      ]
     },
     {
       "name": "3 Channel",
-      "channels": 3
+      "channels": 3,
+      "channelNames": [
+        "Dimmer",
+        "Section 1 UV Intensity",
+        "Section 2 UV Intensity"
+      ]
     },
     {
       "name": "2 Channel",
-      "channels": 2
+      "channels": 2,
+      "channelNames": [
+        "Section 1 UV Intensity",
+        "Section 2 UV Intensity"
+      ]
     },
     {
       "name": "1 Channel",
-      "channels": 1
+      "channels": 1,
+      "channelNames": [
+        "Dimmer"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      227,
+      292,
+      120
+    ],
+    "weight": 3.45,
+    "power": 34,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "36 x 3W LED ~365nm"
+    },
+    "lens": {
+      "degrees": [
+        15,
+        15
+      ]
+    }
+  },
   "source": "qlcplus"
 }

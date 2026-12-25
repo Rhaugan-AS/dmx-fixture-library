@@ -5,28 +5,118 @@
   "modes": [
     {
       "name": "HSIC",
-      "channels": 9
+      "channels": 9,
+      "channelNames": [
+        "Intensity",
+        "Hue",
+        "Hue Fine",
+        "Saturation",
+        "CCT",
+        "Strobe",
+        "Zoom",
+        "Zoom Reset",
+        "Dimmer Speed"
+      ]
     },
     {
       "name": "SSP",
-      "channels": 9
+      "channels": 9,
+      "channelNames": [
+        "Master Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Strobe",
+        "Zoom",
+        "Zoom Reset",
+        "Dimmer Speed"
+      ]
     },
     {
       "name": "TOUR",
-      "channels": 12
+      "channels": 12,
+      "channelNames": [
+        "Master Dimmer",
+        "Red",
+        "Green",
+        "Blue Fine",
+        "White",
+        "Color Macros",
+        "Strobe",
+        "Auto",
+        "Auto Speed Adjustment",
+        "Zoom",
+        "Zoom Reset",
+        "Dimmer Speed"
+      ]
     },
     {
       "name": "TR16",
-      "channels": 17
+      "channels": 17,
+      "channelNames": [
+        "Master Dimmer",
+        "Master Dimmer Fine",
+        "Red",
+        "Red Fine",
+        "Green",
+        "Green Fine",
+        "Blue",
+        "Blue Fine",
+        "White",
+        "White Fine",
+        "Color Macros",
+        "Strobe",
+        "Auto",
+        "Auto Speed Adjustment",
+        "Zoom",
+        "Zoom Reset",
+        "Dimmer Speed"
+      ]
     },
     {
       "name": "AR2.S",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "Master Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Strobe"
+      ]
     },
     {
       "name": "AR2.D",
-      "channels": 5
+      "channels": 5,
+      "channelNames": [
+        "Master Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "White"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      376,
+      274,
+      210
+    ],
+    "weight": 7.3,
+    "power": 130,
+    "dmxConnector": "3-pin and 5-pin",
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 8000
+    },
+    "lens": {
+      "degrees": [
+        4,
+        36
+      ]
+    }
+  },
   "source": "qlcplus"
 }

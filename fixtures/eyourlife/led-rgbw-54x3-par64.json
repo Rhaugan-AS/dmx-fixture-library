@@ -5,12 +5,57 @@
   "modes": [
     {
       "name": "8ch",
-      "channels": 8
+      "channels": 8,
+      "channelNames": [
+        "Master Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Strobe",
+        "Color Macros/Effects",
+        "Speed"
+      ]
     },
     {
       "name": "eyl2",
-      "channels": 8
+      "channels": 8,
+      "channelNames": [
+        "Strobe",
+        "Color Macros/Effects",
+        "Speed",
+        "Master Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "White"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      230,
+      220,
+      255
+    ],
+    "weight": 4.5,
+    "power": 170,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "lumens": 500
+    },
+    "lens": {
+      "degrees": [
+        25,
+        25
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://medias.audiofanzine.com/files/eyourlife-54-led-par-rgbw-479942.pdf"
+    ]
+  },
   "source": "ofl"
 }

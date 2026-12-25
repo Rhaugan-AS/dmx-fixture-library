@@ -5,12 +5,55 @@
   "modes": [
     {
       "name": "4ch",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "Program",
+        "Color Presets",
+        "Pattern Select",
+        "Zoom"
+      ]
     },
     {
       "name": "11ch",
-      "channels": 11
+      "channels": 11,
+      "channelNames": [
+        "Program",
+        "Color Presets",
+        "Pattern Select",
+        "Rotation",
+        "X Axis Rolling",
+        "Y Axis Rolling",
+        "X Axis Moving",
+        "Y Axis Moving",
+        "Zoom",
+        "Drawing",
+        "Scanning Speed"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      188,
+      201,
+      210
+    ],
+    "weight": 6.5,
+    "power": 100,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "250 mW red laser (638 nm), 150 mW green"
+    }
+  },
+  "links": {
+    "manual": [
+      "https://www.cameolight.com/en/downloads/file/id/-1031133774"
+    ],
+    "productPage": [
+      "https://www.cameolight.com/en/solutions/dj-musicians/lasers/show-lasers/2163/ioda-1000-rgb"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=LwszbJE4mg4"
+    ]
+  },
   "source": "ofl"
 }

@@ -5,12 +5,37 @@
   "modes": [
     {
       "name": "5 Channel - 4 way dip switch set to 011",
-      "channels": 5
+      "channels": 5,
+      "channelNames": [
+        "Modes",
+        "Red",
+        "Green",
+        "Blue",
+        "Speed"
+      ]
     },
     {
       "name": "3 Channel - 4 way dip switch set to 101",
-      "channels": 3
+      "channels": 3,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      200,
+      170,
+      295
+    ],
+    "weight": 1,
+    "power": 15,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    }
+  },
   "source": "qlcplus"
 }

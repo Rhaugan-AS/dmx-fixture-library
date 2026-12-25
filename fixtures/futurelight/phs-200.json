@@ -5,8 +5,33 @@
   "modes": [
     {
       "name": "Mode 1",
-      "channels": 8
+      "channels": 8,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Pan/tilt speed",
+        "Colour",
+        "Gobo",
+        "Gobo rotation",
+        "Shutter",
+        "Lamp switch, reset, programs"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      330,
+      450,
+      380
+    ],
+    "weight": 15,
+    "power": 400,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "HSD 200W"
+    },
+    "panMax": 630,
+    "tiltMax": 265
+  },
   "source": "qlcplus"
 }

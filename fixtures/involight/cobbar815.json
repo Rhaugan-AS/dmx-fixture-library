@@ -5,28 +5,113 @@
   "modes": [
     {
       "name": "2 channel",
-      "channels": 2
+      "channels": 2,
+      "channelNames": [
+        "2ch color changer",
+        "2ch mode maintenance"
+      ]
     },
     {
       "name": "3 channel",
-      "channels": 3
+      "channels": 3,
+      "channelNames": [
+        "Red - All heads",
+        "Green - All heads",
+        "Blue - All heads"
+      ]
     },
     {
       "name": "5 channel",
-      "channels": 5
+      "channels": 5,
+      "channelNames": [
+        "Red - All heads",
+        "Green - All heads",
+        "Blue - All heads",
+        "Master Dimmer",
+        "Strobe"
+      ]
     },
     {
       "name": "6 channel",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "Head 1 Red",
+        "Head 1 Green",
+        "Head 1 Blue",
+        "Head 2 Red",
+        "Head 2 Blue",
+        "Head 2 Green"
+      ]
     },
     {
       "name": "12 channel",
-      "channels": 12
+      "channels": 12,
+      "channelNames": [
+        "Head 1 Red",
+        "Head 1 Green",
+        "Head 1 Blue",
+        "Head 2 Red",
+        "Head 2 Green",
+        "Head 2 Blue",
+        "Head 3 Red",
+        "Head 3 Green",
+        "Head 3 Blue",
+        "Head 4 Red",
+        "Head 4 Green",
+        "Head 4 Blue"
+      ]
     },
     {
       "name": "24 channel",
-      "channels": 24
+      "channels": 24,
+      "channelNames": [
+        "Head 1 Red",
+        "Head 1 Green",
+        "Head 1 Blue",
+        "Head 2 Red",
+        "Head 2 Green",
+        "Head 2 Blue",
+        "Head 3 Red",
+        "Head 3 Green",
+        "Head 3 Blue",
+        "Head 4 Red",
+        "Head 4 Green",
+        "Head 4 Blue",
+        "Head 5 Red",
+        "Head 5 Green",
+        "Head 5 Blue",
+        "Head 6 Red",
+        "Head 6 Green",
+        "Head 6 Blue",
+        "Head 7 Red",
+        "Head 7 Green",
+        "Head 7 Blue",
+        "Head 8 Red",
+        "Head 8 Green",
+        "Head 8 Blue"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      771,
+      159,
+      120
+    ],
+    "weight": 4.5,
+    "power": 120,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 7200,
+      "lumens": 2100
+    },
+    "lens": {
+      "degrees": [
+        55,
+        55
+      ]
+    }
+  },
   "source": "qlcplus"
 }

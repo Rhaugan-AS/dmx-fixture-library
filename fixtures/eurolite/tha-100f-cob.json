@@ -5,12 +5,41 @@
   "modes": [
     {
       "name": "1-Channel",
-      "channels": 1
+      "channels": 1,
+      "channelNames": [
+        "Dimmer"
+      ]
     },
     {
       "name": "3-Channel",
-      "channels": 3
+      "channels": 3,
+      "channelNames": [
+        "Dimmer",
+        "Strobe",
+        "Dimmer Curve"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      305,
+      370,
+      387
+    ],
+    "weight": 5.5,
+    "power": 120,
+    "dmxConnector": "3-pin and 5-pin",
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 3200
+    },
+    "lens": {
+      "name": "Fresnel",
+      "degrees": [
+        10,
+        50
+      ]
+    }
+  },
   "source": "qlcplus"
 }

@@ -5,20 +5,63 @@
   "modes": [
     {
       "name": "Mode 1",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Dimmer/Sound/Strobe (Mode 1)"
+      ]
     },
     {
       "name": "Mode 2",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Dimmer (Mode 2)"
+      ]
     },
     {
       "name": "Mode 3",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Dimmer/Strobe (Mode 3)"
+      ]
     },
     {
       "name": "Mode 4",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Dimmer/Strobe/Colour Changer Show (Mode"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      212,
+      212,
+      80
+    ],
+    "weight": 2.5,
+    "power": 28,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        25,
+        25
+      ]
+    }
+  },
   "source": "qlcplus"
 }

@@ -5,16 +5,101 @@
   "modes": [
     {
       "name": "16 Channel",
-      "channels": 16
+      "channels": 16,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "White 1",
+        "Red 2",
+        "Green 2",
+        "Blue 2",
+        "White 2",
+        "Zoom",
+        "Shutter/Strobe",
+        "Master Dimmer",
+        "Special Functions"
+      ]
     },
     {
       "name": "19 Channel",
-      "channels": 19
+      "channels": 19,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "White 1",
+        "Red 2",
+        "Green 2",
+        "Blue 2",
+        "White 2",
+        "Color Macros",
+        "Color Change/Fade Speed",
+        "Zoom",
+        "Shutter/Strobe",
+        "Master Dimmer",
+        "Special Functions",
+        "Dimmer Curves"
+      ]
     },
     {
       "name": "22 Channel",
-      "channels": 22
+      "channels": 22,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "White 1",
+        "Red 2",
+        "Green 2",
+        "Blue 2",
+        "White 2",
+        "Color Macros",
+        "Color Change/Fade Speed",
+        "Pan/Tilt Macros",
+        "Pan/Tilt Macro Speed",
+        "Zoom",
+        "Shutter/Strobe",
+        "Master Dimmer",
+        "Pan/Tilt Movement Speed",
+        "Special Functions",
+        "Dimmer Curves"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      174,
+      247,
+      141
+    ],
+    "weight": 3.2,
+    "power": 67,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "lumens": 107
+    },
+    "lens": {
+      "degrees": [
+        10,
+        60
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 180
+  },
   "source": "qlcplus"
 }

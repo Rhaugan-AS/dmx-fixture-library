@@ -5,36 +5,201 @@
   "modes": [
     {
       "name": "6-CH (CLHB400W)",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "Master dimmer",
+        "Strobe",
+        "Show mode",
+        "Show mode speed",
+        "Light control",
+        "Lighting pattern speed"
+      ]
     },
     {
       "name": "10-CH (CLHB400W)",
-      "channels": 10
+      "channels": 10,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Master dimmer",
+        "Strobe",
+        "Show mode",
+        "Show mode speed",
+        "Light control",
+        "Lighting pattern speed",
+        "Pan fine",
+        "Tilt fine"
+      ]
     },
     {
       "name": "15-CH (CLHB400W)",
-      "channels": 15
+      "channels": 15,
+      "channelNames": [
+        "Master dimmer",
+        "Strobe",
+        "Pan (Head 1)",
+        "Tilt (Head 1)",
+        "Dimmer (Head 1)",
+        "Pan (Head 2)",
+        "Tilt (Head 2)",
+        "Dimmer (Head 2)",
+        "Pan (Head 3)",
+        "Tilt (Head 3)",
+        "Dimmer (Head 3)",
+        "Pan (Head 4)",
+        "Tilt (Head 4)",
+        "Dimmer (Head 4)",
+        "Heads speed"
+      ]
     },
     {
       "name": "28-CH (CLHB400W)",
-      "channels": 28
+      "channels": 28,
+      "channelNames": [
+        "Master dimmer",
+        "Strobe",
+        "Pan (Head 1)",
+        "Pan fine (Head 1)",
+        "Tilt (Head 1)",
+        "Tilt fine (Head 1)",
+        "Speed (Head 1)",
+        "Dimmer (Head 1)",
+        "Pan (Head 2)",
+        "Pan fine (Head 2)",
+        "Tilt (Head 2)",
+        "Tilt fine (Head 2)",
+        "Speed (Head 2)",
+        "Dimmer (Head 2)",
+        "Pan (Head 3)",
+        "Pan fine (Head 3)",
+        "Tilt (Head 3)",
+        "Tilt fine (Head 3)",
+        "Speed (Head 3)",
+        "Dimmer (Head 3)",
+        "Pan (Head 4)",
+        "Pan fine (Head 4)",
+        "Tilt (Head 4)",
+        "Tilt fine (Head 4)",
+        "Speed (Head 4)",
+        "Dimmer (Head 4)",
+        "Sound mode / Reset",
+        "Sound sensitivity"
+      ]
     },
     {
       "name": "6-CH (CLHB400RGBW)",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "Master dimmer",
+        "Strobe",
+        "Show mode",
+        "Show mode speed",
+        "Colour macros",
+        "Automatic colour change speed"
+      ]
     },
     {
       "name": "10-CH (CLHB400RGBW)",
-      "channels": 10
+      "channels": 10,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Master dimmer",
+        "Strobe",
+        "Show mode",
+        "Show mode speed",
+        "Colour macros",
+        "Automatic colour change speed",
+        "Pan fine",
+        "Tilt fine"
+      ]
     },
     {
       "name": "19-CH (CLHB400RGBW)",
-      "channels": 19
+      "channels": 19,
+      "channelNames": [
+        "Master dimmer",
+        "Strobe",
+        "Pan (Head 1)",
+        "Tilt (Head 1)",
+        "Dimmer (Head 1)",
+        "Pan (Head 2)",
+        "Tilt (Head 2)",
+        "Dimmer (Head 2)",
+        "Pan (Head 3)",
+        "Tilt (Head 3)",
+        "Dimmer (Head 3)",
+        "Pan (Head 4)",
+        "Tilt (Head 4)",
+        "Dimmer (Head 4)",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Heads speed"
+      ]
     },
     {
       "name": "32-CH (CLHB400RGBW)",
-      "channels": 32
+      "channels": 32,
+      "channelNames": [
+        "Master dimmer",
+        "Strobe",
+        "Pan (Head 1)",
+        "Pan fine (Head 1)",
+        "Tilt (Head 1)",
+        "Tilt fine (Head 1)",
+        "Speed (Head 1)",
+        "Colour macros (Head 1)",
+        "Pan (Head 2)",
+        "Pan fine (Head 2)",
+        "Tilt (Head 2)",
+        "Tilt fine (Head 2)",
+        "Speed (Head 2)",
+        "Colour macros (Head 2)",
+        "Pan (Head 3)",
+        "Pan fine (Head 3)",
+        "Tilt (Head 3)",
+        "Tilt fine (Head 3)",
+        "Speed (Head 3)",
+        "Colour macros (Head 3)",
+        "Pan (Head 4)",
+        "Pan fine (Head 4)",
+        "Tilt (Head 4)",
+        "Tilt fine (Head 4)",
+        "Speed (Head 4)",
+        "Colour macros (Head 4)",
+        "Sound mode / Reset",
+        "Sound sensitivity",
+        "Red",
+        "Green",
+        "Blue",
+        "White"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      810,
+      250,
+      130
+    ],
+    "weight": 7.6,
+    "power": 100,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "lumens": 440
+    },
+    "lens": {
+      "name": "PC",
+      "degrees": [
+        4.5,
+        4.5
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 270
+  },
   "source": "qlcplus"
 }

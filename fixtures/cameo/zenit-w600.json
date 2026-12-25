@@ -5,32 +5,130 @@
   "modes": [
     {
       "name": "2ch",
-      "channels": 2
+      "channels": 2,
+      "channelNames": [
+        "Dimmer",
+        "Color Temperature"
+      ]
     },
     {
       "name": "3ch",
-      "channels": 3
+      "channels": 3,
+      "channelNames": [
+        "Dimmer",
+        "Strobe",
+        "Color Macros"
+      ]
     },
     {
       "name": "4ch",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White"
+      ]
     },
     {
       "name": "8ch1",
-      "channels": 8
+      "channels": 8,
+      "channelNames": [
+        "Red",
+        "Red fine",
+        "Green",
+        "Green fine",
+        "Blue",
+        "Blue fine",
+        "White",
+        "White fine"
+      ]
     },
     {
       "name": "8ch2",
-      "channels": 8
+      "channels": 8,
+      "channelNames": [
+        "Dimmer",
+        "Strobe",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Color Macros",
+        "Device Settings"
+      ]
     },
     {
       "name": "10ch",
-      "channels": 10
+      "channels": 10,
+      "channelNames": [
+        "Dimmer",
+        "Strobe",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Color Macros",
+        "Color Temperature",
+        "Dimmer Curve",
+        "Device Settings"
+      ]
     },
     {
       "name": "15ch",
-      "channels": 15
+      "channels": 15,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer fine",
+        "Strobe",
+        "Red",
+        "Red fine",
+        "Green",
+        "Green fine",
+        "Blue",
+        "Blue fine",
+        "White",
+        "White fine",
+        "Color Macros",
+        "Color Temperature",
+        "Dimmer Curve",
+        "Device Settings"
+      ]
     }
+  ],
+  "physical": {
+    "dimensions": [
+      463,
+      161,
+      291
+    ],
+    "weight": 13,
+    "power": 565,
+    "dmxConnector": "5-pin XLR IP65",
+    "bulb": {
+      "type": "40x 15W Cree LEDs",
+      "lumens": 9283
+    },
+    "lens": {
+      "degrees": [
+        18,
+        35
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://www.cameolight.com/en/downloads/file/id/2096475283"
+    ],
+    "productPage": [
+      "https://www.cameolight.com/en/solutions/rental/outdoor-lighting/outdoor-lights/18383/zenit-w600"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=VyPoe5yLPRw"
+    ]
+  },
+  "images": [
+    "https://cdn.adamhall.com/media/article/productbrand_cameo/CLZW600/CLZW600_1.jpg"
   ],
   "source": "ofl"
 }

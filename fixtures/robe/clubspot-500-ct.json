@@ -5,16 +5,80 @@
   "modes": [
     {
       "name": "Mode 1 (16bit)",
-      "channels": 13
+      "channels": 13,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Pan fine",
+        "Tilt fine",
+        "Pan/Tilt Speed",
+        "Control",
+        "Colours",
+        "Prism",
+        "Gobo",
+        "Gobo index",
+        "Focus",
+        "Shutter, strobe",
+        "Dimmer"
+      ]
     },
     {
       "name": "Mode 2 (16bit)",
-      "channels": 13
+      "channels": 13,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt Speed",
+        "Control",
+        "Colours",
+        "Prism",
+        "Gobo",
+        "Gobo index",
+        "Focus",
+        "Shutter, strobe",
+        "Dimmer"
+      ]
     },
     {
       "name": "Mode 3 (8bit)",
-      "channels": 11
+      "channels": 11,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Pan/Tilt Speed",
+        "Control",
+        "Colours",
+        "Prism",
+        "Gobo",
+        "Gobo index",
+        "Focus",
+        "Shutter, strobe",
+        "Dimmer"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      467,
+      564,
+      491
+    ],
+    "weight": 32,
+    "power": 740,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "MSD 575W"
+    },
+    "lens": {
+      "degrees": [
+        15,
+        22
+      ]
+    },
+    "panMax": 530,
+    "tiltMax": 280
+  },
   "source": "qlcplus"
 }

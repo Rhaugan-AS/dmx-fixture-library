@@ -5,16 +5,110 @@
   "modes": [
     {
       "name": "Main",
-      "channels": 24
+      "channels": 24,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Pan/Tilt Speed",
+        "Special functions",
+        "Colour wheel",
+        "Colour wheel fine",
+        "Effect Speed",
+        "Static Gobo wheel",
+        "Rotating Gobo wheel",
+        "Rot. gobo indexing and rotation",
+        "Rot. gobo indexing and rotation fine",
+        "Prism",
+        "Prism rotation and indexing",
+        "Frost",
+        "Zoom",
+        "Zoom fine",
+        "Focus",
+        "Focus fine",
+        "Autofocus",
+        "Shutter/Strobe",
+        "Dimmer",
+        "Dimmer fine"
+      ]
     },
     {
       "name": "16 channel",
-      "channels": 16
+      "channels": 16,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Pan/Tilt Speed",
+        "Special functions",
+        "Colour wheel",
+        "Effect Speed",
+        "Static Gobo wheel",
+        "Rotating Gobo wheel",
+        "Rot. gobo indexing and rotation",
+        "Prism",
+        "Prism rotation and indexing",
+        "Frost",
+        "Zoom",
+        "Focus",
+        "Shutter/Strobe",
+        "Dimmer"
+      ]
     },
     {
       "name": "30 channel",
-      "channels": 30
+      "channels": 30,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Pan/Tilt Speed",
+        "Special functions",
+        "Colour wheel",
+        "Colour wheel fine",
+        "Effect Speed",
+        "Frost time",
+        "Color time",
+        "Static gobo time",
+        "Prism time",
+        "Zoom time",
+        "Focus time",
+        "Static Gobo wheel",
+        "Rotating Gobo wheel",
+        "Rot. gobo indexing and rotation",
+        "Rot. gobo indexing and rotation fine",
+        "Prism",
+        "Prism rotation and indexing",
+        "Frost",
+        "Zoom",
+        "Zoom fine",
+        "Focus",
+        "Focus fine",
+        "Autofocus",
+        "Shutter/Strobe",
+        "Dimmer",
+        "Dimmer fine"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      364,
+      575,
+      260
+    ],
+    "weight": 15,
+    "power": 470,
+    "dmxConnector": "3-pin and 5-pin",
+    "lens": {
+      "degrees": [
+        5,
+        20
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 270
+  },
   "source": "qlcplus"
 }

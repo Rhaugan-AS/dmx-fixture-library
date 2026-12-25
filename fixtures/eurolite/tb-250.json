@@ -5,8 +5,29 @@
   "modes": [
     {
       "name": "Protocol",
-      "channels": 5
+      "channels": 5,
+      "channelNames": [
+        "Mirrored cylinder movement",
+        "Mirrored cylinder rotation",
+        "Colour-wheel",
+        "Gobo-wheel",
+        "Shutter, strobe"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      270,
+      555,
+      285
+    ],
+    "weight": 8.5,
+    "power": 450,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "MSD 250W"
+    },
+    "panMax": 120
+  },
   "source": "qlcplus"
 }

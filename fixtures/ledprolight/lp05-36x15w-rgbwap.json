@@ -5,12 +5,65 @@
   "modes": [
     {
       "name": "11 Channel",
-      "channels": 10
+      "channels": 10,
+      "channelNames": [
+        "Master Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Pan",
+        "Tilt",
+        "Pan/Tilt speed",
+        "Zoom",
+        "Strobe"
+      ]
     },
     {
       "name": "17 Channel",
-      "channels": 17
+      "channels": 17,
+      "channelNames": [
+        "Master Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber",
+        "Custom Dimmer",
+        "Pan",
+        "Tilt",
+        "Pan fine",
+        "Tilt fine",
+        "Pan/Tilt speed",
+        "Zoom",
+        "Strobe",
+        "Auto Mode",
+        "Auto Mode Control",
+        "Reset"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      380,
+      450,
+      350
+    ],
+    "weight": 12.5,
+    "power": 580,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 6000
+    },
+    "lens": {
+      "degrees": [
+        15,
+        45
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 270
+  },
   "source": "qlcplus"
 }

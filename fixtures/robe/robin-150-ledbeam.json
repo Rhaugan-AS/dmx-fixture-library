@@ -5,12 +5,76 @@
   "modes": [
     {
       "name": "Standard 16-Bit",
-      "channels": 22
+      "channels": 22,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Pan/Tilt Speed - Pan/Tilt Time",
+        "Power/Special Functions",
+        "Virtual Colour Wheel",
+        "Red/Cyan",
+        "Red/Cyan Fine",
+        "Green/Magenta",
+        "Green/Magenta Fine",
+        "Blue/Yellow",
+        "Blue/Yellow Fine",
+        "White",
+        "White Fine",
+        "CTC",
+        "Color Mix Control",
+        "Zoom",
+        "Zoom Fine",
+        "Shutter/Strobe",
+        "Dimmer Intensity",
+        "Dimmer Intensity Fine"
+      ]
     },
     {
       "name": "Reduced 8-Bit",
-      "channels": 16
+      "channels": 16,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Pan/Tilt Speed - Pan/Tilt Time",
+        "Power/Special Functions",
+        "Virtual Colour Wheel",
+        "Red/Cyan",
+        "Green/Magenta",
+        "Blue/Yellow",
+        "White",
+        "CTC",
+        "Color Mix Control",
+        "Zoom",
+        "Shutter/Strobe",
+        "Dimmer Intensity"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      244,
+      337,
+      149
+    ],
+    "weight": 5.7,
+    "power": 220,
+    "dmxConnector": "5-pin",
+    "bulb": {
+      "type": "LED",
+      "lumens": 2842
+    },
+    "lens": {
+      "degrees": [
+        3.8,
+        60
+      ]
+    },
+    "panMax": 450,
+    "tiltMax": 228
+  },
   "source": "qlcplus"
 }

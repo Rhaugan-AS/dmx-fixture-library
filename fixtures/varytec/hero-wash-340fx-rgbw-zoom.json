@@ -5,12 +5,77 @@
   "modes": [
     {
       "name": "8ch",
-      "channels": 8
+      "channels": 8,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Dimmer",
+        "Shutter / Strobe",
+        "Color Macros",
+        "Zoom",
+        "Beam Split Effect",
+        "Auto Programs"
+      ]
     },
     {
       "name": "16ch",
-      "channels": 16
+      "channels": 16,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt Speed",
+        "Dimmer",
+        "Shutter / Strobe",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Color Temperature",
+        "Color Macros",
+        "Zoom",
+        "Beam Split Effect",
+        "Auto Programs"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      255,
+      187,
+      368
+    ],
+    "weight": 6.1,
+    "power": 134,
+    "dmxConnector": "3-pin",
+    "powerConnectors": [
+      "powerCON in/out"
+    ],
+    "bulb": {
+      "type": "3× 40W RGBW LED",
+      "colorTemperature": 6461
+    },
+    "lens": {
+      "degrees": [
+        4,
+        45
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://images.static-thomann.de/pics/atg/atgdata/document/manual/c_449223_v3_en_online.pdf"
+    ],
+    "productPage": [
+      "https://www.thomann.de/gb/varytec_hero_wash_340fx_rgbw_zoom.htm"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=Jzb-RsAqWRc"
+    ],
+    "other": [
+      "https://images.static-thomann.de/pics/atg/atgdata/document/misc/449223_photometric_data.pdf"
+    ]
+  },
   "source": "ofl"
 }

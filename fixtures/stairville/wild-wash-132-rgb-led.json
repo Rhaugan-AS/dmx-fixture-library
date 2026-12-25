@@ -5,32 +5,82 @@
   "modes": [
     {
       "name": "6 Channel",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "Dimmer",
+        "Strobe",
+        "Red",
+        "Green",
+        "Blue",
+        "Sound Control"
+      ]
     },
     {
       "name": "2 Channel 1",
-      "channels": 2
+      "channels": 2,
+      "channelNames": [
+        "Dimmer",
+        "Color Macro"
+      ]
     },
     {
       "name": "2 Channel 2",
-      "channels": 2
+      "channels": 2,
+      "channelNames": [
+        "Dimmer",
+        "Simple Strobe"
+      ]
     },
     {
       "name": "3 Channel 1",
-      "channels": 3
+      "channels": 3,
+      "channelNames": [
+        "Dimmer",
+        "Simple Strobe",
+        "Flash Impulse"
+      ]
     },
     {
       "name": "3 Channel 2",
-      "channels": 3
+      "channels": 3,
+      "channelNames": [
+        "Dimmer",
+        "Simple Strobe",
+        "Color Macro"
+      ]
     },
     {
       "name": "RGB",
-      "channels": 3
+      "channels": 3,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue"
+      ]
     },
     {
       "name": "4 Channel",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "Dimmer",
+        "Strobe",
+        "Color Macro",
+        "Sound Control"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      310,
+      70,
+      70
+    ],
+    "weight": 1.05,
+    "power": 30,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    }
+  },
   "source": "qlcplus"
 }

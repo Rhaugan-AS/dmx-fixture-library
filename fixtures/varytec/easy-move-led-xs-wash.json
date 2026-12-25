@@ -5,12 +5,55 @@
   "modes": [
     {
       "name": "12 channels",
-      "channels": 12
+      "channels": 12,
+      "channelNames": [
+        "Pan coarse",
+        "Pan fine",
+        "Tilt coarse",
+        "Tilt fine",
+        "Vector speed",
+        "Dimmer/Strobe",
+        "Red",
+        "Green",
+        "Blue",
+        "Colour macros",
+        "Colour speed",
+        "Movement macros"
+      ]
     },
     {
       "name": "4 channels",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "Pan coarse",
+        "Tilt coarse",
+        "Dimmer/Strobe",
+        "Colour macros"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      173,
+      249,
+      173
+    ],
+    "weight": 4,
+    "power": 50,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "18x3W LED, RGB",
+      "lumens": 100
+    },
+    "lens": {
+      "name": "PC",
+      "degrees": [
+        15,
+        15
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 270
+  },
   "source": "qlcplus"
 }

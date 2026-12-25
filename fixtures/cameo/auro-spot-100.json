@@ -5,16 +5,94 @@
   "modes": [
     {
       "name": "5ch",
-      "channels": 5
+      "channels": 5,
+      "channelNames": [
+        "Dimmer",
+        "Strobe",
+        "Auto Programs",
+        "Auto Program Speed",
+        "Reset"
+      ]
     },
     {
       "name": "13ch",
-      "channels": 13
+      "channels": 13,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Dimmer",
+        "Strobe Functions",
+        "Color Wheel",
+        "Gobo Wheel",
+        "Gobo Rotation",
+        "Gobo Shake",
+        "Prism",
+        "Focus",
+        "Reset"
+      ]
     },
     {
       "name": "22ch",
-      "channels": 22
+      "channels": 22,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Dimmer",
+        "Dimmer fine",
+        "Strobe Functions",
+        "Color Wheel",
+        "Gobo Wheel",
+        "Gobo Rotation",
+        "Gobo Shake",
+        "Prism",
+        "Focus",
+        "Focus fine",
+        "Auto Programs",
+        "Auto Program Speed",
+        "Pan/Tilt Macro",
+        "Pan/Tilt Macro Speed",
+        "Dimmer Curve",
+        "Pan/Tilt Speed",
+        "Device Settings",
+        "Reset"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      285,
+      480,
+      180
+    ],
+    "weight": 8.75,
+    "power": 175,
+    "dmxConnector": "3-pin and 5-pin",
+    "bulb": {
+      "type": "60W white LED",
+      "colorTemperature": 10000,
+      "lumens": 2100
+    },
+    "lens": {
+      "degrees": [
+        12,
+        12
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://adamhall.s3.amazonaws.com/media/MARKEN/CAMEO/CLAS100/CLAS100_200_Cameo_Bedienungsanleitung_EN_DE_FR_ES_PL_IT.PDF"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=vBKUMo8lxLk",
+      "https://www.youtube.com/watch?v=SVjWTA32sQQ",
+      "https://www.youtube.com/watch?v=Ut1U13wIY1Y",
+      "https://www.youtube.com/watch?v=dgaex6QQBOI&t=141"
+    ]
+  },
   "source": "ofl"
 }

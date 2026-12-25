@@ -5,12 +5,47 @@
   "modes": [
     {
       "name": "Normal",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "Strobe",
+        "Gobo",
+        "Gobo shake",
+        "Mirror dish rotation"
+      ]
     },
     {
       "name": "Extended",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "Strobe",
+        "Gobo",
+        "Gobo shake",
+        "Mirror dish rotation",
+        "Macro",
+        "Effects speed"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      500,
+      230,
+      400
+    ],
+    "weight": 16,
+    "power": 204,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "HTI 150W",
+      "colorTemperature": 5000,
+      "lumens": 9500
+    },
+    "lens": {
+      "degrees": [
+        15,
+        15
+      ]
+    }
+  },
   "source": "qlcplus"
 }

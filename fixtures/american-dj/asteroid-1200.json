@@ -5,16 +5,146 @@
   "modes": [
     {
       "name": "Basic",
-      "channels": 18
+      "channels": 18,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Pan Continuous Rotation",
+        "Tilt Continuous Rotation",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Color Macros",
+        "Shutter",
+        "Dimmer",
+        "Dimmer Fine",
+        "Auto Programs",
+        "Program Speed",
+        "Auto Program Fade",
+        "Dimmer Mode",
+        "Pan/Tilt Speed",
+        "Auto Programs 2"
+      ]
     },
     {
       "name": "Standard",
-      "channels": 20
+      "channels": 20,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Pan Continuous Rotation",
+        "Tilt Continuous Rotation",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Color Macros",
+        "Shutter",
+        "Dimmer",
+        "Dimmer Fine",
+        "Auto Programs",
+        "Program Speed",
+        "Auto Program Fade",
+        "Dimmer Mode",
+        "Pan/Tilt Speed",
+        "Auto Programs 2"
+      ]
     },
     {
       "name": "Extended",
-      "channels": 64
+      "channels": 64,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Pan Continuous Rotation",
+        "Tilt Continuous Rotation",
+        "Red 01",
+        "Green 01",
+        "Blue 01",
+        "White 01",
+        "Red 02",
+        "Green 02",
+        "Blue 02",
+        "White 02",
+        "Red 03",
+        "Green 03",
+        "Blue 03",
+        "White 03",
+        "Red 04",
+        "Green 04",
+        "Blue 04",
+        "White 04",
+        "Red 05",
+        "Green 05",
+        "Blue 05",
+        "White 05",
+        "Red 06",
+        "Green 06",
+        "Blue 06",
+        "White 06",
+        "Red 07",
+        "Green 07",
+        "Blue 07",
+        "White 07",
+        "Red 08",
+        "Green 08",
+        "Blue 08",
+        "White 08",
+        "Red 09",
+        "Green 09",
+        "Blue 09",
+        "White 09",
+        "Red 10",
+        "Green 10",
+        "Blue 10",
+        "White 10",
+        "Red 11",
+        "Green 11",
+        "Blue 11",
+        "White 11",
+        "Red 12",
+        "Green 12",
+        "Blue 12",
+        "White 12",
+        "Color Macros",
+        "Shutter",
+        "Dimmer",
+        "Dimmer Fine",
+        "Auto Programs",
+        "Program Speed",
+        "Auto Program Fade",
+        "Dimmer Mode",
+        "Pan/Tilt Speed",
+        "Auto Programs 2"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      450,
+      600,
+      400
+    ],
+    "weight": 22,
+    "power": 226,
+    "dmxConnector": "3-pin and 5-pin",
+    "bulb": {
+      "type": "LED",
+      "lumens": 152
+    },
+    "lens": {
+      "degrees": [
+        4,
+        4
+      ]
+    },
+    "panMax": 630,
+    "tiltMax": 360
+  },
   "source": "qlcplus"
 }

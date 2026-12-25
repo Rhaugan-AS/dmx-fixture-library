@@ -5,16 +5,84 @@
   "modes": [
     {
       "name": "Basic",
-      "channels": 11
+      "channels": 11,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Color wheel",
+        "Gobos",
+        "Rotating gobo index",
+        "Prism",
+        "Shutter, strobe",
+        "Dimmer",
+        "Frost",
+        "Speed Pan/Tilt movement",
+        "Lamp on/off, reset, internal programs"
+      ]
     },
     {
       "name": "Standard",
-      "channels": 13
+      "channels": 13,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Color wheel",
+        "Gobos",
+        "Rotating gobo index",
+        "Prism",
+        "Shutter, strobe",
+        "Dimmer",
+        "Frost",
+        "Speed Pan/Tilt movement",
+        "Lamp on/off, reset, internal programs"
+      ]
     },
     {
       "name": "Extended",
-      "channels": 16
+      "channels": 16,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Color wheel",
+        "Color wheel Fine",
+        "Gobos",
+        "Rotating gobo index",
+        "Rotating gobo indexing Fine",
+        "Prism",
+        "Shutter, strobe",
+        "Dimmer",
+        "Dimmer Fine",
+        "Frost",
+        "Speed Pan/Tilt movement",
+        "Lamp on/off, reset, internal programs"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      358,
+      470,
+      335
+    ],
+    "weight": 15.5,
+    "power": 350,
+    "dmxConnector": "3-pin and 5-pin",
+    "bulb": {
+      "type": "MSD 200W",
+      "lumens": 28360
+    },
+    "lens": {
+      "degrees": [
+        2.5,
+        2.5
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 265
+  },
   "source": "qlcplus"
 }

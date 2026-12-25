@@ -5,12 +5,59 @@
   "modes": [
     {
       "name": "17 Channel",
-      "channels": 17
+      "channels": 17,
+      "channelNames": [
+        "Tilt",
+        "Tilt fine",
+        "Master dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Strobe",
+        "Stand Alone Program",
+        "Stand Alone Speed",
+        "Tilt speed",
+        "LED 1",
+        "LED 2",
+        "LED 3",
+        "LED 4",
+        "LED 5",
+        "Reset"
+      ]
     },
     {
       "name": "12 Channel",
-      "channels": 12
+      "channels": 12,
+      "channelNames": [
+        "Tilt",
+        "Tilt fine",
+        "Master dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Strobe",
+        "Stand Alone Program",
+        "Stand Alone Speed",
+        "Tilt speed",
+        "Reset"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      600,
+      105,
+      200
+    ],
+    "weight": 7.2,
+    "power": 120,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "tiltMax": 180
+  },
   "source": "qlcplus"
 }

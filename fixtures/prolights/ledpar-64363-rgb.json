@@ -5,12 +5,43 @@
   "modes": [
     {
       "name": "Mode 2 (5ch)",
-      "channels": 5
+      "channels": 5,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Dimmer",
+        "Strobe"
+      ]
     },
     {
       "name": "Mode 1 (3ch)",
-      "channels": 3
+      "channels": 3,
+      "channelNames": [
+        "Auto Programs",
+        "Program Speed",
+        "Strobe"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      310,
+      230,
+      230
+    ],
+    "weight": 3,
+    "power": 125,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        30,
+        30
+      ]
+    }
+  },
   "source": "qlcplus"
 }

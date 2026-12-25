@@ -5,12 +5,52 @@
   "modes": [
     {
       "name": "8ch",
-      "channels": 8
+      "channels": 8,
+      "channelNames": [
+        "Dimmer",
+        "Strobe",
+        "Color Change",
+        "Effect Speed",
+        "Red",
+        "Green",
+        "Blue",
+        "White"
+      ]
     },
     {
       "name": "4ch",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      310,
+      250,
+      325
+    ],
+    "weight": 3.5,
+    "power": 216,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "72x3W LEDs (18x red/green/blue/white eac"
+    },
+    "lens": {
+      "degrees": [
+        25,
+        25
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://www.jackodance.it/wp-content/uploads/2019/01/MJ-3001-72-LED-PAR-LIGHT-372.pdf"
+    ]
+  },
   "source": "ofl"
 }

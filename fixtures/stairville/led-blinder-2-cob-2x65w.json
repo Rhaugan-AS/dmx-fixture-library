@@ -5,20 +5,56 @@
   "modes": [
     {
       "name": "1 Channel",
-      "channels": 1
+      "channels": 1,
+      "channelNames": [
+        "LED Dimmer"
+      ]
     },
     {
       "name": "2 Channel (2A)",
-      "channels": 2
+      "channels": 2,
+      "channelNames": [
+        "LED 1 Dimmer",
+        "LED 2 Dimmer"
+      ]
     },
     {
       "name": "2 Channel (2B)",
-      "channels": 2
+      "channels": 2,
+      "channelNames": [
+        "LED Dimmer",
+        "Strobe"
+      ]
     },
     {
       "name": "3 Channel",
-      "channels": 3
+      "channels": 3,
+      "channelNames": [
+        "LED 1 Dimmer",
+        "LED 2 Dimmer",
+        "Strobe"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      530,
+      330,
+      150
+    ],
+    "weight": 4.5,
+    "power": 200,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 2700
+    },
+    "lens": {
+      "degrees": [
+        70,
+        70
+      ]
+    }
+  },
   "source": "qlcplus"
 }

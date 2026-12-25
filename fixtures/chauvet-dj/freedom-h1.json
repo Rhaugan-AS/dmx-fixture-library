@@ -5,16 +5,80 @@
   "modes": [
     {
       "name": "12ch",
-      "channels": 12
+      "channels": 12,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "White",
+        "UV",
+        "Strobe",
+        "Color Macros",
+        "Programs",
+        "Program Speed / Sound Sensitivity",
+        "Dimmer Speed"
+      ]
     },
     {
       "name": "8ch",
-      "channels": 8
+      "channels": 8,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "White",
+        "UV",
+        "Strobe"
+      ]
     },
     {
       "name": "6ch",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "White",
+        "UV"
+      ]
     }
+  ],
+  "physical": {
+    "dimensions": [
+      75,
+      139,
+      97
+    ],
+    "weight": 0.7,
+    "power": 35,
+    "bulb": {
+      "type": "1× 10W RGBAW+UV LED"
+    },
+    "lens": {
+      "degrees": [
+        21,
+        32
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://www.chauvetdj.com/wp-content/uploads/2018/01/Freedom_H1_UM_Rev1_WO.pdf"
+    ],
+    "productPage": [
+      "https://www.chauvetdj.com/products/freedom-h1-x4/"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=URIuq7kCcV0"
+    ]
+  },
+  "images": [
+    "https://www.chauvetdj.com/wp-content/uploads/2018/01/cat-Freedom-H1-BW.jpg"
   ],
   "source": "ofl"
 }

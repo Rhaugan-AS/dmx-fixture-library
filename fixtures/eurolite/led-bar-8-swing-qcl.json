@@ -5,24 +5,174 @@
   "modes": [
     {
       "name": "49 Channel",
-      "channels": 49
+      "channels": 49,
+      "channelNames": [
+        "Tilt",
+        "Tilt Speed",
+        "Pixel 1 Red",
+        "Pixel 1 Green",
+        "Pixel 1 Blue",
+        "Pixel 1 White",
+        "Pixel 1 Strobe",
+        "Pixel 2 Red",
+        "Pixel 2 Green",
+        "Pixel 2 Blue",
+        "Pixel 2 White",
+        "Pixel 2 Strobe",
+        "Pixel 3 Red",
+        "Pixel 3 Green",
+        "Pixel 3 Blue",
+        "Pixel 3 White",
+        "Pixel 3 Strobe",
+        "Pixel 4 Red",
+        "Pixel 4 Green",
+        "Pixel 4 Blue",
+        "Pixel 4 White",
+        "Pixel 4 Strobe",
+        "Pixel 5 Red",
+        "Pixel 5 Green",
+        "Pixel 5 Blue",
+        "Pixel 5 White",
+        "Pixel 5 Strobe",
+        "Pixel 6 Red",
+        "Pixel 6 Green",
+        "Pixel 6 Blue",
+        "Pixel 6 White",
+        "Pixel 6 Strobe",
+        "Pixel 7 Red",
+        "Pixel 7 Green",
+        "Pixel 7 Blue",
+        "Pixel 7 White",
+        "Pixel 7 Strobe",
+        "Pixel 8 Red",
+        "Pixel 8 Green",
+        "Pixel 8 Blue",
+        "Pixel 8 White",
+        "Pixel 8 Strobe",
+        "SMD LED 1",
+        "SMD LED 2",
+        "SMD LED 3",
+        "SMD LED 4",
+        "SMD LED 5",
+        "SMD LED 6",
+        "SMD LED 7"
+      ]
     },
     {
       "name": "27 Channel",
-      "channels": 27
+      "channels": 27,
+      "channelNames": [
+        "Tilt",
+        "Tilt Speed",
+        "Pixel 4+5 Red",
+        "Pixel 4+5 Green",
+        "Pixel 4+5 Blue",
+        "Pixel 4+5 White",
+        "SMD LED 4",
+        "Pixel 3+6 Red",
+        "Pixel 3+6 Green",
+        "Pixel 3+6 Blue",
+        "Pixel 3+6 White",
+        "SMD LED 3+5",
+        "Pixel 2+7 Red",
+        "Pixel 2+7 Green",
+        "Pixel 2+7 Blue",
+        "Pixel 2+7 White",
+        "SMD LED 2+6",
+        "Pixel 1+8 Red",
+        "Pixel 1+8 Green",
+        "Pixel 1+8 Blue",
+        "Pixel 1+8 White",
+        "SMD LED 1+7",
+        "Pixel 1-8 Strobe",
+        "Pixel 1-8 Program",
+        "Pixel 1-8 Program Speed",
+        "SMD LED Program",
+        "SMD LED Program Speed"
+      ]
     },
     {
       "name": "23 Channel",
-      "channels": 23
+      "channels": 23,
+      "channelNames": [
+        "Tilt",
+        "Tilt Speed",
+        "Pixel 4+5 Red",
+        "Pixel 4+5 Green",
+        "Pixel 4+5 Blue",
+        "Pixel 4+5 White",
+        "SMD LED 4",
+        "Pixel 3+6 Red",
+        "Pixel 3+6 Green",
+        "Pixel 3+6 Blue",
+        "Pixel 3+6 White",
+        "SMD LED 3+5",
+        "Pixel 2+7 Red",
+        "Pixel 2+7 Green",
+        "Pixel 2+7 Blue",
+        "Pixel 2+7 White",
+        "SMD LED 2+6",
+        "Pixel 1+8 Red",
+        "Pixel 1+8 Green",
+        "Pixel 1+8 Blue",
+        "Pixel 1+8 White",
+        "SMD LED 1+7",
+        "Pixel 1-8 Strobe"
+      ]
     },
     {
       "name": "12 Channel",
-      "channels": 12
+      "channels": 12,
+      "channelNames": [
+        "Tilt",
+        "Tilt Speed",
+        "Pixel 1-8 Red",
+        "Pixel 1-8 Green",
+        "Pixel 1-8 Blue",
+        "Pixel 1-8 White",
+        "Pixel 1-8 Strobe",
+        "SMD LED 1-7",
+        "Pixel 1-8 Program",
+        "Pixel 1-8 Program Speed",
+        "SMD LED Program",
+        "SMD LED Program Speed"
+      ]
     },
     {
       "name": "8 Channel",
-      "channels": 8
+      "channels": 8,
+      "channelNames": [
+        "Tilt",
+        "Tilt Speed",
+        "Pixel 1-8 Red",
+        "Pixel 1-8 Green",
+        "Pixel 1-8 Blue",
+        "Pixel 1-8 White",
+        "Pixel 1-8 Strobe",
+        "SMD LED 1-7"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      1000,
+      251,
+      107
+    ],
+    "weight": 7,
+    "power": 80,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 5000
+    },
+    "lens": {
+      "degrees": [
+        1,
+        120
+      ]
+    },
+    "tiltMax": 215
+  },
   "source": "qlcplus"
 }

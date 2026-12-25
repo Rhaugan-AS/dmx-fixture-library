@@ -5,8 +5,34 @@
   "modes": [
     {
       "name": "5 Channel",
-      "channels": 5
+      "channels": 5,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Master Dimmer",
+        "Strobe"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      165,
+      170,
+      135
+    ],
+    "weight": 0.8,
+    "power": 26,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        35,
+        35
+      ]
+    }
+  },
   "source": "qlcplus"
 }

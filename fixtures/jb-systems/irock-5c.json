@@ -5,8 +5,45 @@
   "modes": [
     {
       "name": "5ch",
-      "channels": 5
+      "channels": 5,
+      "channelNames": [
+        "Shutter/Shaking",
+        "Gobo Wheel",
+        "Color Wheel",
+        "Gobo Rotation",
+        "Dimmer"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      340,
+      360,
+      250
+    ],
+    "weight": 9.2,
+    "power": 300,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "HSD 250W",
+      "colorTemperature": 7200,
+      "lumens": 8600
+    },
+    "lens": {
+      "name": "PC",
+      "degrees": [
+        17,
+        17
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://www.manualslib.com/manual/1117275/Jb-Systems-Irock-5c.html"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=1kusKMALR0w"
+    ]
+  },
   "source": "ofl"
 }

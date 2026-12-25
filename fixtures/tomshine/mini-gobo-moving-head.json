@@ -5,16 +5,68 @@
   "modes": [
     {
       "name": "Normal",
-      "channels": 11
+      "channels": 11,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt speed",
+        "Dimmer",
+        "Strobe",
+        "Color wheel",
+        "Gobo wheel",
+        "Sound Mode",
+        "Reset"
+      ]
     },
     {
       "name": "9 Channel (2022)",
-      "channels": 9
+      "channels": 9,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Color wheel",
+        "Gobo wheel",
+        "Strobe (2022)",
+        "Dimmer",
+        "Pan/Tilt speed",
+        "Function",
+        "Effects"
+      ]
     },
     {
       "name": "11 Channel (2022)",
-      "channels": 11
+      "channels": 11,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Color wheel",
+        "Gobo wheel",
+        "Strobe (2022)",
+        "Dimmer",
+        "Pan/Tilt speed",
+        "Function",
+        "Effects"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      210,
+      270,
+      210
+    ],
+    "weight": 3.62,
+    "power": 80,
+    "dmxConnector": "5-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "panMax": 540,
+    "tiltMax": 230
+  },
   "source": "qlcplus"
 }

@@ -5,8 +5,49 @@
   "modes": [
     {
       "name": "18 Ch Basic mode",
-      "channels": 18
+      "channels": 18,
+      "channelNames": [
+        "Pan movement",
+        "Tilt movement",
+        "Pan/Tilt movement speed",
+        "Shutter & Strobe",
+        "Dimmer",
+        "All LEDs Red",
+        "All LEDs Green",
+        "All LEDs Blue",
+        "All LEDs White",
+        "Zoom",
+        "Colour macros",
+        "Preset colours",
+        "Preset colour dimmer",
+        "Patterns sequencing",
+        "Patterns sequencing speed",
+        "Patterns sequencing fader",
+        "White balance",
+        "Internal programs and options"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      498,
+      594,
+      330
+    ],
+    "weight": 22.5,
+    "power": 650,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        16,
+        56
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 265
+  },
   "source": "qlcplus"
 }

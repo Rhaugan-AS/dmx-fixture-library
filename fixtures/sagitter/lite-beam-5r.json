@@ -5,12 +5,67 @@
   "modes": [
     {
       "name": "13 Channel",
-      "channels": 13
+      "channels": 13,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Color wheel",
+        "Gobo wheel",
+        "Shutter",
+        "Dimmer",
+        "Focus",
+        "Prism",
+        "Frost",
+        "Pan/Tilt speed",
+        "Fixture Control"
+      ]
     },
     {
       "name": "15 Channel",
-      "channels": 15
+      "channels": 15,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Color wheel",
+        "Gobo wheel",
+        "Shutter",
+        "Dimmer",
+        "Focus",
+        "Prism",
+        "Frost",
+        "Pan/Tilt speed",
+        "Fixture Control",
+        "Color speed",
+        "Gobo speed"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      298,
+      434,
+      203
+    ],
+    "weight": 13,
+    "power": 230,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "Philips 5R 189W",
+      "colorTemperature": 8000,
+      "lumens": 7950
+    },
+    "lens": {
+      "degrees": [
+        2.5,
+        2.5
+      ]
+    },
+    "panMax": 630,
+    "tiltMax": 270
+  },
   "source": "qlcplus"
 }

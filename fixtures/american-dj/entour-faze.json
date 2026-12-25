@@ -5,16 +5,39 @@
   "modes": [
     {
       "name": "1 Channel",
-      "channels": 1
+      "channels": 1,
+      "channelNames": [
+        "Output Volume"
+      ]
     },
     {
       "name": "2 Channel",
-      "channels": 2
+      "channels": 2,
+      "channelNames": [
+        "Output Volume",
+        "Fan"
+      ]
     },
     {
       "name": "4 Channel",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "Output Volume",
+        "Fan",
+        "Duration",
+        "Interval"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      202,
+      303,
+      414
+    ],
+    "weight": 4.5,
+    "power": 465,
+    "dmxConnector": "3-pin"
+  },
   "source": "qlcplus"
 }

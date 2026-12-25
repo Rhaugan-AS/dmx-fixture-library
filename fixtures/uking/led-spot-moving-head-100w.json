@@ -5,12 +5,52 @@
   "modes": [
     {
       "name": "11 Channel",
-      "channels": 11
+      "channels": 11,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Color Select",
+        "Pattern",
+        "Strobe",
+        "Brightness",
+        "Tilt/Pan speed",
+        "Automatic Mode",
+        "Other Mode"
+      ]
     },
     {
       "name": "9 Channel",
-      "channels": 9
+      "channels": 9,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Color Select",
+        "Pattern",
+        "Strobe",
+        "Brightness",
+        "Tilt/Pan speed",
+        "Automatic Mode",
+        "Other Mode"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      220,
+      330,
+      220
+    ],
+    "weight": 3.1,
+    "power": 100,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "lumens": 1700
+    },
+    "panMax": 540,
+    "tiltMax": 270
+  },
   "source": "qlcplus"
 }

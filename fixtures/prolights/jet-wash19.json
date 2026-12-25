@@ -5,8 +5,56 @@
   "modes": [
     {
       "name": "Default",
-      "channels": 23
+      "channels": 23,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Dimmer",
+        "Dimmer fine",
+        "Shutter",
+        "CCT",
+        "Tint",
+        "Crossfade from white to color",
+        "Red",
+        "Red fine",
+        "Green",
+        "Green fine",
+        "Blue",
+        "Blue fine",
+        "White",
+        "White fine",
+        "Color macro",
+        "CTO on colors",
+        "Zoom",
+        "Zoom fine",
+        "Control"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      396,
+      487,
+      250
+    ],
+    "weight": 14.7,
+    "power": 350,
+    "dmxConnector": "5-pin IP65",
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 6500,
+      "lumens": 3019
+    },
+    "lens": {
+      "degrees": [
+        4,
+        52
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 233
+  },
   "source": "qlcplus"
 }

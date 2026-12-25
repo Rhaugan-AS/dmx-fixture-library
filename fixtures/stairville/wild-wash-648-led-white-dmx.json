@@ -5,28 +5,86 @@
   "modes": [
     {
       "name": "1ch",
-      "channels": 1
+      "channels": 1,
+      "channelNames": [
+        "Strobe"
+      ]
     },
     {
       "name": "2ch",
-      "channels": 2
+      "channels": 2,
+      "channelNames": [
+        "Dimmer Master",
+        "Shutter / Strobe"
+      ]
     },
     {
       "name": "3ch1",
-      "channels": 3
+      "channels": 3,
+      "channelNames": [
+        "Dimmer Master",
+        "Shutter / Strobe",
+        "Flash Duration"
+      ]
     },
     {
       "name": "3ch2",
-      "channels": 3
+      "channels": 3,
+      "channelNames": [
+        "Dimmer Master",
+        "Shutter / Strobe Advanced",
+        "Sound Sensitivity"
+      ]
     },
     {
       "name": "5ch",
-      "channels": 5
+      "channels": 5,
+      "channelNames": [
+        "Dimmer Master",
+        "Shutter / Strobe Advanced",
+        "Strobe Programs",
+        "Strobe Program Speed",
+        "Sound Sensitivity"
+      ]
     },
     {
       "name": "7ch",
-      "channels": 7
+      "channels": 7,
+      "channelNames": [
+        "Dimmer Master",
+        "Shutter / Strobe",
+        "Flash Duration",
+        "Dimmer 1",
+        "Dimmer 2",
+        "Dimmer 3",
+        "Dimmer 4"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      335,
+      182,
+      93
+    ],
+    "weight": 3.25,
+    "power": 130,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "648× 0.2W cold white LED",
+      "colorTemperature": 6000
+    },
+    "lens": {
+      "degrees": [
+        75,
+        75
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://images.static-thomann.de/pics/atg/atgdata/document/manual/399664_c_399664_399663_399658_399662_v2_en_online.pdf"
+    ]
+  },
   "source": "ofl"
 }

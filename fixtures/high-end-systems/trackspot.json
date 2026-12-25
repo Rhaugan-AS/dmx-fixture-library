@@ -5,8 +5,32 @@
   "modes": [
     {
       "name": "High Resolution Mode",
-      "channels": 7
+      "channels": 7,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Color Wheel",
+        "Gobo Wheel",
+        "Shutter",
+        "Dimmer",
+        "MSpeed"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      650,
+      178,
+      221
+    ],
+    "weight": 11,
+    "power": 350,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "QT 8500"
+    },
+    "panMax": 170,
+    "tiltMax": 110
+  },
   "source": "qlcplus"
 }

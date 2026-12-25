@@ -5,8 +5,42 @@
   "modes": [
     {
       "name": "Default",
-      "channels": 10
+      "channels": 10,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer Fine",
+        "Color Wheel Effect",
+        "Electronic Shutter Effect",
+        "Gobo Wheel",
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Fixture Control Settings"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      155,
+      338,
+      237
+    ],
+    "weight": 4.3,
+    "power": 125,
+    "dmxConnector": "3-pin and 5-pin",
+    "bulb": {
+      "type": "18 W White LED",
+      "lumens": 800
+    },
+    "lens": {
+      "degrees": [
+        17,
+        17
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 230
+  },
   "source": "qlcplus"
 }

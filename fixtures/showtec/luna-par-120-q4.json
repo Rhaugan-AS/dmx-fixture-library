@@ -5,16 +5,63 @@
   "modes": [
     {
       "name": "4 Channel",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White"
+      ]
     },
     {
       "name": "6 Channel",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "Master dimmer",
+        "Linear Strobe",
+        "Red",
+        "Green",
+        "Blue",
+        "White"
+      ]
     },
     {
       "name": "11 Channel",
-      "channels": 11
+      "channels": 11,
+      "channelNames": [
+        "Master dimmer",
+        "Linear Strobe",
+        "Random Strobe",
+        "Color Presets",
+        "Built-in Chases",
+        "Speed",
+        "Sound-Mode",
+        "Red",
+        "Green",
+        "Blue",
+        "White"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      265,
+      190,
+      250
+    ],
+    "weight": 2.74,
+    "power": 120,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "lumens": 4950
+    },
+    "lens": {
+      "degrees": [
+        90,
+        90
+      ]
+    }
+  },
   "source": "qlcplus"
 }

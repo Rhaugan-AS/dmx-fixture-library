@@ -5,24 +5,97 @@
   "modes": [
     {
       "name": "6ch",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "White",
+        "UV"
+      ]
     },
     {
       "name": "8ch",
-      "channels": 8
+      "channels": 8,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "White",
+        "UV",
+        "Intensity",
+        "Strobe"
+      ]
     },
     {
       "name": "12ch",
-      "channels": 12
+      "channels": 12,
+      "channelNames": [
+        "Intensity",
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "White",
+        "UV",
+        "Strobe",
+        "Color Presets",
+        "Internal Programs",
+        "Program Speed / Mic Sensitivity",
+        "Dimmer Speed"
+      ]
     },
     {
       "name": "HSV",
-      "channels": 3
+      "channels": 3,
+      "channelNames": [
+        "Hue",
+        "Saturation",
+        "Value / Brightness"
+      ]
     },
     {
       "name": "HSI",
-      "channels": 3
+      "channels": 3,
+      "channelNames": [
+        "Hue",
+        "Saturation",
+        "Intensity"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      253,
+      259.8,
+      98
+    ],
+    "weight": 3.3,
+    "power": 60,
+    "dmxConnector": "3-pin and 5-pin",
+    "powerConnectors": [
+      "powerCON in/out"
+    ],
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        23,
+        23
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://www.steinigke.de/download/51842547-Manual-94623-1.10-futurelight-pro-slim-par-7-hcl-de_en.pdf"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=Aql4Q-Rqs_g",
+      "https://www.youtube.com/watch?v=QisBVTgeS9o"
+    ]
+  },
   "source": "ofl"
 }

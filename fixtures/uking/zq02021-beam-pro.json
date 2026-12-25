@@ -5,8 +5,44 @@
   "modes": [
     {
       "name": "12 Channel",
-      "channels": 12
+      "channels": 12,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt speed",
+        "Dimmer",
+        "Strobe",
+        "Color",
+        "Pattern Gobo",
+        "Prism",
+        "Automatic",
+        "Maintenance"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      280,
+      310,
+      210
+    ],
+    "weight": 4.73,
+    "power": 120,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "name": "PC",
+      "degrees": [
+        3,
+        3
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 180
+  },
   "source": "qlcplus"
 }

@@ -5,28 +5,221 @@
   "modes": [
     {
       "name": "3 Channel",
-      "channels": 3
+      "channels": 3,
+      "channelNames": [
+        "White Bar Dimmer",
+        "White Bar Strobe",
+        "Color Macro"
+      ]
     },
     {
       "name": "6 Channel",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "White Bar Dimmer",
+        "White Bar Strobe",
+        "Wash Dimmer",
+        "Color Macro",
+        "Wash Patterns",
+        "Pattern Speed"
+      ]
     },
     {
       "name": "12 Channel",
-      "channels": 12
+      "channels": 12,
+      "channelNames": [
+        "White Bar Dimmer",
+        "White Bar Strobe",
+        "White Bar Constant Strobe Pulse",
+        "Wash Dimmer",
+        "Wash Strobe",
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "White 1",
+        "Color Macro",
+        "Wash Patterns",
+        "Pattern Speed"
+      ]
     },
     {
       "name": "16 Channel",
-      "channels": 16
+      "channels": 16,
+      "channelNames": [
+        "White Bar Dimmer",
+        "White Bar Strobe",
+        "White Bar Constant Strobe Pulse",
+        "Wash Dimmer",
+        "Wash Strobe",
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "White 1",
+        "Red 2",
+        "Green 2",
+        "Blue 2",
+        "White 2",
+        "Color Macro",
+        "Wash Patterns",
+        "Pattern Speed"
+      ]
     },
     {
       "name": "56 Channel",
-      "channels": 56
+      "channels": 56,
+      "channelNames": [
+        "White Bar Dimmer",
+        "White Bar Strobe",
+        "White Bar Constant Strobe Pulse",
+        "Wash Dimmer",
+        "Wash Strobe",
+        "Color Macro",
+        "Wash Patterns",
+        "Pattern Speed",
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "White 1",
+        "Red 2",
+        "Green 2",
+        "Blue 2",
+        "White 2",
+        "Red 3",
+        "Green 3",
+        "Blue 3",
+        "White 3",
+        "Red 4",
+        "Green 4",
+        "Blue 4",
+        "White 4",
+        "Red 5",
+        "Green 5",
+        "Blue 5",
+        "White 5",
+        "Red 6",
+        "Green 6",
+        "Blue 6",
+        "White 6",
+        "Red 7",
+        "Green 7",
+        "Blue 7",
+        "White 7",
+        "Red 8",
+        "Green 8",
+        "Blue 8",
+        "White 8",
+        "Red 9",
+        "Green 9",
+        "Blue 9",
+        "White 9",
+        "Red 10",
+        "Green 10",
+        "Blue 10",
+        "White 10",
+        "Red 11",
+        "Green 11",
+        "Blue 11",
+        "White 11",
+        "Red 12",
+        "Green 12",
+        "Blue 12",
+        "White 12"
+      ]
     },
     {
       "name": "68 Channel",
-      "channels": 68
+      "channels": 68,
+      "channelNames": [
+        "White Bar Dimmer",
+        "White Bar Strobe",
+        "White Bar Constant Strobe Pulse",
+        "Wash Dimmer",
+        "Wash Strobe",
+        "Color Macro",
+        "Wash Patterns",
+        "Pattern Speed",
+        "Wash Dimmer Segment 1",
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "White 1",
+        "Wash Dimmer Segment 2",
+        "Red 2",
+        "Green 2",
+        "Blue 2",
+        "White 2",
+        "Wash Dimmer Segment 3",
+        "Red 3",
+        "Green 3",
+        "Blue 3",
+        "White 3",
+        "Wash Dimmer Segment 4",
+        "Red 4",
+        "Green 4",
+        "Blue 4",
+        "White 4",
+        "Wash Dimmer Segment 5",
+        "Red 5",
+        "Green 5",
+        "Blue 5",
+        "White 5",
+        "Wash Dimmer Segment 6",
+        "Red 6",
+        "Green 6",
+        "Blue 6",
+        "White 6",
+        "Wash Dimmer Segment 7",
+        "Red 7",
+        "Green 7",
+        "Blue 7",
+        "White 7",
+        "Wash Dimmer Segment 8",
+        "Red 8",
+        "Green 8",
+        "Blue 8",
+        "White 8",
+        "Wash Dimmer Segment 9",
+        "Red 9",
+        "Green 9",
+        "Blue 9",
+        "White 9",
+        "Wash Dimmer Segment 10",
+        "Red 10",
+        "Green 10",
+        "Blue 10",
+        "White 10",
+        "Wash Dimmer Segment 11",
+        "Red 11",
+        "Green 11",
+        "Blue 11",
+        "White 11",
+        "Wash Dimmer Segment 12",
+        "Red 12",
+        "Green 12",
+        "Blue 12",
+        "White 12"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      446,
+      248,
+      100
+    ],
+    "weight": 5.5,
+    "power": 250,
+    "dmxConnector": "3-pin and 5-pin",
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 8000
+    },
+    "lens": {
+      "degrees": [
+        120,
+        120
+      ]
+    }
+  },
   "source": "qlcplus"
 }

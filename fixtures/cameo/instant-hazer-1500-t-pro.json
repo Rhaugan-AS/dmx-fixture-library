@@ -5,8 +5,33 @@
   "modes": [
     {
       "name": "2ch",
-      "channels": 2
+      "channels": 2,
+      "channelNames": [
+        "Haze",
+        "Fan"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      415,
+      266,
+      555
+    ],
+    "weight": 17.9,
+    "power": 1500,
+    "dmxConnector": "3-pin"
+  },
+  "links": {
+    "manual": [
+      "https://www.cameolight.com/en/downloads/file/id/928754720"
+    ],
+    "productPage": [
+      "https://www.thomann.de/intl/cameo_instant_hazer_1500_t_pro.htm"
+    ],
+    "video": [
+      "https://video2.thomann.de/vidiot/02591c1c/video_i7703p10_yd59vqpa.mp4"
+    ]
+  },
   "source": "ofl"
 }

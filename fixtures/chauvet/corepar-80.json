@@ -5,12 +5,46 @@
   "modes": [
     {
       "name": "8-CH",
-      "channels": 8
+      "channels": 8,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Color Macros",
+        "Strobe/Speed/Sound Sensivity",
+        "Programs",
+        "Dimmer",
+        "Dimmer Speed"
+      ]
     },
     {
       "name": "3-CH",
-      "channels": 3
+      "channels": 3,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      200,
+      253,
+      143
+    ],
+    "weight": 2,
+    "power": 72,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        40,
+        90
+      ]
+    }
+  },
   "source": "qlcplus"
 }

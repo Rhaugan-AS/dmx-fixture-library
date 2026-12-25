@@ -5,12 +5,48 @@
   "modes": [
     {
       "name": "3 Channel",
-      "channels": 3
+      "channels": 3,
+      "channelNames": [
+        "Colour",
+        "Strobe",
+        "Rotation"
+      ]
     },
     {
       "name": "10 Channel",
-      "channels": 10
+      "channels": 10,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber",
+        "Pink",
+        "Strobe",
+        "Rotation",
+        "Programs",
+        "Program Speed"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      300,
+      310,
+      200
+    ],
+    "weight": 3.2,
+    "power": 24,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        60,
+        60
+      ]
+    }
+  },
   "source": "qlcplus"
 }

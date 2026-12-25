@@ -5,16 +5,59 @@
   "modes": [
     {
       "name": "8 channel",
-      "channels": 8
+      "channels": 8,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Program selection",
+        "Colour macro program 01",
+        "Strobe"
+      ]
     },
     {
       "name": "4 channel",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White"
+      ]
     },
     {
       "name": "6 channel",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Strobe"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      170,
+      120,
+      190
+    ],
+    "weight": 0.42,
+    "power": 12,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        15,
+        15
+      ]
+    }
+  },
   "source": "qlcplus"
 }

@@ -5,28 +5,91 @@
   "modes": [
     {
       "name": "3 Channel (150G/200R/600B)",
-      "channels": 3
+      "channels": 3,
+      "channelNames": [
+        "Zooming",
+        "No function",
+        "Mode"
+      ]
     },
     {
       "name": "3 Channel (200RGY)",
-      "channels": 3
+      "channels": 3,
+      "channelNames": [
+        "Zooming",
+        "Colours RGY",
+        "Mode"
+      ]
     },
     {
       "name": "3 Channel (400RGB)",
-      "channels": 3
+      "channels": 3,
+      "channelNames": [
+        "Zooming",
+        "Colours RGB",
+        "Mode"
+      ]
     },
     {
       "name": "9 Channel (150G/200R/600B)",
-      "channels": 9
+      "channels": 9,
+      "channelNames": [
+        "Mode select",
+        "No function",
+        "Pattern select",
+        "Zooming",
+        "X axis rolling",
+        "Y axis rolling",
+        "Z axis rolling",
+        "X axis moving",
+        "Y axis moving"
+      ]
     },
     {
       "name": "9 Channel (200RGY)",
-      "channels": 9
+      "channels": 9,
+      "channelNames": [
+        "Mode select",
+        "Colours RGY",
+        "Pattern select",
+        "Zooming",
+        "X axis rolling",
+        "Y axis rolling",
+        "Z axis rolling",
+        "X axis moving",
+        "Y axis moving"
+      ]
     },
     {
       "name": "9 Channel (400RGB)",
-      "channels": 9
+      "channels": 9,
+      "channelNames": [
+        "Mode select",
+        "Colours RGB",
+        "Pattern select",
+        "Zooming",
+        "X axis rolling",
+        "Y axis rolling",
+        "Z axis rolling",
+        "X axis moving",
+        "Y axis moving"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      192,
+      154,
+      83
+    ],
+    "weight": 1.4,
+    "power": 50,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "panMax": 60,
+    "tiltMax": 60
+  },
   "source": "qlcplus"
 }

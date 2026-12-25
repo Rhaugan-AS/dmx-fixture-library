@@ -5,20 +5,66 @@
   "modes": [
     {
       "name": "1ch",
-      "channels": 1
+      "channels": 1,
+      "channelNames": [
+        "Dimmer Master"
+      ]
     },
     {
       "name": "2ch",
-      "channels": 2
+      "channels": 2,
+      "channelNames": [
+        "Dimmer L",
+        "Dimmer R"
+      ]
     },
     {
       "name": "3ch",
-      "channels": 3
+      "channels": 3,
+      "channelNames": [
+        "Dimmer L",
+        "Dimmer R",
+        "Dimmer Master"
+      ]
     },
     {
       "name": "4ch",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "Dimmer L",
+        "Dimmer R",
+        "Strobe",
+        "Dimmer Master"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      138,
+      393,
+      185
+    ],
+    "weight": 4.14,
+    "power": 110,
+    "dmxConnector": "3-pin",
+    "powerConnectors": [
+      "powerCON in/out"
+    ],
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 3200
+    },
+    "lens": {
+      "degrees": [
+        35,
+        35
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://www.highlite.com/media/attachments/MANUAL/30780_MANUAL_GB_V2.pdf"
+    ]
+  },
   "source": "ofl"
 }

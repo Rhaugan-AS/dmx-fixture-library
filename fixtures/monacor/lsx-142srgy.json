@@ -5,8 +5,48 @@
   "modes": [
     {
       "name": "Default",
-      "channels": 17
+      "channels": 17,
+      "channelNames": [
+        "Mode",
+        "Pattern group",
+        "Pattern",
+        "Colour",
+        "Clipping",
+        "Zooming",
+        "Zoom speed",
+        "Y-axis rolling",
+        "Y-axis roll speed",
+        "X-axis rolling",
+        "X-axis roll speed",
+        "Z-axis rolling",
+        "Z-axis roll speed",
+        "X-axis moving",
+        "X-axis move speed",
+        "Y-axis moving",
+        "Y-axis move speed"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      190,
+      80,
+      170
+    ],
+    "weight": 1.5,
+    "power": 15,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        20,
+        20
+      ]
+    },
+    "panMax": 20,
+    "tiltMax": 20
+  },
   "source": "qlcplus"
 }

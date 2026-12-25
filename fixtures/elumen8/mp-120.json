@@ -5,8 +5,35 @@
   "modes": [
     {
       "name": "Standard",
-      "channels": 3
+      "channels": 3,
+      "channelNames": [
+        "Master Dimmer",
+        "Fine Dimmer",
+        "Strobe"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      301,
+      371,
+      318
+    ],
+    "weight": 8.6,
+    "power": 136,
+    "dmxConnector": "3-pin and 5-pin",
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 3000,
+      "lumens": 5100
+    },
+    "lens": {
+      "name": "Fresnel",
+      "degrees": [
+        19,
+        37
+      ]
+    }
+  },
   "source": "qlcplus"
 }

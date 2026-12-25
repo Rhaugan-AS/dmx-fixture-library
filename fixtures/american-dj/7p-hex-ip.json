@@ -5,20 +5,95 @@
   "modes": [
     {
       "name": "6ch",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber",
+        "UV"
+      ]
     },
     {
       "name": "7ch",
-      "channels": 7
+      "channels": 7,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber",
+        "UV",
+        "Dimmer"
+      ]
     },
     {
       "name": "8ch",
-      "channels": 8
+      "channels": 8,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber",
+        "UV",
+        "Dimmer",
+        "Shutter / Strobe"
+      ]
     },
     {
       "name": "13ch",
-      "channels": 13
+      "channels": 13,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber",
+        "UV",
+        "Dimmer",
+        "Shutter / Strobe",
+        "Color Presets",
+        "Programs",
+        "Program Speed",
+        "Program Fade",
+        "Dimmer Modes"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      256,
+      161.7,
+      232.5
+    ],
+    "weight": 3.3,
+    "power": 63.1,
+    "dmxConnector": "5-pin XLR IP65",
+    "bulb": {
+      "type": "7× 12W RGBWA+UV LED",
+      "lumens": 1650
+    },
+    "lens": {
+      "degrees": [
+        25,
+        25
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://d295jznhem2tn9.cloudfront.net/ItemRelatedFiles/11448/ADJ%207P%20Hex%20IP%20-%20User%20Manual.pdf"
+    ],
+    "productPage": [
+      "https://www.adj.com/products/7p-hex-ip"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=NOuPRgtXDfg",
+      "https://www.youtube.com/watch?v=K5_n1dv_9Ps",
+      "https://www.youtube.com/watch?v=IHHHL4Xzoy8"
+    ]
+  },
   "source": "ofl"
 }

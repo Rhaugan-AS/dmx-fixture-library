@@ -5,12 +5,59 @@
   "modes": [
     {
       "name": "Advanced (12CH)",
-      "channels": 12
+      "channels": 12,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/tilt speed",
+        "Red",
+        "Green",
+        "Blue",
+        "Macro colors",
+        "Dimmer",
+        "Shutter / strobe",
+        "Control"
+      ]
     },
     {
       "name": "Basic (9CH)",
-      "channels": 9
+      "channels": 9,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Red",
+        "Green",
+        "Blue",
+        "Macro colors",
+        "Dimmer",
+        "Shutter / strobe",
+        "Control"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      190,
+      344,
+      296
+    ],
+    "weight": 6.5,
+    "power": 140,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "lumens": 2800
+    },
+    "lens": {
+      "degrees": [
+        6,
+        6
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 270
+  },
   "source": "qlcplus"
 }

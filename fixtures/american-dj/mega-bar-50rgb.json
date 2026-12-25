@@ -5,32 +5,104 @@
   "modes": [
     {
       "name": "1ch",
-      "channels": 1
+      "channels": 1,
+      "channelNames": [
+        "Color Macros"
+      ]
     },
     {
       "name": "2ch",
-      "channels": 2
+      "channels": 2,
+      "channelNames": [
+        "Color Macros",
+        "Intensity"
+      ]
     },
     {
       "name": "3ch",
-      "channels": 3
+      "channels": 3,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue"
+      ]
     },
     {
       "name": "4ch",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Intensity"
+      ]
     },
     {
       "name": "5ch",
-      "channels": 5
+      "channels": 5,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Intensity",
+        "Color Macros"
+      ]
     },
     {
       "name": "6ch",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Color Macros",
+        "Strobe",
+        "Intensity"
+      ]
     },
     {
       "name": "7ch",
-      "channels": 7
+      "channels": 7,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Color Macros",
+        "Strobe / Program Speed / Sound Sensitivi",
+        "Program",
+        "Intensity"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      560,
+      63,
+      102
+    ],
+    "weight": 1.5,
+    "power": 18,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "125× 10mm LEDs (24× red, 54× green, 47×"
+    },
+    "lens": {
+      "degrees": [
+        40,
+        40
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://cdb.s3-us-west-1.amazonaws.com/ItemRelatedFiles/7191/mega_bar_50rgb.pdf"
+    ],
+    "productPage": [
+      "https://www.adj.com/products/mega-bar-50-rgb"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=F4gV5-FdGl0"
+    ]
+  },
   "source": "ofl"
 }

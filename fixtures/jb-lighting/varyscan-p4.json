@@ -5,16 +5,110 @@
   "modes": [
     {
       "name": "22 Channel",
-      "channels": 22
+      "channels": 22,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Control",
+        "Shutter",
+        "Dimmer",
+        "Focus",
+        "Zoom",
+        "Beam shape",
+        "Gobo Wheel 1",
+        "Gobo Wheel 2",
+        "Gobo 2 rotation",
+        "Colour Wheel",
+        "Prism 1",
+        "Prism 1 rotation",
+        "Prism 2",
+        "Prism 2 rotation",
+        "Frost",
+        "Pan/Tilt Speed",
+        "Effect Speed",
+        "Blackout Move"
+      ]
     },
     {
       "name": "25 Channel",
-      "channels": 25
+      "channels": 25,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Control",
+        "Shutter",
+        "Dimmer",
+        "Focus",
+        "Zoom",
+        "Beam shape",
+        "Gobo Wheel 1",
+        "Gobo Wheel 2",
+        "Gobo 2 rotation",
+        "Gobo 2 rotation fine",
+        "Colour Wheel",
+        "Prism 1",
+        "Prism 1 rotation",
+        "Prism 1 rotation fine",
+        "Prism 2",
+        "Prism 2 rotation",
+        "Prism 2 rotation fine",
+        "Frost",
+        "Pan/Tilt Speed",
+        "Effect Speed",
+        "Blackout Move"
+      ]
     },
     {
       "name": "20 Channel",
-      "channels": 20
+      "channels": 20,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Control",
+        "Shutter",
+        "Dimmer",
+        "Focus",
+        "Zoom",
+        "Beam shape",
+        "Gobo Wheel 1",
+        "Gobo Wheel 2",
+        "Gobo 2 rotation",
+        "Colour Wheel",
+        "Prism 1",
+        "Prism 1 rotation",
+        "Prism 2",
+        "Prism 2 rotation",
+        "Frost",
+        "Blackout Move"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      380,
+      580,
+      264
+    ],
+    "weight": 17.5,
+    "power": 430,
+    "dmxConnector": "5-pin",
+    "bulb": {
+      "type": "Osram Sirus 280W HRI"
+    },
+    "lens": {
+      "degrees": [
+        5,
+        20
+      ]
+    },
+    "panMax": 433,
+    "tiltMax": 280
+  },
   "source": "qlcplus"
 }

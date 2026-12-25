@@ -5,12 +5,94 @@
   "modes": [
     {
       "name": "25 Channel",
-      "channels": 25
+      "channels": 25,
+      "channelNames": [
+        "Pan",
+        "Tilt Head 1",
+        "Tilt Head 2",
+        "Pan Continuous Rotation",
+        "Pan Continuous Rotation Speed",
+        "Tilt 1 Continuous Rotation",
+        "Tilt 1 Continuous Rotation Speed",
+        "Tilt 2 Continuous Rotation",
+        "Tilt 2 Continuous Rotation Speed",
+        "Head 1 RED LED",
+        "Head 1 Green LED",
+        "Head 1 Blue LED",
+        "Head 1 White LED",
+        "Head 2 RED LED",
+        "Head 2 Green LED",
+        "Head 2 Blue LED",
+        "Head 2 White LED",
+        "Color Macros & Effects",
+        "Strobing",
+        "Master Dimmer",
+        "Programs",
+        "Program Speed",
+        "Pan/Tilt Speed",
+        "Special Functions",
+        "Dimmer Mode"
+      ]
     },
     {
       "name": "31 Channel",
-      "channels": 31
+      "channels": 31,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt Head 1",
+        "Tilt Fine Head 1",
+        "Tilt Head 2",
+        "Tilt Fine Head 2",
+        "Pan Continuous Rotation",
+        "Pan Continuous Rotation Speed",
+        "Tilt 1 Continuous Rotation",
+        "Tilt 1 Continuous Rotation Speed",
+        "Tilt 2 Continuous Rotation",
+        "Tilt 2 Continuous Rotation Speed",
+        "Head 1 RED LED",
+        "Head 1 Green LED",
+        "Head 1 Blue LED",
+        "Head 1 White LED",
+        "Head 2 RED LED",
+        "Head 2 Green LED",
+        "Head 2 Blue LED",
+        "Head 2 White LED",
+        "Head 1 Color Macros & Effects",
+        "Head 2 Color Macros & Effects",
+        "Strobing Head 1",
+        "Strobing Head 2",
+        "Master Dimmer Head 1",
+        "Master Dimmer Head 2",
+        "Programs",
+        "Program Speed",
+        "Pan/Tilt Speed",
+        "Special Functions",
+        "Dimmer Mode"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      126,
+      318,
+      196
+    ],
+    "weight": 3,
+    "power": 72,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "lumens": 454
+    },
+    "lens": {
+      "degrees": [
+        5,
+        5
+      ]
+    },
+    "panMax": 360,
+    "tiltMax": 360
+  },
   "source": "qlcplus"
 }

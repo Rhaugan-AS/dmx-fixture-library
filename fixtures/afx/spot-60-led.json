@@ -5,8 +5,45 @@
   "modes": [
     {
       "name": "14 Channel",
-      "channels": 14
+      "channels": 14,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt speed",
+        "Dimmer",
+        "Strobe",
+        "Colour Wheel",
+        "Focus",
+        "Rotation Gobos",
+        "Gobo Rotation",
+        "Static Gobos",
+        "Prism",
+        "Reset"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      246,
+      384,
+      250
+    ],
+    "weight": 6.5,
+    "power": 90,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED 60W"
+    },
+    "lens": {
+      "degrees": [
+        17,
+        25
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 270
+  },
   "source": "qlcplus"
 }

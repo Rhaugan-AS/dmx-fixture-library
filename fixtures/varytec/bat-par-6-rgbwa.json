@@ -5,20 +5,76 @@
   "modes": [
     {
       "name": "1ch",
-      "channels": 1
+      "channels": 1,
+      "channelNames": [
+        "Color Macros"
+      ]
     },
     {
       "name": "5ch",
-      "channels": 5
+      "channels": 5,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber"
+      ]
     },
     {
       "name": "7ch",
-      "channels": 7
+      "channels": 7,
+      "channelNames": [
+        "Intensity",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber",
+        "Strobe"
+      ]
     },
     {
       "name": "8ch",
-      "channels": 8
+      "channels": 8,
+      "channelNames": [
+        "Intensity",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber",
+        "Programs",
+        "Strobe / Program Speed / Sound Sensitivi"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      254,
+      250,
+      129.65
+    ],
+    "weight": 1.9,
+    "power": 48,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "6x 8W RGBWA LEDs"
+    },
+    "lens": {
+      "degrees": [
+        25,
+        25
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://images.static-thomann.de/pics/atg/atgdata/document/manual/385435_c_385435_385475_r2_en_online.pdf"
+    ],
+    "productPage": [
+      "https://www.thomann.de/intl/varytec_bat_par_6_rgbwa.htm"
+    ]
+  },
   "source": "ofl"
 }

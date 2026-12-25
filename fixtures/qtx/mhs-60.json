@@ -5,8 +5,44 @@
   "modes": [
     {
       "name": "12 Channel",
-      "channels": 12
+      "channels": 12,
+      "channelNames": [
+        "Pan Scan",
+        "Tilt Scan",
+        "Pan Fine",
+        "Tilt Fine",
+        "Pan & Tilt Speed",
+        "Colour Wheel",
+        "Gobo",
+        "Gobo Rotation",
+        "Strobe",
+        "Dimmer",
+        "Prism",
+        "Reset"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      260,
+      260,
+      300
+    ],
+    "weight": 8,
+    "power": 110,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 8000
+    },
+    "lens": {
+      "degrees": [
+        12,
+        12
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 230
+  },
   "source": "qlcplus"
 }

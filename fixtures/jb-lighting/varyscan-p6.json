@@ -5,8 +5,56 @@
   "modes": [
     {
       "name": "22 Channel",
-      "channels": 22
+      "channels": 22,
+      "channelNames": [
+        "Pan Movement Coarse",
+        "Tilt Movement Coarse",
+        "Pan Movement Fine",
+        "Tilt Movement Fine",
+        "Lamp, Reset",
+        "Shutter",
+        "Dimmer",
+        "Iris",
+        "Focus",
+        "Gobo Wheel 1",
+        "Not Occupied 3",
+        "Gobo Wheel 2",
+        "Gobo Rosition 2",
+        "Colour Wheel",
+        "Colour Effect Wheel",
+        "Not Occupied 1",
+        "prism",
+        "Prism Rotation",
+        "Not Occupied 2",
+        "Pan/Tilt Speed",
+        "Effect Speed",
+        "Blink Mode"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      474,
+      560,
+      360
+    ],
+    "weight": 33,
+    "power": 1200,
+    "dmxConnector": "3-pin and 5-pin",
+    "bulb": {
+      "type": "HMI 575W",
+      "colorTemperature": 6500,
+      "lumens": 10000
+    },
+    "lens": {
+      "name": "PC",
+      "degrees": [
+        38,
+        38
+      ]
+    },
+    "panMax": 450,
+    "tiltMax": 270
+  },
   "source": "qlcplus"
 }

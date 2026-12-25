@@ -5,12 +5,60 @@
   "modes": [
     {
       "name": "9 channel",
-      "channels": 9
+      "channels": 9,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Dimmer & Strobe",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber",
+        "Pan/Tilt Speed"
+      ]
     },
     {
       "name": "14 channel",
-      "channels": 14
+      "channels": 14,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Dimmer & Strobe",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber",
+        "Pan/Tilt Speed",
+        "Color Mixed and Changed",
+        "Movement (Auto and Sound Effect)",
+        "Reset"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      225,
+      270,
+      225
+    ],
+    "weight": 4.2,
+    "power": 75,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        20,
+        20
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 180
+  },
   "source": "qlcplus"
 }

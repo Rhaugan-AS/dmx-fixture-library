@@ -5,28 +5,86 @@
   "modes": [
     {
       "name": "3 Channel",
-      "channels": 3
+      "channels": 3,
+      "channelNames": [
+        "Red 1",
+        "Green 1",
+        "Blue 1"
+      ]
     },
     {
       "name": "4 Channels",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "Dimmer Control"
+      ]
     },
     {
       "name": "11 Channels",
-      "channels": 11
+      "channels": 11,
+      "channelNames": [
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "Red 2",
+        "Green 2",
+        "Blue 2",
+        "Red 3",
+        "Green 3",
+        "Blue 3",
+        "Strobe Speed",
+        "Dimmer Control"
+      ]
     },
     {
       "name": "2 Channels",
-      "channels": 2
+      "channels": 2,
+      "channelNames": [
+        "Macros / Progams",
+        "Speed/Sound Sensitivity Control"
+      ]
     },
     {
       "name": "6 Channels",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "Macros / Progams",
+        "Strobe (6Ch)",
+        "Dimmer (6Ch)"
+      ]
     },
     {
       "name": "7 Channels",
-      "channels": 7
+      "channels": 7,
+      "channelNames": [
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "Macros / Progams",
+        "Speed/Sound Sensitivity Control",
+        "Strobe Speed",
+        "Dimmer"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      1025,
+      65,
+      88
+    ],
+    "weight": 3,
+    "power": 30,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    }
+  },
   "source": "qlcplus"
 }

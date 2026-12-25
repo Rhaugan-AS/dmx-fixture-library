@@ -5,12 +5,98 @@
   "modes": [
     {
       "name": "48 Channel",
-      "channels": 48
+      "channels": 48,
+      "channelNames": [
+        "X Pan Fine",
+        "X Pan Coarse",
+        "Head 1 Tilt",
+        "Head 2 Tilt",
+        "Head 3 Tilt",
+        "Tilt/Pan Speed",
+        "Dimming",
+        "Strobe",
+        "Effects",
+        "10 Auto/Sound Control",
+        "Sound Speed",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Red 2",
+        "Green 2",
+        "Blue 2",
+        "White 2",
+        "Red 3",
+        "Green 3",
+        "Blue 3",
+        "White 3",
+        "Red 4",
+        "Green 4",
+        "Blue 4",
+        "White 4",
+        "Red 5",
+        "Green 5",
+        "Blue 5",
+        "White 5",
+        "Red 6",
+        "Green 6",
+        "Blue 6",
+        "White 6",
+        "Red 7",
+        "Green 7",
+        "Blue 7",
+        "White 7",
+        "Red 8",
+        "Green 8",
+        "Blue 8",
+        "White 8",
+        "Red 9",
+        "Green 9",
+        "Blue 9",
+        "White 9",
+        "Reset"
+      ]
     },
     {
       "name": "16 Channel",
-      "channels": 16
+      "channels": 16,
+      "channelNames": [
+        "X Pan Fine",
+        "X Pan Coarse",
+        "Head 1 Tilt",
+        "Head 2 Tilt",
+        "Head 3 Tilt",
+        "Tilt/Pan Speed",
+        "Dimming",
+        "Strobe",
+        "Effects",
+        "10 Auto/Sound Control",
+        "Sound Speed",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Reset"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      305,
+      190,
+      290
+    ],
+    "weight": 6.5,
+    "power": 90,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "name": "PC"
+    },
+    "panMax": 540,
+    "tiltMax": 110
+  },
   "source": "qlcplus"
 }

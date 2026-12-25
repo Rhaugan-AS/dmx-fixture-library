@@ -5,8 +5,32 @@
   "modes": [
     {
       "name": "Stage 9 Channels",
-      "channels": 9
+      "channels": 9,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Color Macro",
+        "Strobe",
+        "Auto",
+        "Auto Speed"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      153,
+      65,
+      108
+    ],
+    "weight": 0.8,
+    "power": 10,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    }
+  },
   "source": "qlcplus"
 }

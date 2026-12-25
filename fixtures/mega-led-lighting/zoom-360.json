@@ -5,12 +5,71 @@
   "modes": [
     {
       "name": "16ch",
-      "channels": 16
+      "channels": 16,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "User Colors",
+        "Pan",
+        "Tilt",
+        "Pan fine",
+        "Tilt fine",
+        "Pan/Tilt Speed",
+        "Zoom",
+        "Strobe",
+        "Effects",
+        "Color Macros / Effect Speed",
+        "ID Code"
+      ]
     },
     {
       "name": "12ch",
-      "channels": 12
+      "channels": 12,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "User Colors",
+        "Pan",
+        "Tilt",
+        "Pan fine",
+        "Tilt fine",
+        "Pan/Tilt Speed",
+        "Zoom"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      350,
+      460,
+      220
+    ],
+    "weight": 10,
+    "power": 420,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "36x RBWA LEDs"
+    },
+    "lens": {
+      "degrees": [
+        10,
+        60
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://www.jackodance.it/wp-content/uploads/2019/01/MJ-1006B-zoom-led-moving-head-light.pdf"
+    ],
+    "productPage": [
+      "https://www.mjledlighting.com/product/4in1-5in1-6in1-led-wash-zoom-moving-head-light/"
+    ]
+  },
   "source": "ofl"
 }

@@ -5,16 +5,59 @@
   "modes": [
     {
       "name": "3 channel",
-      "channels": 3
+      "channels": 3,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue"
+      ]
     },
     {
       "name": "5 channel",
-      "channels": 5
+      "channels": 5,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "Strobe"
+      ]
     },
     {
       "name": "8 channel",
-      "channels": 8
+      "channels": 8,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "Strobe/Speed",
+        "Color Macros",
+        "Mode",
+        "Dimmer Speed"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      262,
+      190,
+      371
+    ],
+    "weight": 4.5,
+    "power": 140,
+    "dmxConnector": "3-pin and 5-pin",
+    "bulb": {
+      "type": "COB CREE LED",
+      "lumens": 5000
+    },
+    "lens": {
+      "name": "Dichroic Parabolic",
+      "degrees": [
+        15,
+        60
+      ]
+    }
+  },
   "source": "qlcplus"
 }

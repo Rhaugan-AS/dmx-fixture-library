@@ -5,8 +5,48 @@
   "modes": [
     {
       "name": "16-Bit Mode",
-      "channels": 14
+      "channels": 14,
+      "channelNames": [
+        "Pan (coarse)",
+        "Pan (fine)",
+        "Tilt (Coarse)",
+        "Tilt (Fine)",
+        "Color Function",
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "Zoom",
+        "Shutter Function",
+        "Dim",
+        "MSpeed",
+        "Macro",
+        "Control"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      352,
+      544,
+      526
+    ],
+    "weight": 24.9,
+    "power": 1400,
+    "dmxConnector": "5-pin",
+    "bulb": {
+      "type": "MSR 1200W",
+      "colorTemperature": 5900,
+      "lumens": 15000
+    },
+    "lens": {
+      "name": "Fresnel",
+      "degrees": [
+        8,
+        32
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 240
+  },
   "source": "qlcplus"
 }

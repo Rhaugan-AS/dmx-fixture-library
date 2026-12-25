@@ -5,8 +5,22 @@
   "modes": [
     {
       "name": "2 Channel",
-      "channels": 2
+      "channels": 2,
+      "channelNames": [
+        "Smoke Volume",
+        "Fan Speed"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      343,
+      290,
+      364
+    ],
+    "weight": 11.9,
+    "power": 900,
+    "dmxConnector": "5-pin"
+  },
   "source": "qlcplus"
 }

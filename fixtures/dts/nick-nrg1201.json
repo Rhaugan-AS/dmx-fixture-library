@@ -5,8 +5,51 @@
   "modes": [
     {
       "name": "20ch",
-      "channels": 20
+      "channels": 20,
+      "channelNames": [
+        "Pan Coarse",
+        "Pan Fine",
+        "Tilt Coarse",
+        "Tilt Fine",
+        "Speed Move",
+        "Pan FPR",
+        "No function",
+        "Shutter",
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "White Preprogrammed",
+        "CTC",
+        "Macros",
+        "Custom White",
+        "Zoom",
+        "No function2",
+        "Reset"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      369,
+      497,
+      218
+    ],
+    "weight": 10.5,
+    "power": 340,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        8,
+        50
+      ]
+    },
+    "panMax": 360,
+    "tiltMax": 270
+  },
   "source": "qlcplus"
 }

@@ -5,8 +5,43 @@
   "modes": [
     {
       "name": "5ch",
-      "channels": 5
+      "channels": 5,
+      "channelNames": [
+        "Red Laser",
+        "Green Laser",
+        "Red Laser Rotation",
+        "Green Laser Rotation",
+        "Macros"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      242,
+      71,
+      247
+    ],
+    "weight": 2.6,
+    "power": 22.5,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "30mW Green Diode Laser, 80mW Red Diode L"
+    },
+    "lens": {
+      "degrees": [
+        82,
+        82
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://cdb.s3-us-west-1.amazonaws.com/ItemRelatedFiles/7184/galaxian_3d.pdf"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=-kcu0uBGF2Y",
+      "https://www.youtube.com/watch?v=sdMrkl5b1YE"
+    ]
+  },
   "source": "ofl"
 }

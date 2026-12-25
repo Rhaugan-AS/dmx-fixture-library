@@ -5,16 +5,85 @@
   "modes": [
     {
       "name": "Mode 1",
-      "channels": 16
+      "channels": 16,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Pan Fine",
+        "Tilt Fine",
+        "Speed P/T",
+        "Control",
+        "Colours",
+        "Gobos",
+        "Beam",
+        "Prism Control",
+        "Rotating Gobos",
+        "Gobo Index/Rotation",
+        "Iris",
+        "Focus",
+        "Shutter",
+        "Dimmer"
+      ]
     },
     {
       "name": "Mode 2",
-      "channels": 16
+      "channels": 16,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Speed P/T",
+        "Control",
+        "Colours",
+        "Gobos",
+        "Beam",
+        "Prism Control",
+        "Rotating Gobos",
+        "Gobo Index/Rotation",
+        "Iris",
+        "Focus",
+        "Shutter",
+        "Dimmer"
+      ]
     },
     {
       "name": "8 bits",
-      "channels": 14
+      "channels": 14,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Speed P/T",
+        "Control",
+        "Colours",
+        "Gobos",
+        "Beam",
+        "Prism Control",
+        "Rotating Gobos",
+        "Gobo Index/Rotation",
+        "Iris",
+        "Focus",
+        "Shutter",
+        "Dimmer"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      306,
+      346,
+      769
+    ],
+    "weight": 22,
+    "power": 480,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "HMI 575W",
+      "colorTemperature": 6000,
+      "lumens": 49000
+    },
+    "panMax": 187,
+    "tiltMax": 58
+  },
   "source": "qlcplus"
 }

@@ -5,8 +5,63 @@
   "modes": [
     {
       "name": "16ch",
-      "channels": 16
+      "channels": 16,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer fine",
+        "Strobe",
+        "Color Wheel 1",
+        "Color Wheel 2",
+        "Rotating Gobo Wheel",
+        "Gobo Indexing / Rotation",
+        "Static Gobo Wheel",
+        "Prism",
+        "Prism Indexing / Rotation",
+        "Focus",
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Functions"
+      ]
     }
+  ],
+  "physical": {
+    "dimensions": [
+      290,
+      416,
+      187
+    ],
+    "weight": 9,
+    "power": 165,
+    "dmxConnector": "3-pin and 5-pin",
+    "powerConnectors": [
+      "powerCON in/out"
+    ],
+    "bulb": {
+      "type": "75W LED",
+      "lumens": 1800
+    },
+    "lens": {
+      "degrees": [
+        14,
+        16
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://www.martin.com/en/site_elements/rush-mh-5-profile-user-manual"
+    ],
+    "productPage": [
+      "https://www.martin.com/en/products/rush-mh-5-profile"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=z7pXPoN3Hmc"
+    ]
+  },
+  "images": [
+    "https://adn.harmanpro.com/productattachment/4830/product_attachment/x_large-3cb31b155d8b237714237ff78cbab343.webp"
   ],
   "source": "ofl"
 }

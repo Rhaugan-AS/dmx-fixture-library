@@ -5,12 +5,110 @@
   "modes": [
     {
       "name": "std",
-      "channels": 29
+      "channels": 29,
+      "channelNames": [
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "Color Wheel",
+        "Shutter / Strobe",
+        "Dimmer",
+        "Dimmer fine",
+        "Iris",
+        "Static Gobo Wheel",
+        "Rotating Gobo Wheel",
+        "Gobo Stencil Rotation",
+        "Gobo Stencil Rotation fine",
+        "Prism insertion",
+        "Prism Rotation",
+        "Frost",
+        "Zoom",
+        "Focus",
+        "Focus fine",
+        "Function",
+        "Reset",
+        "Lamp control",
+        "Pan",
+        "Pan fine",
+        "Pan Continuous",
+        "Tilt",
+        "Tilt fine",
+        "Strip LED Red",
+        "Strip LED Green",
+        "Strip LED Blue"
+      ]
     },
     {
       "name": "vec",
-      "channels": 33
+      "channels": 33,
+      "channelNames": [
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "Color Wheel",
+        "Shutter / Strobe",
+        "Dimmer",
+        "Dimmer fine",
+        "Iris",
+        "Static Gobo Wheel",
+        "Rotating Gobo Wheel",
+        "Gobo Stencil Rotation",
+        "Gobo Stencil Rotation fine",
+        "Prism insertion",
+        "Prism Rotation",
+        "Frost",
+        "Zoom",
+        "Focus",
+        "Focus fine",
+        "Function",
+        "Reset",
+        "Lamp control",
+        "Pan",
+        "Pan fine",
+        "Pan Continuous",
+        "Tilt",
+        "Tilt fine",
+        "Strip LED Red",
+        "Strip LED Green",
+        "Strip LED Blue",
+        "Pan/Tilt Time",
+        "Color Time",
+        "Beam Time",
+        "Gobo Time"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      497,
+      886,
+      282
+    ],
+    "weight": 31.5,
+    "power": 1600,
+    "dmxConnector": "5-pin",
+    "bulb": {
+      "type": "OSRAM Lok-it 1400-PS L",
+      "colorTemperature": 6000,
+      "lumens": 120000
+    },
+    "lens": {
+      "name": "80mm",
+      "degrees": [
+        13,
+        34
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://www.manualslib.com/manual/1111241/Clay-Paky-Spheriscan-C11260.html"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=d3FvqNGtDx8&t=320",
+      "https://www.youtube.com/watch?v=pHfReMDC78E",
+      "https://www.youtube.com/watch?v=ZUiQGT95se8"
+    ]
+  },
   "source": "ofl"
 }

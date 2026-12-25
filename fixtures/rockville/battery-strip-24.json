@@ -5,24 +5,173 @@
   "modes": [
     {
       "name": "6 Channel",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Color Chase",
+        "Chase Speed"
+      ]
     },
     {
       "name": "9 Channel",
-      "channels": 9
+      "channels": 9,
+      "channelNames": [
+        "Master Dimmer",
+        "Strobe",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Auto Programs",
+        "Color Chase",
+        "Chase Speed"
+      ]
     },
     {
       "name": "16 Channel",
-      "channels": 16
+      "channels": 16,
+      "channelNames": [
+        "Master Dimmer 1",
+        "Strobe 1",
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "White 1",
+        "Auto Program 1",
+        "Master Dimmer 2",
+        "Strobe 2",
+        "Red 2",
+        "Green 2",
+        "Blue 2",
+        "White 2",
+        "Auto Program 2",
+        "Chase Speed",
+        "Color Chase"
+      ]
     },
     {
       "name": "30 Channel",
-      "channels": 30
+      "channels": 30,
+      "channelNames": [
+        "Master Dimmer 1",
+        "Strobe 1",
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "White 1",
+        "Auto Program 1",
+        "Master Dimmer 2",
+        "Strobe 2",
+        "Red 2",
+        "Green 2",
+        "Blue 2",
+        "White 2",
+        "Auto Program 2",
+        "Master Dimmer 3",
+        "Strobe 3",
+        "Red 3",
+        "Green 3",
+        "Blue 3",
+        "White 3",
+        "Auto Program 3",
+        "Master Dimmer 4",
+        "Strobe 4",
+        "Red 4",
+        "Green 4",
+        "Blue 4",
+        "White 4",
+        "Auto Program 4",
+        "Color Chase",
+        "Chase Speed"
+      ]
     },
     {
       "name": "58 Channel",
-      "channels": 58
+      "channels": 58,
+      "channelNames": [
+        "Master Dimmer 1",
+        "Strobe 1",
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "White 1",
+        "Auto Program 1",
+        "Master Dimmer 2",
+        "Strobe 2",
+        "Red 2",
+        "Green 2",
+        "Blue 2",
+        "White 2",
+        "Auto Program 2",
+        "Master Dimmer 3",
+        "Strobe 3",
+        "Red 3",
+        "Green 3",
+        "Blue 3",
+        "White 3",
+        "Auto Program 3",
+        "Master Dimmer 4",
+        "Strobe 4",
+        "Red 4",
+        "Green 4",
+        "Blue 4",
+        "White 4",
+        "Auto Program 4",
+        "Master Dimmer 5",
+        "Strobe 5",
+        "Red 5",
+        "Green 5",
+        "Blue 5",
+        "White 5",
+        "Auto Program 5",
+        "Master Dimmer 6",
+        "Strobe 6",
+        "Red 6",
+        "Green 6",
+        "Blue 6",
+        "White 6",
+        "Auto Program 6",
+        "Master Dimmer 7",
+        "Strobe 7",
+        "Red 7",
+        "Green 7",
+        "Blue 7",
+        "White 7",
+        "Auto Program 7",
+        "Master Dimmer 8",
+        "Strobe 8",
+        "Red 8",
+        "Green 8",
+        "Blue 8",
+        "White 8",
+        "Auto Program 8",
+        "Color Chase",
+        "Chase Speed"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      1100,
+      60,
+      60
+    ],
+    "weight": 3,
+    "power": 100,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degrees": [
+        35,
+        35
+      ]
+    }
+  },
   "source": "qlcplus"
 }

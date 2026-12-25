@@ -5,12 +5,28 @@
   "modes": [
     {
       "name": "WSM02",
-      "channels": 1
+      "channels": 1,
+      "channelNames": [
+        "Smoke"
+      ]
     },
     {
       "name": "WSM03",
-      "channels": 1
+      "channels": 1,
+      "channelNames": [
+        "Smoke"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      250,
+      190,
+      470
+    ],
+    "weight": 6,
+    "power": 1200,
+    "dmxConnector": "3-pin"
+  },
   "source": "qlcplus"
 }

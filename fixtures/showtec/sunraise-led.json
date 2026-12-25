@@ -5,8 +5,39 @@
   "modes": [
     {
       "name": "4ch",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "Color Macros",
+        "Strobe",
+        "Auto Speed",
+        "Motor Rotation"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      266,
+      260,
+      266
+    ],
+    "weight": 2.8,
+    "power": 35,
+    "dmxConnector": "3-pin",
+    "powerConnectors": [
+      "IEC C13 in"
+    ],
+    "bulb": {
+      "type": "55 x 3W RGBWA LEDs",
+      "lumens": 1000
+    }
+  },
+  "links": {
+    "manual": [
+      "https://www.highlite.com/media/attachments/MANUAL/43078_MANUAL_GB_V2.pdf"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=0OWjGQxuBY8"
+    ]
+  },
   "source": "ofl"
 }

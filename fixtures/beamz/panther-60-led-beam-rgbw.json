@@ -5,8 +5,45 @@
   "modes": [
     {
       "name": "14 Channel",
-      "channels": 14
+      "channels": 14,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Pan Fine",
+        "Tilt Fine",
+        "Pan / Tilt Speed",
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Strobe",
+        "Color Macro",
+        "Mode",
+        "Reset"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      205,
+      190,
+      290
+    ],
+    "weight": 4.2,
+    "power": 85,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        4,
+        4
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 220
+  },
   "source": "qlcplus"
 }

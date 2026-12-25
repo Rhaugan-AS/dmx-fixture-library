@@ -5,12 +5,49 @@
   "modes": [
     {
       "name": "9ch",
-      "channels": 9
+      "channels": 9,
+      "channelNames": [
+        "Intensity",
+        "Strobe",
+        "Color Macros",
+        "Color Macros 2",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber"
+      ]
     },
     {
       "name": "5ch",
-      "channels": 5
+      "channels": 5,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber"
+      ]
     }
   ],
+  "physical": {
+    "weight": 6.6,
+    "power": 270,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "18x15W RGBWA LEDs"
+    },
+    "lens": {
+      "degrees": [
+        15,
+        45
+      ]
+    }
+  },
+  "links": {
+    "other": [
+      "https://www.9pboutik.com/boutique/lumieres/par-led/par-18x15-rgbwa-pro.html"
+    ]
+  },
   "source": "ofl"
 }

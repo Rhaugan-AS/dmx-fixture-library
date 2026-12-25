@@ -5,12 +5,54 @@
   "modes": [
     {
       "name": "5ch",
-      "channels": 5
+      "channels": 5,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Dimmer",
+        "Shutter"
+      ]
     },
     {
       "name": "3ch",
-      "channels": 3
+      "channels": 3,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      165,
+      205,
+      215
+    ],
+    "weight": 1.5,
+    "power": 45,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        14,
+        14
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://www.steinigke.de/download/51913610-Manual-66247-1.00-eurolite-led-par-56-tcl-9x3w-short-sil-de_en.pdf"
+    ],
+    "productPage": [
+      "https://www.steinigke.de/en/mpn51913611-eurolite-led-par-56-tcl-9x3w-short-black.html"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=wS_oUSBZGgM"
+    ]
+  },
   "source": "ofl"
 }

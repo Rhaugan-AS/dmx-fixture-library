@@ -5,8 +5,32 @@
   "modes": [
     {
       "name": "4 Channel",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "Mode",
+        "Pattern",
+        "Pattern Left/Right turning",
+        "Pattern Up/down turning"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      260,
+      85,
+      330
+    ],
+    "weight": 3,
+    "power": 30,
+    "dmxConnector": "3-pin",
+    "lens": {
+      "degrees": [
+        30,
+        30
+      ]
+    },
+    "panMax": 90,
+    "tiltMax": 90
+  },
   "source": "qlcplus"
 }

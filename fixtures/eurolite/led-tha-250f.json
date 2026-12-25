@@ -5,8 +5,35 @@
   "modes": [
     {
       "name": "3 Channel",
-      "channels": 3
+      "channels": 3,
+      "channelNames": [
+        "Focus",
+        "Strobe",
+        "Dimmer"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      3356,
+      3985,
+      4573
+    ],
+    "weight": 5.5,
+    "power": 265,
+    "dmxConnector": "3-pin and 5-pin",
+    "bulb": {
+      "type": "LED COB 250 W, white",
+      "colorTemperature": 2800,
+      "lumens": 7000
+    },
+    "lens": {
+      "name": "PC",
+      "degrees": [
+        13,
+        45
+      ]
+    }
+  },
   "source": "qlcplus"
 }

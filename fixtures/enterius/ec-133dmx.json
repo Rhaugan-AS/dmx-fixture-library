@@ -5,12 +5,34 @@
   "modes": [
     {
       "name": "3 channel dimmer",
-      "channels": 3
+      "channels": 3,
+      "channelNames": [
+        "Channel 1",
+        "Channel 2",
+        "Channel 3"
+      ]
     },
     {
       "name": "RGB controller",
-      "channels": 3
+      "channels": 3,
+      "channelNames": [
+        "Red brightness",
+        "Green brightness",
+        "Blue brightness"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      87,
+      35,
+      59
+    ],
+    "weight": 0.1,
+    "power": 252,
+    "bulb": {
+      "type": "LED"
+    }
+  },
   "source": "qlcplus"
 }

@@ -5,12 +5,103 @@
   "modes": [
     {
       "name": "Standard",
-      "channels": 30
+      "channels": 30,
+      "channelNames": [
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "Colour 1",
+        "Colour 2",
+        "Colour 3",
+        "Shutter / Strobe",
+        "Dimmer",
+        "Dimmer Fine",
+        "Static Gobo",
+        "Disk Insert",
+        "Disk Rotation",
+        "Rotation Gobo",
+        "Gobo Rotation",
+        "Gobo Rotation Fine",
+        "Prism Insertion",
+        "Prism Rotation",
+        "Frost",
+        "Zoom",
+        "Focus",
+        "Focus Fine",
+        "Beam Mode",
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Function",
+        "Reset",
+        "Lamp Control",
+        "Macros Effects"
+      ]
     },
     {
       "name": "Vector",
-      "channels": 34
+      "channels": 34,
+      "channelNames": [
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "Colour 1",
+        "Colour 2",
+        "Colour 3",
+        "Shutter / Strobe",
+        "Dimmer",
+        "Dimmer Fine",
+        "Static Gobo",
+        "Disk Insert",
+        "Disk Rotation",
+        "Rotation Gobo",
+        "Gobo Rotation",
+        "Gobo Rotation Fine",
+        "Prism Insertion",
+        "Prism Rotation",
+        "Frost",
+        "Zoom",
+        "Focus",
+        "Focus Fine",
+        "Beam Mode",
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Function",
+        "Reset",
+        "Lamp Control",
+        "Macros Effects",
+        "Pan - Tilt Time",
+        "Colour Time",
+        "Beam Time",
+        "Gobo Time"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      404,
+      420,
+      570
+    ],
+    "weight": 32,
+    "power": 700,
+    "dmxConnector": "5-pin",
+    "bulb": {
+      "type": "MSD 20R",
+      "colorTemperature": 7800,
+      "lumens": 24000
+    },
+    "lens": {
+      "degrees": [
+        6.5,
+        47.3
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 244
+  },
   "source": "qlcplus"
 }

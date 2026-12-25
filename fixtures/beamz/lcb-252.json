@@ -5,24 +5,143 @@
   "modes": [
     {
       "name": "3 Ch.",
-      "channels": 3
+      "channels": 3,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue"
+      ]
     },
     {
       "name": "6 Ch.",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "Master",
+        "Strobe",
+        "Red",
+        "Green",
+        "Blue",
+        "Auto Program"
+      ]
     },
     {
       "name": "12 Ch.",
-      "channels": 12
+      "channels": 12,
+      "channelNames": [
+        "Master 1",
+        "Strobe 1",
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "Auto Program 1",
+        "Master 2",
+        "Strobe 2",
+        "Red 2",
+        "Green 2",
+        "Blue 2",
+        "Auto Program 2"
+      ]
     },
     {
       "name": "24 Ch.",
-      "channels": 24
+      "channels": 24,
+      "channelNames": [
+        "Master 1",
+        "Strobe 1",
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "Auto Program 1",
+        "Master 2",
+        "Strobe 2",
+        "Red 2",
+        "Green 2",
+        "Blue 2",
+        "Auto Program 2",
+        "Master 3",
+        "Strobe 3",
+        "Red 3",
+        "Green 3",
+        "Blue 3",
+        "Auto Program 3",
+        "Master 4",
+        "Strobe 4",
+        "Red 4",
+        "Green 4",
+        "Blue 4",
+        "Auto Program 4"
+      ]
     },
     {
       "name": "48 Ch.",
-      "channels": 48
+      "channels": 48,
+      "channelNames": [
+        "Master 1",
+        "Strobe 1",
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "Auto Program 1",
+        "Master 2",
+        "Strobe 2",
+        "Red 2",
+        "Green 2",
+        "Blue 2",
+        "Auto Program 2",
+        "Master 3",
+        "Strobe 3",
+        "Red 3",
+        "Green 3",
+        "Blue 3",
+        "Auto Program 3",
+        "Master 4",
+        "Strobe 4",
+        "Red 4",
+        "Green 4",
+        "Blue 4",
+        "Auto Program 4",
+        "Master 5",
+        "Strobe 5",
+        "Red 5",
+        "Green 5",
+        "Blue 5",
+        "Auto Program 5",
+        "Master 6",
+        "Strobe 6",
+        "Red 6",
+        "Green 6",
+        "Blue 6",
+        "Auto Program 6",
+        "Master 7",
+        "Strobe 7",
+        "Red 7",
+        "Green 7",
+        "Blue 7",
+        "Auto Program 7",
+        "Master 8",
+        "Strobe 8",
+        "Red 8",
+        "Green 8",
+        "Blue 8",
+        "Auto Program 8"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      1025,
+      65,
+      85
+    ],
+    "weight": 1.7,
+    "power": 30,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "10mm LED"
+    },
+    "lens": {
+      "name": "PC"
+    }
+  },
   "source": "qlcplus"
 }

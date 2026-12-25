@@ -5,15 +5,27 @@
   "modes": [
     {
       "name": "8bit",
-      "channels": 1
+      "channels": 1,
+      "channelNames": [
+        "Intensity"
+      ]
     },
     {
       "name": "16bit",
-      "channels": 2
+      "channels": 2,
+      "channelNames": [
+        "Intensity",
+        "Intensity fine"
+      ]
     },
     {
       "name": "24bit",
-      "channels": 3
+      "channels": 3,
+      "channelNames": [
+        "Intensity",
+        "Intensity fine",
+        "Intensity fine^2"
+      ]
     }
   ],
   "source": "ofl"

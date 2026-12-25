@@ -5,12 +5,53 @@
   "modes": [
     {
       "name": "Normal Color",
-      "channels": 8
+      "channels": 8,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Shutter / Shaking",
+        "Gobo",
+        "Normal Color",
+        "Gobo Rotation",
+        "Dimmer",
+        "Focus"
+      ]
     },
     {
       "name": "Split Color",
-      "channels": 8
+      "channels": 8,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Shutter / Shaking",
+        "Gobo",
+        "Split Color",
+        "Gobo Rotation",
+        "Dimmer",
+        "Focus"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      397,
+      503,
+      360
+    ],
+    "weight": 26,
+    "power": 300,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "MSD 250W"
+    },
+    "lens": {
+      "degrees": [
+        13,
+        13
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 270
+  },
   "source": "qlcplus"
 }

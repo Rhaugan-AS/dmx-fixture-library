@@ -5,12 +5,85 @@
   "modes": [
     {
       "name": "20 Channel",
-      "channels": 20
+      "channels": 20,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt speed",
+        "Strobe",
+        "Dimmer",
+        "Dimmer speed (step response)",
+        "Zoom",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Color presets 1",
+        "Color presets 2",
+        "Dimmer intensity color presets",
+        "Chaser, LED patterns",
+        "Chaser speed",
+        "Chaser fade",
+        "Reset"
+      ]
     },
     {
       "name": "28 Channel",
-      "channels": 28
+      "channels": 28,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt speed",
+        "Strobe",
+        "Dimmer",
+        "Dimmer speed (step response)",
+        "Zoom",
+        "Red segment A",
+        "Green segment A",
+        "Blue segment A",
+        "White segment A",
+        "Red segment B",
+        "Green segment B",
+        "Blue segment B",
+        "White segment B",
+        "Red segment C",
+        "Green segment C",
+        "Blue segment C",
+        "White segment C",
+        "Color presets 1",
+        "Color presets 2",
+        "Dimmer intensity color presets",
+        "Chaser, LED patterns",
+        "Chaser speed",
+        "Chaser fade",
+        "Reset"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      320,
+      440,
+      220
+    ],
+    "weight": 11.1,
+    "power": 220,
+    "dmxConnector": "3-pin and 5-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        1,
+        55
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 270
+  },
   "source": "qlcplus"
 }

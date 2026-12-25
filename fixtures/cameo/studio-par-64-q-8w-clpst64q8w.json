@@ -5,24 +5,67 @@
   "modes": [
     {
       "name": "2 Channel",
-      "channels": 2
+      "channels": 2,
+      "channelNames": [
+        "Master dimmer",
+        "Colour (2CH)"
+      ]
     },
     {
       "name": "3 Channel 1",
-      "channels": 3
+      "channels": 3,
+      "channelNames": [
+        "Master dimmer",
+        "Strobe",
+        "Colour-Macro (3CH/7CH)"
+      ]
     },
     {
       "name": "3 Channel 2",
-      "channels": 3
+      "channels": 3,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue"
+      ]
     },
     {
       "name": "4 Channel",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White"
+      ]
     },
     {
       "name": "7 Channel",
-      "channels": 7
+      "channels": 7,
+      "channelNames": [
+        "Master dimmer",
+        "Strobe",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Colour-Macro (3CH/7CH)"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      230,
+      220,
+      225
+    ],
+    "weight": 4.9,
+    "power": 170,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "lumens": 3307
+    }
+  },
   "source": "qlcplus"
 }

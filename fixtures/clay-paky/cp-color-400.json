@@ -5,20 +5,61 @@
   "modes": [
     {
       "name": "4 DMX, CMY",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "Dimmer"
+      ]
     },
     {
       "name": "4 DMX, RGB",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Dimmer"
+      ]
     },
     {
       "name": "5 DMX, CMY",
-      "channels": 5
+      "channels": 5,
+      "channelNames": [
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "Dimmer",
+        "Control"
+      ]
     },
     {
       "name": "5 DMX, RGB",
-      "channels": 5
+      "channels": 5,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Dimmer",
+        "Control"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      237,
+      314,
+      424
+    ],
+    "weight": 43.9,
+    "power": 700,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "MSR 400W",
+      "colorTemperature": 5600,
+      "lumens": 32000
+    }
+  },
   "source": "qlcplus"
 }

@@ -5,16 +5,104 @@
   "modes": [
     {
       "name": "Extended",
-      "channels": 29
+      "channels": 29,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Speed Pan/Tilt movement",
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "White 1",
+        "Red 2",
+        "Green 2",
+        "Blue 2",
+        "White 2",
+        "Red 3",
+        "Green 3",
+        "Blue 3",
+        "White 3",
+        "Red 4",
+        "Green 4",
+        "Blue 4",
+        "White 4",
+        "Shutter / Strobe",
+        "Dimmer",
+        "Color Macro",
+        "Color Presets",
+        "Color Mode",
+        "Chase Macros",
+        "Chase Speed",
+        "Reset internal programs"
+      ]
     },
     {
       "name": "Basic",
-      "channels": 15
+      "channels": 15,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Speed Pan/Tilt movement",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Shutter / Strobe",
+        "Dimmer",
+        "Color Macro",
+        "Color Presets",
+        "Color Mode",
+        "Chase Macros",
+        "Chase Speed",
+        "Reset internal programs"
+      ]
     },
     {
       "name": "Standard",
-      "channels": 17
+      "channels": 17,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Speed Pan/Tilt movement",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Shutter / Strobe",
+        "Dimmer",
+        "Color Macro",
+        "Color Presets",
+        "Color Mode",
+        "Chase Macros",
+        "Chase Speed",
+        "Reset internal programs"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      235,
+      317,
+      140
+    ],
+    "weight": 4.9,
+    "power": 140,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        7,
+        13
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 265
+  },
   "source": "qlcplus"
 }

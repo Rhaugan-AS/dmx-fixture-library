@@ -5,16 +5,57 @@
   "modes": [
     {
       "name": "custom",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "Mode (fixed to 0)",
+        "Moon Flower Speed",
+        "Color",
+        "Color Strobe/Effect Speed",
+        "Motor Speed",
+        "Strobe"
+      ]
     },
     {
       "name": "auto",
-      "channels": 3
+      "channels": 3,
+      "channelNames": [
+        "Mode",
+        "Motor Speed",
+        "Show Speed"
+      ]
     },
     {
       "name": "combined",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "Mode",
+        "Moon Flower Speed / Motor Speed",
+        "Color / Show Speed",
+        "Color Strobe/Effect Speed / Unused",
+        "Motor Speed / Unused",
+        "Strobe / Unused"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      245,
+      240,
+      245
+    ],
+    "weight": 3.4,
+    "power": 100,
+    "bulb": {
+      "type": "2x 9W RGB LEDs, 36x White LEDs, 64x R/G/"
+    }
+  },
+  "links": {
+    "video": [
+      "https://www.youtube.com/watch?v=gXyTYllokc4"
+    ],
+    "other": [
+      "https://www.qlcplus.org/forum/viewtopic.php?f=6&t=12319"
+    ]
+  },
   "source": "ofl"
 }

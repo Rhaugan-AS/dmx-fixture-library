@@ -5,16 +5,130 @@
   "modes": [
     {
       "name": "1ch",
-      "channels": 1
+      "channels": 1,
+      "channelNames": [
+        "Internal Programs"
+      ]
     },
     {
       "name": "36ch",
-      "channels": 36
+      "channels": 36,
+      "channelNames": [
+        "Left Bar Tilt",
+        "Left Bar Speed",
+        "Right Bar Tilt",
+        "Right Bar Speed",
+        "LED 1 Red",
+        "LED 1 Green",
+        "LED 1 Blue",
+        "LED 1 White",
+        "LED 2 Red",
+        "LED 2 Green",
+        "LED 2 Blue",
+        "LED 2 White",
+        "LED 3 Red",
+        "LED 3 Green",
+        "LED 3 Blue",
+        "LED 3 White",
+        "LED 4 Red",
+        "LED 4 Green",
+        "LED 4 Blue",
+        "LED 4 White",
+        "LED 5 Red",
+        "LED 5 Green",
+        "LED 5 Blue",
+        "LED 5 White",
+        "LED 6 Red",
+        "LED 6 Green",
+        "LED 6 Blue",
+        "LED 6 White",
+        "LED 7 Red",
+        "LED 7 Green",
+        "LED 7 Blue",
+        "LED 7 White",
+        "LED 8 Red",
+        "LED 8 Green",
+        "LED 8 Blue",
+        "LED 8 White"
+      ]
     },
     {
       "name": "40ch",
-      "channels": 40
+      "channels": 40,
+      "channelNames": [
+        "Left Bar Tilt",
+        "Left Bar Speed",
+        "Right Bar Tilt",
+        "Right Bar Speed",
+        "Master Dimmer",
+        "Internal Programs",
+        "Program Speed",
+        "Strobe",
+        "LED 1 Red",
+        "LED 1 Green",
+        "LED 1 Blue",
+        "LED 1 White",
+        "LED 2 Red",
+        "LED 2 Green",
+        "LED 2 Blue",
+        "LED 2 White",
+        "LED 3 Red",
+        "LED 3 Green",
+        "LED 3 Blue",
+        "LED 3 White",
+        "LED 4 Red",
+        "LED 4 Green",
+        "LED 4 Blue",
+        "LED 4 White",
+        "LED 5 Red",
+        "LED 5 Green",
+        "LED 5 Blue",
+        "LED 5 White",
+        "LED 6 Red",
+        "LED 6 Green",
+        "LED 6 Blue",
+        "LED 6 White",
+        "LED 7 Red",
+        "LED 7 Green",
+        "LED 7 Blue",
+        "LED 7 White",
+        "LED 8 Red",
+        "LED 8 Green",
+        "LED 8 Blue",
+        "LED 8 White"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      1065,
+      95,
+      177
+    ],
+    "weight": 8.7,
+    "power": 110,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "8 × 10W CREE RGBW LED"
+    },
+    "lens": {
+      "degrees": [
+        3,
+        3
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://www.dropbox.com/s/xi9w0jebel81c8q/Epsilon%20-%20DUO%20Q-BEAM%20BAR.pdf"
+    ],
+    "productPage": [
+      "https://www.epsilon-pro.com/lights-duo-q-beam-bar.html"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=NIiO0SIy4qU",
+      "https://www.youtube.com/watch?v=JkoFxqO17JM"
+    ]
+  },
   "source": "ofl"
 }

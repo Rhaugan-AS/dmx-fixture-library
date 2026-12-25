@@ -5,68 +5,242 @@
   "modes": [
     {
       "name": "1-rgb",
-      "channels": 3
+      "channels": 3,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue"
+      ]
     },
     {
       "name": "2-rgbw",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White"
+      ]
     },
     {
       "name": "3-rgbaw",
-      "channels": 5
+      "channels": 5,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "No function",
+        "White"
+      ]
     },
     {
       "name": "4-dim-rgb",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "Master dimmer",
+        "Red",
+        "Green",
+        "Blue"
+      ]
     },
     {
       "name": "5-dim-rgbw",
-      "channels": 5
+      "channels": 5,
+      "channelNames": [
+        "Master dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "White"
+      ]
     },
     {
       "name": "6-dim-rgbaw",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "Master dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "No function",
+        "White"
+      ]
     },
     {
       "name": "7-dim-rgb-cct-dim-ind",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Color Temperature CCT",
+        "Master dimmer",
+        "LEE Color Gel 1"
+      ]
     },
     {
       "name": "8-rgbs",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Strobe"
+      ]
     },
     {
       "name": "9-rgbws",
-      "channels": 5
+      "channels": 5,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Strobe"
+      ]
     },
     {
       "name": "10-rgbaws",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "No function",
+        "White",
+        "Strobe"
+      ]
     },
     {
       "name": "11-dim-rgbs",
-      "channels": 5
+      "channels": 5,
+      "channelNames": [
+        "Master dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "Strobe"
+      ]
     },
     {
       "name": "12-dim-rgbws",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "Master dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Strobe"
+      ]
     },
     {
       "name": "13-dim-rgbaws",
-      "channels": 7
+      "channels": 7,
+      "channelNames": [
+        "Master dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "No function",
+        "White",
+        "Strobe"
+      ]
     },
     {
       "name": "14-rgb-cct-dim-ind-s",
-      "channels": 7
+      "channels": 7,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Color Temperature CCT",
+        "Master dimmer",
+        "LEE Color Gel 1",
+        "Strobe"
+      ]
     },
     {
       "name": "15-effect-fix",
-      "channels": 13
+      "channels": 13,
+      "channelNames": [
+        "Master dimmer",
+        "Strobe",
+        "Program",
+        "Program Speed",
+        "Program Cross Fade",
+        "Program Direction",
+        "Program Group Size",
+        "Program user Offset in Groups",
+        "Program Restart",
+        "LEE Color Gel 1",
+        "LEE Color Gel 2",
+        "LEE Color Gel 3",
+        "LEE Color Gel 4"
+      ]
     },
     {
       "name": "16-effect-rgb",
-      "channels": 21
+      "channels": 21,
+      "channelNames": [
+        "Master dimmer",
+        "Strobe",
+        "Program",
+        "Program Speed",
+        "Program Cross Fade",
+        "Program Direction",
+        "Program Group Size",
+        "Program user Offset in Groups",
+        "Program Restart",
+        "Intensity Red of Color 1",
+        "Intensity Green of Color 1",
+        "Intensity Blue of Color 1",
+        "Intensity Red of Color 2",
+        "Intensity Green of Color 2",
+        "Intensity Blue of Color 2",
+        "Intensity Red of Color 3",
+        "Intensity Green of Color 3",
+        "Intensity Blue of Color 3",
+        "Intensity Red of Color 4",
+        "Intensity Green of Color 4",
+        "Intensity Blue of Color 4"
+      ]
     }
+  ],
+  "physical": {
+    "dimensions": [
+      96.4,
+      96.4,
+      59
+    ],
+    "weight": 0.4,
+    "power": 15,
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 4000,
+      "lumens": 420
+    },
+    "lens": {
+      "degrees": [
+        13,
+        13
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://www.astera-led.com/Downloads/manual/AX3%20Manual%20%28EN%29.pdf"
+    ],
+    "productPage": [
+      "https://astera-led.com/products/ax3-lightdrop/"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=1QZb19aNqAg",
+      "https://www.youtube.com/watch?v=u9XPp9icNiA"
+    ]
+  },
+  "images": [
+    "https://media.astera-led.com/wp-content/uploads/AX3_WEB.png"
   ],
   "source": "ofl"
 }

@@ -5,20 +5,97 @@
   "modes": [
     {
       "name": "4ch",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "Dimmer",
+        "Red All",
+        "Green All",
+        "Blue All"
+      ]
     },
     {
       "name": "7ch",
-      "channels": 7
+      "channels": 7,
+      "channelNames": [
+        "Dimmer",
+        "Strobe",
+        "Red All",
+        "Green All",
+        "Blue All",
+        "Color Presets",
+        "Program Speed"
+      ]
     },
     {
       "name": "12ch",
-      "channels": 12
+      "channels": 12,
+      "channelNames": [
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "Red 2",
+        "Green 2",
+        "Blue 2",
+        "Red 3",
+        "Green 3",
+        "Blue 3",
+        "Red 4",
+        "Green 4",
+        "Blue 4"
+      ]
     },
     {
       "name": "16ch individual Spot RGB + effects",
-      "channels": 16
+      "channels": 16,
+      "channelNames": [
+        "Dimmer",
+        "Strobe",
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "Red 2",
+        "Green 2",
+        "Blue 2",
+        "Red 3",
+        "Green 3",
+        "Blue 3",
+        "Red 4",
+        "Green 4",
+        "Blue 4",
+        "Color Presets",
+        "Program Speed"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      720,
+      200,
+      110
+    ],
+    "weight": 5.7,
+    "power": 130,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        25,
+        25
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://www.musicstore.com/INTERSHOP/web/WFS/MusicStore-MusicStoreShop-Site/de_DE/ms-ch/CHF/ViewProductAttachment-ResolveManualURL?File=DE_LIG0015657-000.pdf"
+    ],
+    "productPage": [
+      "https://www.musicstore.com/en_OE/EUR/lightmaXX-CLS-Nano-COB/art-LIG0015657-000"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=_Jfp0JCAOns"
+    ]
+  },
   "source": "ofl"
 }

@@ -5,20 +5,79 @@
   "modes": [
     {
       "name": "5ch",
-      "channels": 5
+      "channels": 5,
+      "channelNames": [
+        "Intensity",
+        "Red",
+        "Green",
+        "Indigo",
+        "Strobe"
+      ]
     },
     {
       "name": "dir",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "Intensity",
+        "Red",
+        "Green",
+        "Indigo",
+        "Lime",
+        "Strobe"
+      ]
     },
     {
       "name": "1ch",
-      "channels": 1
+      "channels": 1,
+      "channelNames": [
+        "Intensity"
+      ]
     },
     {
       "name": "rgb",
-      "channels": 3
+      "channels": 3,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Indigo"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      203,
+      310,
+      240
+    ],
+    "weight": 3.77,
+    "power": 90,
+    "dmxConnector": "5-pin",
+    "bulb": {
+      "type": "40 Lumileds LUXEON Z LED",
+      "lumens": 2429
+    },
+    "lens": {
+      "degrees": [
+        14.5,
+        14.5
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://www.etcconnect.com/WorkArea/DownloadAsset.aspx?id=10737484145",
+      "https://www.etcconnect.com/WorkArea/DownloadAsset.aspx?id=10737494638"
+    ],
+    "productPage": [
+      "https://www.etcconnect.com/Products/Lighting-Fixtures/ColorSource-PAR/Features.aspx"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=8yZygyTDANU"
+    ]
+  },
+  "rdm": {
+    "manufacturerId": 25972,
+    "modelId": 514
+  },
   "source": "ofl"
 }

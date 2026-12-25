@@ -5,8 +5,57 @@
   "modes": [
     {
       "name": "Normal",
-      "channels": 20
+      "channels": 20,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Access",
+        "Folder",
+        "File",
+        "Playback Speed",
+        "Intensity",
+        "Zoom",
+        "X Size",
+        "Y Size",
+        "Rotation",
+        "X Position",
+        "Y Position",
+        "Visible Points",
+        "Scan Rate",
+        "Release",
+        "Color",
+        "Reserved"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      340,
+      145,
+      370
+    ],
+    "weight": 7.5,
+    "power": 170,
+    "dmxConnector": "3-pin",
+    "powerConnectors": [
+      "powerCON in"
+    ],
+    "lens": {
+      "degrees": [
+        40,
+        40
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://web.archive.org/web/20211207121234/https://www.glp.de/de/produkte?format=raw&task=download&fid=65"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=xtjhMXGvLiE"
+    ]
+  },
   "source": "ofl"
 }

@@ -5,16 +5,52 @@
   "modes": [
     {
       "name": "2 Channel",
-      "channels": 2
+      "channels": 2,
+      "channelNames": [
+        "Mix Show",
+        "Speed"
+      ]
     },
     {
       "name": "5 Channel",
-      "channels": 5
+      "channels": 5,
+      "channelNames": [
+        "UV",
+        "Matrix",
+        "Laser",
+        "White SMDs",
+        "Speed"
+      ]
     },
     {
       "name": "10 Channel",
-      "channels": 10
+      "channels": 10,
+      "channelNames": [
+        "UV1 Dimmer",
+        "UV2 Dimmer",
+        "Strobe Effekt UV",
+        "Matrix",
+        "Speed (Matrix)",
+        "Laser (10CH)",
+        "Laser Strobe",
+        "Laser Rotation",
+        "White SMDs",
+        "Speed (White SMDs)"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      760,
+      245,
+      180
+    ],
+    "weight": 5.25,
+    "power": 35,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    }
+  },
   "source": "qlcplus"
 }

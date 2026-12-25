@@ -5,8 +5,58 @@
   "modes": [
     {
       "name": "13ch",
-      "channels": 13
+      "channels": 13,
+      "channelNames": [
+        "Shutter / Strobe",
+        "Dimmer",
+        "Color Wheel",
+        "Gobo Wheel",
+        "Gobo Indexing / Rotation",
+        "Focus",
+        "Prism",
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt Speed",
+        "Effect Speed"
+      ]
     }
+  ],
+  "physical": {
+    "dimensions": [
+      340,
+      315,
+      735
+    ],
+    "weight": 22,
+    "power": 360,
+    "dmxConnector": "3-pin",
+    "powerConnectors": [
+      "IEC C13 in"
+    ],
+    "bulb": {
+      "type": "Philips MSD 250/2 (250W discharge lamp)",
+      "colorTemperature": 8500,
+      "lumens": 3757
+    },
+    "lens": {
+      "degrees": [
+        18,
+        18
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://www.martin.com/en/site_elements/user-manual-a456d8e8-ed18-4ca8-8c6e-be905dc53b83"
+    ],
+    "productPage": [
+      "https://www.martin.com/en/products/mx-10-extreme"
+    ]
+  },
+  "images": [
+    "https://adn.harmanpro.com/productattachment/6141/product_attachment/x_large-afcde8596fccd742838e0336a021c3c8.webp"
   ],
   "source": "ofl"
 }

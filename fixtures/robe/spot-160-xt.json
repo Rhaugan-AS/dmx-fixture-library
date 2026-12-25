@@ -5,20 +5,91 @@
   "modes": [
     {
       "name": "1st",
-      "channels": 9
+      "channels": 9,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Pan fine",
+        "Tilt fine",
+        "Pan/Tilt Speed",
+        "Color Wheel",
+        "Gobo Wheel",
+        "Gobo Rotation",
+        "Dimmer / Shutter / Reset"
+      ]
     },
     {
       "name": "2nd",
-      "channels": 9
+      "channels": 9,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt Speed",
+        "Color Wheel",
+        "Gobo Wheel",
+        "Gobo Rotation",
+        "Dimmer / Shutter / Reset"
+      ]
     },
     {
       "name": "3rd",
-      "channels": 7
+      "channels": 7,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Pan/Tilt Speed",
+        "Color Wheel",
+        "Gobo Wheel",
+        "Gobo Rotation",
+        "Dimmer / Shutter / Reset"
+      ]
     },
     {
       "name": "4th",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Color Wheel",
+        "Gobo Wheel",
+        "Gobo Rotation",
+        "Dimmer / Shutter / Reset"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      292,
+      415,
+      378
+    ],
+    "weight": 10.5,
+    "power": 300,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "Philips CDM-SA/T150W/942",
+      "colorTemperature": 4200,
+      "lumens": 14000
+    },
+    "lens": {
+      "degrees": [
+        19,
+        19
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://www.aesono.fr/manuel/Robe-Spot-160XT.pdf"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=rchX19BOlV0"
+    ],
+    "other": [
+      "https://spares.robe.cz/category/spot_160_xt"
+    ]
+  },
   "source": "ofl"
 }

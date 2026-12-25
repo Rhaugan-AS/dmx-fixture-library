@@ -5,20 +5,92 @@
   "modes": [
     {
       "name": "6ch",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber",
+        "UV"
+      ]
     },
     {
       "name": "7ch",
-      "channels": 7
+      "channels": 7,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber",
+        "UV",
+        "Dimmer"
+      ]
     },
     {
       "name": "8ch",
-      "channels": 8
+      "channels": 8,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "White",
+        "UV",
+        "Dimmer",
+        "Strobe"
+      ]
     },
     {
       "name": "12ch",
-      "channels": 12
+      "channels": 12,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "White",
+        "UV",
+        "Dimmer",
+        "Strobe",
+        "Color Macros",
+        "Color Chase Macros",
+        "Color Chase Speed",
+        "Dimming Modes"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      365,
+      365,
+      125
+    ],
+    "weight": 8.1,
+    "power": 220,
+    "dmxConnector": "3-pin and 5-pin",
+    "bulb": {
+      "type": "18x12W RGBAWUV LEDs"
+    },
+    "lens": {
+      "degrees": [
+        15,
+        15
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://d295jznhem2tn9.cloudfront.net/ItemRelatedFiles/9851/Elation%20Sixpar%20300%20-%20User%20Manual%202022-02-21.pdf"
+    ],
+    "productPage": [
+      "https://www.elationlighting.com/products/sixpar-300"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=vLJvunbVWIU",
+      "https://www.youtube.com/watch?v=oZdkqF0vT1I"
+    ]
+  },
   "source": "ofl"
 }

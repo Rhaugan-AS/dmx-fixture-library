@@ -5,28 +5,195 @@
   "modes": [
     {
       "name": "3 Channel 1",
-      "channels": 3
+      "channels": 3,
+      "channelNames": [
+        "Program",
+        "Static Color Selection",
+        "Program Speed (Slow to Fast)/ Sound Sens"
+      ]
     },
     {
       "name": "3 Channel 2",
-      "channels": 3
+      "channels": 3,
+      "channelNames": [
+        "Red 01",
+        "Green 01",
+        "Blue 01"
+      ]
     },
     {
       "name": "5 Channel",
-      "channels": 5
+      "channels": 5,
+      "channelNames": [
+        "Master Dimmer",
+        "Strobe",
+        "Red 01",
+        "Green 01",
+        "Blue 01"
+      ]
     },
     {
       "name": "24 Channel",
-      "channels": 24
+      "channels": 24,
+      "channelNames": [
+        "Red 01",
+        "Green 01",
+        "Blue 01",
+        "Red 02",
+        "Green 02",
+        "Blue 02",
+        "Red 03",
+        "Green 03",
+        "Blue 03",
+        "Red 04",
+        "Green 04",
+        "Blue 04",
+        "Red 05",
+        "Green 05",
+        "Blue 05",
+        "Red 06",
+        "Green 06",
+        "Blue 06",
+        "Red 07",
+        "Green 07",
+        "Blue 07",
+        "Red 08",
+        "Green 08",
+        "Blue 08"
+      ]
     },
     {
       "name": "48 Channelù",
-      "channels": 48
+      "channels": 48,
+      "channelNames": [
+        "Red 01",
+        "Green 01",
+        "Blue 01",
+        "Red 02",
+        "Green 02",
+        "Blue 02",
+        "Red 03",
+        "Green 03",
+        "Blue 03",
+        "Red 04",
+        "Green 04",
+        "Blue 04",
+        "Red 05",
+        "Green 05",
+        "Blue 05",
+        "Red 06",
+        "Green 06",
+        "Blue 06",
+        "Red 07",
+        "Green 07",
+        "Blue 07",
+        "Red 08",
+        "Green 08",
+        "Blue 08",
+        "Red 09",
+        "Green 09",
+        "Blue 09",
+        "Red 10",
+        "Green 10",
+        "Blue 10",
+        "Red 11",
+        "Green 11",
+        "Blue 11",
+        "Red 12",
+        "Green 12",
+        "Blue 12",
+        "Red 13",
+        "Green 13",
+        "Blue 13",
+        "Red 14",
+        "Green 14",
+        "Blue 14",
+        "Red 15",
+        "Green 15",
+        "Blue 15",
+        "Red 16",
+        "Green 16",
+        "Blue 16"
+      ]
     },
     {
       "name": "53 Channel",
-      "channels": 53
+      "channels": 53,
+      "channelNames": [
+        "Master Dimmer",
+        "Strobe",
+        "Red 01",
+        "Green 01",
+        "Blue 01",
+        "Red 02",
+        "Green 02",
+        "Blue 02",
+        "Red 03",
+        "Green 03",
+        "Blue 03",
+        "Red 04",
+        "Green 04",
+        "Blue 04",
+        "Red 05",
+        "Green 05",
+        "Blue 05",
+        "Red 06",
+        "Green 06",
+        "Blue 06",
+        "Red 07",
+        "Green 07",
+        "Blue 07",
+        "Red 08",
+        "Green 08",
+        "Blue 08",
+        "Red 09",
+        "Green 09",
+        "Blue 09",
+        "Red 10",
+        "Green 10",
+        "Blue 10",
+        "Red 11",
+        "Green 11",
+        "Blue 11",
+        "Red 12",
+        "Green 12",
+        "Blue 12",
+        "Red 13",
+        "Green 13",
+        "Blue 13",
+        "Red 14",
+        "Green 14",
+        "Blue 14",
+        "Red 15",
+        "Green 15",
+        "Blue 15",
+        "Red 16",
+        "Green 16",
+        "Blue 16",
+        "Program",
+        "Static Color Selection",
+        "Program Speed (Slow to Fast)/ Sound Sens"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      85,
+      1035,
+      80
+    ],
+    "weight": 1.5,
+    "power": 50,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        30,
+        30
+      ]
+    }
+  },
   "source": "qlcplus"
 }

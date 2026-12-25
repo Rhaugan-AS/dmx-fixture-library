@@ -5,16 +5,65 @@
   "modes": [
     {
       "name": "6-Channel",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber",
+        "UV"
+      ]
     },
     {
       "name": "8-Channel",
-      "channels": 8
+      "channels": 8,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber",
+        "UV",
+        "Strobe"
+      ]
     },
     {
       "name": "10-Channel",
-      "channels": 10
+      "channels": 10,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber",
+        "UV",
+        "Program Modes",
+        "Static Colors/Program Speed/Sound Sensit",
+        "Strobe"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      264,
+      294,
+      113
+    ],
+    "weight": 2.84,
+    "power": 64,
+    "dmxConnector": "3-pin and 5-pin",
+    "bulb": {
+      "type": "9x6-in-1 12W LED RGBWA-UV"
+    },
+    "lens": {
+      "degrees": [
+        18,
+        18
+      ]
+    }
+  },
   "source": "qlcplus"
 }

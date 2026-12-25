@@ -5,8 +5,31 @@
   "modes": [
     {
       "name": "6 channel",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "Mode",
+        "Red",
+        "Green",
+        "Blue",
+        "Speed",
+        "Dimmer"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      247,
+      165,
+      20
+    ],
+    "weight": 2.2,
+    "power": 24,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 2000,
+      "lumens": 192
+    }
+  },
   "source": "qlcplus"
 }

@@ -5,16 +5,122 @@
   "modes": [
     {
       "name": "24ch",
-      "channels": 24
+      "channels": 24,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt Speed",
+        "Special Functions",
+        "Color Wheel",
+        "Color Wheel fine",
+        "Gobo Selection Speed",
+        "Static Gobo Wheel",
+        "Rotating Gobo Wheel",
+        "Gobo Rotation",
+        "Gobo Rotation fine",
+        "Prism",
+        "Prism Rotation",
+        "Frost",
+        "Zoom",
+        "Zoom fine",
+        "Focus",
+        "Focus fine",
+        "Autofocus",
+        "Shutter / Strobe",
+        "Dimmer",
+        "Dimmer fine"
+      ]
     },
     {
       "name": "25ch",
-      "channels": 25
+      "channels": 25,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt Speed",
+        "Special Functions",
+        "Color Wheel",
+        "Color Wheel fine",
+        "Gobo Selection Speed",
+        "Static Gobo Wheel",
+        "Rotating Gobo Wheel",
+        "Gobo Rotation",
+        "Gobo Rotation fine",
+        "Prism",
+        "6-Facet Prism Rotation",
+        "8-Facet Prism Rotation",
+        "Frost",
+        "Zoom",
+        "Zoom fine",
+        "Focus",
+        "Focus fine",
+        "Autofocus",
+        "Shutter / Strobe",
+        "Dimmer",
+        "Dimmer fine"
+      ]
     },
     {
       "name": "17ch",
-      "channels": 17
+      "channels": 17,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Pan/Tilt Speed",
+        "Special Functions",
+        "Color Wheel",
+        "Gobo Selection Speed",
+        "Static Gobo Wheel",
+        "Rotating Gobo Wheel",
+        "Gobo Rotation",
+        "Prism",
+        "6-Facet Prism Rotation",
+        "8-Facet Prism Rotation",
+        "Frost",
+        "Zoom",
+        "Focus",
+        "Shutter / Strobe",
+        "Dimmer"
+      ]
     }
+  ],
+  "physical": {
+    "dimensions": [
+      391,
+      583,
+      287
+    ],
+    "weight": 15,
+    "power": 400,
+    "dmxConnector": "3-pin and 5-pin",
+    "powerConnectors": [
+      "powerCON in/out"
+    ],
+    "bulb": {
+      "type": "HRI 280",
+      "colorTemperature": 7800
+    },
+    "lens": {
+      "degrees": [
+        2.7,
+        11
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://briteq-lighting.com/fileuploader/download/download/?d=0&file=custom%2Fupload%2FFile-1479888588.pdf"
+    ],
+    "productPage": [
+      "https://briteq-lighting.com/btx-titan"
+    ]
+  },
+  "images": [
+    "https://briteq-lighting.com/media/catalog/product/4/3/4378-1.jpg"
   ],
   "source": "ofl"
 }

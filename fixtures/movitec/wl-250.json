@@ -5,12 +5,68 @@
   "modes": [
     {
       "name": "16bit",
-      "channels": 15
+      "channels": 15,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Speed of movement",
+        "Lamp On/Off, reset, fan",
+        "Colour wheel",
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "Speed of CMY and Dimmer",
+        "Colour macros",
+        "Effect wheel",
+        "Shutter, strobe",
+        "Dimmer intensity"
+      ]
     },
     {
       "name": "8bit",
-      "channels": 13
+      "channels": 13,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Speed of movement",
+        "Lamp On/Off, reset, fan",
+        "Colour wheel",
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "Speed of CMY and Dimmer",
+        "Colour macros",
+        "Effect wheel",
+        "Shutter, strobe",
+        "Dimmer intensity"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      426,
+      500,
+      372
+    ],
+    "weight": 16,
+    "power": 500,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "MSD 250W",
+      "colorTemperature": 6500,
+      "lumens": 4500
+    },
+    "lens": {
+      "name": "Fresnel",
+      "degrees": [
+        8,
+        22
+      ]
+    },
+    "panMax": 530,
+    "tiltMax": 280
+  },
   "source": "qlcplus"
 }

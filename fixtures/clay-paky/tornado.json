@@ -5,8 +5,35 @@
   "modes": [
     {
       "name": "Standard",
-      "channels": 8
+      "channels": 8,
+      "channelNames": [
+        "Color Wheel",
+        "Dimmer & Strobe",
+        "Pan 1 - 4",
+        "Tilt 1 - 4",
+        "Pan 2 - 5",
+        "Tilt 2 - 5",
+        "Pan 3 - 6",
+        "Tilt 3 - 6"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      1000,
+      1000,
+      500
+    ],
+    "weight": 35,
+    "power": 1500,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "HMI 575W",
+      "colorTemperature": 6000,
+      "lumens": 49000
+    },
+    "panMax": 150,
+    "tiltMax": 110
+  },
   "source": "qlcplus"
 }

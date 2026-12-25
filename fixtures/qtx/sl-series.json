@@ -5,28 +5,93 @@
   "modes": [
     {
       "name": "SL-36",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Dimmer",
+        "Effect"
+      ]
     },
     {
       "name": "SL-64",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Dimmer",
+        "Effect"
+      ]
     },
     {
       "name": "SL-SW",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Dimmer",
+        "Effect"
+      ]
     },
     {
       "name": "SL-Q8",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Dimmer",
+        "Effect"
+      ]
     },
     {
       "name": "SL-Q12",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Dimmer",
+        "Effect"
+      ]
     },
     {
       "name": "SL-[153.778]",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Mode"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      150,
+      160,
+      120
+    ],
+    "weight": 1.15,
+    "power": 10,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        135,
+        135
+      ]
+    }
+  },
   "source": "qlcplus"
 }

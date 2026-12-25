@@ -5,12 +5,56 @@
   "modes": [
     {
       "name": "10ch",
-      "channels": 10
+      "channels": 10,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber",
+        "UV",
+        "Strobe",
+        "Program",
+        "Function Speed"
+      ]
     },
     {
       "name": "6ch",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber",
+        "UV"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      200,
+      115,
+      265
+    ],
+    "weight": 4,
+    "power": 324,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "18x18W LEDs"
+    }
+  },
+  "links": {
+    "manual": [
+      "https://drive.google.com/drive/folders/1gWrldZzcXsxee5q9pLCC0LkAPH8Q0Yix?usp=sharing"
+    ],
+    "productPage": [
+      "https://shehds.com/products/aluminum-alloy-led-flat-par-18x18w-lighting-dj-par-cans-dmx-512-light-wash-stage-lighting"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=k7ynAEIPEuE"
+    ]
+  },
   "source": "ofl"
 }

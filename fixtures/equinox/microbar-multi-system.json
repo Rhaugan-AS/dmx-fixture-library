@@ -5,16 +5,65 @@
   "modes": [
     {
       "name": "3 Channel",
-      "channels": 3
+      "channels": 3,
+      "channelNames": [
+        "Function",
+        "No Function",
+        "Speed"
+      ]
     },
     {
       "name": "6 Channel",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Strobe",
+        "Motor speed"
+      ]
     },
     {
       "name": "15 Channel",
-      "channels": 15
+      "channels": 15,
+      "channelNames": [
+        "Red Derby",
+        "Green Derby",
+        "Blue Derby",
+        "White Derby",
+        "Motor speed Derby",
+        "Red Pars 1 & 2",
+        "Green Pars 1 & 2",
+        "Blue Pars 1 & 2",
+        "White Pars 1 & 2",
+        "Red Moonflower",
+        "Green Moonflower",
+        "Blue Moonflower",
+        "White Moonflower",
+        "Motor speed Moonflower",
+        "Strobe"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      750,
+      200,
+      165
+    ],
+    "weight": 5.7,
+    "power": 55,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        25,
+        25
+      ]
+    }
+  },
   "source": "qlcplus"
 }

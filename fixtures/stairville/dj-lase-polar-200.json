@@ -5,8 +5,35 @@
   "modes": [
     {
       "name": "6 Channel",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "Operating mode selection",
+        "Red laser",
+        "Green laser",
+        "Rotation of the red and green laser arou",
+        "Intensity of the blue LED background ill",
+        "Strobe effect (flashing) of the blue LED"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      220,
+      85,
+      175
+    ],
+    "weight": 1.5,
+    "power": 15,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        160,
+        160
+      ]
+    }
+  },
   "source": "qlcplus"
 }

@@ -5,8 +5,45 @@
   "modes": [
     {
       "name": "3ch",
-      "channels": 3
+      "channels": 3,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer fine",
+        "Shutter / Strobe"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      151,
+      130,
+      168
+    ],
+    "weight": 2.2,
+    "power": 55,
+    "dmxConnector": "3-pin",
+    "powerConnectors": [
+      "powerCON in/out"
+    ],
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 6500,
+      "lumens": 1829
+    },
+    "lens": {
+      "degrees": [
+        4.5,
+        25
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://www.cameolight.com/en/downloads/file/id/-1935126342"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=RzElVR8wCVA"
+    ]
+  },
   "source": "ofl"
 }

@@ -5,12 +5,81 @@
   "modes": [
     {
       "name": "24 Channel - 16 Bit",
-      "channels": 24
+      "channels": 24,
+      "channelNames": [
+        "Shutter, Strobe, Reset, Lamp On/Off",
+        "Dimmer",
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "CTC",
+        "Color/Gobo Wheel",
+        "Gobo Wheel 1, Gobo & Function",
+        "Gobo Wheel 1, Position/Velocity",
+        "Gobo Wheel 1, Fine Position",
+        "Gobo Wheel 2, Gobo & Function",
+        "Gobo Wheel 2, Position/Velocity",
+        "Gobo Wheel 2, Fine Position",
+        "Effect Wheel Selection and Macros",
+        "Effect Wheel, Position / Velocity",
+        "Iris",
+        "Focus",
+        "Zoom",
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Pan/Tilt Speed",
+        "Effect Speed"
+      ]
     },
     {
       "name": "20 Channel - 8 Bit",
-      "channels": 20
+      "channels": 20,
+      "channelNames": [
+        "Shutter, Strobe, Reset, Lamp On/Off",
+        "Dimmer",
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "CTC",
+        "Color/Gobo Wheel",
+        "Gobo Wheel 1, Gobo & Function",
+        "Gobo Wheel 1, Position/Velocity",
+        "Gobo Wheel 2, Gobo & Function",
+        "Gobo Wheel 2, Position/Velocity",
+        "Effect Wheel Selection and Macros",
+        "Effect Wheel, Position / Velocity",
+        "Iris",
+        "Focus",
+        "Zoom",
+        "Pan",
+        "Tilt",
+        "Pan/Tilt Speed",
+        "Effect Speed"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      408,
+      490,
+      743
+    ],
+    "weight": 45,
+    "power": 1480,
+    "dmxConnector": "5-pin",
+    "bulb": {
+      "type": "HMI 1200W"
+    },
+    "lens": {
+      "degrees": [
+        10,
+        28
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 267
+  },
   "source": "qlcplus"
 }

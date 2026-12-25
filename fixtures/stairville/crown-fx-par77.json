@@ -5,20 +5,80 @@
   "modes": [
     {
       "name": "2 Channel",
-      "channels": 2
+      "channels": 2,
+      "channelNames": [
+        "Program",
+        "Program mode"
+      ]
     },
     {
       "name": "6 Channel",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "Intensity red",
+        "Intensity green",
+        "Intensity blue",
+        "Intensity UV",
+        "Strobe effect",
+        "Strobe function"
+      ]
     },
     {
       "name": "9 Channel",
-      "channels": 9
+      "channels": 9,
+      "channelNames": [
+        "Intensity red PAR LEDs",
+        "Intensity green PAR LEDs",
+        "Intensity blue PAR LEDs",
+        "Intensity UV (0 % to 100 %), PAR LEDs",
+        "Intensity red COB LED",
+        "Intensity COB LED",
+        "Intensity blue COB LED",
+        "Strobe effect2",
+        "Strobe function2"
+      ]
     },
     {
       "name": "22 Channel",
-      "channels": 22
+      "channels": 22,
+      "channelNames": [
+        "Intensity red PAR LEDs zone 1",
+        "Intensity green PAR LEDs zone 1",
+        "Intensity blue PAR LEDs zone 1",
+        "Intensity UV PAR LEDs zone 1",
+        "Strobe effect zone 1",
+        "Intensity red PAR LEDs zone 2",
+        "Intensity green PAR LEDs zone 2",
+        "Intensity blue PAR LEDs zone 2",
+        "Intensity UV PAR LEDs zone 2",
+        "Strobe effect zone 2",
+        "Intensity red PAR LEDs zone 3",
+        "Intensity green PAR LEDs zone 3",
+        "Intensity blue PAR LEDs zone 3",
+        "Intensity UV PAR LEDs zone 3",
+        "Strobe effect zone 3",
+        "Intensity red COB LED",
+        "Intensity COB LED",
+        "Intensity blue COB LED",
+        "Strobe effect COB LED",
+        "Strobe LED ring",
+        "Auto programs, Sound programs",
+        "Program mode"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      275,
+      280,
+      76
+    ],
+    "weight": 1.7,
+    "power": 78,
+    "dmxConnector": "5-pin",
+    "bulb": {
+      "type": "LED"
+    }
+  },
   "source": "qlcplus"
 }

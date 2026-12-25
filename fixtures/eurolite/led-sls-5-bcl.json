@@ -5,20 +5,72 @@
   "modes": [
     {
       "name": "2ch",
-      "channels": 2
+      "channels": 2,
+      "channelNames": [
+        "White",
+        "Amber"
+      ]
     },
     {
       "name": "3ch",
-      "channels": 3
+      "channels": 3,
+      "channelNames": [
+        "White",
+        "Amber",
+        "Dimmer"
+      ]
     },
     {
       "name": "4ch",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "White",
+        "Amber",
+        "Dimmer",
+        "Sound / Strobe"
+      ]
     },
     {
       "name": "5ch",
-      "channels": 5
+      "channels": 5,
+      "channelNames": [
+        "White",
+        "Amber",
+        "Dimmer",
+        "Strobe / Speed / Sensitivity",
+        "Effect"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      230,
+      270,
+      110
+    ],
+    "weight": 3,
+    "power": 24,
+    "dmxConnector": "3-pin",
+    "powerConnectors": [
+      "IEC C13 out"
+    ],
+    "bulb": {
+      "type": "5× 5W BCL LED (White+Amber)"
+    },
+    "lens": {
+      "degrees": [
+        20,
+        20
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://www.steinigke.de/download/51915390-Manual-80943-1.300-eurolite-led-sls-5-bcl-5x5w-floor-de_en.pdf"
+    ],
+    "productPage": [
+      "https://www.steinigke.de/en/mpn51915390-eurolite-led-sls-5-bcl-5x5w-floor.html"
+    ]
+  },
   "source": "ofl"
 }

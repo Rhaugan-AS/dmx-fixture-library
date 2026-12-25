@@ -5,8 +5,22 @@
   "modes": [
     {
       "name": "Generic",
-      "channels": 2
+      "channels": 2,
+      "channelNames": [
+        "Blower Speed",
+        "Haze Volume"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      267,
+      350,
+      285
+    ],
+    "weight": 8.5,
+    "power": 533,
+    "dmxConnector": "3-pin"
+  },
   "source": "qlcplus"
 }

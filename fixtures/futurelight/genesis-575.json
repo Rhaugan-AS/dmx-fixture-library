@@ -5,8 +5,34 @@
   "modes": [
     {
       "name": "8 Channel DMX",
-      "channels": 8
+      "channels": 8,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Colours",
+        "Gobowheel 1",
+        "Rotation",
+        "Gobowheel 2",
+        "Dimmer/Strobe",
+        "Special effects"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      280,
+      700,
+      190
+    ],
+    "weight": 27,
+    "power": 750,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "HMI 575W",
+      "colorTemperature": 5600
+    },
+    "panMax": 180,
+    "tiltMax": 90
+  },
   "source": "qlcplus"
 }

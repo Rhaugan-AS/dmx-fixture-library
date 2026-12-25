@@ -5,8 +5,40 @@
   "modes": [
     {
       "name": "Default",
-      "channels": 7
+      "channels": 7,
+      "channelNames": [
+        "Color Disc",
+        "Gobo Rotation",
+        "Gobo Select",
+        "Dimmer / Stopper / Strobe",
+        "Pan",
+        "Tilt",
+        "Effects disc"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      582,
+      300,
+      238
+    ],
+    "weight": 13,
+    "power": 900,
+    "dmxConnector": "5-pin",
+    "bulb": {
+      "type": "HTI 300W",
+      "colorTemperature": 6500,
+      "lumens": 22000
+    },
+    "lens": {
+      "degrees": [
+        16,
+        16
+      ]
+    },
+    "panMax": 150,
+    "tiltMax": 110
+  },
   "source": "qlcplus"
 }

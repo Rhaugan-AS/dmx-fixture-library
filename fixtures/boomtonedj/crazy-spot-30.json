@@ -5,12 +5,62 @@
   "modes": [
     {
       "name": "8ch",
-      "channels": 8
+      "channels": 8,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Pan/Tilt Speed",
+        "Color Wheel",
+        "Gobo Wheel",
+        "Dimmer",
+        "Shutter",
+        "Function"
+      ]
     },
     {
       "name": "10ch",
-      "channels": 10
+      "channels": 10,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt Speed",
+        "Color Wheel",
+        "Gobo Wheel",
+        "Dimmer",
+        "Shutter",
+        "Function"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      265,
+      300,
+      210
+    ],
+    "weight": 2.95,
+    "power": 50,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "30W Cree LED"
+    },
+    "lens": {
+      "degrees": [
+        15,
+        15
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://static.boomtonedj.com/pdf/manual/49/49502_manuelboomtonedjcrazyspot30.pdf"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=UAhS61D0V94",
+      "https://www.youtube.com/watch?v=7Cle6ROY1UQ"
+    ]
+  },
   "source": "ofl"
 }

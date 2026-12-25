@@ -5,24 +5,143 @@
   "modes": [
     {
       "name": "4ch",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Amber"
+      ]
     },
     {
       "name": "6ch",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "Strobe"
+      ]
     },
     {
       "name": "10ch",
-      "channels": 10
+      "channels": 10,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "Strobe",
+        "Color Macros + White Balance",
+        "Auto Programs",
+        "Program Speed",
+        "Dimmer Curve"
+      ]
     },
     {
       "name": "24ch",
-      "channels": 24
+      "channels": 24,
+      "channelNames": [
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "Amber 1",
+        "Red 2",
+        "Green 2",
+        "Blue 2",
+        "Amber 2",
+        "Red 3",
+        "Green 3",
+        "Blue 3",
+        "Amber 3",
+        "Red 4",
+        "Green 4",
+        "Blue 4",
+        "Amber 4",
+        "Red 5",
+        "Green 5",
+        "Blue 5",
+        "Amber 5",
+        "Red 6",
+        "Green 6",
+        "Blue 6",
+        "Amber 6"
+      ]
     },
     {
       "name": "28ch",
-      "channels": 28
+      "channels": 28,
+      "channelNames": [
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "Amber 1",
+        "Red 2",
+        "Green 2",
+        "Blue 2",
+        "Amber 2",
+        "Red 3",
+        "Green 3",
+        "Blue 3",
+        "Amber 3",
+        "Red 4",
+        "Green 4",
+        "Blue 4",
+        "Amber 4",
+        "Red 5",
+        "Green 5",
+        "Blue 5",
+        "Amber 5",
+        "Red 6",
+        "Green 6",
+        "Blue 6",
+        "Amber 6",
+        "Auto Programs",
+        "Program Speed",
+        "Dimmer",
+        "Strobe"
+      ]
     }
+  ],
+  "physical": {
+    "dimensions": [
+      494.5,
+      82,
+      154
+    ],
+    "weight": 2.3,
+    "power": 96,
+    "dmxConnector": "3-pin and 5-pin",
+    "powerConnectors": [
+      "powerCON in/out"
+    ],
+    "bulb": {
+      "type": "6x 5W Quad LEDs",
+      "lumens": 674
+    },
+    "lens": {
+      "degrees": [
+        17,
+        17
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://chauvetprofessional.com/wp-content/uploads/2015/07/COLORDash_Batten-Quad_6_UM_Rev7_WO.pdf"
+    ],
+    "productPage": [
+      "https://chauvetprofessional.com/product/colordash-batten-quad-6/"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=vZglF_D2c24"
+    ]
+  },
+  "images": [
+    "https://chauvetprofessional.com/wp-content/uploads/2025/10/COLORdash-Batten-Quad-6-FRONT-FEAT.png"
   ],
   "source": "ofl"
 }

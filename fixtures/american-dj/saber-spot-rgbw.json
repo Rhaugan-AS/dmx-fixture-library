@@ -5,52 +5,193 @@
   "modes": [
     {
       "name": "hsi",
-      "channels": 3
+      "channels": 3,
+      "channelNames": [
+        "Hue",
+        "Saturation",
+        "Intensity"
+      ]
     },
     {
       "name": "rgbw",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White"
+      ]
     },
     {
       "name": "hsi-curve",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "Hue",
+        "Saturation",
+        "Intensity",
+        "Dimmer Curve"
+      ]
     },
     {
       "name": "rgbwd",
-      "channels": 5
+      "channels": 5,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Dimmer"
+      ]
     },
     {
       "name": "rgbw-strb",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "Shutter / Strobe",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Dimmer"
+      ]
     },
     {
       "name": "rgbwd-fine",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Dimmer",
+        "Dimmer fine"
+      ]
     },
     {
       "name": "rgbwd-fine-strb",
-      "channels": 7
+      "channels": 7,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Shutter / Strobe",
+        "Dimmer",
+        "Dimmer fine"
+      ]
     },
     {
       "name": "8ch",
-      "channels": 8
+      "channels": 8,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Shutter / Strobe",
+        "Dimmer",
+        "Dimmer fine",
+        "Dimmer Curve"
+      ]
     },
     {
       "name": "rgbw-fine",
-      "channels": 8
+      "channels": 8,
+      "channelNames": [
+        "Red",
+        "Red fine",
+        "Green",
+        "Green fine",
+        "Blue",
+        "Blue fine",
+        "White",
+        "White fine"
+      ]
     },
     {
       "name": "hsi-prg",
-      "channels": 9
+      "channels": 9,
+      "channelNames": [
+        "Shutter / Strobe",
+        "Hue",
+        "Saturation",
+        "Intensity",
+        "Color Macros",
+        "Auto Programs",
+        "Program Speed",
+        "Program Fade",
+        "Dimmer Curve"
+      ]
     },
     {
       "name": "rgbw-prg",
-      "channels": 11
+      "channels": 11,
+      "channelNames": [
+        "Shutter / Strobe",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Dimmer",
+        "Color Macros",
+        "Auto Programs",
+        "Program Speed",
+        "Program Fade",
+        "Dimmer Curve"
+      ]
     },
     {
       "name": "rgbw-prg-fine",
-      "channels": 12
+      "channels": 12,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Color Macros",
+        "Shutter / Strobe",
+        "Dimmer",
+        "Dimmer fine",
+        "Auto Programs",
+        "Program Speed",
+        "Program Fade",
+        "Dimmer Curve"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      170,
+      135,
+      215
+    ],
+    "weight": 1.2,
+    "power": 14,
+    "dmxConnector": "3-pin",
+    "powerConnectors": [
+      "powerCON in/out"
+    ],
+    "bulb": {
+      "type": "15W RGBW LED"
+    },
+    "lens": {
+      "degrees": [
+        4,
+        45
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://cdb.s3.amazonaws.com/ItemRelatedFiles/10530/Saber%20Spot%20RGBW%20-%20User%20Manual.pdf"
+    ],
+    "productPage": [
+      "https://www.adj.com/products/saber-spot-rgbw"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=lkNhECfzFqo",
+      "https://www.youtube.com/watch?v=j3cX955wyfs"
+    ]
+  },
   "source": "ofl"
 }

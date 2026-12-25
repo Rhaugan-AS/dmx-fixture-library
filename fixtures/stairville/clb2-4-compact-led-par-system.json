@@ -5,28 +5,98 @@
   "modes": [
     {
       "name": "14 Channel",
-      "channels": 14
+      "channels": 14,
+      "channelNames": [
+        "Dimmer",
+        "Red Spot 1",
+        "Green Spot 1",
+        "Blue Spot 1",
+        "Red Spot 2",
+        "Green Spot 2",
+        "Blue Spot 2",
+        "Red Spot 3",
+        "Green Spot 3",
+        "Blue Spot 3",
+        "Red Spot 4",
+        "Green Spot 4",
+        "Blue Spot 4",
+        "Strobe"
+      ]
     },
     {
       "name": "3 Channel",
-      "channels": 3
+      "channels": 3,
+      "channelNames": [
+        "Master Red",
+        "Master Green",
+        "Master Blue"
+      ]
     },
     {
       "name": "4 Channel",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "Dimmer",
+        "Master Red",
+        "Master Green",
+        "Master Blue"
+      ]
     },
     {
       "name": "8 Channel",
-      "channels": 8
+      "channels": 8,
+      "channelNames": [
+        "Dimmer",
+        "Red Spot 1-2",
+        "Green Spot 1-2",
+        "Blue Spot 1-2",
+        "Red Spot 3-4",
+        "Green Spot 3-4",
+        "Blue Spot 3-4",
+        "Strobe"
+      ]
     },
     {
       "name": "2 Channel",
-      "channels": 2
+      "channels": 2,
+      "channelNames": [
+        "Preprogrammed automatic Shows",
+        "Fixed colors"
+      ]
     },
     {
       "name": "7 Channel",
-      "channels": 7
+      "channels": 7,
+      "channelNames": [
+        "Dimmer",
+        "Master Red",
+        "Master Green",
+        "Master Blue",
+        "Preprogrammed automatic Shows",
+        "Speed/Sensitivity",
+        "Strobe"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      1007,
+      305,
+      63
+    ],
+    "weight": 5.6,
+    "power": 50,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "lumens": 1364
+    },
+    "lens": {
+      "degrees": [
+        30,
+        30
+      ]
+    }
+  },
   "source": "qlcplus"
 }

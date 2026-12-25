@@ -5,16 +5,46 @@
   "modes": [
     {
       "name": "C & B",
-      "channels": 2
+      "channels": 2,
+      "channelNames": [
+        "Colour",
+        "Dimmer"
+      ]
     },
     {
       "name": "RGB & B",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Dimmer"
+      ]
     },
     {
       "name": "RGB & B & F",
-      "channels": 5
+      "channels": 5,
+      "channelNames": [
+        "Mode",
+        "Dimmer",
+        "Fade",
+        "Flash",
+        "Strobe"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      420,
+      366,
+      255
+    ],
+    "weight": 5.7,
+    "power": 63,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    }
+  },
   "source": "qlcplus"
 }

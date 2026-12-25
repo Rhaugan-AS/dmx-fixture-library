@@ -5,8 +5,41 @@
   "modes": [
     {
       "name": "7ch",
-      "channels": 7
+      "channels": 7,
+      "channelNames": [
+        "Master dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Program",
+        "Strobe"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      260,
+      280,
+      130
+    ],
+    "weight": 0.4,
+    "power": 162,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    }
+  },
+  "links": {
+    "manual": [
+      "https://web.archive.org/web/20220928033751/https://www.shehds.com/u_file/1908/file/4109b920cd.pdf"
+    ],
+    "productPage": [
+      "https://shehds.com/products/fast-shipping-led-54x3w-rgbw-led-flat-par-rgbw-color-mixing-dj-wash-light-stage-uplighting-ktv-disco-dj-dmx512"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=Pv0_x9BYBug"
+    ]
+  },
   "source": "ofl"
 }

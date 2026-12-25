@@ -5,8 +5,58 @@
   "modes": [
     {
       "name": "Default",
-      "channels": 15
+      "channels": 15,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Pan fine",
+        "Tilt fine",
+        "Pan/Tilt Speed",
+        "Strobe",
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "RGB Color Change",
+        "Functions",
+        "Pan/Tilt Reversion",
+        "Zoom"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      350,
+      400,
+      260
+    ],
+    "weight": 9,
+    "power": 400,
+    "dmxConnector": "3-pin",
+    "powerConnectors": [
+      "powerCON in"
+    ],
+    "bulb": {
+      "type": "36x 10W RGBW LED",
+      "lumens": 451.53
+    },
+    "lens": {
+      "degrees": [
+        15,
+        60
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://manual-hub.com/manuals/afx-lmh460z-01-pdf-manual/"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=Y6BBSuRVWwQ",
+      "https://www.youtube.com/watch?v=vEnjSQS7QY0",
+      "https://www.youtube.com/watch?v=-POl9ZfaeQs"
+    ]
+  },
   "source": "ofl"
 }

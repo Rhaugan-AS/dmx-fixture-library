@@ -5,8 +5,23 @@
   "modes": [
     {
       "name": "Default",
-      "channels": 3
+      "channels": 3,
+      "channelNames": [
+        "Smoke",
+        "Fan",
+        "Program"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      345,
+      360,
+      785
+    ],
+    "weight": 24,
+    "power": 2000,
+    "dmxConnector": "3-pin"
+  },
   "source": "qlcplus"
 }

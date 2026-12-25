@@ -5,12 +5,86 @@
   "modes": [
     {
       "name": "34 Channels (Advanced)",
-      "channels": 34
+      "channels": 34,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Pan fine",
+        "Tilt fine",
+        "Pan/Tilt speed",
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "White 1",
+        "Red 2",
+        "Green 2",
+        "Blue 2",
+        "White 2",
+        "Red 3",
+        "Green 3",
+        "Blue 3",
+        "White 3",
+        "Red 4",
+        "Green 4",
+        "Blue 4",
+        "White 4",
+        "Red 5",
+        "Green 5",
+        "Blue 5",
+        "White 5",
+        "Built-in colors",
+        "Individual LED control",
+        "Built-in programs",
+        "Built-in speed (built-in programs)",
+        "Dimmer",
+        "Shutter/Strobe 1",
+        "Zoom",
+        "Functions",
+        "Built-in Programs"
+      ]
     },
     {
       "name": "14 Channels (Basic)",
-      "channels": 14
+      "channels": 14,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Pan/Tilt speed",
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "White 1",
+        "Built-in programs",
+        "Built-in speed (built-in programs)",
+        "Dimmer",
+        "Shutter/Strobe 1",
+        "Zoom",
+        "Functions",
+        "Built-in Programs"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      303,
+      366,
+      450
+    ],
+    "weight": 14.7,
+    "power": 528,
+    "dmxConnector": "3-pin and 5-pin",
+    "bulb": {
+      "type": "LED",
+      "lumens": 36600
+    },
+    "lens": {
+      "degrees": [
+        7,
+        50
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 540
+  },
   "source": "qlcplus"
 }

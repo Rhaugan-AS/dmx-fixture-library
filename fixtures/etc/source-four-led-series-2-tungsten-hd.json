@@ -5,36 +5,164 @@
   "modes": [
     {
       "name": "Studio",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "Intensity",
+        "Color Point",
+        "Tint",
+        "No function",
+        "Strobe",
+        "Fan Control"
+      ]
     },
     {
       "name": "Direct",
-      "channels": 8
+      "channels": 8,
+      "channelNames": [
+        "Red",
+        "Red Orange",
+        "Mint",
+        "Blue",
+        "Indigo",
+        "Intensity",
+        "Strobe",
+        "Fan Control"
+      ]
     },
     {
       "name": "HSI",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "Hue",
+        "Hue fine",
+        "Saturation",
+        "Intensity",
+        "Strobe",
+        "Fan Control"
+      ]
     },
     {
       "name": "HSIC",
-      "channels": 7
+      "channels": 7,
+      "channelNames": [
+        "Hue",
+        "Hue fine",
+        "Saturation",
+        "Intensity",
+        "Strobe",
+        "Fan Control",
+        "Color Point"
+      ]
     },
     {
       "name": "RGB",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "Red Emulated",
+        "Green Emulated",
+        "Blue Emulated",
+        "No function",
+        "Strobe",
+        "Fan Control"
+      ]
     },
     {
       "name": "HSI+7",
-      "channels": 15
+      "channels": 15,
+      "channelNames": [
+        "Hue",
+        "Hue fine",
+        "Saturation",
+        "Intensity",
+        "Strobe",
+        "Fan Control",
+        "No function",
+        "Plus 7 Control",
+        "Red",
+        "Red Orange",
+        "Mint",
+        "Blue",
+        "Indigo",
+        "No function",
+        "No function"
+      ]
     },
     {
       "name": "HSIC+7",
-      "channels": 16
+      "channels": 16,
+      "channelNames": [
+        "Hue",
+        "Hue fine",
+        "Saturation",
+        "Intensity",
+        "Strobe",
+        "Fan Control",
+        "Color Point",
+        "No function",
+        "Plus 7 Control",
+        "Red",
+        "Red Orange",
+        "Mint",
+        "Blue",
+        "Indigo",
+        "No function",
+        "No function"
+      ]
     },
     {
       "name": "RGB+7",
-      "channels": 15
+      "channels": 15,
+      "channelNames": [
+        "Red Emulated",
+        "Green Emulated",
+        "Blue Emulated",
+        "No function",
+        "Strobe",
+        "Fan Control",
+        "No function",
+        "Plus 7 Control",
+        "Red",
+        "No function",
+        "Mint",
+        "Blue",
+        "Indigo",
+        "No function",
+        "No function"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      338,
+      615,
+      631
+    ],
+    "weight": 8.3,
+    "power": 208,
+    "dmxConnector": "5-pin",
+    "bulb": {
+      "type": "60× 5-color Lumileds LUXEON® Rebel LED",
+      "lumens": 11512
+    },
+    "lens": {
+      "degrees": [
+        5,
+        90
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://www.etcconnect.com/WorkArea/DownloadAsset.aspx?id=10737483869",
+      "https://www.etcconnect.com/WorkArea/DownloadAsset.aspx?id=10737501163"
+    ],
+    "productPage": [
+      "https://www.etcconnect.com/Products/Lighting-Fixtures/Source-Four-LED-Series-2/Features.aspx"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=FXQDFq9jxI0",
+      "https://www.youtube.com/watch?v=oEjG8XLzuvs"
+    ]
+  },
   "source": "ofl"
 }

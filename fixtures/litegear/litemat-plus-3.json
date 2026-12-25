@@ -5,20 +5,71 @@
   "modes": [
     {
       "name": "1x8bit",
-      "channels": 2
+      "channels": 2,
+      "channelNames": [
+        "Dimmer",
+        "Color Temperature"
+      ]
     },
     {
       "name": "1x16bit",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer fine",
+        "Color Temperature",
+        "Color Temperature fine"
+      ]
     },
     {
       "name": "2x8bit",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "Dimmer",
+        "Color Temperature",
+        "Dimmer 2",
+        "Color Temperature 2"
+      ]
     },
     {
       "name": "2x16bit",
-      "channels": 8
+      "channels": 8,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer fine",
+        "Color Temperature",
+        "Color Temperature fine",
+        "Dimmer 2",
+        "Dimmer 2 fine",
+        "Color Temperature 2",
+        "Color Temperature 2 fine"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      775,
+      533,
+      23
+    ],
+    "weight": 2.18,
+    "power": 150,
+    "bulb": {
+      "type": "LED",
+      "lumens": 7644
+    }
+  },
+  "links": {
+    "manual": [
+      "https://www.litegear.com/download/304/litemat-plus/10021/litemat-plus-3-data-sheet.pdf",
+      "https://www.litegear.com/download/340/litedimmer-plus-duo/3042/litedimmer-plus-dc200-ac400-user-guide-2.pdf"
+    ],
+    "productPage": [
+      "https://www.litegear.com/litemat-3-2/"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=uE4WXRj5IhE"
+    ]
+  },
   "source": "ofl"
 }

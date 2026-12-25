@@ -5,12 +5,55 @@
   "modes": [
     {
       "name": "8 Channel",
-      "channels": 8
+      "channels": 8,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Colors",
+        "Gobo Wheel",
+        "Shutter",
+        "Pan/Tilt Speed",
+        "Function",
+        "Dimmer"
+      ]
     },
     {
       "name": "10 Channel",
-      "channels": 10
+      "channels": 10,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Colors",
+        "Gobo Wheel",
+        "Shutter",
+        "Pan/Tilt Speed",
+        "Function",
+        "Dimmer"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      159,
+      265,
+      147
+    ],
+    "weight": 3,
+    "power": 41,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        13,
+        13
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 230
+  },
   "source": "qlcplus"
 }

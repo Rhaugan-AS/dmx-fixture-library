@@ -5,28 +5,74 @@
   "modes": [
     {
       "name": "1 Channel",
-      "channels": 1
+      "channels": 1,
+      "channelNames": [
+        "Intensity"
+      ]
     },
     {
       "name": "2 Channel",
-      "channels": 2
+      "channels": 2,
+      "channelNames": [
+        "Warm White",
+        "Cold White"
+      ]
     },
     {
       "name": "3 Channel",
-      "channels": 3
+      "channels": 3,
+      "channelNames": [
+        "Intensity",
+        "Warm White",
+        "Cold White"
+      ]
     },
     {
       "name": "4 Channel",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "Intensity",
+        "Warm White",
+        "Cold White",
+        "Strobe"
+      ]
     },
     {
       "name": "5 Channel",
-      "channels": 5
+      "channels": 5,
+      "channelNames": [
+        "Warm White",
+        "Warm White fine",
+        "Cold White",
+        "Cold Warm fine",
+        "Strobe"
+      ]
     },
     {
       "name": "4 Channel 2",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "Warm White",
+        "Warm White fine",
+        "Cold White",
+        "Cold Warm fine"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      1004,
+      62,
+      35
+    ],
+    "weight": 1.9,
+    "power": 55,
+    "dmxConnector": "5-pin",
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 4500,
+      "lumens": 5600
+    }
+  },
   "source": "qlcplus"
 }

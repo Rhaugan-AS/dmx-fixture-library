@@ -5,8 +5,47 @@
   "modes": [
     {
       "name": "22 Channel",
-      "channels": 22
+      "channels": 22,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Pan Fine",
+        "Tilt Fine",
+        "Lamp, Reset",
+        "Shutter",
+        "Dimmer",
+        "Iris",
+        "Focus",
+        "Gobo Wheel 1",
+        "Not used 1",
+        "Gobo Wheel 2",
+        "Gobo Positioning",
+        "Colour Wheel",
+        "Colour Effect Wheel",
+        "Not used 2",
+        "Prism 1",
+        "Prisma Positioning",
+        "Not used 3",
+        "Pan/Tilt Speed",
+        "Effect Speed",
+        "Black Out"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      390,
+      560,
+      320
+    ],
+    "weight": 21,
+    "power": 480,
+    "dmxConnector": "5-pin",
+    "bulb": {
+      "type": "OSRAM Baby-SharXS HTI 250W/D5/80"
+    },
+    "panMax": 430,
+    "tiltMax": 270
+  },
   "source": "qlcplus"
 }

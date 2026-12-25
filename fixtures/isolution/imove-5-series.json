@@ -5,12 +5,43 @@
   "modes": [
     {
       "name": "iMove 5S",
-      "channels": 5
+      "channels": 5,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Shutter / Shake",
+        "Gobo",
+        "Colour"
+      ]
     },
     {
       "name": "iMove 5W",
-      "channels": 7
+      "channels": 7,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Shutter / Shake",
+        "Colour",
+        "No function",
+        "No function2",
+        "Dimmer"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      290,
+      380,
+      330
+    ],
+    "weight": 12,
+    "power": 250,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "ELC 24V 250W"
+    },
+    "panMax": 540,
+    "tiltMax": 270
+  },
   "source": "qlcplus"
 }

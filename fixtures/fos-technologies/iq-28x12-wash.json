@@ -5,12 +5,90 @@
   "modes": [
     {
       "name": "19 Channel",
-      "channels": 19
+      "channels": 19,
+      "channelNames": [
+        "Dimmer",
+        "Shutter",
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Speed Pan/Tilt",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Focus",
+        "Macro Color",
+        "CTO",
+        "Macro Run",
+        "Macro Speed",
+        "Dynamic Rotate",
+        "DynRot. Speed",
+        "Special"
+      ]
     },
     {
       "name": "35 Channel",
-      "channels": 35
+      "channels": 35,
+      "channelNames": [
+        "Dimmer",
+        "Shutter",
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Speed Pan/Tilt",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Focus",
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "White 1",
+        "Red 2",
+        "Green 2",
+        "Blue 2",
+        "White 2",
+        "Red 3",
+        "Green 3",
+        "Blue 3",
+        "White 3",
+        "Red 4",
+        "Green 4",
+        "Blue 4",
+        "White 4",
+        "Macro Color",
+        "CTO",
+        "Macro Run",
+        "Macro Speed",
+        "Dynamic Rotate",
+        "DynRot. Speed",
+        "Special"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      315,
+      355,
+      177
+    ],
+    "weight": 6.84,
+    "power": 215,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 8000,
+      "lumens": 600
+    },
+    "lens": {
+      "name": "PC"
+    },
+    "panMax": 540,
+    "tiltMax": 270
+  },
   "source": "qlcplus"
 }

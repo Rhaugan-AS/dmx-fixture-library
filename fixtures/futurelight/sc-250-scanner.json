@@ -5,8 +5,43 @@
   "modes": [
     {
       "name": "6ch",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Color Wheel",
+        "Gobo Wheel",
+        "Gobo Indexing / Rotation",
+        "Shutter / Strobe"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      280,
+      160,
+      470
+    ],
+    "weight": 11.1,
+    "power": 250,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "HIT 150 W"
+    },
+    "lens": {
+      "degrees": [
+        19,
+        19
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://www.manualslib.de/manual/317298/Futurelight-Sc-250.html"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=OkrkEscJLDI"
+    ]
+  },
   "source": "ofl"
 }

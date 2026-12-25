@@ -5,16 +5,69 @@
   "modes": [
     {
       "name": "Standard 10",
-      "channels": 10
+      "channels": 10,
+      "channelNames": [
+        "Dimmer",
+        "Shutter",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Macro Color",
+        "Color Temp",
+        "Macro RUN",
+        "Macro Speed"
+      ]
     },
     {
       "name": "Standard 18",
-      "channels": 18
+      "channels": 18,
+      "channelNames": [
+        "Dimmer",
+        "Shutter",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Red1",
+        "Green1",
+        "Blue1",
+        "White1",
+        "Red2",
+        "Green2",
+        "Blue2",
+        "White2",
+        "Macro Color",
+        "Color Temp",
+        "Macro RUN",
+        "Macro Speed"
+      ]
     },
     {
       "name": "RGBW Cells",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      265,
+      214,
+      200
+    ],
+    "weight": 2.83,
+    "power": 160,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 2800,
+      "lumens": 600
+    }
+  },
   "source": "qlcplus"
 }

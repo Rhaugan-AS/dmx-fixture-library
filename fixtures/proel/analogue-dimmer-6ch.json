@@ -5,12 +5,33 @@
   "modes": [
     {
       "name": "6Ch Mode",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "Ch1 Dimmer",
+        "Ch2 Dimmer",
+        "Ch3 Dimmer",
+        "Ch4 Dimmer",
+        "Ch5 Dimmer",
+        "Ch6 Dimmer"
+      ]
     },
     {
       "name": "1Ch Group Mode",
-      "channels": 1
+      "channels": 1,
+      "channelNames": [
+        "Ch1 Dimmer"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      482,
+      85,
+      370
+    ],
+    "weight": 7.1,
+    "power": 1000,
+    "dmxConnector": "3-pin"
+  },
   "source": "qlcplus"
 }

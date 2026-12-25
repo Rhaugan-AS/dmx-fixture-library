@@ -5,12 +5,56 @@
   "modes": [
     {
       "name": "Normal",
-      "channels": 7
+      "channels": 7,
+      "channelNames": [
+        "Shutter, strobe",
+        "Dimmer",
+        "Colour",
+        "Gobo",
+        "Gobo rotation",
+        "Pan",
+        "Tilt"
+      ]
     },
     {
       "name": "Extended",
-      "channels": 11
+      "channels": 11,
+      "channelNames": [
+        "Shutter, strobe",
+        "Dimmer",
+        "Colour",
+        "Gobo",
+        "Gobo rotation",
+        "Pan",
+        "Tilt",
+        "Macro 1",
+        "Macro 2",
+        "Movement speed",
+        "Effects speed"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      172,
+      525,
+      203
+    ],
+    "weight": 13,
+    "power": 278,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "HTI 250W",
+      "colorTemperature": 3200
+    },
+    "lens": {
+      "degrees": [
+        18,
+        18
+      ]
+    },
+    "panMax": 198,
+    "tiltMax": 72
+  },
   "source": "qlcplus"
 }

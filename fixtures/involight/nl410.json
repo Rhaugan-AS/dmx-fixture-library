@@ -5,12 +5,38 @@
   "modes": [
     {
       "name": "4 Channel",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "LED Programs",
+        "Strobe",
+        "Motor running speed",
+        "Motor retention time"
+      ]
     },
     {
       "name": "5 Channel",
-      "channels": 5
+      "channels": 5,
+      "channelNames": [
+        "Programs",
+        "Program Speed",
+        "Strobe",
+        "Motor running speed",
+        "Motor retention time"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      325,
+      110,
+      250
+    ],
+    "weight": 3,
+    "power": 40,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    }
+  },
   "source": "qlcplus"
 }

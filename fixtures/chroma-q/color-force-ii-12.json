@@ -5,248 +5,1046 @@
   "modes": [
     {
       "name": "Look",
-      "channels": 1
+      "channels": 1,
+      "channelNames": [
+        "Look Select"
+      ]
     },
     {
       "name": "x4RGB",
-      "channels": 3
+      "channels": 3,
+      "channelNames": [
+        "Red Master",
+        "Green Master",
+        "Blue Master"
+      ]
     },
     {
       "name": "x2RGB",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "Red 1/2",
+        "Green 1/2",
+        "Blue 1/2",
+        "Red 2/2",
+        "Green 2/2",
+        "Blue 2/2"
+      ]
     },
     {
       "name": "x1RGB",
-      "channels": 12
+      "channels": 12,
+      "channelNames": [
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "Red 2",
+        "Green 2",
+        "Blue 2",
+        "Red 3",
+        "Green 3",
+        "Blue 3",
+        "Red 4",
+        "Green 4",
+        "Blue 4"
+      ]
     },
     {
       "name": "Od/EvRGB",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "Red Odd",
+        "Green Odd",
+        "Blue Odd",
+        "Red Even",
+        "Green Even",
+        "Blue Even"
+      ]
     },
     {
       "name": "x4RGBA",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "Red Master",
+        "Green Master",
+        "Blue Master",
+        "Amber Master"
+      ]
     },
     {
       "name": "x2RGBA",
-      "channels": 8
+      "channels": 8,
+      "channelNames": [
+        "Red 1/2",
+        "Green 1/2",
+        "Blue 1/2",
+        "Amber 1/2",
+        "Red 2/2",
+        "Green 2/2",
+        "Blue 2/2",
+        "Amber 2/2"
+      ]
     },
     {
       "name": "x1RGBA",
-      "channels": 16
+      "channels": 16,
+      "channelNames": [
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "Amber 1",
+        "Red 2",
+        "Green 2",
+        "Blue 2",
+        "Amber 2",
+        "Red 3",
+        "Green 3",
+        "Blue 3",
+        "Amber 3",
+        "Red 4",
+        "Green 4",
+        "Blue 4",
+        "Amber 4"
+      ]
     },
     {
       "name": "Od/EvRGBA",
-      "channels": 8
+      "channels": 8,
+      "channelNames": [
+        "Red Odd",
+        "Green Odd",
+        "Blue Odd",
+        "Amber Odd",
+        "Red Even",
+        "Green Even",
+        "Blue Even",
+        "Amber Even"
+      ]
     },
     {
       "name": "x4HSI",
-      "channels": 3
+      "channels": 3,
+      "channelNames": [
+        "Hue Master",
+        "Saturation Master",
+        "Intensity Master"
+      ]
     },
     {
       "name": "x2HSI",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "Hue 1/2",
+        "Saturation 1/2",
+        "Intensity 1/2",
+        "Hue 2/2",
+        "Saturation 2/2",
+        "Intensity 2/2"
+      ]
     },
     {
       "name": "x1HSI",
-      "channels": 12
+      "channels": 12,
+      "channelNames": [
+        "Hue 1",
+        "Saturation 1",
+        "Intensity 1",
+        "Hue 2",
+        "Saturation 2",
+        "Intensity 2",
+        "Hue 3",
+        "Saturation 3",
+        "Intensity 3",
+        "Hue 4",
+        "Saturation 4",
+        "Intensity 4"
+      ]
     },
     {
       "name": "Od/EvHSI",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "Hue Odd",
+        "Saturation Odd",
+        "Intensity Odd",
+        "Hue Even",
+        "Saturation Even",
+        "Intensity Even"
+      ]
     },
     {
       "name": "x4RGBStrb",
-      "channels": 5
+      "channels": 5,
+      "channelNames": [
+        "Strobe Frequency",
+        "Strobe Duration",
+        "Red Master",
+        "Green Master",
+        "Blue Master"
+      ]
     },
     {
       "name": "x2RGBStrb",
-      "channels": 8
+      "channels": 8,
+      "channelNames": [
+        "Strobe Frequency",
+        "Strobe Duration",
+        "Red 1/2",
+        "Green 1/2",
+        "Blue 1/2",
+        "Red 2/2",
+        "Green 2/2",
+        "Blue 2/2"
+      ]
     },
     {
       "name": "x1RGBStrb",
-      "channels": 14
+      "channels": 14,
+      "channelNames": [
+        "Strobe Frequency",
+        "Strobe Duration",
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "Red 2",
+        "Green 2",
+        "Blue 2",
+        "Red 3",
+        "Green 3",
+        "Blue 3",
+        "Red 4",
+        "Green 4",
+        "Blue 4"
+      ]
     },
     {
       "name": "Od/EvRGBStrb",
-      "channels": 8
+      "channels": 8,
+      "channelNames": [
+        "Strobe Frequency",
+        "Strobe Duration",
+        "Red Odd",
+        "Green Odd",
+        "Blue Odd",
+        "Red Even",
+        "Green Even",
+        "Blue Even"
+      ]
     },
     {
       "name": "x4RGBAStrb",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "Strobe Frequency",
+        "Strobe Duration",
+        "Red Master",
+        "Green Master",
+        "Blue Master",
+        "Amber Master"
+      ]
     },
     {
       "name": "x2RGBAStrb",
-      "channels": 10
+      "channels": 10,
+      "channelNames": [
+        "Strobe Frequency",
+        "Strobe Duration",
+        "Red 1/2",
+        "Green 1/2",
+        "Blue 1/2",
+        "Amber 1/2",
+        "Red 2/2",
+        "Green 2/2",
+        "Blue 2/2",
+        "Amber 2/2"
+      ]
     },
     {
       "name": "x1RGBAStrb",
-      "channels": 18
+      "channels": 18,
+      "channelNames": [
+        "Strobe Frequency",
+        "Strobe Duration",
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "Amber 1",
+        "Red 2",
+        "Green 2",
+        "Blue 2",
+        "Amber 2",
+        "Red 3",
+        "Green 3",
+        "Blue 3",
+        "Amber 3",
+        "Red 4",
+        "Green 4",
+        "Blue 4",
+        "Amber 4"
+      ]
     },
     {
       "name": "Od/EvRGBAStrb",
-      "channels": 10
+      "channels": 10,
+      "channelNames": [
+        "Strobe Frequency",
+        "Strobe Duration",
+        "Red Odd",
+        "Green Odd",
+        "Blue Odd",
+        "Amber Odd",
+        "Red Even",
+        "Green Even",
+        "Blue Even",
+        "Amber Even"
+      ]
     },
     {
       "name": "x4HSIStrb",
-      "channels": 5
+      "channels": 5,
+      "channelNames": [
+        "Strobe Frequency",
+        "Strobe Duration",
+        "Hue Master",
+        "Saturation Master",
+        "Intensity Master"
+      ]
     },
     {
       "name": "x2HSIStrb",
-      "channels": 8
+      "channels": 8,
+      "channelNames": [
+        "Strobe Frequency",
+        "Strobe Duration",
+        "Hue 1/2",
+        "Saturation 1/2",
+        "Intensity 1/2",
+        "Hue 2/2",
+        "Saturation 2/2",
+        "Intensity 2/2"
+      ]
     },
     {
       "name": "x1HSIStrb",
-      "channels": 14
+      "channels": 14,
+      "channelNames": [
+        "Strobe Frequency",
+        "Strobe Duration",
+        "Hue 1",
+        "Saturation 1",
+        "Intensity 1",
+        "Hue 2",
+        "Saturation 2",
+        "Intensity 2",
+        "Hue 3",
+        "Saturation 3",
+        "Intensity 3",
+        "Hue 4",
+        "Saturation 4",
+        "Intensity 4"
+      ]
     },
     {
       "name": "Od/EvHSIStrb",
-      "channels": 8
+      "channels": 8,
+      "channelNames": [
+        "Strobe Frequency",
+        "Strobe Duration",
+        "Hue Odd",
+        "Saturation Odd",
+        "Intensity Odd",
+        "Hue Even",
+        "Saturation Even",
+        "Intensity Even"
+      ]
     },
     {
       "name": "x4RGBRandom",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "Strobe Frequency",
+        "Strobe Duration",
+        "Strobe Density",
+        "Red Master",
+        "Green Master",
+        "Blue Master"
+      ]
     },
     {
       "name": "x2RGBRandom",
-      "channels": 9
+      "channels": 9,
+      "channelNames": [
+        "Strobe Frequency",
+        "Strobe Duration",
+        "Strobe Density",
+        "Red 1/2",
+        "Green 1/2",
+        "Blue 1/2",
+        "Red 2/2",
+        "Green 2/2",
+        "Blue 2/2"
+      ]
     },
     {
       "name": "x1RGBRandom",
-      "channels": 15
+      "channels": 15,
+      "channelNames": [
+        "Strobe Frequency",
+        "Strobe Duration",
+        "Strobe Density",
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "Red 2",
+        "Green 2",
+        "Blue 2",
+        "Red 3",
+        "Green 3",
+        "Blue 3",
+        "Red 4",
+        "Green 4",
+        "Blue 4"
+      ]
     },
     {
       "name": "Od/EvRGBRandom",
-      "channels": 9
+      "channels": 9,
+      "channelNames": [
+        "Strobe Frequency",
+        "Strobe Duration",
+        "Strobe Density",
+        "Red Odd",
+        "Green Odd",
+        "Blue Odd",
+        "Red Even",
+        "Green Even",
+        "Blue Even"
+      ]
     },
     {
       "name": "x4RGBARandom",
-      "channels": 7
+      "channels": 7,
+      "channelNames": [
+        "Strobe Frequency",
+        "Strobe Duration",
+        "Strobe Density",
+        "Red Master",
+        "Green Master",
+        "Blue Master",
+        "Amber Master"
+      ]
     },
     {
       "name": "x2RGBARandom",
-      "channels": 11
+      "channels": 11,
+      "channelNames": [
+        "Strobe Frequency",
+        "Strobe Duration",
+        "Strobe Density",
+        "Red 1/2",
+        "Green 1/2",
+        "Blue 1/2",
+        "Amber 1/2",
+        "Red 2/2",
+        "Green 2/2",
+        "Blue 2/2",
+        "Amber 2/2"
+      ]
     },
     {
       "name": "x1RGBARandom",
-      "channels": 19
+      "channels": 19,
+      "channelNames": [
+        "Strobe Frequency",
+        "Strobe Duration",
+        "Strobe Density",
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "Amber 1",
+        "Red 2",
+        "Green 2",
+        "Blue 2",
+        "Amber 2",
+        "Red 3",
+        "Green 3",
+        "Blue 3",
+        "Amber 3",
+        "Red 4",
+        "Green 4",
+        "Blue 4",
+        "Amber 4"
+      ]
     },
     {
       "name": "Od/EvRGBARandom",
-      "channels": 11
+      "channels": 11,
+      "channelNames": [
+        "Strobe Frequency",
+        "Strobe Duration",
+        "Strobe Density",
+        "Red Odd",
+        "Green Odd",
+        "Blue Odd",
+        "Amber Odd",
+        "Red Even",
+        "Green Even",
+        "Blue Even",
+        "Amber Even"
+      ]
     },
     {
       "name": "x4HSIRandom",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "Strobe Frequency",
+        "Strobe Duration",
+        "Strobe Density",
+        "Hue Master",
+        "Saturation Master",
+        "Intensity Master"
+      ]
     },
     {
       "name": "x2HSIRandom",
-      "channels": 9
+      "channels": 9,
+      "channelNames": [
+        "Strobe Frequency",
+        "Strobe Duration",
+        "Strobe Density",
+        "Hue 1/2",
+        "Saturation 1/2",
+        "Intensity 1/2",
+        "Hue 2/2",
+        "Saturation 2/2",
+        "Intensity 2/2"
+      ]
     },
     {
       "name": "x1HSIRandom",
-      "channels": 15
+      "channels": 15,
+      "channelNames": [
+        "Strobe Frequency",
+        "Strobe Duration",
+        "Strobe Density",
+        "Hue 1",
+        "Saturation 1",
+        "Intensity 1",
+        "Hue 2",
+        "Saturation 2",
+        "Intensity 2",
+        "Hue 3",
+        "Saturation 3",
+        "Intensity 3",
+        "Hue 4",
+        "Saturation 4",
+        "Intensity 4"
+      ]
     },
     {
       "name": "Od/EvHSIRandom",
-      "channels": 9
+      "channels": 9,
+      "channelNames": [
+        "Strobe Frequency",
+        "Strobe Duration",
+        "Strobe Density",
+        "Hue Odd",
+        "Saturation Odd",
+        "Intensity Odd",
+        "Hue Even",
+        "Saturation Even",
+        "Intensity Even"
+      ]
     },
     {
       "name": "x4RGBRandomOnTop",
-      "channels": 9
+      "channels": 9,
+      "channelNames": [
+        "Strobe Frequency",
+        "Strobe Duration",
+        "Strobe Density",
+        "Strobe Red",
+        "Strobe Green",
+        "Strobe Blue",
+        "Red Master",
+        "Green Master",
+        "Blue Master"
+      ]
     },
     {
       "name": "x2RGBRandomOnTop",
-      "channels": 12
+      "channels": 12,
+      "channelNames": [
+        "Strobe Frequency",
+        "Strobe Duration",
+        "Strobe Density",
+        "Strobe Red",
+        "Strobe Green",
+        "Strobe Blue",
+        "Red 1/2",
+        "Green 1/2",
+        "Blue 1/2",
+        "Red 2/2",
+        "Green 2/2",
+        "Blue 2/2"
+      ]
     },
     {
       "name": "x1RGBRandomOnTop",
-      "channels": 18
+      "channels": 18,
+      "channelNames": [
+        "Strobe Frequency",
+        "Strobe Duration",
+        "Strobe Density",
+        "Strobe Red",
+        "Strobe Green",
+        "Strobe Blue",
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "Red 2",
+        "Green 2",
+        "Blue 2",
+        "Red 3",
+        "Green 3",
+        "Blue 3",
+        "Red 4",
+        "Green 4",
+        "Blue 4"
+      ]
     },
     {
       "name": "Od/EvRGBRandomOnTop",
-      "channels": 12
+      "channels": 12,
+      "channelNames": [
+        "Strobe Frequency",
+        "Strobe Duration",
+        "Strobe Density",
+        "Strobe Red",
+        "Strobe Green",
+        "Strobe Blue",
+        "Red Odd",
+        "Green Odd",
+        "Blue Odd",
+        "Red Even",
+        "Green Even",
+        "Blue Even"
+      ]
     },
     {
       "name": "x4RGBARandomOnTop",
-      "channels": 7
+      "channels": 7,
+      "channelNames": [
+        "Strobe Frequency",
+        "Strobe Duration",
+        "Strobe Density",
+        "Red Master",
+        "Green Master",
+        "Blue Master",
+        "Amber Master"
+      ]
     },
     {
       "name": "x2RGBARandomOnTop",
-      "channels": 15
+      "channels": 15,
+      "channelNames": [
+        "Strobe Frequency",
+        "Strobe Duration",
+        "Strobe Density",
+        "Strobe Red",
+        "Strobe Green",
+        "Strobe Blue",
+        "Strobe Amber",
+        "Red 1/2",
+        "Green 1/2",
+        "Blue 1/2",
+        "Amber 1/2",
+        "Red 2/2",
+        "Green 2/2",
+        "Blue 2/2",
+        "Amber 2/2"
+      ]
     },
     {
       "name": "x1RGBARandomOnTop",
-      "channels": 23
+      "channels": 23,
+      "channelNames": [
+        "Strobe Frequency",
+        "Strobe Duration",
+        "Strobe Density",
+        "Strobe Red",
+        "Strobe Green",
+        "Strobe Blue",
+        "Strobe Amber",
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "Amber 1",
+        "Red 2",
+        "Green 2",
+        "Blue 2",
+        "Amber 2",
+        "Red 3",
+        "Green 3",
+        "Blue 3",
+        "Amber 3",
+        "Red 4",
+        "Green 4",
+        "Blue 4",
+        "Amber 4"
+      ]
     },
     {
       "name": "Od/EvRGBARandomOnTop",
-      "channels": 15
+      "channels": 15,
+      "channelNames": [
+        "Strobe Frequency",
+        "Strobe Duration",
+        "Strobe Density",
+        "Strobe Red",
+        "Strobe Green",
+        "Strobe Blue",
+        "Strobe Amber",
+        "Red Odd",
+        "Green Odd",
+        "Blue Odd",
+        "Amber Odd",
+        "Red Even",
+        "Green Even",
+        "Blue Even",
+        "Amber Even"
+      ]
     },
     {
       "name": "x4HSIRandomOnTop",
-      "channels": 9
+      "channels": 9,
+      "channelNames": [
+        "Strobe Frequency",
+        "Strobe Duration",
+        "Strobe Density",
+        "Strobe Hue",
+        "Strobe Saturation",
+        "Strobe Intensity",
+        "Hue Master",
+        "Saturation Master",
+        "Intensity Master"
+      ]
     },
     {
       "name": "x2HSIRandomOnTop",
-      "channels": 12
+      "channels": 12,
+      "channelNames": [
+        "Strobe Frequency",
+        "Strobe Duration",
+        "Strobe Density",
+        "Strobe Hue",
+        "Strobe Saturation",
+        "Strobe Intensity",
+        "Hue 1/2",
+        "Saturation 1/2",
+        "Intensity 1/2",
+        "Hue 2/2",
+        "Saturation 2/2",
+        "Intensity 2/2"
+      ]
     },
     {
       "name": "x1HSIRandomOnTop",
-      "channels": 18
+      "channels": 18,
+      "channelNames": [
+        "Strobe Frequency",
+        "Strobe Duration",
+        "Strobe Density",
+        "Strobe Hue",
+        "Strobe Saturation",
+        "Strobe Intensity",
+        "Hue 1",
+        "Saturation 1",
+        "Intensity 1",
+        "Hue 2",
+        "Saturation 2",
+        "Intensity 2",
+        "Hue 3",
+        "Saturation 3",
+        "Intensity 3",
+        "Hue 4",
+        "Saturation 4",
+        "Intensity 4"
+      ]
     },
     {
       "name": "Od/EvHSIRandomOnTop",
-      "channels": 12
+      "channels": 12,
+      "channelNames": [
+        "Strobe Frequency",
+        "Strobe Duration",
+        "Strobe Density",
+        "Strobe Hue",
+        "Strobe Saturation",
+        "Strobe Intensity",
+        "Hue Odd",
+        "Saturation Odd",
+        "Intensity Odd",
+        "Hue Even",
+        "Saturation Even",
+        "Intensity Even"
+      ]
     },
     {
       "name": "x4RGBOnTop",
-      "channels": 8
+      "channels": 8,
+      "channelNames": [
+        "Strobe Frequency",
+        "Strobe Duration",
+        "Strobe Red",
+        "Strobe Green",
+        "Strobe Blue",
+        "Red Master",
+        "Green Master",
+        "Blue Master"
+      ]
     },
     {
       "name": "x2RGBOnTop",
-      "channels": 11
+      "channels": 11,
+      "channelNames": [
+        "Strobe Frequency",
+        "Strobe Duration",
+        "Strobe Red",
+        "Strobe Green",
+        "Strobe Blue",
+        "Red 1/2",
+        "Green 1/2",
+        "Blue 1/2",
+        "Red 2/2",
+        "Green 2/2",
+        "Blue 2/2"
+      ]
     },
     {
       "name": "x1RGBOnTop",
-      "channels": 17
+      "channels": 17,
+      "channelNames": [
+        "Strobe Frequency",
+        "Strobe Duration",
+        "Strobe Red",
+        "Strobe Green",
+        "Strobe Blue",
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "Red 2",
+        "Green 2",
+        "Blue 2",
+        "Red 3",
+        "Green 3",
+        "Blue 3",
+        "Red 4",
+        "Green 4",
+        "Blue 4"
+      ]
     },
     {
       "name": "Od/EvRGBOnTop",
-      "channels": 11
+      "channels": 11,
+      "channelNames": [
+        "Strobe Frequency",
+        "Strobe Duration",
+        "Strobe Red",
+        "Strobe Green",
+        "Strobe Blue",
+        "Red Odd",
+        "Green Odd",
+        "Blue Odd",
+        "Red Even",
+        "Green Even",
+        "Blue Even"
+      ]
     },
     {
       "name": "x4RGBAOnTop",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "Strobe Frequency",
+        "Strobe Duration",
+        "Red Master",
+        "Green Master",
+        "Blue Master",
+        "Amber Master"
+      ]
     },
     {
       "name": "x2RGBAOnTop",
-      "channels": 14
+      "channels": 14,
+      "channelNames": [
+        "Strobe Frequency",
+        "Strobe Duration",
+        "Strobe Red",
+        "Strobe Green",
+        "Strobe Blue",
+        "Strobe Amber",
+        "Red 1/2",
+        "Green 1/2",
+        "Blue 1/2",
+        "Amber 1/2",
+        "Red 2/2",
+        "Green 2/2",
+        "Blue 2/2",
+        "Amber 2/2"
+      ]
     },
     {
       "name": "x1RGBAOnTop",
-      "channels": 22
+      "channels": 22,
+      "channelNames": [
+        "Strobe Frequency",
+        "Strobe Duration",
+        "Strobe Red",
+        "Strobe Green",
+        "Strobe Blue",
+        "Strobe Amber",
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "Amber 1",
+        "Red 2",
+        "Green 2",
+        "Blue 2",
+        "Amber 2",
+        "Red 3",
+        "Green 3",
+        "Blue 3",
+        "Amber 3",
+        "Red 4",
+        "Green 4",
+        "Blue 4",
+        "Amber 4"
+      ]
     },
     {
       "name": "Od/EvRGBAOnTop",
-      "channels": 14
+      "channels": 14,
+      "channelNames": [
+        "Strobe Frequency",
+        "Strobe Duration",
+        "Strobe Red",
+        "Strobe Green",
+        "Strobe Blue",
+        "Strobe Amber",
+        "Red Odd",
+        "Green Odd",
+        "Blue Odd",
+        "Amber Odd",
+        "Red Even",
+        "Green Even",
+        "Blue Even",
+        "Amber Even"
+      ]
     },
     {
       "name": "x4HSIOnTop",
-      "channels": 8
+      "channels": 8,
+      "channelNames": [
+        "Strobe Frequency",
+        "Strobe Duration",
+        "Strobe Hue",
+        "Strobe Saturation",
+        "Strobe Intensity",
+        "Hue Master",
+        "Saturation Master",
+        "Intensity Master"
+      ]
     },
     {
       "name": "x2HSIOnTop",
-      "channels": 11
+      "channels": 11,
+      "channelNames": [
+        "Strobe Frequency",
+        "Strobe Duration",
+        "Strobe Hue",
+        "Strobe Saturation",
+        "Strobe Intensity",
+        "Hue 1/2",
+        "Saturation 1/2",
+        "Intensity 1/2",
+        "Hue 2/2",
+        "Saturation 2/2",
+        "Intensity 2/2"
+      ]
     },
     {
       "name": "x1HSIOnTop",
-      "channels": 17
+      "channels": 17,
+      "channelNames": [
+        "Strobe Frequency",
+        "Strobe Duration",
+        "Strobe Hue",
+        "Strobe Saturation",
+        "Strobe Intensity",
+        "Hue 1",
+        "Saturation 1",
+        "Intensity 1",
+        "Hue 2",
+        "Saturation 2",
+        "Intensity 2",
+        "Hue 3",
+        "Saturation 3",
+        "Intensity 3",
+        "Hue 4",
+        "Saturation 4",
+        "Intensity 4"
+      ]
     },
     {
       "name": "Od/EvHSIOnTop",
-      "channels": 11
+      "channels": 11,
+      "channelNames": [
+        "Strobe Frequency",
+        "Strobe Duration",
+        "Strobe Hue",
+        "Strobe Saturation",
+        "Strobe Intensity",
+        "Hue Odd",
+        "Saturation Odd",
+        "Intensity Odd",
+        "Hue Even",
+        "Saturation Even",
+        "Intensity Even"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      335,
+      191,
+      165
+    ],
+    "weight": 5,
+    "power": 160,
+    "dmxConnector": "5-pin",
+    "powerConnectors": [
+      "powerCON TRUE1 in/out"
+    ],
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        22,
+        22
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://chroma-q.com/assets/uploads/product_downloads/56078f55536c193d0748200af69d480f.pdf"
+    ],
+    "productPage": [
+      "https://chroma-q.com/products/color-force-ii-12"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=z5E7URWnnmQ"
+    ]
+  },
   "source": "ofl"
 }

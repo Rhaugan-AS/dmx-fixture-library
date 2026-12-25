@@ -5,24 +5,102 @@
   "modes": [
     {
       "name": "Ch04",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "UV"
+      ]
     },
     {
       "name": "Ch05",
-      "channels": 5
+      "channels": 5,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "UV",
+        "Master Dimmer"
+      ]
     },
     {
       "name": "Ch06",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "UV",
+        "Shutter/Strobe",
+        "Master Dimmer"
+      ]
     },
     {
       "name": "Ch09",
-      "channels": 9
+      "channels": 9,
+      "channelNames": [
+        "Red",
+        "Blue",
+        "Green",
+        "UV",
+        "Shutter/Strobe",
+        "Master Dimmer",
+        "Program Selection Mode",
+        "Program Selection",
+        "Program Speed / Sound Sensitivity"
+      ]
     },
     {
       "name": "Ch10",
-      "channels": 10
+      "channels": 10,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "UV",
+        "Shutter/Strobe",
+        "Master Dimmer",
+        "Program Selection Mode",
+        "Program Selection",
+        "Program Speed / Sound Sensitivity",
+        "Dimmer Curves"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      225,
+      220,
+      85
+    ],
+    "weight": 1.23,
+    "power": 21,
+    "dmxConnector": "3-pin",
+    "powerConnectors": [
+      "IEC C13 in/out"
+    ],
+    "bulb": {
+      "type": "LED",
+      "lumens": 1173
+    },
+    "lens": {
+      "degrees": [
+        40,
+        40
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://cdb.s3-us-west-1.amazonaws.com/ItemRelatedFiles/8800/Mega%20TRIPAR%20Profile%20Plus.pdf"
+    ],
+    "productPage": [
+      "https://www.adj.com/products/mega-tripar-profile-plus"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=9z1gcBc233Q"
+    ]
+  },
   "source": "ofl"
 }

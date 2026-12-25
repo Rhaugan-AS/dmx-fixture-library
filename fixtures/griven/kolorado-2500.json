@@ -5,8 +5,34 @@
   "modes": [
     {
       "name": "Mode 1",
-      "channels": 5
+      "channels": 5,
+      "channelNames": [
+        "Lamp",
+        "Dimmer",
+        "Yellow",
+        "Cyan",
+        "Magenta"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      620,
+      821,
+      623
+    ],
+    "weight": 43.5,
+    "power": 2500,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "HMI 2500W"
+    },
+    "lens": {
+      "degrees": [
+        62,
+        62
+      ]
+    }
+  },
   "source": "qlcplus"
 }

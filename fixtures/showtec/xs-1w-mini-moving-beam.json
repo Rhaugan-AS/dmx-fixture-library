@@ -5,12 +5,53 @@
   "modes": [
     {
       "name": "5 Channel",
-      "channels": 5
+      "channels": 5,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Dimmer",
+        "Shutter/Strobe",
+        "Channel Functions"
+      ]
     },
     {
       "name": "10 channel",
-      "channels": 10
+      "channels": 10,
+      "channelNames": [
+        "Pan",
+        "Pan fine 16 bit",
+        "Tilt",
+        "Tilt fine 16 bit",
+        "Pan/Tilt Speed",
+        "Pan/Tilt Macro",
+        "Pan/Tilt Macro Speed",
+        "Channel Functions",
+        "Dimmer",
+        "Shutter/Strobe"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      125,
+      236,
+      125
+    ],
+    "weight": 2,
+    "power": 25,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degrees": [
+        3,
+        3
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 270
+  },
   "source": "qlcplus"
 }

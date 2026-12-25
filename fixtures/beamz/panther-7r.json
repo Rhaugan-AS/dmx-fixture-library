@@ -5,8 +5,57 @@
   "modes": [
     {
       "name": "16ch",
-      "channels": 16
+      "channels": 16,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Pan fine",
+        "Tilt fine",
+        "Pan/Tilt Speed",
+        "Strobe",
+        "Dimmer",
+        "Auto",
+        "Color Wheel",
+        "Gobo Wheel",
+        "Prism",
+        "Prism Rotation",
+        "Focus",
+        "Reset",
+        "Lamp",
+        "Frost"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      370,
+      470,
+      290
+    ],
+    "weight": 18.7,
+    "power": 380,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "MSD 7R 230W",
+      "colorTemperature": 8000
+    },
+    "lens": {
+      "degrees": [
+        2.5,
+        2.5
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://www.tronios.com/fileuploader/download/download/?d=0&file=custom%2Fupload%2F150.470_Manual.pdf"
+    ],
+    "productPage": [
+      "https://www.tronios.com/panther-7r-moving-head/"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=H47-USm9oco"
+    ]
+  },
   "source": "ofl"
 }

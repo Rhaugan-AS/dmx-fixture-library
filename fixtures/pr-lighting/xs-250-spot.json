@@ -5,16 +5,93 @@
   "modes": [
     {
       "name": "STd",
-      "channels": 16
+      "channels": 16,
+      "channelNames": [
+        "Strobe",
+        "Dimmer",
+        "Color Wheel",
+        "Fixed Gobo Wheel",
+        "Rotating Gobo Wheel",
+        "Gobo Rotation",
+        "Gobo Rotation fine",
+        "Prism",
+        "Prism Rotation",
+        "Focus",
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt Speed",
+        "Control"
+      ]
     },
     {
       "name": "EXT",
-      "channels": 18
+      "channels": 18,
+      "channelNames": [
+        "Strobe",
+        "Dimmer",
+        "Dimmer fine",
+        "Color Wheel",
+        "Fixed Gobo Wheel",
+        "Rotating Gobo Wheel",
+        "Gobo Rotation",
+        "Gobo Rotation fine",
+        "Prism",
+        "Prism Rotation",
+        "Focus",
+        "Focus fine",
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt Speed",
+        "Control"
+      ]
     },
     {
       "name": "SHRT",
-      "channels": 12
+      "channels": 12,
+      "channelNames": [
+        "Strobe",
+        "Dimmer",
+        "Color Wheel",
+        "Fixed Gobo Wheel",
+        "Rotating Gobo Wheel",
+        "Gobo Rotation",
+        "Prism",
+        "Prism Rotation",
+        "Focus",
+        "Pan",
+        "Tilt",
+        "Control"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      390,
+      564,
+      373
+    ],
+    "weight": 22,
+    "power": 370,
+    "dmxConnector": "3-pin and 5-pin",
+    "bulb": {
+      "type": "Philips MSD 250W/2",
+      "colorTemperature": 8500
+    },
+    "lens": {
+      "degrees": [
+        16,
+        16
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://www.thedmxwiki.com/_media/lighting_fixtures/pr_lighting/pr_lighting_xs_250.pdf"
+    ]
+  },
   "source": "ofl"
 }

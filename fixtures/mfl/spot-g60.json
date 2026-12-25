@@ -5,12 +5,57 @@
   "modes": [
     {
       "name": "8 Channel",
-      "channels": 8
+      "channels": 8,
+      "channelNames": [
+        "Pan Position",
+        "Tilt Position",
+        "Pan/Tilt Speed",
+        "Dimmer",
+        "Strobe",
+        "Color Wheel",
+        "Pattern Plate",
+        "Function"
+      ]
     },
     {
       "name": "12 Channel",
-      "channels": 12
+      "channels": 12,
+      "channelNames": [
+        "Pan Position",
+        "Pan Fine",
+        "Tilt Position",
+        "Tilt Fine",
+        "Pan/Tilt Speed",
+        "Dimmer",
+        "Strobe",
+        "Color Wheel",
+        "Pattern Plate",
+        "Pan/Tilt Macro",
+        "Pan/Tilt Macro Speed",
+        "Function"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      147,
+      265,
+      159
+    ],
+    "weight": 3.1,
+    "power": 100,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        13,
+        13
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 230
+  },
   "source": "qlcplus"
 }

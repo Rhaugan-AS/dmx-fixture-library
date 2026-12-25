@@ -5,8 +5,30 @@
   "modes": [
     {
       "name": "2ch",
-      "channels": 2
+      "channels": 2,
+      "channelNames": [
+        "Pump",
+        "Fan"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      585,
+      230,
+      247
+    ],
+    "weight": 12.8,
+    "power": 2600,
+    "dmxConnector": "5-pin"
+  },
+  "links": {
+    "manual": [
+      "https://smoke-factory.de/pdf/datenblatt_data_ii.pdf"
+    ],
+    "productPage": [
+      "https://smoke-factory.de/produkt/data-ii/?lang=en"
+    ]
+  },
   "source": "ofl"
 }

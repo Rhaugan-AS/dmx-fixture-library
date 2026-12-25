@@ -5,8 +5,32 @@
   "modes": [
     {
       "name": "1ch",
-      "channels": 1
+      "channels": 1,
+      "channelNames": [
+        "Fog"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      310,
+      190,
+      430
+    ],
+    "weight": 7.1,
+    "power": 1300,
+    "dmxConnector": "3-pin"
+  },
+  "links": {
+    "manual": [
+      "https://images.static-thomann.de/pics/atg/atgdata/document/manual/340945_c_340945_v5_en_online.pdf"
+    ],
+    "productPage": [
+      "https://www.thomann.de/intl/stairville_af_250_fog_machine_1300w_dmx.htm"
+    ],
+    "video": [
+      "https://video1.thomann.de/vidiot/02591c1c/video_i3289p10_yd59vqpa.mp4"
+    ]
+  },
   "source": "ofl"
 }

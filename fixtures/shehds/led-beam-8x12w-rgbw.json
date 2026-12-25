@@ -5,12 +5,77 @@
   "modes": [
     {
       "name": "38 Channel",
-      "channels": 38
+      "channels": 38,
+      "channelNames": [
+        "Horizontal operation",
+        "Horizontal speed",
+        "Effect",
+        "Built-in effect speed",
+        "Total dimming",
+        "Strobe",
+        "Bar1 R dimming",
+        "Bar1 G dimming",
+        "Bar1 B dimming",
+        "Bar1 W dimming",
+        "Bar2 R dimming",
+        "Bar2 G dimming",
+        "Bar2 B dimming",
+        "Bar2 W dimming",
+        "Bar3 R dimming",
+        "Bar3 G dimming",
+        "Bar3 B dimming",
+        "Bar3 W dimming",
+        "Bar4 R dimming",
+        "Bar4 G dimming",
+        "Bar4 B dimming",
+        "Bar4 W dimming",
+        "Bar5 R dimming",
+        "Bar5 G dimming",
+        "Bar5 B dimming",
+        "Bar5 W dimming",
+        "Bar6 R dimming",
+        "Bar6 G dimming",
+        "Bar6 B dimming",
+        "Bar6 W dimming",
+        "Bar7 R dimming",
+        "Bar7 G dimming",
+        "Bar7 B dimming",
+        "Bar7 W dimming",
+        "Bar8 R dimming",
+        "Bar8 G dimming",
+        "Bar8 B dimming",
+        "Bar8 W dimming"
+      ]
     },
     {
       "name": "9 Channel",
-      "channels": 9
+      "channels": 9,
+      "channelNames": [
+        "Horizontal operation",
+        "Horizontal speed",
+        "Effect",
+        "Built-in effect speed",
+        "Total dimming",
+        "Red dimming",
+        "Green dimming",
+        "Blue dimming",
+        "White dimming"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      1070,
+      130,
+      80
+    ],
+    "weight": 7.5,
+    "power": 100,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "tiltMax": 180
+  },
   "source": "qlcplus"
 }

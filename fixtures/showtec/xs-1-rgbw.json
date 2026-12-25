@@ -5,12 +5,71 @@
   "modes": [
     {
       "name": "9ch",
-      "channels": 9
+      "channels": 9,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Shutter / Strobe",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Dimmer",
+        "Channel Functions"
+      ]
     },
     {
       "name": "16ch",
-      "channels": 16
+      "channels": 16,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt Speed",
+        "Pan/Tilt Macros",
+        "Pan/Tilt Macro Speed",
+        "Channel Functions",
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Shutter / Strobe",
+        "Color Programs",
+        "Program Speed"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      125,
+      236,
+      125
+    ],
+    "weight": 2,
+    "power": 25,
+    "dmxConnector": "3-pin",
+    "powerConnectors": [
+      "IEC C13 in"
+    ],
+    "bulb": {
+      "type": "10W RGBW LED"
+    },
+    "lens": {
+      "degrees": [
+        3,
+        3
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://www.highlite.com/media/attachments/MANUAL/40159_MANUAL_GB_V1.pdf"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=G7dkpbHmG8s"
+    ]
+  },
   "source": "ofl"
 }

@@ -5,12 +5,96 @@
   "modes": [
     {
       "name": "33ch",
-      "channels": 33
+      "channels": 33,
+      "channelNames": [
+        "Pan Coarse",
+        "Pan Fine",
+        "Tilt Coarse",
+        "Tilt Fine",
+        "Speed Move",
+        "Pan FAR",
+        "Dimmer",
+        "Shutter",
+        "Color",
+        "Color Mode",
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "CTO",
+        "Speed CMY",
+        "Macro CMY",
+        "Gobo",
+        "Gobo Mode",
+        "Gobo Rot/Index",
+        "Gobo Index Fine",
+        "Gobo Shake",
+        "Fixed Gobo",
+        "Fixed Gobo Shake",
+        "Iris",
+        "Iris Macros",
+        "Animation",
+        "Frost",
+        "Prism",
+        "Prism Anim/Rot",
+        "Focus",
+        "Focus Fine",
+        "Zoom",
+        "Reset/Lamp"
+      ]
     },
     {
       "name": "24ch",
-      "channels": 24
+      "channels": 24,
+      "channelNames": [
+        "Pan Coarse",
+        "Pan Fine",
+        "Tilt Coarse",
+        "Tilt Fine",
+        "Speed Move",
+        "Pan FAR",
+        "Dimmer",
+        "Shutter",
+        "Color",
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "CTO",
+        "Gobo",
+        "Gobo Rot/Index",
+        "Fixed Gobo",
+        "Iris",
+        "Animation",
+        "Frost",
+        "Prism",
+        "Prism Anim/Rot",
+        "Focus",
+        "Zoom",
+        "Reset/Lamp"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      355,
+      600,
+      395
+    ],
+    "weight": 20,
+    "power": 450,
+    "dmxConnector": "3-pin and 5-pin",
+    "bulb": {
+      "type": "MSD 275W",
+      "colorTemperature": 8000,
+      "lumens": 16000
+    },
+    "lens": {
+      "degrees": [
+        2,
+        40
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 270
+  },
   "source": "qlcplus"
 }

@@ -5,8 +5,36 @@
   "modes": [
     {
       "name": "Standard",
-      "channels": 5
+      "channels": 5,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Strobe / Effect",
+        "Gobo Wheel",
+        "Dimmer"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      344,
+      160,
+      200
+    ],
+    "weight": 3.6,
+    "power": 30,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        13,
+        13
+      ]
+    },
+    "panMax": 166,
+    "tiltMax": 54
+  },
   "source": "qlcplus"
 }

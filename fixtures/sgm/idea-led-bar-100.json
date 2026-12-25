@@ -5,28 +5,210 @@
   "modes": [
     {
       "name": "3 channels",
-      "channels": 3
+      "channels": 3,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue"
+      ]
     },
     {
       "name": "4 channels",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Dimmer"
+      ]
     },
     {
       "name": "6 channels",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Internal Programs",
+        "Strobe",
+        "Dimmer/Speed"
+      ]
     },
     {
       "name": "15 channels",
-      "channels": 15
+      "channels": 15,
+      "channelNames": [
+        "Dimmer each 5 LED Group 1",
+        "Dimmer each 5 LED Group 2",
+        "Dimmer each 5 LED Group 3",
+        "Dimmer each 5 LED Group 4",
+        "Dimmer each 5 LED Group 5",
+        "Dimmer each 5 LED Group 6",
+        "Dimmer each 5 LED Group 7",
+        "Dimmer each 5 LED Group 8",
+        "Dimmer each 5 LED Group 9",
+        "Dimmer each 5 LED Group 10",
+        "Dimmer each 5 LED Group 11",
+        "Dimmer each 5 LED Group 12",
+        "Internal Programs",
+        "Strobe",
+        "Dimmer/Speed"
+      ]
     },
     {
       "name": "60 channels",
-      "channels": 60
+      "channels": 60,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Red 2",
+        "Green 2",
+        "Blue 2",
+        "Red 3",
+        "Green 3",
+        "Blue 3",
+        "Red 4",
+        "Green 4",
+        "Blue 4",
+        "Red 5",
+        "Green 5",
+        "Blue 5",
+        "Red 6",
+        "Green 6",
+        "Blue 6",
+        "Red 7",
+        "Green 7",
+        "Blue 7",
+        "Red 8",
+        "Green 8",
+        "Blue 8",
+        "Red 9",
+        "Green 9",
+        "Blue 9",
+        "Red 10",
+        "Green 10",
+        "Blue 10",
+        "Red 11",
+        "Green 11",
+        "Blue 11",
+        "Red 12",
+        "Green 12",
+        "Blue 12",
+        "Red 13",
+        "Green 13",
+        "Blue 13",
+        "Red 14",
+        "Green 14",
+        "Blue 14",
+        "Red 15",
+        "Green 15",
+        "Blue 15",
+        "Red 16",
+        "Green 16",
+        "Blue 16",
+        "Red 17",
+        "Green 17",
+        "Blue 17",
+        "Red 18",
+        "Green 18",
+        "Blue 18",
+        "Red 19",
+        "Green 19",
+        "Blue 19",
+        "Red 20",
+        "Green 20",
+        "Blue 20"
+      ]
     },
     {
       "name": "63 channels",
-      "channels": 63
+      "channels": 63,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Red 2",
+        "Green 2",
+        "Blue 2",
+        "Red 3",
+        "Green 3",
+        "Blue 3",
+        "Red 4",
+        "Green 4",
+        "Blue 4",
+        "Red 5",
+        "Green 5",
+        "Blue 5",
+        "Red 6",
+        "Green 6",
+        "Blue 6",
+        "Red 7",
+        "Green 7",
+        "Blue 7",
+        "Red 8",
+        "Green 8",
+        "Blue 8",
+        "Red 9",
+        "Green 9",
+        "Blue 9",
+        "Red 10",
+        "Green 10",
+        "Blue 10",
+        "Red 11",
+        "Green 11",
+        "Blue 11",
+        "Red 12",
+        "Green 12",
+        "Blue 12",
+        "Red 13",
+        "Green 13",
+        "Blue 13",
+        "Red 14",
+        "Green 14",
+        "Blue 14",
+        "Red 15",
+        "Green 15",
+        "Blue 15",
+        "Red 16",
+        "Green 16",
+        "Blue 16",
+        "Red 17",
+        "Green 17",
+        "Blue 17",
+        "Red 18",
+        "Green 18",
+        "Blue 18",
+        "Red 19",
+        "Green 19",
+        "Blue 19",
+        "Red 20",
+        "Green 20",
+        "Blue 20",
+        "Internal Programs",
+        "Strobe",
+        "Dimmer/Speed"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      1000,
+      173,
+      80
+    ],
+    "weight": 15.36,
+    "power": 250,
+    "dmxConnector": "3-pin and 5-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        45,
+        45
+      ]
+    }
+  },
   "source": "qlcplus"
 }

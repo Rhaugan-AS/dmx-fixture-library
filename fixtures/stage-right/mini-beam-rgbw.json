@@ -5,12 +5,68 @@
   "modes": [
     {
       "name": "11ch",
-      "channels": 11
+      "channels": 11,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt Speed",
+        "Dimmer",
+        "Strobe",
+        "Red",
+        "Green",
+        "Blue",
+        "White"
+      ]
     },
     {
       "name": "13ch",
-      "channels": 13
+      "channels": 13,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt Speed",
+        "Dimmer",
+        "Strobe",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Colors",
+        "Reset"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      200,
+      127,
+      122
+    ],
+    "weight": 2,
+    "power": 50,
+    "dmxConnector": "3-pin",
+    "powerConnectors": [
+      "IEC C13 in"
+    ],
+    "bulb": {
+      "type": "RGBW LED"
+    },
+    "lens": {
+      "name": "Fresnel"
+    }
+  },
+  "links": {
+    "manual": [
+      "https://downloads.monoprice.com/files/manuals/612980_Manual_180122.pdf"
+    ],
+    "productPage": [
+      "https://www.monoprice.com/product?p_id=612980",
+      "https://www.lixada.com/p-l1239eu.html"
+    ]
+  },
   "source": "ofl"
 }

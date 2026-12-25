@@ -5,12 +5,51 @@
   "modes": [
     {
       "name": "8-Channel",
-      "channels": 8
+      "channels": 8,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Color",
+        "Shutter",
+        "Dimmer",
+        "Gobo, Gobo Shake, & Gobo Scroll",
+        "Function",
+        "Movement Macros"
+      ]
     },
     {
       "name": "5-Channel",
-      "channels": 5
+      "channels": 5,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Color",
+        "Shutter",
+        "Gobo, Gobo Shake, & Gobo Scroll"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      355,
+      368,
+      168
+    ],
+    "weight": 3.4,
+    "power": 86,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "lumens": 9000
+    },
+    "lens": {
+      "degrees": [
+        15,
+        15
+      ]
+    },
+    "panMax": 180,
+    "tiltMax": 90
+  },
   "source": "qlcplus"
 }

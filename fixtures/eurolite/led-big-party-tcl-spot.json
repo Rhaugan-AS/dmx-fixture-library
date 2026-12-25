@@ -5,8 +5,45 @@
   "modes": [
     {
       "name": "5ch",
-      "channels": 5
+      "channels": 5,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Dimmer",
+        "Effects"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      150,
+      245,
+      255
+    ],
+    "weight": 1,
+    "power": 50,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "54x 3W TCL RGB LEDs"
+    },
+    "lens": {
+      "degrees": [
+        12,
+        12
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://www.steinigke.de/download/42110196-Manual-126305-1.100-eurolite-led-big-party-tcl-spot-de_en.pdf"
+    ],
+    "productPage": [
+      "https://www.steinigke.de/en/mpn42110196-eurolite-led-big-party-tcl-spot.html"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=2zlm7RiVOKY"
+    ]
+  },
   "source": "ofl"
 }

@@ -5,16 +5,54 @@
   "modes": [
     {
       "name": "Auto",
-      "channels": 2
+      "channels": 2,
+      "channelNames": [
+        "Color macros",
+        "Program/Speed/Sensitivity"
+      ]
     },
     {
       "name": "Simple",
-      "channels": 3
+      "channels": 3,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue"
+      ]
     },
     {
       "name": "Full",
-      "channels": 5
+      "channels": 5,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Dimmer",
+        "Strobe"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      289,
+      299,
+      105
+    ],
+    "weight": 2.2,
+    "power": 30,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 6000,
+      "lumens": 450
+    },
+    "lens": {
+      "name": "Fresnel",
+      "degrees": [
+        30,
+        30
+      ]
+    }
+  },
   "source": "qlcplus"
 }

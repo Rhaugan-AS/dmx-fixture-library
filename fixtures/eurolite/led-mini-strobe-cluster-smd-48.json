@@ -5,8 +5,27 @@
   "modes": [
     {
       "name": "Default",
-      "channels": 3
+      "channels": 3,
+      "channelNames": [
+        "Dimmer",
+        "Flash Rate",
+        "Effects"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      230,
+      155,
+      95
+    ],
+    "weight": 1.06,
+    "power": 20,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 5000
+    }
+  },
   "source": "qlcplus"
 }

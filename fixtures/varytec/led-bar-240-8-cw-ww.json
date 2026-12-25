@@ -5,20 +5,75 @@
   "modes": [
     {
       "name": "2 Channel",
-      "channels": 2
+      "channels": 2,
+      "channelNames": [
+        "Warm White 1",
+        "Cold White 1"
+      ]
     },
     {
       "name": "4 Channel",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "Dimmer (0 % to 100 %) for all LEDs",
+        "Warm White 1",
+        "Cold White 1",
+        "Strobe effect, increasing speed"
+      ]
     },
     {
       "name": "6 Channel",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "Dimmer (0 % to 100 %) for all LEDs",
+        "Warm White 1",
+        "Cold White 1",
+        "Program Mode",
+        "Sound Mode",
+        "Strobe effect, increasing speed"
+      ]
     },
     {
       "name": "16 Channel",
-      "channels": 16
+      "channels": 16,
+      "channelNames": [
+        "Warm White 1",
+        "Cold White 1",
+        "Warm White 2",
+        "Cold White 2",
+        "Warm White 3",
+        "Cold White 3",
+        "Warm White 4",
+        "Cold White 4",
+        "Warm White 5",
+        "Cold White 5",
+        "Warm White 6",
+        "Cold White 6",
+        "Warm White 7",
+        "Cold White 7",
+        "Warm White 8",
+        "Cold White 8"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      1064,
+      88,
+      65
+    ],
+    "weight": 2.6,
+    "power": 25,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        15,
+        15
+      ]
+    }
+  },
   "source": "qlcplus"
 }

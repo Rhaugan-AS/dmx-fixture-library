@@ -5,12 +5,44 @@
   "modes": [
     {
       "name": "6ch",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "White",
+        "UV"
+      ]
     },
     {
       "name": "11ch",
-      "channels": 11
+      "channels": 11,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "White",
+        "UV",
+        "Strobe",
+        "Program",
+        "Program Speed",
+        "Program Duration"
+      ]
     }
   ],
+  "links": {
+    "manual": [
+      "https://www.highlite.com/en/mwdownloads/download/link/id/17430150/"
+    ],
+    "productPage": [
+      "https://www.highlite.com/en/42651-club-par-12-6-rgbwauv.html"
+    ],
+    "video": [
+      "https://vimeo.com/129770259"
+    ]
+  },
   "source": "ofl"
 }

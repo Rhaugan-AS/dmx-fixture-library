@@ -5,8 +5,30 @@
   "modes": [
     {
       "name": "All",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "Function",
+        "Red",
+        "Green",
+        "Blue",
+        "Strobe",
+        "Dimmer"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      132,
+      249,
+      236
+    ],
+    "weight": 2,
+    "power": 19,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "lumens": 930
+    }
+  },
   "source": "qlcplus"
 }

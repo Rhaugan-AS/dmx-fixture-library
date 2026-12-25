@@ -5,16 +5,50 @@
   "modes": [
     {
       "name": "VR",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "Mirror Pan",
+        "Mirror Tilt",
+        "Color (VR mode)",
+        "Gobo (VR mode)"
+      ]
     },
     {
       "name": "CE on",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "Mirror Pan",
+        "Mirror Tilt",
+        "Color (VR mode)",
+        "Gobo (CE mode)"
+      ]
     },
     {
       "name": "CE  off",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "Mirror Pan",
+        "Mirror Tilt",
+        "Color (VR mode)",
+        "Gobo (CE mode off)"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      209,
+      415,
+      2115
+    ],
+    "weight": 5.62,
+    "power": 300,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "CDM 150W",
+      "colorTemperature": 5000
+    },
+    "panMax": 170,
+    "tiltMax": 100
+  },
   "source": "qlcplus"
 }

@@ -5,12 +5,81 @@
   "modes": [
     {
       "name": "29 Channel",
-      "channels": 29
+      "channels": 29,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt speed",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "White 1",
+        "Red 2",
+        "Green 2",
+        "Blue 2",
+        "White 2",
+        "Red 3",
+        "Green 3",
+        "Blue 3",
+        "White 3",
+        "Color macro",
+        "Builtin Control",
+        "Builtin Speed",
+        "Dimmer",
+        "Shutter",
+        "Zoom",
+        "Control function",
+        "No function"
+      ]
     },
     {
       "name": "14 Channel",
-      "channels": 14
+      "channels": 14,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Pan/Tilt speed",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Builtin Control",
+        "Builtin Speed",
+        "Dimmer",
+        "Shutter",
+        "Zoom",
+        "Control function",
+        "No function"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      277,
+      363,
+      194
+    ],
+    "weight": 7.2,
+    "power": 207,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "lumens": 21560
+    },
+    "lens": {
+      "degrees": [
+        7,
+        34
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 270
+  },
   "source": "qlcplus"
 }

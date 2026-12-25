@@ -5,12 +5,51 @@
   "modes": [
     {
       "name": "Full Color",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Gobo Wheel",
+        "Gobo Rotation",
+        "Full Colors",
+        "Shutter / Dimmer"
+      ]
     },
     {
       "name": "Split Color",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Gobo Wheel",
+        "Gobo Rotation",
+        "Split Colors",
+        "Shutter / Dimmer"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      295,
+      451,
+      373
+    ],
+    "weight": 13,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LL-HTI150 discharge lamp"
+    },
+    "lens": {
+      "degrees": [
+        13,
+        13
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://cdb.s3-us-west-1.amazonaws.com/ItemRelatedFiles/7650/Auto%20Spot%20150.pdf"
+    ]
+  },
   "source": "ofl"
 }

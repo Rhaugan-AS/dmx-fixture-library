@@ -5,12 +5,29 @@
   "modes": [
     {
       "name": "Normal",
-      "channels": 2
+      "channels": 2,
+      "channelNames": [
+        "Pump",
+        "Fan"
+      ]
     },
     {
       "name": "Amount",
-      "channels": 1
+      "channels": 1,
+      "channelNames": [
+        "Pump"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      250,
+      250,
+      400
+    ],
+    "weight": 10,
+    "power": 500,
+    "dmxConnector": "5-pin"
+  },
   "source": "qlcplus"
 }

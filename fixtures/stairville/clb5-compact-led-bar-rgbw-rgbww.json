@@ -5,24 +5,120 @@
   "modes": [
     {
       "name": "4 channel",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "Intensity red, all LEDs",
+        "Intensity green, all LEDs",
+        "Intensity blue, all LEDs",
+        "Intensity white, all LEDs"
+      ]
     },
     {
       "name": "8 channel",
-      "channels": 8
+      "channels": 8,
+      "channelNames": [
+        "Intensity red, spot 1 and 2",
+        "Intensity green, spot 1 and 2",
+        "Intensity blue, spot 1 and 2",
+        "Intensity white, spot 1 and 2",
+        "Intensity red, spot 3 and 4",
+        "Intensity green, spot 3 and 4",
+        "Intensity blue, spot 3 and 4",
+        "Intensity white, spot 3 and 4"
+      ]
     },
     {
       "name": "16 channel",
-      "channels": 16
+      "channels": 16,
+      "channelNames": [
+        "Intensity red, spot 1",
+        "Intensity green, spot 1",
+        "Intensity blue, spot 1",
+        "Intensity white, spot 1",
+        "Intensity red, spot 2",
+        "Intensity green, spot 2",
+        "Intensity blue, spot 2",
+        "Intensity white, spot 2",
+        "Intensity red, spot 3",
+        "Intensity green, spot 3",
+        "Intensity blue, spot 3",
+        "Intensity white, spot 3",
+        "Intensity red, spot 4",
+        "Intensity green, spot 4",
+        "Intensity blue, spot 4",
+        "Intensity white, spot 4"
+      ]
     },
     {
       "name": "18 channel",
-      "channels": 18
+      "channels": 18,
+      "channelNames": [
+        "Dimmer",
+        "Intensity red, spot 1",
+        "Intensity green, spot 1",
+        "Intensity blue, spot 1",
+        "Intensity white, spot 1",
+        "Intensity red, spot 2",
+        "Intensity green, spot 2",
+        "Intensity blue, spot 2",
+        "Intensity white, spot 2",
+        "Intensity red, spot 3",
+        "Intensity green, spot 3",
+        "Intensity blue, spot 3",
+        "Intensity white, spot 3",
+        "Intensity red, spot 4",
+        "Intensity green, spot 4",
+        "Intensity blue, spot 4",
+        "Intensity white, spot 4",
+        "Strobe effect"
+      ]
     },
     {
       "name": "20 channel",
-      "channels": 20
+      "channels": 20,
+      "channelNames": [
+        "Dimmer",
+        "Intensity red, spot 1",
+        "Intensity green, spot 1",
+        "Intensity blue, spot 1",
+        "Intensity white, spot 1",
+        "Intensity red, spot 2",
+        "Intensity green, spot 2",
+        "Intensity blue, spot 2",
+        "Intensity white, spot 2",
+        "Intensity red, spot 3",
+        "Intensity green, spot 3",
+        "Intensity blue, spot 3",
+        "Intensity white, spot 3",
+        "Intensity red, spot 4",
+        "Intensity green, spot 4",
+        "Intensity blue, spot 4",
+        "Intensity white, spot 4",
+        "Preprogrammed automatic show",
+        "Function depending on setting of channel",
+        "Strobe effect"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      681,
+      238,
+      65
+    ],
+    "weight": 5.5,
+    "power": 110,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "lumens": 9900
+    },
+    "lens": {
+      "degrees": [
+        40,
+        40
+      ]
+    }
+  },
   "source": "qlcplus"
 }

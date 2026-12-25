@@ -5,8 +5,32 @@
   "modes": [
     {
       "name": "3 Channel",
-      "channels": 3
+      "channels": 3,
+      "channelNames": [
+        "Dimmer",
+        "Strobing",
+        "Dimmer curve"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      1000,
+      115,
+      60
+    ],
+    "weight": 2.3,
+    "power": 52,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        120,
+        120
+      ]
+    }
+  },
   "source": "qlcplus"
 }

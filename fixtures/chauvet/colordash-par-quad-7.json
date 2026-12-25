@@ -5,16 +5,55 @@
   "modes": [
     {
       "name": "4-channel",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Amber"
+      ]
     },
     {
       "name": "6-channel",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "Strobe"
+      ]
     },
     {
       "name": "10-channel",
-      "channels": 10
+      "channels": 10,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "Strobe",
+        "Color macro + White balance",
+        "Auto programs",
+        "Auto speed",
+        "Dimmer speed"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      228,
+      100,
+      252
+    ],
+    "weight": 2.5,
+    "power": 73,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    }
+  },
   "source": "qlcplus"
 }

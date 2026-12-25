@@ -5,44 +5,85 @@
   "modes": [
     {
       "name": "DW105-1k",
-      "channels": 1
+      "channels": 1,
+      "channelNames": [
+        "Intensity"
+      ]
     },
     {
       "name": "DW105-1.2k",
-      "channels": 1
+      "channels": 1,
+      "channelNames": [
+        "Intensity"
+      ]
     },
     {
       "name": "DVW105-1k",
-      "channels": 1
+      "channels": 1,
+      "channelNames": [
+        "Intensity"
+      ]
     },
     {
       "name": "DVW105-1.2k",
-      "channels": 1
+      "channels": 1,
+      "channelNames": [
+        "Intensity"
+      ]
     },
     {
       "name": "DS105-1k",
-      "channels": 1
+      "channels": 1,
+      "channelNames": [
+        "Intensity"
+      ]
     },
     {
       "name": "DS105-1.2k",
-      "channels": 1
+      "channels": 1,
+      "channelNames": [
+        "Intensity"
+      ]
     },
     {
       "name": "DSN105-1k",
-      "channels": 1
+      "channels": 1,
+      "channelNames": [
+        "Intensity"
+      ]
     },
     {
       "name": "DSN105-1.2k",
-      "channels": 1
+      "channels": 1,
+      "channelNames": [
+        "Intensity"
+      ]
     },
     {
       "name": "DN105-1k",
-      "channels": 1
+      "channels": 1,
+      "channelNames": [
+        "Intensity"
+      ]
     },
     {
       "name": "DN105-1.2k",
-      "channels": 1
+      "channels": 1,
+      "channelNames": [
+        "Intensity"
+      ]
     }
   ],
+  "physical": {
+    "bulb": {
+      "type": "Tungsten halogen",
+      "colorTemperature": 3200
+    }
+  },
+  "links": {
+    "manual": [
+      "https://www.adbstagelight.com/wp-content/uploads/2017/04/DS5153-E-Europe105-data-sheet.pdf"
+    ]
+  },
   "source": "ofl"
 }

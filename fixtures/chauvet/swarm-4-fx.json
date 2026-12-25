@@ -5,12 +5,49 @@
   "modes": [
     {
       "name": "12 Channel",
-      "channels": 12
+      "channels": 12,
+      "channelNames": [
+        "Moonflower 1 Control",
+        "Moonflower 1 Strobe",
+        "Moonflower 1 Rotation",
+        "Moonflower 2 Control",
+        "Moonflower 2 Strobe",
+        "Moonflower 2 Rotation",
+        "Lasers",
+        "Laser Strobe",
+        "Laser FX Rotation",
+        "Strobe Program",
+        "Strobe Program Speed",
+        "Strobe Rate"
+      ]
     },
     {
       "name": "2 Channel",
-      "channels": 2
+      "channels": 2,
+      "channelNames": [
+        "Program",
+        "Program Speed"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      360,
+      107,
+      290
+    ],
+    "weight": 2.5,
+    "power": 47,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        54,
+        54
+      ]
+    }
+  },
   "source": "qlcplus"
 }

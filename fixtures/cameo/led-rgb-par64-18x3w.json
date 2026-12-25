@@ -5,8 +5,35 @@
   "modes": [
     {
       "name": "6-Channel Mode",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "Master Dimmer",
+        "RED",
+        "GREEN",
+        "BLUE",
+        "Color Change",
+        "Strobe"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      270,
+      263,
+      270
+    ],
+    "weight": 2.3,
+    "power": 60,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        25,
+        25
+      ]
+    }
+  },
   "source": "qlcplus"
 }

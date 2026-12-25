@@ -5,16 +5,99 @@
   "modes": [
     {
       "name": "14 Channel",
-      "channels": 14
+      "channels": 14,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Pan/Tilt speed",
+        "Control Settings",
+        "Master Dimmer",
+        "Shutter",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Color Wheel Effect",
+        "Zoom"
+      ]
     },
     {
       "name": "27 Channel",
-      "channels": 27
+      "channels": 27,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Pan/Tilt speed",
+        "Control Settings",
+        "Master Dimmer",
+        "Shutter",
+        "Ring 1 Red",
+        "Ring 1 Green",
+        "Ring 1 Blue",
+        "Ring 1 White",
+        "Ring 1 Dimmer",
+        "Ring 2 Red",
+        "Ring 2 Green",
+        "Ring 2 Blue",
+        "Ring 2 White",
+        "Ring 2 Dimmer",
+        "Ring 3 Red",
+        "Ring 3 Green",
+        "Ring 3 Blue",
+        "Ring 3 White",
+        "Ring 3 Dimmer",
+        "Color Wheel Effect",
+        "Macro",
+        "Macro Speed",
+        "Zoom"
+      ]
     },
     {
       "name": "14+ Channel",
-      "channels": 14
+      "channels": 14,
+      "channelNames": [
+        "Shutter",
+        "Master Dimmer",
+        "Zoom",
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Control Settings",
+        "Color Wheel Effect",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "CTC"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      325,
+      396,
+      223
+    ],
+    "weight": 9,
+    "power": 290,
+    "dmxConnector": "3-pin and 5-pin",
+    "bulb": {
+      "type": "LED",
+      "lumens": 5000
+    },
+    "lens": {
+      "degrees": [
+        10,
+        60
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 220
+  },
   "source": "qlcplus"
 }

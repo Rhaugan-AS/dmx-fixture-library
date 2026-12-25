@@ -5,12 +5,40 @@
   "modes": [
     {
       "name": "1 Channel",
-      "channels": 1
+      "channels": 1,
+      "channelNames": [
+        "1 Ch-Mode"
+      ]
     },
     {
       "name": "8 Channel",
-      "channels": 8
+      "channels": 8,
+      "channelNames": [
+        "Mode",
+        "Pattern",
+        "Zooming",
+        "Y Axis Roll",
+        "X Axis Roll",
+        "Z Axis Roll",
+        "X Axis Move",
+        "Y Axis Move"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      145,
+      80,
+      160
+    ],
+    "weight": 1.48,
+    "power": 12,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "Laser"
+    },
+    "panMax": 90,
+    "tiltMax": 90
+  },
   "source": "qlcplus"
 }

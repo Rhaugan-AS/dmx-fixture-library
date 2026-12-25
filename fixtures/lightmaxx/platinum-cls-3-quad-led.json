@@ -5,24 +5,106 @@
   "modes": [
     {
       "name": "19 Channel",
-      "channels": 19
+      "channels": 19,
+      "channelNames": [
+        "Function",
+        "Master dimmer",
+        "Strobe",
+        "Red PAR 1",
+        "Green PAR 1",
+        "Blue PAR 1",
+        "White PAR 1",
+        "Red PAR 2",
+        "Green PAR 2",
+        "Blue PAR 2",
+        "White PAR 2",
+        "Red PAR 3",
+        "Green PAR 3",
+        "Blue PAR 3",
+        "White PAR 3",
+        "Red PAR 4",
+        "Green PAR 4",
+        "Blue PAR 4",
+        "White PAR 4"
+      ]
     },
     {
       "name": "16 Channel",
-      "channels": 16
+      "channels": 16,
+      "channelNames": [
+        "Red PAR 1",
+        "Green PAR 1",
+        "Blue PAR 1",
+        "White PAR 1",
+        "Red PAR 2",
+        "Green PAR 2",
+        "Blue PAR 2",
+        "White PAR 2",
+        "Red PAR 3",
+        "Green PAR 3",
+        "Blue PAR 3",
+        "White PAR 3",
+        "Red PAR 4",
+        "Green PAR 4",
+        "Blue PAR 4",
+        "White PAR 4"
+      ]
     },
     {
       "name": "7 Channel",
-      "channels": 7
+      "channels": 7,
+      "channelNames": [
+        "Function",
+        "Master dimmer",
+        "Strobe",
+        "Red",
+        "Green",
+        "Blue",
+        "White"
+      ]
     },
     {
       "name": "6 Channel",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Master dimmer",
+        "Function"
+      ]
     },
     {
       "name": "4 Channel",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      1117,
+      290,
+      100
+    ],
+    "weight": 10,
+    "power": 240,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "lumens": 11500
+    },
+    "lens": {
+      "degrees": [
+        25,
+        25
+      ]
+    }
+  },
   "source": "qlcplus"
 }

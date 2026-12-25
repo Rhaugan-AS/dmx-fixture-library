@@ -5,32 +5,124 @@
   "modes": [
     {
       "name": "Uno",
-      "channels": 1
+      "channels": 1,
+      "channelNames": [
+        "Dimmer"
+      ]
     },
     {
       "name": "Duo",
-      "channels": 2
+      "channels": 2,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer fine"
+      ]
     },
     {
       "name": "Basic",
-      "channels": 5
+      "channels": 5,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "White"
+      ]
     },
     {
       "name": "Basic_16bit",
-      "channels": 10
+      "channels": 10,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer fine",
+        "Red",
+        "Red fine",
+        "Green",
+        "Green fine",
+        "Blue",
+        "Blue fine",
+        "White",
+        "White fine"
+      ]
     },
     {
       "name": "Standard",
-      "channels": 9
+      "channels": 9,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer fine",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Color Macro",
+        "Strobe",
+        "Control Channel"
+      ]
     },
     {
       "name": "Extended",
-      "channels": 12
+      "channels": 12,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer fine",
+        "CCT",
+        "Tint",
+        "Crossfade from CCT to Color",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Color Macro",
+        "Strobe",
+        "Control Channel"
+      ]
     },
     {
       "name": "Advanced",
-      "channels": 18
+      "channels": 18,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer fine",
+        "CCT",
+        "CCT Fine",
+        "Tint",
+        "Crossfade from CCT to Color",
+        "Red",
+        "Red fine",
+        "Green",
+        "Green fine",
+        "Blue",
+        "Blue fine",
+        "White",
+        "White fine",
+        "Color Macro",
+        "CTO mixer",
+        "Strobe",
+        "Control Channel"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      262,
+      327,
+      213
+    ],
+    "weight": 4.1,
+    "power": 120,
+    "dmxConnector": "5-pin IP65",
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 5600,
+      "lumens": 3462
+    },
+    "lens": {
+      "degrees": [
+        15,
+        15
+      ]
+    }
+  },
   "source": "qlcplus"
 }

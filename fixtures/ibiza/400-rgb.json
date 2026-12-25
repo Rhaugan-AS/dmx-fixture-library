@@ -5,8 +5,36 @@
   "modes": [
     {
       "name": "13 Channel",
-      "channels": 13
+      "channels": 13,
+      "channelNames": [
+        "Control Mode",
+        "Pattern Selection",
+        "Strobe",
+        "Pattern display",
+        "Horizontal Move",
+        "Vertical Move",
+        "Zoom(+/-) pattern size",
+        "Color macro",
+        "Colors Moving",
+        "Axis Y rotation",
+        "Axis X Rotation",
+        "Axis Z rotation",
+        "Motor Resetting"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      210,
+      135,
+      80
+    ],
+    "weight": 2.2,
+    "power": 25,
+    "dmxConnector": "5-pin",
+    "bulb": {
+      "type": "LED"
+    }
+  },
   "source": "qlcplus"
 }

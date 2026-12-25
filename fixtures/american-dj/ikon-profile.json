@@ -5,8 +5,32 @@
   "modes": [
     {
       "name": "Default",
-      "channels": 3
+      "channels": 3,
+      "channelNames": [
+        "Strobing/Shutter",
+        "Master Dimmer",
+        "Dimmer Mode"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      150,
+      127,
+      403
+    ],
+    "weight": 2.7,
+    "power": 44,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        15,
+        30
+      ]
+    }
+  },
   "source": "qlcplus"
 }

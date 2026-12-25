@@ -5,16 +5,64 @@
   "modes": [
     {
       "name": "1 channel",
-      "channels": 1
+      "channels": 1,
+      "channelNames": [
+        "Shows"
+      ]
     },
     {
       "name": "8 channel",
-      "channels": 8
+      "channels": 8,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Dimmer",
+        "Strobe",
+        "Color wheel",
+        "Gobos",
+        "Special functions",
+        "Shows"
+      ]
     },
     {
       "name": "10 channel",
-      "channels": 10
+      "channels": 10,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Dimmer",
+        "Strobe",
+        "Color wheel",
+        "Gobos",
+        "Special functions",
+        "Shows"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      175,
+      258,
+      141
+    ],
+    "weight": 2.7,
+    "power": 20,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 6000,
+      "lumens": 625
+    },
+    "lens": {
+      "degrees": [
+        14,
+        14
+      ]
+    },
+    "panMax": 610,
+    "tiltMax": 220
+  },
   "source": "qlcplus"
 }

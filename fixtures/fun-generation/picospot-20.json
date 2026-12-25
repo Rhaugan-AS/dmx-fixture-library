@@ -5,16 +5,68 @@
   "modes": [
     {
       "name": "5 Channel",
-      "channels": 5
+      "channels": 5,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Motor speed",
+        "Colour",
+        "Master dimmer"
+      ]
     },
     {
       "name": "9 Channel",
-      "channels": 9
+      "channels": 9,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Pan fine",
+        "Tilt fine",
+        "Motor speed",
+        "Colour",
+        "Gobo",
+        "Master dimmer",
+        "Strobe"
+      ]
     },
     {
       "name": "11 Channel",
-      "channels": 11
+      "channels": 11,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Pan fine",
+        "Tilt fine",
+        "Motor speed",
+        "Colour",
+        "Gobo",
+        "Master dimmer",
+        "Strobe",
+        "Programme/Sound to light",
+        "Speed"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      162,
+      242,
+      174
+    ],
+    "weight": 3,
+    "power": 12,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        13,
+        13
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 200
+  },
   "source": "qlcplus"
 }

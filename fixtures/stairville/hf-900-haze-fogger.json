@@ -5,8 +5,23 @@
   "modes": [
     {
       "name": "3 Channel",
-      "channels": 3
+      "channels": 3,
+      "channelNames": [
+        "Volume",
+        "Fan speed",
+        "Mode"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      253,
+      280,
+      461
+    ],
+    "weight": 10,
+    "power": 800,
+    "dmxConnector": "3-pin and 5-pin"
+  },
   "source": "qlcplus"
 }

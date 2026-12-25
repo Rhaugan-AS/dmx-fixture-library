@@ -5,8 +5,36 @@
   "modes": [
     {
       "name": "Default",
-      "channels": 7
+      "channels": 7,
+      "channelNames": [
+        "Master Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Strobe effect",
+        "Functions"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      152,
+      1700,
+      120
+    ],
+    "weight": 0.5,
+    "power": 16,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        22,
+        22
+      ]
+    }
+  },
   "source": "qlcplus"
 }

@@ -5,8 +5,48 @@
   "modes": [
     {
       "name": "Mode 1",
-      "channels": 17
+      "channels": 17,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Pan/tilt speed",
+        "Colour",
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "CMY/Dimmer speed",
+        "CMY colour macros",
+        "Effect",
+        "Zoom",
+        "Free",
+        "Shutter, strobe",
+        "Dimmer intensity",
+        "Lamp switch, reset, programs",
+        "Pan fine",
+        "Tilt fine"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      420,
+      470,
+      370
+    ],
+    "weight": 24,
+    "power": 485,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "MSD 250W"
+    },
+    "lens": {
+      "degrees": [
+        7,
+        28
+      ]
+    },
+    "panMax": 630,
+    "tiltMax": 265
+  },
   "source": "qlcplus"
 }

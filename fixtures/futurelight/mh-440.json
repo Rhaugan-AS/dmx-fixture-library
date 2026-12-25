@@ -5,8 +5,33 @@
   "modes": [
     {
       "name": "Mode 1",
-      "channels": 8
+      "channels": 8,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Pan Fine",
+        "Tilt Fine",
+        "Pan/Tilt Speed",
+        "Colour",
+        "Dimmer",
+        "Shutter, Strobe, Reset"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      292,
+      415,
+      378
+    ],
+    "weight": 10.5,
+    "power": 150,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "HMI 150W"
+    },
+    "panMax": 530,
+    "tiltMax": 285
+  },
   "source": "qlcplus"
 }

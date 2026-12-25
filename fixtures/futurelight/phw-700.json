@@ -5,8 +5,48 @@
   "modes": [
     {
       "name": "Mode 1",
-      "channels": 17
+      "channels": 17,
+      "channelNames": [
+        "Horizontal Movement (Pan)",
+        "Vertical Movement (Tilt)",
+        "Pan/Tilt Speed",
+        "Colour",
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "CMY and Dimmer Speed",
+        "Colour Macros",
+        "Effect-Wheel",
+        "Zoom",
+        "Not Occupied",
+        "Shutter, Strobe",
+        "Dimmer Intensity",
+        "Lamp switch, reset, fan speed",
+        "Pan fine",
+        "Tilt fine"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      530,
+      5700,
+      530
+    ],
+    "weight": 37,
+    "power": 1300,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "MSR 700W"
+    },
+    "lens": {
+      "degrees": [
+        7,
+        28
+      ]
+    },
+    "panMax": 630,
+    "tiltMax": 265
+  },
   "source": "qlcplus"
 }

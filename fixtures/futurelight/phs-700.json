@@ -5,8 +5,42 @@
   "modes": [
     {
       "name": "Mode 1",
-      "channels": 17
+      "channels": 17,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Pan/tilt speed",
+        "Colour 1",
+        "Colour 2",
+        "Rotating gobo wheel 1",
+        "Rotating gobo 1 index, rotation",
+        "Rotating gobo wheel 2",
+        "Rotating gobo 2 index, rotation",
+        "Prism",
+        "Focus",
+        "Iris",
+        "Shutter, strobe",
+        "Dimmer intensity",
+        "Lamp switch, reset, programs",
+        "Pan fine",
+        "Tilt fine"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      390,
+      570,
+      500
+    ],
+    "weight": 37,
+    "power": 1300,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "MSR 700W"
+    },
+    "panMax": 630,
+    "tiltMax": 265
+  },
   "source": "qlcplus"
 }

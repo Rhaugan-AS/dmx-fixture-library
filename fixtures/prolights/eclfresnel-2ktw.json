@@ -5,60 +5,245 @@
   "modes": [
     {
       "name": "1 Channel",
-      "channels": 1
+      "channels": 1,
+      "channelNames": [
+        "Dimmer"
+      ]
     },
     {
       "name": "2 Channel",
-      "channels": 2
+      "channels": 2,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer speed mode"
+      ]
     },
     {
       "name": "5 Channel-1",
-      "channels": 5
+      "channels": 5,
+      "channelNames": [
+        "Dimmer",
+        "CCT",
+        "Hue2",
+        "Color macro",
+        "Dimmer speed mode"
+      ]
     },
     {
       "name": "5 Channel-2",
-      "channels": 5
+      "channels": 5,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer fine",
+        "CCT",
+        "Color macro",
+        "Dimmer speed mode"
+      ]
     },
     {
       "name": "7 Channel-1",
-      "channels": 7
+      "channels": 7,
+      "channelNames": [
+        "Red",
+        "Orange",
+        "Green",
+        "Royal blue",
+        "Blue",
+        "Lime",
+        "Dimmer speed mode"
+      ]
     },
     {
       "name": "7 Channel-2",
-      "channels": 7
+      "channels": 7,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Orange",
+        "Green",
+        "Royal blue",
+        "Blue",
+        "Lime"
+      ]
     },
     {
       "name": "8 Channel",
-      "channels": 8
+      "channels": 8,
+      "channelNames": [
+        "Color picker",
+        "Dimmer",
+        "Red",
+        "Orange",
+        "Green",
+        "Royal blue",
+        "Blue",
+        "Lime"
+      ]
     },
     {
       "name": "9 Channel",
-      "channels": 9
+      "channels": 9,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Orange",
+        "Green",
+        "Royal blue",
+        "Blue",
+        "Lime",
+        "Strobe2",
+        "Dimmer speed mode"
+      ]
     },
     {
       "name": "11 Channel",
-      "channels": 11
+      "channels": 11,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer fine",
+        "CCT2",
+        "Hue",
+        "Crossfade",
+        "Red",
+        "Orange",
+        "Green",
+        "Royal blue",
+        "Blue",
+        "Lime"
+      ]
     },
     {
       "name": "12 Channel",
-      "channels": 12
+      "channels": 12,
+      "channelNames": [
+        "Dimmer",
+        "Strobe2",
+        "Red",
+        "Orange",
+        "Green",
+        "Royal blue",
+        "Blue",
+        "Lime",
+        "CCT2",
+        "Hue2",
+        "Color macro",
+        "Dimmer speed mode"
+      ]
     },
     {
       "name": "13 Channel",
-      "channels": 13
+      "channels": 13,
+      "channelNames": [
+        "Red",
+        "Red fine",
+        "Orange",
+        "Orange fine",
+        "Green",
+        "Green fine",
+        "Royal blue",
+        "Royal blue fine",
+        "Blue",
+        "Blue fine",
+        "Lime",
+        "Lime fine",
+        "Dimmer speed mode"
+      ]
     },
     {
       "name": "16 Channel",
-      "channels": 16
+      "channels": 16,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer fine",
+        "Red",
+        "Red fine",
+        "Orange",
+        "Orange fine",
+        "Green",
+        "Green fine",
+        "Royal blue",
+        "Royal blue fine",
+        "Blue",
+        "Blue fine",
+        "Lime",
+        "Lime fine",
+        "Strobe2",
+        "Dimmer speed mode"
+      ]
     },
     {
       "name": "19 Channel",
-      "channels": 19
+      "channels": 19,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer fine",
+        "Red",
+        "Red fine",
+        "Orange",
+        "Orange fine",
+        "Green",
+        "Green fine",
+        "Royal blue",
+        "Royal blue fine",
+        "Blue",
+        "Blue fine",
+        "Lime",
+        "Lime fine",
+        "Strobe2",
+        "CCT2",
+        "Hue2",
+        "Color macro",
+        "Dimmer speed mode"
+      ]
     },
     {
       "name": "21 Channel",
-      "channels": 21
+      "channels": 21,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer fine",
+        "Strobe",
+        "CCT",
+        "Hue",
+        "Crossfade",
+        "Red",
+        "Red fine",
+        "Orange",
+        "Orange fine",
+        "Green",
+        "Green fine",
+        "Royal blue",
+        "Royal blue fine",
+        "Blue",
+        "Blue fine",
+        "Lime",
+        "Lime fine",
+        "Color macro",
+        "CTO on color",
+        "Dimmer speed mode"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      421,
+      537,
+      456
+    ],
+    "weight": 17.2,
+    "power": 400,
+    "dmxConnector": "5-pin IP65",
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 5600,
+      "lumens": 13400
+    },
+    "lens": {
+      "degrees": [
+        17,
+        52
+      ]
+    }
+  },
   "source": "qlcplus"
 }

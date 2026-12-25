@@ -5,12 +5,67 @@
   "modes": [
     {
       "name": "13 Channel",
-      "channels": 13
+      "channels": 13,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Pan/Tilt Speed",
+        "Special Function",
+        "Dimmer",
+        "Shutter",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Zoom"
+      ]
     },
     {
       "name": "16 Channel",
-      "channels": 16
+      "channels": 16,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Pan/Tilt Speed",
+        "Special Function",
+        "Dimmer",
+        "Shutter",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Color Function",
+        "Color control",
+        "Zoom",
+        "Dimmer Mode"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      253,
+      192,
+      365
+    ],
+    "weight": 7,
+    "power": 113,
+    "dmxConnector": "3-pin and 5-pin",
+    "bulb": {
+      "type": "LED",
+      "lumens": 705
+    },
+    "lens": {
+      "degrees": [
+        6,
+        50
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 255
+  },
   "source": "qlcplus"
 }

@@ -5,16 +5,73 @@
   "modes": [
     {
       "name": "2 Channel",
-      "channels": 2
+      "channels": 2,
+      "channelNames": [
+        "Dimmer",
+        "Auto/Music Program"
+      ]
     },
     {
       "name": "9 Channel",
-      "channels": 9
+      "channels": 9,
+      "channelNames": [
+        "Dimmer",
+        "Strobe Effect PAR-Spot",
+        "Color Spot 1",
+        "Color Spot 2",
+        "Strobe Effect Derby",
+        "Derby Color 1",
+        "Derby Color 2",
+        "Derby Wheel Speed",
+        "Auto/Music Program"
+      ]
     },
     {
       "name": "21 Channel",
-      "channels": 21
+      "channels": 21,
+      "channelNames": [
+        "Dimmer",
+        "Strobe Effect PAR-Spot",
+        "Red Spot 1",
+        "Green Spot 1",
+        "Blue Spot 1",
+        "White Spot 1",
+        "Red Spot 2",
+        "Green Spot 2",
+        "Blue Spot 2",
+        "White Spot 2",
+        "Strobe Effect Derby",
+        "Red Derby 1",
+        "Green Derby 1",
+        "Blue Derby 1",
+        "White Derby 1",
+        "Red Derby 2",
+        "Green Derby 2",
+        "Blue Derby 2",
+        "White Derby 2",
+        "Derby Wheel Speed",
+        "Auto/Music Program"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      625,
+      224,
+      155
+    ],
+    "weight": 4.7,
+    "power": 45,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        18,
+        18
+      ]
+    }
+  },
   "source": "qlcplus"
 }

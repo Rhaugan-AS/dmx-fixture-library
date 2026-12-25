@@ -5,36 +5,109 @@
   "modes": [
     {
       "name": "1ch",
-      "channels": 1
+      "channels": 1,
+      "channelNames": [
+        "Strobe"
+      ]
     },
     {
       "name": "2ch1",
-      "channels": 2
+      "channels": 2,
+      "channelNames": [
+        "Dimmer",
+        "Color Macros"
+      ]
     },
     {
       "name": "2ch2",
-      "channels": 2
+      "channels": 2,
+      "channelNames": [
+        "Dimmer",
+        "Shutter / Strobe"
+      ]
     },
     {
       "name": "3ch1",
-      "channels": 3
+      "channels": 3,
+      "channelNames": [
+        "Dimmer",
+        "Shutter / Strobe",
+        "Strobe Duration"
+      ]
     },
     {
       "name": "3ch2",
-      "channels": 3
+      "channels": 3,
+      "channelNames": [
+        "Dimmer",
+        "Shutter / Strobe",
+        "Color Macros"
+      ]
     },
     {
       "name": "3ch3",
-      "channels": 3
+      "channels": 3,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue"
+      ]
     },
     {
       "name": "4ch",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "Dimmer",
+        "Shutter / Strobe",
+        "Color Macros",
+        "Sound Sensitivity"
+      ]
     },
     {
       "name": "6ch",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "Dimmer",
+        "Shutter / Strobe",
+        "Red",
+        "Green",
+        "Blue",
+        "Sound Sensitivity"
+      ]
     }
+  ],
+  "physical": {
+    "dimensions": [
+      348,
+      115.5,
+      75
+    ],
+    "weight": 1.2,
+    "power": 30,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "132x 0.2W SMD 5050 RGB LEDs"
+    },
+    "lens": {
+      "degrees": [
+        80,
+        80
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://firebasestorage.googleapis.com/v0/b/dealerportal-2fb18.appspot.com/o/products%2F1981%2Fdownloads%2Fmax-l_manual_rev_a.pdf?alt=media&token=9f969c34-9d03-4800-a2d3-c5d6610f0ef4"
+    ],
+    "productPage": [
+      "https://www.blizzardpro.com/products/max-l"
+    ],
+    "video": [
+      "https://vimeo.com/533562186?fl=pl&fe=cm"
+    ]
+  },
+  "images": [
+    "https://cdn.prod.website-files.com/63c80568891bfe007679d3f3/65959d36d5eef07c1a947011_products%252F1981%252Fimages%252FMAX-L---Front---Green-1200x738.png"
   ],
   "source": "ofl"
 }

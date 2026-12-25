@@ -5,56 +5,170 @@
   "modes": [
     {
       "name": "3200K",
-      "channels": 1
+      "channels": 1,
+      "channelNames": [
+        "Dimmer"
+      ]
     },
     {
       "name": "5400K",
-      "channels": 1
+      "channels": 1,
+      "channelNames": [
+        "Dimmer"
+      ]
     },
     {
       "name": "6500K",
-      "channels": 1
+      "channels": 1,
+      "channelNames": [
+        "Dimmer"
+      ]
     },
     {
       "name": "1 Channel",
-      "channels": 1
+      "channels": 1,
+      "channelNames": [
+        "Dimmer"
+      ]
     },
     {
       "name": "2 Channel",
-      "channels": 2
+      "channels": 2,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer fine"
+      ]
     },
     {
       "name": "3 Channel",
-      "channels": 3
+      "channels": 3,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer fine",
+        "Dimmer Fade"
+      ]
     },
     {
       "name": "RGB",
-      "channels": 3
+      "channels": 3,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue"
+      ]
     },
     {
       "name": "4 Channel RGBL",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Lime"
+      ]
     },
     {
       "name": "5 Channel",
-      "channels": 5
+      "channels": 5,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer fine",
+        "CTC Preset",
+        "CTC Fine",
+        "Dimmer Fade"
+      ]
     },
     {
       "name": "5 Channel RGBL",
-      "channels": 5
+      "channels": 5,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "Lime"
+      ]
     },
     {
       "name": "8 Channel",
-      "channels": 8
+      "channels": 8,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "Lime",
+        "CTC Preset2",
+        "Shutter Function",
+        "Dimmer Fade"
+      ]
     },
     {
       "name": "13 Channel",
-      "channels": 13
+      "channels": 13,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer fine",
+        "Red",
+        "Red fine",
+        "Green",
+        "Green fine",
+        "Blue",
+        "Blue fine",
+        "Lime",
+        "Lime fine",
+        "CTC Preset2",
+        "Shutter Function",
+        "Dimmer Fade"
+      ]
     },
     {
       "name": "Theatre 20 Channel",
-      "channels": 20
+      "channels": 20,
+      "channelNames": [
+        "Shutter",
+        "Dimmer",
+        "Dimmer fine",
+        "Dimmer Fade",
+        "CTC Function",
+        "CTC / CTC + Amber Shift",
+        "Hue",
+        "Crossfade from white to color",
+        "Red",
+        "Red fine",
+        "Green",
+        "Green fine",
+        "Blue",
+        "Blue fine",
+        "Lime",
+        "Lime fine",
+        "Virtual color function",
+        "Virtual color 1 (on func White preset)",
+        "No Virtual color",
+        "CTO on colors"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      265,
+      259,
+      540
+    ],
+    "weight": 7.3,
+    "power": 200,
+    "dmxConnector": "5-pin IP65",
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 5600,
+      "lumens": 6100
+    },
+    "lens": {
+      "degrees": [
+        5,
+        70
+      ]
+    }
+  },
   "source": "qlcplus"
 }

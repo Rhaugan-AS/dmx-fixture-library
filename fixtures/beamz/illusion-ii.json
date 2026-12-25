@@ -5,12 +5,66 @@
   "modes": [
     {
       "name": "12 Channel",
-      "channels": 12
+      "channels": 12,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Pan/Tilt speed",
+        "Master dimmer",
+        "Strobe",
+        "Color wheel",
+        "Gobo wheel",
+        "SMD Ring strobe",
+        "SMD ring dimming",
+        "SMD Ring auto program",
+        "SMD ring Speed",
+        "Auto program"
+      ]
     },
     {
       "name": "23 Channel",
-      "channels": 23
+      "channels": 23,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt speed",
+        "Master dimmer",
+        "Strobe",
+        "Color wheel",
+        "Gobo wheel",
+        "SMD ring Red 1",
+        "SMD ring Green 1",
+        "SMD ring Blue 1",
+        "SMD ring Red 2",
+        "SMD ring Green 2",
+        "SMD ring Blue 2",
+        "SMD ring Red 3",
+        "SMD ring Green 3",
+        "SMD ring Blue 3",
+        "SMD Ring strobe",
+        "SMD ring dimming",
+        "SMD Ring auto program",
+        "SMD ring Speed",
+        "Auto program"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      265,
+      170,
+      370
+    ],
+    "weight": 5.45,
+    "power": 80,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "panMax": 630,
+    "tiltMax": 200
+  },
   "source": "qlcplus"
 }

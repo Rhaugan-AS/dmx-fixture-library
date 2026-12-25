@@ -5,12 +5,71 @@
   "modes": [
     {
       "name": "10ch",
-      "channels": 10
+      "channels": 10,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Dimmer",
+        "Strobe",
+        "Color Wheel",
+        "Static Gobo Wheel",
+        "Prism",
+        "Focus",
+        "Frost",
+        "Programs"
+      ]
     },
     {
       "name": "14ch",
-      "channels": 14
+      "channels": 14,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt Speed",
+        "Dimmer",
+        "Strobe",
+        "Color Wheel",
+        "Static Gobo Wheel",
+        "Prism",
+        "Focus",
+        "Frost",
+        "Channel functions",
+        "Programs"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      325,
+      420,
+      210
+    ],
+    "weight": 12.5,
+    "power": 255,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "1× 3R/150W",
+      "colorTemperature": 8600
+    },
+    "lens": {
+      "degrees": [
+        3.5,
+        3.5
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://assets.highlite.com/attachments/MANUAL/40076_MANUAL_GB_V2.pdf"
+    ],
+    "productPage": [
+      "https://www.highlite.com/en/40076-phantom-3r-beam.html"
+    ],
+    "video": [
+      "https://vimeo.com/211455354"
+    ]
+  },
   "source": "ofl"
 }

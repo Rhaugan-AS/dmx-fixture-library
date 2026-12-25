@@ -5,8 +5,37 @@
   "modes": [
     {
       "name": "8 Channel",
-      "channels": 8
+      "channels": 8,
+      "channelNames": [
+        "Intensity",
+        "Strobe",
+        "Transitions",
+        "Speed for Transitions (ch 3)",
+        "Red",
+        "Green",
+        "Blue",
+        "White"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      290,
+      290,
+      200
+    ],
+    "weight": 2.48,
+    "power": 180,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        1,
+        1
+      ]
+    }
+  },
   "source": "qlcplus"
 }

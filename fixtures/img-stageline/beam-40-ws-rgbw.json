@@ -5,20 +5,90 @@
   "modes": [
     {
       "name": "WS - 7 Channel",
-      "channels": 7
+      "channels": 7,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Pan / Tilt Speed",
+        "Dimmer",
+        "Stroboscope"
+      ]
     },
     {
       "name": "WS - 9 Channel",
-      "channels": 9
+      "channels": 9,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Pan / Tilt Speed",
+        "Dimmer",
+        "Stroboscope",
+        "Light Show Program",
+        "Maintenance"
+      ]
     },
     {
       "name": "RGBW - 11 Channel",
-      "channels": 11
+      "channels": 11,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Pan / Tilt Speed",
+        "Dimmer",
+        "Stroboscope",
+        "Red",
+        "Green",
+        "Blue",
+        "White"
+      ]
     },
     {
       "name": "RGBW - 13 Channel",
-      "channels": 13
+      "channels": 13,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Pan / Tilt Speed",
+        "Dimmer",
+        "Stroboscope",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Light Show Program",
+        "Maintenance"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      130,
+      200,
+      130
+    ],
+    "weight": 2.8,
+    "power": 40,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 6000
+    },
+    "lens": {
+      "degrees": [
+        5,
+        5
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 270
+  },
   "source": "qlcplus"
 }

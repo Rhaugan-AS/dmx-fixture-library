@@ -5,12 +5,46 @@
   "modes": [
     {
       "name": "4-Channel Mode (Red Dot)",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Master"
+      ]
     },
     {
       "name": "6-Channel Mode (No Dot)",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Master",
+        "Strobe / Speed Adjust / Sensitivity Adju",
+        "Effect"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      210,
+      213,
+      169
+    ],
+    "weight": 1.4,
+    "power": 35,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED 5mm, 25W"
+    },
+    "lens": {
+      "name": "PC",
+      "degrees": [
+        25,
+        25
+      ]
+    }
+  },
   "source": "qlcplus"
 }

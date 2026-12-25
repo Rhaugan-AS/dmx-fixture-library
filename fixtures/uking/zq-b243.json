@@ -5,12 +5,55 @@
   "modes": [
     {
       "name": "12 Channel",
-      "channels": 12
+      "channels": 12,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Color",
+        "Gobo",
+        "Strobe",
+        "Dimmer",
+        "Motor Speed",
+        "Automatic Mode",
+        "Reset",
+        "Light Strips"
+      ]
     },
     {
       "name": "10 Channel",
-      "channels": 10
+      "channels": 10,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Color",
+        "Gobo",
+        "Strobe",
+        "Dimmer",
+        "Motor Speed",
+        "Automatic Mode",
+        "Reset",
+        "Light Strips"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      81,
+      57,
+      113
+    ],
+    "weight": 2.92,
+    "power": 50,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 3000,
+      "lumens": 5
+    },
+    "panMax": 540,
+    "tiltMax": 270
+  },
   "source": "qlcplus"
 }

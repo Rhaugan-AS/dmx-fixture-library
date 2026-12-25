@@ -5,16 +5,47 @@
   "modes": [
     {
       "name": "5-Channel",
-      "channels": 5
+      "channels": 5,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Dimmer",
+        "Effect-5CH"
+      ]
     },
     {
       "name": "3-Channel",
-      "channels": 3
+      "channels": 3,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue"
+      ]
     },
     {
       "name": "4-Channel",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Effect-4CH"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      240,
+      240,
+      400
+    ],
+    "weight": 2.9,
+    "power": 120,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    }
+  },
   "source": "qlcplus"
 }

@@ -5,12 +5,70 @@
   "modes": [
     {
       "name": "13ch",
-      "channels": 13
+      "channels": 13,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Color Wheel",
+        "Gobo Wheel",
+        "Shutter",
+        "Dimmer",
+        "Pan/Tilt Macros",
+        "Pan/Tilt Macro Speed",
+        "Dimmer Curves",
+        "Pan/Tilt Speed",
+        "Special Functions"
+      ]
     },
     {
       "name": "11ch",
-      "channels": 11
+      "channels": 11,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Color Wheel",
+        "Gobo Wheel",
+        "Shutter",
+        "Dimmer",
+        "Pan/Tilt Macros",
+        "Pan/Tilt Macro Speed",
+        "Dimmer Curves",
+        "Pan/Tilt Speed",
+        "Special Functions"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      147,
+      265,
+      159
+    ],
+    "weight": 3.6,
+    "power": 53,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "25W white LED"
+    },
+    "lens": {
+      "degrees": [
+        15,
+        15
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://d295jznhem2tn9.cloudfront.net/ItemRelatedFiles/11246/ADJ%20Pocket%20Pro%20%20Pocket%20Pro%20Pearl%20-%20User%20Manual.pdf"
+    ],
+    "productPage": [
+      "https://www.adj.com/products/pocket-pro"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=KOGvGZemSUA"
+    ]
+  },
   "source": "ofl"
 }

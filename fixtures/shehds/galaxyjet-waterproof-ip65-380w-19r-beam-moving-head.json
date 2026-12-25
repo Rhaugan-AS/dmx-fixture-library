@@ -5,8 +5,52 @@
   "modes": [
     {
       "name": "19 Channel",
-      "channels": 19
+      "channels": 19,
+      "channelNames": [
+        "Color wheel",
+        "Strobe",
+        "Master dimmer",
+        "Gobo wheel",
+        "Prism 1",
+        "Prism1 rotation",
+        "Prism 2",
+        "Prism2 rotation",
+        "Focus",
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt speed",
+        "Frost & Rainbow",
+        "Lamp",
+        "Ring strobe",
+        "Ring effect",
+        "Ring rotation"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      390,
+      300,
+      600
+    ],
+    "weight": 21.96,
+    "power": 450,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "HMI 310W",
+      "colorTemperature": 7000,
+      "lumens": 475000
+    },
+    "lens": {
+      "degrees": [
+        1.8,
+        9.5
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 270
+  },
   "source": "qlcplus"
 }

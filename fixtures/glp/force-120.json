@@ -5,20 +5,103 @@
   "modes": [
     {
       "name": "ext",
-      "channels": 16
+      "channels": 16,
+      "channelNames": [
+        "Fan Speed",
+        "LED Intensity Master",
+        "Shutter",
+        "Control",
+        "Color Presets Top",
+        "Red Top",
+        "Green Top",
+        "Blue Top",
+        "Color Presets Center",
+        "Red Center",
+        "Green Center",
+        "Blue Center",
+        "Color Presets Bottom",
+        "Red Bottom",
+        "Green Bottom",
+        "Blue Bottom"
+      ]
     },
     {
       "name": "norm",
-      "channels": 8
+      "channels": 8,
+      "channelNames": [
+        "Fan Speed",
+        "LED Intensity Master",
+        "Shutter",
+        "Control",
+        "Color Presets Master",
+        "Red Master",
+        "Green Master",
+        "Blue Master"
+      ]
     },
     {
       "name": "extleg",
-      "channels": 16
+      "channels": 16,
+      "channelNames": [
+        "Fan Speed",
+        "LED Intensity Master",
+        "Shutter",
+        "Color Presets Top",
+        "Red Top",
+        "Green Top",
+        "Blue Top",
+        "Color Presets Center",
+        "Red Center",
+        "Green Center",
+        "Blue Center",
+        "Color Presets Bottom",
+        "Red Bottom",
+        "Green Bottom",
+        "Blue Bottom",
+        "Control"
+      ]
     },
     {
       "name": "normleg",
-      "channels": 8
+      "channels": 8,
+      "channelNames": [
+        "Fan Speed",
+        "LED Intensity Master",
+        "Shutter",
+        "Color Presets Master",
+        "Red Master",
+        "Green Master",
+        "Blue Master",
+        "Control"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      1400,
+      1400,
+      400
+    ],
+    "weight": 94,
+    "power": 1000,
+    "dmxConnector": "5-pin",
+    "powerConnectors": [
+      "powerCON TRUE1 in/out"
+    ],
+    "bulb": {
+      "type": "LED"
+    }
+  },
+  "links": {
+    "manual": [
+      "https://glp.de/files/products/force-120-product-data/Force_120_1.5_en-us.pdf"
+    ],
+    "productPage": [
+      "https://glp.de/en/products/stage-effects/force-120"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=b2354sK3VaQ"
+    ]
+  },
   "source": "ofl"
 }

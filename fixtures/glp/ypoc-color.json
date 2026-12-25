@@ -5,8 +5,44 @@
   "modes": [
     {
       "name": "Mode1",
-      "channels": 14
+      "channels": 14,
+      "channelNames": [
+        "Pan coarse",
+        "Pan fine",
+        "Tilt coarse",
+        "Tilt fine",
+        "Colour",
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "Shutter",
+        "Dimmer",
+        "Beam shape",
+        "Special",
+        "Movement",
+        "Movement speed"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      380,
+      510,
+      315
+    ],
+    "weight": 18,
+    "power": 350,
+    "dmxConnector": "5-pin",
+    "bulb": {
+      "type": "MSD 250W",
+      "colorTemperature": 8500,
+      "lumens": 1800
+    },
+    "lens": {
+      "name": "Fresnel"
+    },
+    "panMax": 540,
+    "tiltMax": 280
+  },
   "source": "qlcplus"
 }

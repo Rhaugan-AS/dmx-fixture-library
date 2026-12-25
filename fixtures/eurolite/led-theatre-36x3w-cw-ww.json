@@ -5,8 +5,34 @@
   "modes": [
     {
       "name": "Standard",
-      "channels": 5
+      "channels": 5,
+      "channelNames": [
+        "Cold White",
+        "Warm White",
+        "Dimmer",
+        "Shutter / Strobe",
+        "Color temperature"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      180,
+      340,
+      305
+    ],
+    "weight": 6,
+    "power": 130,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        20,
+        20
+      ]
+    }
+  },
   "source": "qlcplus"
 }

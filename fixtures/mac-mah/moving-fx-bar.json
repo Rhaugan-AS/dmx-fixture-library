@@ -5,16 +5,113 @@
   "modes": [
     {
       "name": "4 Channel",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "Master dimmer",
+        "Program",
+        "Auto and Sound programme speed setting",
+        "Reset"
+      ]
     },
     {
       "name": "26 Channel",
-      "channels": 26
+      "channels": 26,
+      "channelNames": [
+        "Master dimmer",
+        "Moving - Strobe",
+        "Moving L - Dimmer",
+        "Moving L - Pan",
+        "Moving L - Tilt",
+        "Moving L - Color",
+        "Moving L - Gobo",
+        "Moving R - Dimmer",
+        "Moving R - Pan",
+        "Moving R - Tilt",
+        "Moving R - Color",
+        "Moving R - Gobo",
+        "PAR - Strobe",
+        "PAR L - Color",
+        "PAR R - Color",
+        "Derby - Strobe",
+        "Derby L - Color",
+        "Derby R - Color",
+        "Derby - Motor Speed",
+        "Laser - Color",
+        "Laser - Speed",
+        "Led Bar - Strobe",
+        "Led Bar - Effect",
+        "Program",
+        "Auto and Sound programme speed setting",
+        "Reset"
+      ]
     },
     {
       "name": "46 Channel",
-      "channels": 46
+      "channels": 46,
+      "channelNames": [
+        "Master dimmer",
+        "Moving - Strobe",
+        "Moving L - Dimmer",
+        "Moving L - Pan",
+        "Moving L - Pan macro speed",
+        "Moving L - Tilt",
+        "Moving L - Tilt macro speed",
+        "Moving L - Color",
+        "Moving L - Gobo",
+        "Moving R - Dimmer",
+        "Moving R - Pan",
+        "Moving R - Pan macro speed",
+        "Moving R - Tilt",
+        "Moving R - Tilt macro speed",
+        "Moving R - Color",
+        "Moving R - Gobo",
+        "PAR - Strobe",
+        "PAR L - Red",
+        "PAR L - Green",
+        "PAR L - Blue",
+        "PAR L - UV",
+        "PAR R - Red",
+        "PAR R - Green",
+        "PAR R - Blue",
+        "PAR R - UV",
+        "Derby - Strobe",
+        "Derby L - Red",
+        "Derby L - Green",
+        "Derby L - Blue",
+        "Derby L - White",
+        "Derby L - Amber",
+        "Derby L - Pink",
+        "Derby R - Red",
+        "Derby R - Green",
+        "Derby R - Blue",
+        "Derby R - White",
+        "Derby R - Amber",
+        "Derby R - Pink",
+        "Derby - Motor Speed",
+        "Laser - Color",
+        "Laser - Speed",
+        "Led Bar - Strobe",
+        "Led Bar - Effect",
+        "Program",
+        "Auto and Sound programme speed setting",
+        "Reset"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      1100,
+      449,
+      144
+    ],
+    "weight": 10.7,
+    "power": 80,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "panMax": 540,
+    "tiltMax": 180
+  },
   "source": "qlcplus"
 }

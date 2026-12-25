@@ -5,8 +5,47 @@
   "modes": [
     {
       "name": "16 Channel",
-      "channels": 16
+      "channels": 16,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Color macro",
+        "Pan",
+        "Tilt",
+        "Focus",
+        "Pan fine",
+        "Tilt fine",
+        "Pan/Tilt speed",
+        "Strobe",
+        "Program",
+        "Auto program speed",
+        "Reset"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      325,
+      396,
+      188
+    ],
+    "weight": 9.2,
+    "power": 320,
+    "dmxConnector": "5-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        5,
+        40
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 270
+  },
   "source": "qlcplus"
 }

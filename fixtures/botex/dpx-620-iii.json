@@ -5,8 +5,26 @@
   "modes": [
     {
       "name": "Normal",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "Channel 1",
+        "Channel 2",
+        "Channel 3",
+        "Channel 4",
+        "Channel 5",
+        "Channel 6"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      482,
+      90,
+      390
+    ],
+    "weight": 9,
+    "power": 1000,
+    "dmxConnector": "3-pin"
+  },
   "source": "qlcplus"
 }

@@ -5,12 +5,68 @@
   "modes": [
     {
       "name": "14ch",
-      "channels": 14
+      "channels": 14,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Pan fine",
+        "Tilt fine",
+        "Pan/Tilt Speed",
+        "Color Wheel",
+        "Shutter",
+        "Dimmer",
+        "Gobo Wheel",
+        "Functions",
+        "Programs",
+        "Prism",
+        "Focus",
+        "Frost"
+      ]
     },
     {
       "name": "8ch",
-      "channels": 8
+      "channels": 8,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Color Wheel",
+        "Shutter",
+        "Gobo Wheel",
+        "Prism",
+        "Focus",
+        "Frost"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      330,
+      460,
+      245
+    ],
+    "weight": 17.28,
+    "power": 230,
+    "dmxConnector": "3-pin",
+    "powerConnectors": [
+      "IEC C13 in/out"
+    ],
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        4,
+        4
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://www.highlite.com/media/attachments/MANUAL/40194_MANUAL_GB_V2.pdf"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=wJxhroCbM5U"
+    ]
+  },
   "source": "ofl"
 }

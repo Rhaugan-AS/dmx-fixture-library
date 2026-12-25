@@ -5,20 +5,71 @@
   "modes": [
     {
       "name": "4 channel mode",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White"
+      ]
     },
     {
       "name": "6 channel mode",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Master Dimmer",
+        "Strobe"
+      ]
     },
     {
       "name": "4 channel mode II",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "Zone 1 RGBW",
+        "Zone 2 RGBW",
+        "Zone 3 RGBW",
+        "Zone 4 RGBW"
+      ]
     },
     {
       "name": "16 channel mode",
-      "channels": 16
+      "channels": 16,
+      "channelNames": [
+        "Zone 1 Red",
+        "Zone 1 Green",
+        "Zone 1 Blue",
+        "Zone 1 White",
+        "Zone 2 Red",
+        "Zone 2 Green",
+        "Zone 2 Blue",
+        "Zone 2 White",
+        "Zone 3 Red",
+        "Zone 3 Green",
+        "Zone 3 Blue",
+        "Zone 3 White",
+        "Zone 4 Red",
+        "Zone 4 Green",
+        "Zone 4 Blue",
+        "Zone 4 White"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      1070,
+      160,
+      185
+    ],
+    "weight": 4.74,
+    "power": 75,
+    "dmxConnector": "3-pin and 5-pin",
+    "bulb": {
+      "type": "LED"
+    }
+  },
   "source": "qlcplus"
 }

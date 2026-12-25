@@ -5,12 +5,48 @@
   "modes": [
     {
       "name": "8 Channel Mode",
-      "channels": 8
+      "channels": 8,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Color",
+        "Gobo",
+        "Gobo Rotation",
+        "Shutter/Strobe",
+        "Lamp On/Off/Reset/Internal Programs",
+        "Movement Speed"
+      ]
     },
     {
       "name": "9 Channel Mode",
-      "channels": 9
+      "channels": 9,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Color",
+        "Gobo",
+        "Gobo Rotation",
+        "Shutter/Strobe",
+        "Dimmer",
+        "Lamp On/Off/Reset/Internal Programs",
+        "Movement Speed"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      295,
+      451,
+      373
+    ],
+    "weight": 18,
+    "power": 350,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "MSD 250W"
+    },
+    "panMax": 360,
+    "tiltMax": 265
+  },
   "source": "qlcplus"
 }

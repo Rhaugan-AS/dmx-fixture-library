@@ -5,20 +5,93 @@
   "modes": [
     {
       "name": "Extended",
-      "channels": 12
+      "channels": 12,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Color Wheel",
+        "Gobos",
+        "Gobo Rotation",
+        "Rotating Prism/Gobo Macros",
+        "Shutter & Strobe",
+        "Dimmer",
+        "Pan/Tilt Movement Speed",
+        "Reset & Internal Programs"
+      ]
     },
     {
       "name": "Standard",
-      "channels": 10
+      "channels": 10,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Color Wheel",
+        "Gobos",
+        "Gobo Rotation",
+        "Rotating Prism/Gobo Macros",
+        "Shutter & Strobe",
+        "Dimmer",
+        "Pan/Tilt Movement Speed",
+        "Reset & Internal Programs"
+      ]
     },
     {
       "name": "Extended (630 degree Pan)",
-      "channels": 12
+      "channels": 12,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Color Wheel",
+        "Gobos",
+        "Gobo Rotation",
+        "Rotating Prism/Gobo Macros",
+        "Shutter & Strobe",
+        "Dimmer",
+        "Pan/Tilt Movement Speed",
+        "Reset & Internal Programs"
+      ]
     },
     {
       "name": "Standard (630 degree Pan)",
-      "channels": 10
+      "channels": 10,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Color Wheel",
+        "Gobos",
+        "Gobo Rotation",
+        "Rotating Prism/Gobo Macros",
+        "Shutter & Strobe",
+        "Dimmer",
+        "Pan/Tilt Movement Speed",
+        "Reset & Internal Programs"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      419,
+      214,
+      303
+    ],
+    "weight": 9,
+    "power": 88,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        14,
+        14
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 270
+  },
   "source": "qlcplus"
 }

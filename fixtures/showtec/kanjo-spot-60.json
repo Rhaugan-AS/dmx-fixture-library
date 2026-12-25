@@ -5,12 +5,64 @@
   "modes": [
     {
       "name": "8ch",
-      "channels": 8
+      "channels": 8,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Pan / Tilt Speed",
+        "Color Wheel",
+        "Gobo Wheel",
+        "Dimmer",
+        "Strobe / Shutter",
+        "Functions"
+      ]
     },
     {
       "name": "10ch",
-      "channels": 10
+      "channels": 10,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan / Tilt Speed",
+        "Color Wheel",
+        "Gobo Wheel",
+        "Dimmer",
+        "Strobe / Shutter",
+        "Functions"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      167,
+      270,
+      145
+    ],
+    "weight": 2.9,
+    "power": 85,
+    "dmxConnector": "3-pin",
+    "powerConnectors": [
+      "IEC C13 in"
+    ],
+    "bulb": {
+      "type": "60W White LED"
+    },
+    "lens": {
+      "degrees": [
+        18,
+        18
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://www.highlite.com/media/attachments/MANUAL/45011_MANUAL_GB_V2.pdf"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=Tpf2d5KYidA"
+    ]
+  },
   "source": "ofl"
 }

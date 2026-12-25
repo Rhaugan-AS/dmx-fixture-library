@@ -5,20 +5,81 @@
   "modes": [
     {
       "name": "1 Channel Mode",
-      "channels": 1
+      "channels": 1,
+      "channelNames": [
+        "Shows"
+      ]
     },
     {
       "name": "6 Channel Mode",
-      "channels": 6
+      "channels": 6,
+      "channelNames": [
+        "Tilt",
+        "Tilt Movement Macro",
+        "Tilt Movement Macro Speed",
+        "Chases",
+        "Chase Speed",
+        "Master Dimmer"
+      ]
     },
     {
       "name": "11 Channel Mode",
-      "channels": 11
+      "channels": 11,
+      "channelNames": [
+        "Tilt",
+        "Master Dimmer",
+        "Strobing",
+        "Dimmer (Lens 1)",
+        "Dimmer (Lens 2)",
+        "Dimmer (Lens 3)",
+        "Dimmer (Lens 4)",
+        "Dimmer (Lens 5)",
+        "Dimmer (Lens 6)",
+        "Dimmer (Lens 7)",
+        "Dimmer (Lens 8)"
+      ]
     },
     {
       "name": "15 Channel Mode",
-      "channels": 15
+      "channels": 15,
+      "channelNames": [
+        "Tilt",
+        "Tilt Movement Macro",
+        "Tilt Movement Macro Speed",
+        "Chases",
+        "Chase Speed",
+        "Master Dimmer",
+        "Strobing",
+        "Dimmer (Lens 1)",
+        "Dimmer (Lens 2)",
+        "Dimmer (Lens 3)",
+        "Dimmer (Lens 4)",
+        "Dimmer (Lens 5)",
+        "Dimmer (Lens 6)",
+        "Dimmer (Lens 7)",
+        "Dimmer (Lens 8)"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      973,
+      132,
+      73
+    ],
+    "weight": 6.3,
+    "power": 47,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        3.5,
+        3.5
+      ]
+    },
+    "tiltMax": 210
+  },
   "source": "qlcplus"
 }

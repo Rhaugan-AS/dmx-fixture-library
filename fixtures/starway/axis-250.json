@@ -5,8 +5,37 @@
   "modes": [
     {
       "name": "Standard",
-      "channels": 10
+      "channels": 10,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Speed Pan/Tilt",
+        "Color",
+        "Gobo",
+        "Gobo Rotation",
+        "Shutter Strobe",
+        "Lamp / Reset / Macros"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      380,
+      450,
+      380
+    ],
+    "weight": 10,
+    "power": 400,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "MSD 250W",
+      "colorTemperature": 8300,
+      "lumens": 18000
+    },
+    "panMax": 630,
+    "tiltMax": 265
+  },
   "source": "qlcplus"
 }

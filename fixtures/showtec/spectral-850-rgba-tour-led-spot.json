@@ -5,16 +5,62 @@
   "modes": [
     {
       "name": "8 channel",
-      "channels": 8
+      "channels": 8,
+      "channelNames": [
+        "Dimmer intensity",
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "Macros",
+        "Strobe",
+        "Dimming curve"
+      ]
     },
     {
       "name": "4 channel",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Amber"
+      ]
     },
     {
       "name": "15 channel",
-      "channels": 15
+      "channels": 15,
+      "channelNames": [
+        "Dimmer intensity",
+        "Fine dimmer intensity",
+        "Red",
+        "Red fine",
+        "Green",
+        "Green fine",
+        "Blue",
+        "Blue fine",
+        "Amber",
+        "Amber fine",
+        "Macros",
+        "Strobe",
+        "Dimming curve",
+        "Control Modes",
+        "Program Speed"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      280,
+      300,
+      195
+    ],
+    "weight": 4.7,
+    "power": 100,
+    "dmxConnector": "3-pin and 5-pin",
+    "bulb": {
+      "type": "LED"
+    }
+  },
   "source": "qlcplus"
 }

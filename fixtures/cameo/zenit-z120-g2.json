@@ -5,32 +5,125 @@
   "modes": [
     {
       "name": "3 Channel",
-      "channels": 3
+      "channels": 3,
+      "channelNames": [
+        "Dimmer",
+        "Color Temperature",
+        "Zoom"
+      ]
     },
     {
       "name": "4 Channel",
-      "channels": 4
+      "channels": 4,
+      "channelNames": [
+        "Dimmer",
+        "Strobe functions",
+        "Colour Macro & Colour Jumping & Colour F",
+        "Zoom"
+      ]
     },
     {
       "name": "5 Channel",
-      "channels": 5
+      "channels": 5,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Zoom"
+      ]
     },
     {
       "name": "9 Channel",
-      "channels": 9
+      "channels": 9,
+      "channelNames": [
+        "Dimmer",
+        "Strobe functions",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Colour Macro & Colour Jumping & Colour F",
+        "Zoom",
+        "Device Settings"
+      ]
     },
     {
       "name": "10 Channel",
-      "channels": 10
+      "channels": 10,
+      "channelNames": [
+        "Red",
+        "Red fine",
+        "Green",
+        "Green fine",
+        "Blue",
+        "Blue fine",
+        "White",
+        "White fine",
+        "Zoom",
+        "Zoom fine"
+      ]
     },
     {
       "name": "11 Channel",
-      "channels": 11
+      "channels": 11,
+      "channelNames": [
+        "Dimmer",
+        "Strobe functions",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Colour Macro & Colour Jumping & Colour F",
+        "Colour Temperature Correction (affects R",
+        "Zoom",
+        "Set Dimmer Curve",
+        "Device Settings"
+      ]
     },
     {
       "name": "17 Channel",
-      "channels": 17
+      "channels": 17,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer fine",
+        "Strobe functions",
+        "Red",
+        "Red fine",
+        "Green",
+        "Green fine",
+        "Blue",
+        "Blue fine",
+        "White",
+        "White fine",
+        "Colour Macro & Colour Jumping & Colour F",
+        "Colour Temperature Correction (affects R",
+        "Zoom",
+        "Zoom fine",
+        "Set Dimmer Curve",
+        "Device Settings"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      230,
+      230,
+      300
+    ],
+    "weight": 8.3,
+    "power": 180,
+    "dmxConnector": "5-pin",
+    "bulb": {
+      "type": "LED",
+      "lumens": 2117
+    },
+    "lens": {
+      "degrees": [
+        7,
+        55
+      ]
+    }
+  },
   "source": "qlcplus"
 }

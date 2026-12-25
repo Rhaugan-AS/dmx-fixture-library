@@ -5,12 +5,61 @@
   "modes": [
     {
       "name": "13 Channel",
-      "channels": 13
+      "channels": 13,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt speed",
+        "Dimmer",
+        "Strobe",
+        "Color",
+        "Pattern Gobo",
+        "Prism",
+        "7 Colour lens",
+        "Auto modes",
+        "Auto sweep and fixture reset"
+      ]
     },
     {
       "name": "11 Channel",
-      "channels": 11
+      "channels": 11,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Pan/Tilt speed",
+        "Dimmer",
+        "Strobe",
+        "Color",
+        "Pattern Gobo",
+        "Prism",
+        "7 Colour lens",
+        "Auto modes",
+        "Auto sweep and fixture reset"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      279,
+      305,
+      210
+    ],
+    "weight": 4.73,
+    "power": 150,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        2,
+        2
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 180
+  },
   "source": "qlcplus"
 }

@@ -5,12 +5,62 @@
   "modes": [
     {
       "name": "20 Channels mode",
-      "channels": 20
+      "channels": 20,
+      "channelNames": [
+        "Pan 1",
+        "Fine Pan 1",
+        "Tilt 1",
+        "Fine Tilt 1",
+        "Pan 2",
+        "Fine Pan 2",
+        "Tilt 2",
+        "Fine Tilt 2",
+        "Speed",
+        "Color Wheel 1",
+        "Color Wheel 2",
+        "Gobo Wheel 1",
+        "Gobo Wheel 2",
+        "Dimmer 1",
+        "Dimmer 2",
+        "Shutter 1",
+        "Shutter 2",
+        "Control Functions",
+        "Movement Macros",
+        "Movement Macro Speed"
+      ]
     },
     {
       "name": "10 Channels mode",
-      "channels": 10
+      "channels": 10,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Color Wheel",
+        "Gobo Wheel",
+        "Dimmer 1",
+        "Dimmer 2",
+        "Shutter",
+        "Control Functions",
+        "Movement Macros",
+        "Movement Macro Speed"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      187,
+      365,
+      540
+    ],
+    "weight": 8.4,
+    "power": 98,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "lumens": 10900
+    },
+    "panMax": 360,
+    "tiltMax": 270
+  },
   "source": "qlcplus"
 }

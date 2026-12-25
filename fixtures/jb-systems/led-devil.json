@@ -5,12 +5,33 @@
   "modes": [
     {
       "name": "3 Channel",
-      "channels": 3
+      "channels": 3,
+      "channelNames": [
+        "Dimmer / Shutter",
+        "Color",
+        "Rotation"
+      ]
     },
     {
       "name": "1 Channel",
-      "channels": 1
+      "channels": 1,
+      "channelNames": [
+        "Function"
+      ]
     }
   ],
+  "physical": {
+    "dimensions": [
+      215,
+      195,
+      172
+    ],
+    "weight": 3.3,
+    "power": 23,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    }
+  },
   "source": "qlcplus"
 }
