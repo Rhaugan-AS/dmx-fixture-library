@@ -1,0 +1,24 @@
+DMX Fixture Library
+Copyright (c) 2026 Rhaugan AS and contributors
+
+This repository contains data derived from the following projects. Only each
+fixture's name, manufacturer, category and the name and channel count of each
+mode were kept, rewritten into this repository's JSON format.
+
+Files with "source": "ofl"
+  Derived from Open Fixture Library, https://open-fixture-library.org
+  https://github.com/OpenLightingProject/open-fixture-library
+  MIT License, Copyright (c) 2017 Florian & Felix Edelmann
+  (The MIT License text is the same as in LICENSE, with that copyright line.)
+
+Files with "source": "qlcplus"
+  Derived from the fixture definitions of QLC+, https://www.qlcplus.org
+  https://github.com/mcallegari/qlcplus (resources/fixtures)
+  Copyright (c) Heikki Junnila, Massimo Callegari
+  Licensed under the Apache License, Version 2.0:
+  https://www.apache.org/licenses/LICENSE-2.0
+  Changes: converted from the QLC+ .qxf XML format to this repository's JSON
+  format, keeping only the fields listed above.
+
+Files with "source": "community", or without a source, were added by
+contributors to this repository under the MIT License in LICENSE.

@@ -1,0 +1,27 @@
+name: Missing fixture
+description: Ask for a fixture that is not in the library
+title: "Missing: <brand> <model>"
+body:
+  - type: input
+    id: brand
+    attributes:
+      label: Manufacturer
+    validations:
+      required: true
+  - type: input
+    id: model
+    attributes:
+      label: Model
+    validations:
+      required: true
+  - type: input
+    id: manual
+    attributes:
+      label: Link to the user manual or DMX chart
+    validations:
+      required: true
+  - type: textarea
+    id: modes
+    attributes:
+      label: Modes and channel counts, if you know them
+      placeholder: "Standard: 26 ch\nExtended: 34 ch"
