@@ -1,0 +1,75 @@
+{
+  "name": "Star Beam",
+  "brand": "Ibiza light",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "17 Channel",
+      "channels": 17,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt speed",
+        "Master dimmer",
+        "Strobe",
+        "Red LED",
+        "Green LED",
+        "Blue LED",
+        "White LED",
+        "Built in Wash Effect",
+        "Auto, Sound Control",
+        "Auto Speed",
+        "Reset",
+        "Outer Light Circle",
+        "Inner Light Circle"
+      ]
+    },
+    {
+      "name": "15 Channel",
+      "channels": 15,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Pan/Tilt speed",
+        "Master dimmer",
+        "Strobe",
+        "Red LED",
+        "Green LED",
+        "Blue LED",
+        "White LED",
+        "Built in Wash Effect",
+        "Auto, Sound Control",
+        "Auto Speed",
+        "Reset",
+        "Outer Light Circle",
+        "Inner Light Circle"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      200,
+      230,
+      200
+    ],
+    "weight": 3,
+    "power": 100,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 8500,
+      "lumens": 7950
+    },
+    "lens": {
+      "degrees": [
+        45,
+        45
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 180
+  },
+  "source": "qlcplus"
+}

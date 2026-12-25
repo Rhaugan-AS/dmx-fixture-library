@@ -1,0 +1,35 @@
+{
+  "name": "Cubix 2.0",
+  "brand": "Chauvet DJ",
+  "category": "Flower",
+  "modes": [
+    {
+      "name": "7 channels",
+      "channels": 7,
+      "channelNames": [
+        "Side Lens Colors",
+        "Side Lens Strobe",
+        "Side Lens Motor Rotation",
+        "Middle Lens Auto Programs",
+        "Middle Lens Auto Program Speed",
+        "Middle Lens Strobe",
+        "All lenses Auto Programs"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      305,
+      267,
+      296
+    ],
+    "weight": 3.7,
+    "power": 50,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "panMax": 30
+  },
+  "source": "qlcplus"
+}

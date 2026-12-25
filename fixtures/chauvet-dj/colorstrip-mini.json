@@ -1,0 +1,38 @@
+{
+  "name": "ColorStrip Mini",
+  "brand": "Chauvet DJ",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "Default",
+      "channels": 4,
+      "channelNames": [
+        "Static Colors/Color Effects/RGB Color Mi",
+        "Run Speed/Red/Fade Speed",
+        "Strobe/Green",
+        "Blue"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      484,
+      130,
+      97
+    ],
+    "weight": 1.5,
+    "power": 23,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "lumens": 820
+    },
+    "lens": {
+      "degrees": [
+        33,
+        37
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

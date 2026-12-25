@@ -1,0 +1,36 @@
+{
+  "name": "Gyser RGB",
+  "brand": "Chauvet DJ",
+  "category": "Smoke",
+  "modes": [
+    {
+      "name": "8 Channel",
+      "channels": 8,
+      "channelNames": [
+        "Fog",
+        "Red",
+        "Green",
+        "Blue",
+        "Color Mixing",
+        "Auto Speed",
+        "Strobe",
+        "Dimmer"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      375,
+      250,
+      510
+    ],
+    "weight": 9.6,
+    "power": 1500,
+    "dmxConnector": "3-pin and 5-pin",
+    "bulb": {
+      "type": "LED",
+      "lumens": 4870
+    }
+  },
+  "source": "qlcplus"
+}

@@ -1,0 +1,62 @@
+{
+  "name": "Flurry 5",
+  "brand": "Blizzard",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "13 Channel",
+      "channels": 13,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "White",
+        "Color Macros",
+        "Strobe",
+        "Sound Active"
+      ]
+    },
+    {
+      "name": "8 Channel",
+      "channels": 8,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "Dimmer",
+        "White"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      173,
+      249,
+      173
+    ],
+    "weight": 3.8,
+    "power": 110,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        25,
+        25
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 180
+  },
+  "source": "qlcplus"
+}

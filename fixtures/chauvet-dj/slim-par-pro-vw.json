@@ -1,0 +1,57 @@
+{
+  "name": "Slim Par Pro VW",
+  "brand": "Chauvet DJ",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "2-Channel",
+      "channels": 2,
+      "channelNames": [
+        "Warm White",
+        "Cool White"
+      ]
+    },
+    {
+      "name": "3-Channel",
+      "channels": 3,
+      "channelNames": [
+        "Dimmer",
+        "Warm White",
+        "Cool White"
+      ]
+    },
+    {
+      "name": "7-Channel",
+      "channels": 7,
+      "channelNames": [
+        "Dimmer",
+        "Warm White",
+        "Cool White",
+        "Strobe",
+        "Auto Program",
+        "Auto Program Speed",
+        "Dimming Speed"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      256,
+      285,
+      87
+    ],
+    "weight": 2.8,
+    "power": 83,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        21,
+        21
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

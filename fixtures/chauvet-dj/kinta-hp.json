@@ -1,0 +1,55 @@
+{
+  "name": "Kinta HP",
+  "brand": "Chauvet DJ",
+  "category": "Flower",
+  "modes": [
+    {
+      "name": "12 Channel",
+      "channels": 12,
+      "channelNames": [
+        "Auto Program",
+        "Program Speed",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Magenta",
+        "Cyan",
+        "Yellow",
+        "Orange",
+        "Strobe",
+        "Motor Rotation"
+      ]
+    },
+    {
+      "name": "3 Channel",
+      "channels": 3,
+      "channelNames": [
+        "Auto Program",
+        "Program Speed",
+        "Motor Rotation"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      220,
+      240,
+      230
+    ],
+    "weight": 2.3,
+    "power": 34,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "name": "PC",
+      "degrees": [
+        118,
+        118
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

@@ -1,0 +1,134 @@
+{
+  "name": "Ovation E-910FC",
+  "brand": "Chauvet Professional",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "5 Channel",
+      "channels": 5,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "Lime"
+      ]
+    },
+    {
+      "name": "7 Channel",
+      "channels": 7,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "Lime",
+        "Strobe"
+      ]
+    },
+    {
+      "name": "10 Channel",
+      "channels": 10,
+      "channelNames": [
+        "Red",
+        "uRed",
+        "Green",
+        "uGreen",
+        "Blue",
+        "uBlue",
+        "Amber",
+        "uAmber",
+        "White",
+        "uWhite"
+      ]
+    },
+    {
+      "name": "12 Channel",
+      "channels": 12,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "White",
+        "Strobe",
+        "Virtual Color Wheel",
+        "Color Temp Presets",
+        "Macro",
+        "Speed",
+        "Dimmer Speed"
+      ]
+    },
+    {
+      "name": "13 Channel",
+      "channels": 13,
+      "channelNames": [
+        "Dimmer",
+        "uDimmer",
+        "Red",
+        "uRed",
+        "Green",
+        "uGreen",
+        "Blue",
+        "uBlue",
+        "Amber",
+        "uAmber",
+        "White",
+        "uWhite",
+        "Strobe"
+      ]
+    },
+    {
+      "name": "15 Channel",
+      "channels": 15,
+      "channelNames": [
+        "Dimmer",
+        "uDimmer",
+        "Red",
+        "uRed",
+        "Green",
+        "uGreen",
+        "Blue",
+        "uBlue",
+        "Amber",
+        "uAmber",
+        "White",
+        "uWhite",
+        "Strobe",
+        "Virtual Color Wheel",
+        "Color Temp Presets"
+      ]
+    },
+    {
+      "name": "HSV",
+      "channels": 3,
+      "channelNames": [
+        "Hue",
+        "Saturation",
+        "Value"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      371,
+      371,
+      690
+    ],
+    "weight": 12.2,
+    "power": 234,
+    "dmxConnector": "5-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        25,
+        50
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

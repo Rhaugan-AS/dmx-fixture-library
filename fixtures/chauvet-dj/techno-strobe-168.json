@@ -1,0 +1,30 @@
+{
+  "name": "Techno Strobe 168",
+  "brand": "Chauvet DJ",
+  "category": "Strobe",
+  "modes": [
+    {
+      "name": "2-Channel Mode",
+      "channels": 2,
+      "channelNames": [
+        "Control Functions",
+        "Dimmer"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      238,
+      220,
+      140
+    ],
+    "weight": 1,
+    "power": 28,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "lumens": 500
+    }
+  },
+  "source": "qlcplus"
+}

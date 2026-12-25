@@ -1,0 +1,38 @@
+{
+  "name": "MiniSphere 3",
+  "brand": "Chauvet DJ",
+  "category": "Flower",
+  "modes": [
+    {
+      "name": "DMX",
+      "channels": 4,
+      "channelNames": [
+        "Effects",
+        "Strobe",
+        "Effect Speed",
+        "Rotation Speed"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      180,
+      173,
+      180
+    ],
+    "weight": 0.86,
+    "power": 36,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "name": "PC",
+      "degrees": [
+        165,
+        165
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

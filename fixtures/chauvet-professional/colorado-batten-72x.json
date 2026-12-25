@@ -1,0 +1,412 @@
+{
+  "name": "COLORado Batten 72x",
+  "brand": "Chauvet Professional",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "3 HSIC",
+      "channels": 22,
+      "channelNames": [
+        "Dimmer 1",
+        "Hue 1",
+        "Fine Hue 1",
+        "Saturation 1",
+        "Strobe 1",
+        "Color Macros 1",
+        "Color Temperature 1",
+        "Dimmer 2",
+        "Hue 2",
+        "Fine Hue 2",
+        "Saturation 2",
+        "Strobe 2",
+        "Color Macros 2",
+        "Color Temperature 2",
+        "Dimmer 3",
+        "Hue 3",
+        "Fine Hue 3",
+        "Saturation 3",
+        "Strobe 3",
+        "Color Macros 3",
+        "Color Temperature 3",
+        "Dimmer Speed"
+      ]
+    },
+    {
+      "name": "3 RGBAW FUL",
+      "channels": 43,
+      "channelNames": [
+        "Dimmer",
+        "Fine Dimmer",
+        "Red 1",
+        "Fine Red 1",
+        "Green 1",
+        "Fine Green 1",
+        "Blue 1",
+        "Fine Blue 1",
+        "Amber 1",
+        "Fine Amber 1",
+        "White 1",
+        "Fine White 1",
+        "Color Macros 1",
+        "Color Temperature 1",
+        "Strobe 1",
+        "Red 2",
+        "Fine Red 2",
+        "Green 2",
+        "Fine Green 2",
+        "Blue 2",
+        "Fine Blue 2",
+        "Amber 2",
+        "Fine Amber 2",
+        "White 2",
+        "Fine White 2",
+        "Color Macros 2",
+        "Color Temperature 2",
+        "Strobe 2",
+        "Red 3",
+        "Fine Red 3",
+        "Green 3",
+        "Fine Green 3",
+        "Blue 3",
+        "Fine Blue 3",
+        "Amber 3",
+        "Fine Amber 3",
+        "White 3",
+        "Fine White 3",
+        "Color Macros 3",
+        "Color Temperature 3",
+        "Strobe 3",
+        "Strobe All",
+        "Dimmer Speed"
+      ]
+    },
+    {
+      "name": "3 RGBAW FIN",
+      "channels": 30,
+      "channelNames": [
+        "Red 1",
+        "Fine Red 1",
+        "Green 1",
+        "Fine Green 1",
+        "Blue 1",
+        "Fine Blue 1",
+        "Amber 1",
+        "Fine Amber 1",
+        "White 1",
+        "Fine White 1",
+        "Red 2",
+        "Fine Red 2",
+        "Green 2",
+        "Fine Green 2",
+        "Blue 2",
+        "Fine Blue 2",
+        "Amber 2",
+        "Fine Amber 2",
+        "White 2",
+        "Fine White 2",
+        "Red 3",
+        "Fine Red 3",
+        "Green 3",
+        "Fine Green 3",
+        "Blue 3",
+        "Fine Blue 3",
+        "Amber 3",
+        "Fine Amber 3",
+        "White 3",
+        "Fine White 3"
+      ]
+    },
+    {
+      "name": "3 RGBAW EXT",
+      "channels": 27,
+      "channelNames": [
+        "Dimmer",
+        "Fine Dimmer",
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "Amber 1",
+        "White 1",
+        "Color Macros 1",
+        "Color Temperature 1",
+        "Strobe 1",
+        "Red 2",
+        "Green 2",
+        "Blue 2",
+        "Amber 2",
+        "White 2",
+        "Color Macros 2",
+        "Color Temperature 2",
+        "Strobe 2",
+        "Red 3",
+        "Green 3",
+        "Blue 3",
+        "Amber 3",
+        "White 3",
+        "Color Macros 3",
+        "Color Temperature 3",
+        "Strobe 3",
+        "Strobe All"
+      ]
+    },
+    {
+      "name": "3 RGBAW",
+      "channels": 15,
+      "channelNames": [
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "Amber 1",
+        "White 1",
+        "Red 2",
+        "Green 2",
+        "Blue 2",
+        "Amber 2",
+        "White 2",
+        "Red 3",
+        "Green 3",
+        "Blue 3",
+        "Amber 3",
+        "White 3"
+      ]
+    },
+    {
+      "name": "3 RGBA EXT",
+      "channels": 24,
+      "channelNames": [
+        "Dimmer",
+        "Fine Dimmer",
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "Amber 1",
+        "Color Macros 1",
+        "Color Temperature 1",
+        "Strobe 1",
+        "Red 2",
+        "Green 2",
+        "Blue 2",
+        "Amber 2",
+        "Color Macros 2",
+        "Color Temperature 2",
+        "Strobe 2",
+        "Red 3",
+        "Green 3",
+        "Blue 3",
+        "Amber 3",
+        "Color Macros 3",
+        "Color Temperature 3",
+        "Strobe 3",
+        "Strobe All"
+      ]
+    },
+    {
+      "name": "3 RGBA",
+      "channels": 12,
+      "channelNames": [
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "Amber 1",
+        "Red 2",
+        "Green 2",
+        "Blue 2",
+        "Amber 2",
+        "Red 3",
+        "Green 3",
+        "Blue 3",
+        "Amber 3"
+      ]
+    },
+    {
+      "name": "3 RGB EXT",
+      "channels": 21,
+      "channelNames": [
+        "Dimmer",
+        "Fine Dimmer",
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "Color Macros 1",
+        "Color Temperature 1",
+        "Strobe 1",
+        "Red 2",
+        "Green 2",
+        "Blue 2",
+        "Color Macros 2",
+        "Color Temperature 2",
+        "Strobe 2",
+        "Red 3",
+        "Green 3",
+        "Blue 3",
+        "Color Macros 3",
+        "Color Temperature 3",
+        "Strobe 3",
+        "Strobe All"
+      ]
+    },
+    {
+      "name": "3 RGB",
+      "channels": 9,
+      "channelNames": [
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "Red 2",
+        "Green 2",
+        "Blue 2",
+        "Red 3",
+        "Green 3",
+        "Blue 3"
+      ]
+    },
+    {
+      "name": "1 HSIC",
+      "channels": 8,
+      "channelNames": [
+        "Dimmer",
+        "Hue",
+        "Fine Hue",
+        "Saturation",
+        "Strobe",
+        "Color Macros",
+        "Color Temperature",
+        "Dimmer Speed"
+      ]
+    },
+    {
+      "name": "1 RGBAW FUL",
+      "channels": 16,
+      "channelNames": [
+        "Dimmer",
+        "Fine Dimmer",
+        "Red",
+        "Fine Red",
+        "Green",
+        "Fine Green",
+        "Blue",
+        "Fine Blue",
+        "Amber",
+        "Fine Amber",
+        "White",
+        "Fine White",
+        "Color Macros",
+        "Color Temperature",
+        "Strobe",
+        "Dimmer Speed"
+      ]
+    },
+    {
+      "name": "1 RGBAW FIN",
+      "channels": 10,
+      "channelNames": [
+        "Red",
+        "Fine Red",
+        "Green",
+        "Fine Green",
+        "Blue",
+        "Fine Blue",
+        "Amber",
+        "Fine Amber",
+        "White",
+        "Fine White"
+      ]
+    },
+    {
+      "name": "1 RGBAW EXT",
+      "channels": 10,
+      "channelNames": [
+        "Dimmer",
+        "Fine Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "White",
+        "Color Macros",
+        "Color Temperature",
+        "Strobe"
+      ]
+    },
+    {
+      "name": "1 RGBAW",
+      "channels": 5,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "White"
+      ]
+    },
+    {
+      "name": "1 RGBA EXT",
+      "channels": 9,
+      "channelNames": [
+        "Dimmer",
+        "Fine Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "Color Macros",
+        "Color Temperature",
+        "Strobe"
+      ]
+    },
+    {
+      "name": "1 RGBA",
+      "channels": 4,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Amber"
+      ]
+    },
+    {
+      "name": "1 RGB EXT",
+      "channels": 8,
+      "channelNames": [
+        "Dimmer",
+        "Fine Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "Color Macros",
+        "Color Temperature",
+        "Strobe"
+      ]
+    },
+    {
+      "name": "1 RGB",
+      "channels": 3,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      1000,
+      156,
+      75
+    ],
+    "weight": 8.4,
+    "power": 161,
+    "dmxConnector": "5-pin",
+    "bulb": {
+      "type": "LED",
+      "lumens": 3631
+    },
+    "lens": {
+      "degrees": [
+        24,
+        24
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

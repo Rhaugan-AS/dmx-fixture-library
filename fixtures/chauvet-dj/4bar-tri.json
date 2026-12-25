@@ -1,0 +1,42 @@
+{
+  "name": "4Bar Tri",
+  "brand": "Chauvet DJ",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "Main",
+      "channels": 15,
+      "channelNames": [
+        "Mode",
+        "Dimmer",
+        "Strobe",
+        "1Red",
+        "1Green",
+        "1Blue",
+        "2Red",
+        "2Green",
+        "2Blue",
+        "3Red",
+        "3Green",
+        "3Blue",
+        "4Red",
+        "4Green",
+        "4Blue"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      1219,
+      285,
+      55
+    ],
+    "weight": 14.1,
+    "power": 115,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    }
+  },
+  "source": "qlcplus"
+}

@@ -1,0 +1,29 @@
+{
+  "name": "DMX Mega Strobe III",
+  "brand": "Chauvet DJ",
+  "category": "Strobe",
+  "modes": [
+    {
+      "name": "Standard",
+      "channels": 2,
+      "channelNames": [
+        "Speed/Mode/Blinder Function",
+        "Dimmer"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      330,
+      211,
+      147
+    ],
+    "weight": 4.2,
+    "power": 75,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "CH-750B"
+    }
+  },
+  "source": "qlcplus"
+}

@@ -1,0 +1,37 @@
+{
+  "name": "Geyser P6",
+  "brand": "Chauvet DJ",
+  "category": "Smoke",
+  "modes": [
+    {
+      "name": "10 Channel",
+      "channels": 10,
+      "channelNames": [
+        "Fog",
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "UV",
+        "Color Macros",
+        "Color Macro Speed",
+        "Strobe",
+        "Dimmer"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      310,
+      175,
+      442
+    ],
+    "weight": 8.8,
+    "power": 1610,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    }
+  },
+  "source": "qlcplus"
+}

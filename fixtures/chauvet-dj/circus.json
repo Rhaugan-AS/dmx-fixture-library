@@ -1,0 +1,30 @@
+{
+  "name": "Circus",
+  "brand": "Chauvet DJ",
+  "category": "Flower",
+  "modes": [
+    {
+      "name": "Mode 1",
+      "channels": 3,
+      "channelNames": [
+        "Program Mode",
+        "Speed",
+        "Strobe Speed"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      231,
+      330,
+      300
+    ],
+    "weight": 3.7,
+    "power": 27,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    }
+  },
+  "source": "qlcplus"
+}

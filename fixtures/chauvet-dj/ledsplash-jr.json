@@ -1,0 +1,33 @@
+{
+  "name": "LEDSplash Jr",
+  "brand": "Chauvet DJ",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "All",
+      "channels": 5,
+      "channelNames": [
+        "Reserved",
+        "Shutter/Strobe/Dimmer",
+        "Red",
+        "Green",
+        "Blue"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      121,
+      168,
+      102
+    ],
+    "weight": 1,
+    "power": 24,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "lumens": 538
+    }
+  },
+  "source": "qlcplus"
+}

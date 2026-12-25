@@ -1,0 +1,54 @@
+{
+  "name": "Shocker 90 IRC QRG",
+  "brand": "Chauvet DJ",
+  "category": "Strobe",
+  "modes": [
+    {
+      "name": "8 Channel mode",
+      "channels": 8,
+      "channelNames": [
+        "Zone 1",
+        "Zone 2",
+        "Zone 3",
+        "Zone 4",
+        "Auto/Sound-Active Programs",
+        "Auto Speed / Sound Sensitivity",
+        "Dimmer",
+        "Strobe All Zones"
+      ]
+    },
+    {
+      "name": "5 Channel mode",
+      "channels": 5,
+      "channelNames": [
+        "Dimmer (5ch mode)",
+        "Strobe Speed (5ch mode)",
+        "Shutter (5ch mode) - When ch2 >> 006-255",
+        "Strobe Effects (5ch mode) - When ch2 >>",
+        "Zone Strobe Macros"
+      ]
+    },
+    {
+      "name": "2 Channel mode",
+      "channels": 2,
+      "channelNames": [
+        "Strobe Speed (2ch mode)",
+        "Dimmer"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      194,
+      170,
+      84
+    ],
+    "weight": 1.5,
+    "power": 44,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    }
+  },
+  "source": "qlcplus"
+}

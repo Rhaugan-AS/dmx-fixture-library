@@ -1,0 +1,166 @@
+{
+  "name": "COLORado 2 Quad Zoom",
+  "brand": "Chauvet Professional",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "TR 16",
+      "channels": 17,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer fine",
+        "Red",
+        "Red fine",
+        "Green",
+        "Green fine",
+        "Blue",
+        "Blue fine",
+        "White",
+        "White fine",
+        "Color Macro + White Balance",
+        "Strobe",
+        "Programs",
+        "Auto Speed",
+        "Dimmer Speed",
+        "Zoom",
+        "Zoom Control"
+      ]
+    },
+    {
+      "name": "STD.Y",
+      "channels": 17,
+      "channelNames": [
+        "Color Macro + White Balance",
+        "Dimmer",
+        "Dimmer fine",
+        "Red",
+        "Red fine",
+        "Green",
+        "Green fine",
+        "Blue",
+        "Blue fine",
+        "White",
+        "White fine",
+        "Strobe",
+        "Programs",
+        "Auto Speed",
+        "Dimmer Speed",
+        "Zoom",
+        "Zoom Control"
+      ]
+    },
+    {
+      "name": "TOUR",
+      "channels": 12,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Color Macro + White Balance",
+        "Strobe",
+        "Programs",
+        "Auto Speed",
+        "Dimmer Speed",
+        "Zoom",
+        "Zoom Control"
+      ]
+    },
+    {
+      "name": "AR2.Z",
+      "channels": 7,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Zoom",
+        "Zoom Control"
+      ]
+    },
+    {
+      "name": "AR2.S",
+      "channels": 6,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Strobe"
+      ]
+    },
+    {
+      "name": "AR2.D",
+      "channels": 5,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "White"
+      ]
+    },
+    {
+      "name": "ARC.2",
+      "channels": 4,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White"
+      ]
+    },
+    {
+      "name": "AR1.D",
+      "channels": 4,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue"
+      ]
+    },
+    {
+      "name": "ARC.1",
+      "channels": 3,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue"
+      ]
+    },
+    {
+      "name": "HSV",
+      "channels": 3,
+      "channelNames": [
+        "Hue",
+        "Saturation",
+        "Value"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      284,
+      236,
+      330
+    ],
+    "weight": 8.6,
+    "power": 228,
+    "dmxConnector": "3-pin and 5-pin",
+    "bulb": {
+      "type": "LED",
+      "lumens": 7180
+    },
+    "lens": {
+      "degrees": [
+        7,
+        29
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

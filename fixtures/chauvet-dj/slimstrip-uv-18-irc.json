@@ -1,0 +1,30 @@
+{
+  "name": "SlimSTRIP UV-18 IRC",
+  "brand": "Chauvet DJ",
+  "category": "Pixel Bar",
+  "modes": [
+    {
+      "name": "3 channel",
+      "channels": 3,
+      "channelNames": [
+        "Shutter",
+        "Dimmer",
+        "Sound-Active"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      1065,
+      126,
+      60
+    ],
+    "weight": 2.4,
+    "power": 50,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    }
+  },
+  "source": "qlcplus"
+}

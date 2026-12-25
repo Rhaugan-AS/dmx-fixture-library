@@ -1,0 +1,50 @@
+{
+  "name": "SlimPAR 38",
+  "brand": "Chauvet DJ",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "3 channel",
+      "channels": 3,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue"
+      ]
+    },
+    {
+      "name": "7 channel",
+      "channels": 7,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Color Macros",
+        "Strobe",
+        "Mode",
+        "Dimmer"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      206,
+      64,
+      185
+    ],
+    "weight": 0.8,
+    "power": 9,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "lumens": 139
+    },
+    "lens": {
+      "degrees": [
+        17,
+        17
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

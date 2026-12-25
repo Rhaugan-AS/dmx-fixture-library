@@ -1,0 +1,86 @@
+{
+  "name": "Intimidator Trio",
+  "brand": "Chauvet DJ",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "30 Channel",
+      "channels": 30,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Speed",
+        "Zone 1 Red",
+        "Zone 1 Green",
+        "Zone 1 Blue",
+        "Zone 1 White",
+        "Zone 2 Red",
+        "Zone 2 Green",
+        "Zone 2 Blue",
+        "Zone 2 White",
+        "Zone 3 Red",
+        "Zone 3 Green",
+        "Zone 3 Blue",
+        "Zone 3 White",
+        "No function 1 (Preset)",
+        "No function 2 (Preset)",
+        "No function 3 (Preset)",
+        "No function 4 (Preset)",
+        "Colors",
+        "Built-in Control",
+        "Built-in Speed",
+        "Dimmer",
+        "Shutter",
+        "Zoom",
+        "Control Functions",
+        "Movement Macros",
+        "Rotating"
+      ]
+    },
+    {
+      "name": "15 Channel",
+      "channels": 15,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Speed",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Built-in Control",
+        "Built-in Speed",
+        "Dimmer",
+        "Shutter",
+        "Zoom",
+        "Control Functions",
+        "Movement Macros",
+        "Rotating"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      278,
+      386,
+      278
+    ],
+    "weight": 9.2,
+    "power": 232,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        7,
+        53
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 270
+  },
+  "source": "qlcplus"
+}

@@ -1,0 +1,40 @@
+{
+  "name": "Scorpion Storm RGBY",
+  "brand": "Chauvet DJ",
+  "category": "Laser",
+  "modes": [
+    {
+      "name": "DMX",
+      "channels": 7,
+      "channelNames": [
+        "Control Mode",
+        "Rotation",
+        "Line",
+        "Red",
+        "Green",
+        "Blue",
+        "Yellow"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      149,
+      158,
+      165
+    ],
+    "weight": 1.4,
+    "power": 16,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "Laser"
+    },
+    "lens": {
+      "degrees": [
+        119,
+        119
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

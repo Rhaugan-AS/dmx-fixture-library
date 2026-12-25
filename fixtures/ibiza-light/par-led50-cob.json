@@ -1,0 +1,42 @@
+{
+  "name": "PAR LED50-COB",
+  "brand": "Ibiza light",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "Default",
+      "channels": 9,
+      "channelNames": [
+        "Master dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber",
+        "Strobe",
+        "Presets",
+        "Speed Adjustment"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      190,
+      190,
+      150
+    ],
+    "weight": 1,
+    "power": 70,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        60,
+        60
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

@@ -1,0 +1,44 @@
+{
+  "name": "Wedge Tri",
+  "brand": "Chauvet DJ",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "DMX 3 Channels",
+      "channels": 3,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue"
+      ]
+    },
+    {
+      "name": "DMX 7 Channels",
+      "channels": 8,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Color",
+        "Shutter / Speed",
+        "Auto programs",
+        "Dimmer",
+        "Dimmer mode"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      108,
+      108,
+      104
+    ],
+    "weight": 0.6,
+    "power": 23,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    }
+  },
+  "source": "qlcplus"
+}

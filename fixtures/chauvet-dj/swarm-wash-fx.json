@@ -1,0 +1,59 @@
+{
+  "name": "Swarm Wash FX",
+  "brand": "Chauvet DJ",
+  "category": "Flower",
+  "modes": [
+    {
+      "name": "18 Channel",
+      "channels": 18,
+      "channelNames": [
+        "Auto Programs",
+        "Auto Program Speed/Sound Active Mode",
+        "Wash Group 1",
+        "Wash Group 2",
+        "Wash Group 3",
+        "Wash Group 4",
+        "Wash Group 5",
+        "Wash Group 6",
+        "Wash Group 7",
+        "Wash Group 8",
+        "Wash Strobe",
+        "Derby",
+        "Derby Strobe",
+        "Derby Speed",
+        "SMD Strobe",
+        "Lasers",
+        "Laser Strobe",
+        "Motor LED"
+      ]
+    },
+    {
+      "name": "2 Channel",
+      "channels": 2,
+      "channelNames": [
+        "Auto Programs",
+        "Auto Program Speed/Sound Active Mode"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      332,
+      334,
+      241
+    ],
+    "weight": 4.2,
+    "power": 40,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "lumens": 5262
+    },
+    "lens": {
+      "degrees": [
+        82,
+        82
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

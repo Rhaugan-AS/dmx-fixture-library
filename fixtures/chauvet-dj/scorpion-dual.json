@@ -1,0 +1,36 @@
+{
+  "name": "Scorpion Dual",
+  "brand": "Chauvet DJ",
+  "category": "Laser",
+  "modes": [
+    {
+      "name": "10-Channel",
+      "channels": 10,
+      "channelNames": [
+        "Control Functions",
+        "Strobe",
+        "Pattern Selection",
+        "Zoom",
+        "Y-Axis Rolling",
+        "X-Axis Rolling 1",
+        "Z-Axis Rolling 1",
+        "Pan",
+        "Tilt",
+        "Scan Speed"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      226,
+      205,
+      194
+    ],
+    "weight": 2.4,
+    "power": 20,
+    "dmxConnector": "3-pin",
+    "panMax": 360,
+    "tiltMax": 360
+  },
+  "source": "qlcplus"
+}

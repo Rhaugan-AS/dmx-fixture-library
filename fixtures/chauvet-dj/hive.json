@@ -1,0 +1,56 @@
+{
+  "name": "Hive",
+  "brand": "Chauvet DJ",
+  "category": "Flower",
+  "modes": [
+    {
+      "name": "20 Channel Mode",
+      "channels": 20,
+      "channelNames": [
+        "Pod1_R",
+        "Pod1_G",
+        "Pod1_B",
+        "Pod2_R",
+        "Pod2_G",
+        "Pod2_B",
+        "Pod3_R",
+        "Pod3_G",
+        "Pod3_B",
+        "Pod4_R",
+        "Pod4_G",
+        "Pod4_B",
+        "Pod5_R",
+        "Pod5_G",
+        "Pod5_B",
+        "Pod6_R",
+        "Pod6_G",
+        "Pod6_B",
+        "Strobe",
+        "Auto program"
+      ]
+    },
+    {
+      "name": "3 Channel Mode",
+      "channels": 3,
+      "channelNames": [
+        "Auto Program (3 Ch)",
+        "Strobe",
+        "Auto Program Speed"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      330,
+      225,
+      240
+    ],
+    "weight": 4.2,
+    "power": 174,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    }
+  },
+  "source": "qlcplus"
+}

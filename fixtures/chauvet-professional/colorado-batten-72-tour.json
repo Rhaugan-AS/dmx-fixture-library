@@ -1,0 +1,163 @@
+{
+  "name": "COLORado Batten 72 Tour",
+  "brand": "Chauvet Professional",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "TOUR",
+      "channels": 12,
+      "channelNames": [
+        "Master Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber",
+        "Color Macro + White Balance",
+        "Strobe",
+        "Auto + Custom Programs",
+        "Auto Speed",
+        "Dim Speed",
+        "Block Selection"
+      ]
+    },
+    {
+      "name": "BLOCK1",
+      "channels": 9,
+      "channelNames": [
+        "Block 1 Red",
+        "Block 1 Green",
+        "Block 1 Blue",
+        "Block 2 Red",
+        "Block 2 Green",
+        "Block 2 Blue",
+        "Block 3 Red",
+        "Block 3 Green",
+        "Block 3 Blue"
+      ]
+    },
+    {
+      "name": "BLOCK2",
+      "channels": 15,
+      "channelNames": [
+        "Block 1 Red",
+        "Block 1 Green",
+        "Block 1 Blue",
+        "Block 1 White",
+        "Block 1 Amber",
+        "Block 2 Red",
+        "Block 2 Green",
+        "Block 2 Blue",
+        "Block 2 White",
+        "Block 2 Amber",
+        "Block 3 Red",
+        "Block 3 Green",
+        "Block 3 Blue",
+        "Block 3 White",
+        "Block 3 Amber"
+      ]
+    },
+    {
+      "name": "ARC1",
+      "channels": 3,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue"
+      ]
+    },
+    {
+      "name": "ARC1+D",
+      "channels": 4,
+      "channelNames": [
+        "Master Dimmer",
+        "Red",
+        "Green",
+        "Blue"
+      ]
+    },
+    {
+      "name": "ARC2",
+      "channels": 5,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber"
+      ]
+    },
+    {
+      "name": "ARC2+D",
+      "channels": 6,
+      "channelNames": [
+        "Master Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber"
+      ]
+    },
+    {
+      "name": "ARC2+S",
+      "channels": 7,
+      "channelNames": [
+        "Master Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber",
+        "Strobe"
+      ]
+    },
+    {
+      "name": "HSV",
+      "channels": 3,
+      "channelNames": [
+        "Hue",
+        "Saturation",
+        "Value"
+      ]
+    },
+    {
+      "name": "TR16",
+      "channels": 18,
+      "channelNames": [
+        "Master Dimmer",
+        "Fine Dimmer",
+        "Red",
+        "Fine Red",
+        "Green",
+        "Fine Green",
+        "Blue",
+        "Fine Blue",
+        "White",
+        "Fine White",
+        "Amber",
+        "Fine Amber",
+        "Color Macro + White Balance",
+        "Strobe",
+        "Auto + Custom Programs",
+        "Auto Speed",
+        "Dim Speed",
+        "Block Selection"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      990,
+      75,
+      156
+    ],
+    "weight": 4.4,
+    "power": 83,
+    "dmxConnector": "3-pin and 5-pin",
+    "bulb": {
+      "type": "LED"
+    }
+  },
+  "source": "qlcplus"
+}

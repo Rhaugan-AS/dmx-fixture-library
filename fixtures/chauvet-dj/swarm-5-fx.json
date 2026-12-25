@@ -1,0 +1,37 @@
+{
+  "name": "Swarm 5 FX",
+  "brand": "Chauvet DJ",
+  "category": "Laser",
+  "modes": [
+    {
+      "name": "Standard Mode",
+      "channels": 9,
+      "channelNames": [
+        "Automatic Programs/Control Mode",
+        "LED Operation",
+        "Auto Program Speed (when channel 2 is be",
+        "LED Strobe",
+        "White LED",
+        "Lasers",
+        "Laser Strobe",
+        "Motor LED",
+        "Motor Laser"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      248,
+      298,
+      310
+    ],
+    "weight": 4.5,
+    "power": 62,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "lumens": 1
+    }
+  },
+  "source": "qlcplus"
+}

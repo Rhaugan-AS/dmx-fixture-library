@@ -1,0 +1,72 @@
+{
+  "name": "Q-Spot 560 LED",
+  "brand": "Chauvet DJ",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Advanced",
+      "channels": 17,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Pan/Tilt Speed",
+        "Color Wheel",
+        "Gobo Wheel 1",
+        "Gobo Wheel 2",
+        "Gobo Rotation",
+        "Prism effects",
+        "Prism Rotation",
+        "Iris",
+        "Focus",
+        "Focus Fine",
+        "Dimmer",
+        "Strobe",
+        "Control"
+      ]
+    },
+    {
+      "name": "Basic",
+      "channels": 13,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Color Wheel",
+        "Gobo Wheel 1",
+        "Gobo Wheel 2",
+        "Gobo Rotation",
+        "Prism effects",
+        "Prism Rotation",
+        "Iris",
+        "Focus",
+        "Dimmer",
+        "Strobe",
+        "Control"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      408,
+      634,
+      296
+    ],
+    "weight": 20,
+    "power": 302,
+    "dmxConnector": "3-pin and 5-pin",
+    "bulb": {
+      "type": "LED",
+      "lumens": 5400
+    },
+    "lens": {
+      "degrees": [
+        19,
+        19
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 270
+  },
+  "source": "qlcplus"
+}

@@ -1,0 +1,64 @@
+{
+  "name": "SlimPAR Pro Q USB",
+  "brand": "Chauvet DJ",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "10 Channel",
+      "channels": 10,
+      "channelNames": [
+        "Master dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "Color Macro",
+        "Strobe",
+        "Automatic/Sound-Active Programs",
+        "Auto Speed/Sound Sensivitity (Ch 8 Value",
+        "Dimmer Speed Mode"
+      ]
+    },
+    {
+      "name": "5 Channel",
+      "channels": 5,
+      "channelNames": [
+        "Master dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "Amber"
+      ]
+    },
+    {
+      "name": "4 Channel",
+      "channels": 4,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Amber"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      98,
+      290,
+      253
+    ],
+    "weight": 3.3,
+    "power": 82,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        31,
+        31
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

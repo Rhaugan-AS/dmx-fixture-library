@@ -1,0 +1,38 @@
+{
+  "name": "Followspot 400G",
+  "brand": "Chauvet DJ",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "DMX",
+      "channels": 2,
+      "channelNames": [
+        "Color",
+        "Master dimmer"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      292,
+      162,
+      572
+    ],
+    "weight": 9.3,
+    "power": 326,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "ENX 360W",
+      "colorTemperature": 3300,
+      "lumens": 48420
+    },
+    "lens": {
+      "name": "PC",
+      "degrees": [
+        2,
+        12
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

@@ -1,0 +1,49 @@
+{
+  "name": "LED Splash 86b",
+  "brand": "Chauvet DJ",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "3-Ch",
+      "channels": 3,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue"
+      ]
+    },
+    {
+      "name": "7-Ch",
+      "channels": 7,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Color Macros (Overrides Ch.1~3)",
+        "Speed (Ch.6 @ Values 32~223)",
+        "Strobe (RGB & Macro Only)",
+        "Mode"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      153,
+      173,
+      124
+    ],
+    "weight": 0.8,
+    "power": 5,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        19,
+        19
+      ]
+    }
+  },
+  "source": "qlcplus"
+}
