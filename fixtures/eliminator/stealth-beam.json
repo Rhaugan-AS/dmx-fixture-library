@@ -1,0 +1,76 @@
+{
+  "name": "Stealth Beam",
+  "brand": "Eliminator Lighting",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "5ch",
+      "channels": 5,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Color Macro",
+        "Color Change / Fade Speed",
+        "Pan/Tilt Programs"
+      ]
+    },
+    {
+      "name": "17ch",
+      "channels": 17,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Color Macro",
+        "Master Dimmer",
+        "Shutter / Strobe",
+        "Pan Continuous Movement",
+        "Pan Movement Speed",
+        "Tilt Movement Macro",
+        "Color Change / Fade Speed",
+        "Pan/Tilt Programs",
+        "Pan/Tilt Program Speed"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      239,
+      285,
+      146
+    ],
+    "weight": 3.8,
+    "power": 75,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "1x 60W RGBW 4-in-1 LED"
+    },
+    "lens": {
+      "degrees": [
+        11,
+        11
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://cdb.s3.amazonaws.com/ItemRelatedFiles/13271/Stealth%20Beam%20(1st%20Ed.).pdf"
+    ],
+    "productPage": [
+      "https://www.adj.com/products/stealth-beam"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=A2l0YIFRARA",
+      "https://www.youtube.com/watch?v=vMqesfl5Fsk"
+    ]
+  },
+  "images": [
+    "https://www.adj.com/cdn/shop/files/91dafeb75bae3b7b779e484c06ea673d6786cbc9_STEALTH_BEAM__IMG__001__432d0839d573.jpg?crop=center&height=1200&v=1776712681&width=1200"
+  ],
+  "source": "ofl"
+}

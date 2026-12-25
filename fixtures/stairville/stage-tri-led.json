@@ -1,0 +1,133 @@
+{
+  "name": "Stage TRI LED",
+  "brand": "Stairville",
+  "category": "Stand",
+  "modes": [
+    {
+      "name": "d-P1",
+      "channels": 3,
+      "channelNames": [
+        "Red Master",
+        "Green Master",
+        "Blue Master"
+      ]
+    },
+    {
+      "name": "d-P2",
+      "channels": 4,
+      "channelNames": [
+        "Red Master",
+        "Green Master",
+        "Blue Master",
+        "Dimmer"
+      ]
+    },
+    {
+      "name": "d-P5",
+      "channels": 2,
+      "channelNames": [
+        "Program",
+        "Speed / Sound Sensitivity"
+      ]
+    },
+    {
+      "name": "d-P7",
+      "channels": 7,
+      "channelNames": [
+        "Red Master",
+        "Green Master",
+        "Blue Master",
+        "Program",
+        "Speed / Sound Sensitivity",
+        "Strobe",
+        "Dimmer"
+      ]
+    },
+    {
+      "name": "d-P3",
+      "channels": 8,
+      "channelNames": [
+        "Red 1+2",
+        "Green 1+2",
+        "Blue 1+2",
+        "Red 3+4",
+        "Green 3+4",
+        "Blue 3+4",
+        "Strobe",
+        "Dimmer"
+      ]
+    },
+    {
+      "name": "d-P4",
+      "channels": 14,
+      "channelNames": [
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "Red 2",
+        "Green 2",
+        "Blue 2",
+        "Red 3",
+        "Green 3",
+        "Blue 3",
+        "Red 4",
+        "Green 4",
+        "Blue 4",
+        "Strobe",
+        "Dimmer"
+      ]
+    },
+    {
+      "name": "d-P6",
+      "channels": 15,
+      "channelNames": [
+        "Mode",
+        "Dimmer",
+        "Strobe",
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "Red 2",
+        "Green 2",
+        "Blue 2",
+        "Red 3",
+        "Green 3",
+        "Blue 3",
+        "Red 4",
+        "Green 4",
+        "Blue 4"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      1200,
+      2400,
+      100
+    ],
+    "weight": 16,
+    "power": 90,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "4x 7x 3W RGB LEDs"
+    },
+    "lens": {
+      "degrees": [
+        40,
+        40
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://images.thomann.de/pics/prod/238663_manual.pdf"
+    ],
+    "productPage": [
+      "https://www.thomann.de/intl/stairville_stage_tri_led_bundle_complete.htm"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=ySy35Mulrx0"
+    ]
+  },
+  "source": "ofl"
+}

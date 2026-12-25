@@ -1,0 +1,89 @@
+{
+  "name": "Stage Color Quad",
+  "brand": "LEDJ",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "4 channel",
+      "channels": 4,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White"
+      ]
+    },
+    {
+      "name": "12 channel",
+      "channels": 12,
+      "channelNames": [
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "White 1",
+        "Red 2",
+        "Green 2",
+        "Blue 2",
+        "White 2",
+        "Red 3",
+        "Green 3",
+        "Blue 3",
+        "White 3"
+      ]
+    },
+    {
+      "name": "6 channel",
+      "channels": 6,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Master dimmer",
+        "Strobe/Sound"
+      ]
+    },
+    {
+      "name": "15 channel",
+      "channels": 15,
+      "channelNames": [
+        "Color programs",
+        "Dimmer/Speed/Sensitivity",
+        "Strobe",
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "White 1",
+        "Red 2",
+        "Green 2",
+        "Blue 2",
+        "White 2",
+        "Red 3",
+        "Green 3",
+        "Blue 3",
+        "White 3"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      350,
+      165,
+      255
+    ],
+    "weight": 5.8,
+    "power": 77,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "name": "Fresnel",
+      "degrees": [
+        25,
+        25
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

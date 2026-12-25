@@ -1,0 +1,53 @@
+{
+  "name": "Froggy LED RGBW",
+  "brand": "BoomToneDJ",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "6 Ch Mode",
+      "channels": 6,
+      "channelNames": [
+        "Dimmer",
+        "Strobe",
+        "Red",
+        "Green",
+        "Blue",
+        "White"
+      ]
+    },
+    {
+      "name": "11 Ch Mode",
+      "channels": 11,
+      "channelNames": [
+        "Dimmer",
+        "Strobe",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Pan",
+        "Tilt",
+        "Speed - Pan/Tilt",
+        "Mode",
+        "Reset"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      140,
+      250,
+      110
+    ],
+    "weight": 1.9,
+    "power": 30,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 7600
+    },
+    "panMax": 540,
+    "tiltMax": 270
+  },
+  "source": "qlcplus"
+}

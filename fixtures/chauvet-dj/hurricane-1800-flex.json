@@ -1,0 +1,25 @@
+{
+  "name": "Hurricane 1800 Flex",
+  "brand": "Chauvet DJ",
+  "category": "Smoke",
+  "modes": [
+    {
+      "name": "DMX Mode",
+      "channels": 1,
+      "channelNames": [
+        "Fog Output"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      347,
+      374,
+      585
+    ],
+    "weight": 13,
+    "power": 1364,
+    "dmxConnector": "3-pin and 5-pin"
+  },
+  "source": "qlcplus"
+}

@@ -1,0 +1,51 @@
+{
+  "name": "TMH-155",
+  "brand": "Eurolite",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "8bit",
+      "channels": 6,
+      "channelNames": [
+        "Pan coarse",
+        "Tilt coarse",
+        "Colour",
+        "Gobo rotation",
+        "Gobo",
+        "Shutter"
+      ]
+    },
+    {
+      "name": "16bit",
+      "channels": 8,
+      "channelNames": [
+        "Pan coarse",
+        "Tilt coarse",
+        "Colour",
+        "Gobo rotation",
+        "Gobo",
+        "Shutter",
+        "Pan fine",
+        "Tilt fine"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      335,
+      360,
+      330
+    ],
+    "weight": 12,
+    "power": 265,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "HTI 150W",
+      "colorTemperature": 5000,
+      "lumens": 9500
+    },
+    "panMax": 360,
+    "tiltMax": 250
+  },
+  "source": "qlcplus"
+}

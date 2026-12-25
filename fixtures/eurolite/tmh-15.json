@@ -1,0 +1,48 @@
+{
+  "name": "TMH-15",
+  "brand": "Eurolite",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "13 Channel",
+      "channels": 13,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Pan/Tilt speed",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Color macro",
+        "LED-Mode",
+        "Master dimmer",
+        "Zoom",
+        "Pan fine",
+        "Tilt fine"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      250,
+      335,
+      150
+    ],
+    "weight": 5.5,
+    "power": 130,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        11,
+        28
+      ]
+    },
+    "panMax": 630,
+    "tiltMax": 200
+  },
+  "source": "qlcplus"
+}

@@ -1,0 +1,44 @@
+{
+  "name": "X2 Wave Flamer",
+  "brand": "Explo",
+  "category": "Effect",
+  "modes": [
+    {
+      "name": "6ch",
+      "channels": 6,
+      "channelNames": [
+        "Angle",
+        "Speed",
+        "Ignition",
+        "Opening Time",
+        "Programs",
+        "Mode"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      335,
+      365,
+      560
+    ],
+    "weight": 27,
+    "power": 350,
+    "dmxConnector": "3-pin"
+  },
+  "links": {
+    "manual": [
+      "https://explo.at/wp-content/uploads/2025/06/X2-Wave-Flamer-v2.0-ENG.pdf"
+    ],
+    "productPage": [
+      "https://explo.at/product/x2-wave-flame/"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=yjR-8Thzh50"
+    ]
+  },
+  "images": [
+    "https://explo.at/wp-content/uploads/2025/06/X2-Wave-Flame-dynamic-flame-projector-1024x1024.png"
+  ],
+  "source": "ofl"
+}

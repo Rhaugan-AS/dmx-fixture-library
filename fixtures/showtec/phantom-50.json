@@ -1,0 +1,63 @@
+{
+  "name": "Phantom 50",
+  "brand": "Showtec",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "13ch - Advanced",
+      "channels": 13,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Pan Fine",
+        "Tilt Fine",
+        "Pan/Tilt Speed",
+        "Colourwheel",
+        "Shutter/Strobe",
+        "Dimmer intensity",
+        "Gobowheel",
+        "Gobo Rotation",
+        "Prism",
+        "Control",
+        "Built-In Programs"
+      ]
+    },
+    {
+      "name": "8ch - Basic",
+      "channels": 8,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Colourwheel",
+        "Shutter/Strobe",
+        "Dimmer intensity",
+        "Gobowheel",
+        "Gobo Rotation",
+        "Prism"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      204,
+      340,
+      210
+    ],
+    "weight": 5.64,
+    "power": 50,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "lumens": 18500
+    },
+    "lens": {
+      "degrees": [
+        17,
+        17
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 270
+  },
+  "source": "qlcplus"
+}

@@ -1,0 +1,54 @@
+{
+  "name": "PRO-1600RGB",
+  "brand": "Laserworld",
+  "category": "Laser",
+  "modes": [
+    {
+      "name": "18 channel",
+      "channels": 18,
+      "channelNames": [
+        "Modes",
+        "Pattern selection",
+        "Grating",
+        "Colors",
+        "Cyan color fading",
+        "Magenta color fading",
+        "Yellow color fading",
+        "Horizontal movement",
+        "Vertical movement",
+        "Zoom",
+        "X rotation",
+        "Y rotation",
+        "Z rotation",
+        "Drawing",
+        "Y wave",
+        "X wave",
+        "Line to points",
+        "Strobe"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      235,
+      205,
+      165
+    ],
+    "weight": 4.75,
+    "power": 50,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "name": "PC",
+      "degrees": [
+        1,
+        1
+      ]
+    },
+    "panMax": 90,
+    "tiltMax": 90
+  },
+  "source": "qlcplus"
+}

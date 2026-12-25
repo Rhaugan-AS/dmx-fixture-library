@@ -1,0 +1,80 @@
+{
+  "name": "Accent Spot Q4 RGBW",
+  "brand": "Showtec",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "4ch",
+      "channels": 4,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White"
+      ]
+    },
+    {
+      "name": "6ch",
+      "channels": 6,
+      "channelNames": [
+        "Master Dimmer",
+        "Linear Strobe",
+        "Red",
+        "Green",
+        "Blue",
+        "White"
+      ]
+    },
+    {
+      "name": "12ch",
+      "channels": 12,
+      "channelNames": [
+        "Master Dimmer",
+        "Linear Strobe",
+        "FX Strobe",
+        "CCT",
+        "Color Presets",
+        "Effect",
+        "Effect Speed",
+        "Sound Control",
+        "Red",
+        "Green",
+        "Blue",
+        "White"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      160,
+      105,
+      245
+    ],
+    "weight": 1.7,
+    "power": 21,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "1× 25W RGBW LED",
+      "lumens": 572
+    },
+    "lens": {
+      "degrees": [
+        4.5,
+        4.5
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://www.highlite.com/en/mwdownloads/download/link/id/17433647"
+    ],
+    "productPage": [
+      "https://www.highlite.com/en/42541-accent-spot-q4-rgbw.html"
+    ]
+  },
+  "rdm": {
+    "manufacturerId": 10676,
+    "modelId": 145
+  },
+  "source": "ofl"
+}

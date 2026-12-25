@@ -1,0 +1,56 @@
+{
+  "name": "GLS-4 LED Stage 4",
+  "brand": "GLX",
+  "category": "Stand",
+  "modes": [
+    {
+      "name": "15ch",
+      "channels": 15,
+      "channelNames": [
+        "Auto Programs",
+        "Dimmer",
+        "Strobe",
+        "Spot 1 Red",
+        "Spot 1 Green",
+        "Spot 1 Blue",
+        "Spot 2 Red",
+        "Spot 2 Green",
+        "Spot 2 Blue",
+        "Spot 3 Red",
+        "Spot 3 Green",
+        "Spot 3 Blue",
+        "Spot 4 Red",
+        "Spot 4 Green",
+        "Spot 4 Blue"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      1110,
+      295,
+      55
+    ],
+    "weight": 8,
+    "power": 50,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        25,
+        25
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://www.manualslib.com/manual/1044527/Glx-Gls-4-Led-Stage-4.html"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=842UZEEFHNU"
+    ]
+  },
+  "source": "ofl"
+}

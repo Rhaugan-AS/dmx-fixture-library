@@ -1,0 +1,125 @@
+{
+  "name": "XR 230 Spot",
+  "brand": "PR LIGHTING",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Short Mode",
+      "channels": 20,
+      "channelNames": [
+        "Strobe",
+        "Dimmer",
+        "CYM Macro",
+        "Cyan",
+        "Yellow",
+        "Magenta",
+        "Color wheel",
+        "Iris",
+        "Iris Macro",
+        "Fixed Gobo Wheel",
+        "Rotating Gobo Wheel",
+        "Gobo Rotation",
+        "Prism",
+        "Prism Rotation",
+        "Frost",
+        "Focus",
+        "Zoom",
+        "Pan",
+        "Tilt",
+        "Control"
+      ]
+    },
+    {
+      "name": "Standard Mode",
+      "channels": 25,
+      "channelNames": [
+        "Strobe",
+        "Dimmer",
+        "Dimmer Fine",
+        "CYM Macro",
+        "Cyan",
+        "Yellow",
+        "Magenta",
+        "Color wheel",
+        "Iris",
+        "Iris Macro",
+        "Fixed Gobo Wheel",
+        "Rotating Gobo Wheel",
+        "Gobo Rotation",
+        "Gobo Rotation Fine",
+        "Prism",
+        "Prism Rotation",
+        "Frost",
+        "Focus",
+        "Zoom",
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Pan & Tilt Speeds",
+        "Control"
+      ]
+    },
+    {
+      "name": "Extended Mode",
+      "channels": 31,
+      "channelNames": [
+        "Strobe",
+        "Dimmer",
+        "Dimmer Fine",
+        "CYM Macro",
+        "Cyan",
+        "Cyan Fine",
+        "Yellow",
+        "Yellow Fine",
+        "Magenta",
+        "Magenta Fine",
+        "Color wheel",
+        "Iris",
+        "Iris Fine",
+        "Iris Macro",
+        "Fixed Gobo Wheel",
+        "Rotating Gobo Wheel",
+        "Gobo Rotation",
+        "Gobo Rotation Fine",
+        "Prism",
+        "Prism Rotation",
+        "Frost",
+        "Focus",
+        "Focus Fine",
+        "Zoom",
+        "Zoom Fine",
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Pan & Tilt Speeds",
+        "Control"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      418,
+      620,
+      425
+    ],
+    "weight": 22,
+    "power": 350,
+    "dmxConnector": "3-pin and 5-pin",
+    "bulb": {
+      "type": "HRI 230W",
+      "colorTemperature": 8000,
+      "lumens": 6111
+    },
+    "lens": {
+      "degrees": [
+        3.8,
+        42
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 270
+  },
+  "source": "qlcplus"
+}

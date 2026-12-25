@@ -1,0 +1,69 @@
+{
+  "name": "SePar Hex LED RGBAW UV IR",
+  "brand": "Fun Generation",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "6 Channel",
+      "channels": 6,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber",
+        "UV"
+      ]
+    },
+    {
+      "name": "8 Channel",
+      "channels": 8,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber",
+        "UV",
+        "Strobe"
+      ]
+    },
+    {
+      "name": "10 Channel",
+      "channels": 10,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber",
+        "UV",
+        "Program selection",
+        "Program selection [1-14]",
+        "Strobe"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      180,
+      175,
+      115
+    ],
+    "weight": 1.1,
+    "power": 21,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        20,
+        20
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

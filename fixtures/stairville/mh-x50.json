@@ -1,0 +1,73 @@
+{
+  "name": "MH-X50+",
+  "brand": "Stairville",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "8ch",
+      "channels": 8,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Color Wheel",
+        "Shutter",
+        "Gobo Wheel",
+        "Gobo Rotation",
+        "Prism",
+        "Focus"
+      ]
+    },
+    {
+      "name": "14ch",
+      "channels": 14,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Pan fine",
+        "Tilt fine",
+        "Speed",
+        "Color Wheel",
+        "Shutter",
+        "Dimmer",
+        "Gobo Wheel",
+        "Gobo Rotation",
+        "Special Functions",
+        "Built-in Programs",
+        "Prism",
+        "Focus"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      240,
+      370,
+      280
+    ],
+    "weight": 10.3,
+    "power": 135,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "50W LED",
+      "lumens": 940
+    },
+    "lens": {
+      "degrees": [
+        14,
+        14
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://images.static-thomann.de/pics/atg/atgdata/document/manual/250558_c_250558_v3_en_online.pdf"
+    ],
+    "productPage": [
+      "https://www.thomann.de/intl/stairville_mhx50_led_spot_moving_head.htm"
+    ],
+    "video": [
+      "https://video2.thomann.de//vidiot/02591c1c/video_i2514p10_yd59vqpa.mp4"
+    ]
+  },
+  "source": "ofl"
+}

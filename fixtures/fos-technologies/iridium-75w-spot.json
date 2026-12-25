@@ -1,0 +1,67 @@
+{
+  "name": "Iridium 75W Spot",
+  "brand": "FOS Technologies",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "11 Channel",
+      "channels": 11,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Color Wheel",
+        "Gobo Wheel",
+        "Shutter",
+        "Dimmer",
+        "Focus",
+        "Prism",
+        "Gobo Prism 1 Rot",
+        "P/T Speed",
+        "Special Function"
+      ]
+    },
+    {
+      "name": "13 Channel",
+      "channels": 13,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Color Wheel",
+        "Gobo Wheel",
+        "Shutter",
+        "Dimmer",
+        "Focus",
+        "Prism",
+        "Gobo Prism 1 Rot",
+        "P/T Speed",
+        "Special Function"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      151,
+      304,
+      243
+    ],
+    "weight": 6.44,
+    "power": 102,
+    "dmxConnector": "5-pin",
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 3200,
+      "lumens": 600
+    },
+    "lens": {
+      "degrees": [
+        14,
+        14
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 270
+  },
+  "source": "qlcplus"
+}

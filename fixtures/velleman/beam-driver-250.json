@@ -1,0 +1,37 @@
+{
+  "name": "Beam Driver 250",
+  "brand": "Velleman",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "VDP250MH7",
+      "channels": 7,
+      "channelNames": [
+        "Color",
+        "Gobo",
+        "Gobo rotation",
+        "Shutter",
+        "Pan - movement",
+        "Tilt - movement",
+        "Effect wheel"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      300,
+      480,
+      300
+    ],
+    "weight": 17.2,
+    "power": 350,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "MSD 250W",
+      "lumens": 18000
+    },
+    "panMax": 360,
+    "tiltMax": 270
+  },
+  "source": "qlcplus"
+}

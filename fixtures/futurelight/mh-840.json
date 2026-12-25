@@ -1,0 +1,51 @@
+{
+  "name": "MH-840",
+  "brand": "Futurelight",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Mode 1",
+      "channels": 16,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Pan fine",
+        "Tilt fine",
+        "Pan/tilt speed",
+        "Lamp switch, reset, fan speed",
+        "Colour",
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "Speed of CMY and dimmer",
+        "Colour macros",
+        "Effect",
+        "Zoom",
+        "Shutter, strobe",
+        "Dimmer intensity"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      450,
+      580,
+      470
+    ],
+    "weight": 33,
+    "power": 800,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "MSR 575W"
+    },
+    "lens": {
+      "degrees": [
+        7,
+        28
+      ]
+    },
+    "panMax": 530,
+    "tiltMax": 280
+  },
+  "source": "qlcplus"
+}

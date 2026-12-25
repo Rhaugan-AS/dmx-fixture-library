@@ -1,0 +1,71 @@
+{
+  "name": "Stage Color 300 AE",
+  "brand": "Clay Paky",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Option Stnd",
+      "channels": 8,
+      "channelNames": [
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "Stopper/Strobe",
+        "Pan",
+        "Tilt",
+        "Dimmer",
+        "Frost"
+      ]
+    },
+    {
+      "name": "Option 16 b",
+      "channels": 10,
+      "channelNames": [
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "Stopper/Strobe",
+        "Pan",
+        "Tilt",
+        "Dimmer",
+        "Frost",
+        "Pan Fine",
+        "Tilt Fine"
+      ]
+    },
+    {
+      "name": "Option Extn",
+      "channels": 10,
+      "channelNames": [
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "Stopper/Strobe",
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Dimmer",
+        "Frost"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      434,
+      225,
+      1229
+    ],
+    "weight": 22.4,
+    "power": 300,
+    "dmxConnector": "5-pin",
+    "bulb": {
+      "type": "HTI 300W",
+      "colorTemperature": 6500,
+      "lumens": 22000
+    },
+    "panMax": 360,
+    "tiltMax": 252
+  },
+  "source": "qlcplus"
+}

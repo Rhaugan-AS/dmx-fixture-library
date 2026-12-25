@@ -1,0 +1,74 @@
+{
+  "name": "Stage PAR CX-2 RGBAW",
+  "brand": "Stairville",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "3 Channel",
+      "channels": 3,
+      "channelNames": [
+        "Colour Macros",
+        "Dimmer",
+        "Functions"
+      ]
+    },
+    {
+      "name": "5 Channel",
+      "channels": 5,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Amber (outer LED ring)",
+        "White (inner LED ring)"
+      ]
+    },
+    {
+      "name": "7 Channel",
+      "channels": 7,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Amber (outer LED ring)",
+        "White (inner LED ring)",
+        "Dimmer",
+        "Functions"
+      ]
+    },
+    {
+      "name": "8 Channel",
+      "channels": 8,
+      "channelNames": [
+        "Red (outer LED ring)",
+        "Green (outer LED ring)",
+        "Blue (outer LED ring)",
+        "Amber (outer LED ring)",
+        "Red (inner LED ring)",
+        "Green (inner LED ring)",
+        "Blue (inner LED ring)",
+        "White (inner LED ring)"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      305,
+      380,
+      215
+    ],
+    "weight": 4.4,
+    "power": 107,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "High-Power RGBAW"
+    },
+    "lens": {
+      "degrees": [
+        25,
+        25
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

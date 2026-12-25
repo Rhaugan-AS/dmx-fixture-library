@@ -1,0 +1,25 @@
+{
+  "name": "AF-40 DMX",
+  "brand": "Stairville",
+  "category": "Hazer",
+  "modes": [
+    {
+      "name": "Normal",
+      "channels": 1,
+      "channelNames": [
+        "Fog amount"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      280,
+      190,
+      150
+    ],
+    "weight": 2.1,
+    "power": 400,
+    "dmxConnector": "3-pin"
+  },
+  "source": "qlcplus"
+}

@@ -1,0 +1,39 @@
+{
+  "name": "P64 LED Plus",
+  "brand": "American DJ",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "Full",
+      "channels": 6,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Colour Macro",
+        "Strobe",
+        "Mode"
+      ]
+    },
+    {
+      "name": "Simple",
+      "channels": 3,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      292,
+      267,
+      343
+    ],
+    "weight": 2.2,
+    "power": 1,
+    "dmxConnector": "3-pin"
+  },
+  "source": "qlcplus"
+}

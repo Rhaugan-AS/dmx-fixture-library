@@ -1,0 +1,31 @@
+{
+  "name": "Slidebar 4",
+  "brand": "Showtec",
+  "category": "Dimmer",
+  "modes": [
+    {
+      "name": "Default",
+      "channels": 4,
+      "channelNames": [
+        "Dimmer 1",
+        "Dimmer 2",
+        "Dimmer 3",
+        "Dimmer 4"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      1310,
+      80,
+      70
+    ],
+    "weight": 5,
+    "power": 3680,
+    "dmxConnector": "3-pin and 5-pin",
+    "bulb": {
+      "type": "Dimmer"
+    }
+  },
+  "source": "qlcplus"
+}

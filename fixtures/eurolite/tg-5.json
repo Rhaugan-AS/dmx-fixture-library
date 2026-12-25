@@ -1,0 +1,30 @@
+{
+  "name": "TG-5",
+  "brand": "Eurolite",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "Mode 1",
+      "channels": 3,
+      "channelNames": [
+        "Colour",
+        "Gobo",
+        "Dimmer"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      280,
+      280,
+      320
+    ],
+    "weight": 9,
+    "power": 300,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "MSD 250W"
+    }
+  },
+  "source": "qlcplus"
+}

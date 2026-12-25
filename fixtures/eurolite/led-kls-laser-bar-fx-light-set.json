@@ -1,0 +1,95 @@
+{
+  "name": "LED KLS Laser Bar FX Light Set",
+  "brand": "Eurolite",
+  "category": "Effect",
+  "modes": [
+    {
+      "name": "3 Channels",
+      "channels": 3,
+      "channelNames": [
+        "Blackout, Automatic Mode and Sound-Contr",
+        "Program Selection for Channel 1",
+        "Running Speed (for Channel 1: 010-127)"
+      ]
+    },
+    {
+      "name": "5 Channels",
+      "channels": 5,
+      "channelNames": [
+        "Derbies and Spots: Red",
+        "Derbies and Spots: Green",
+        "Derbies and Spots: Blue",
+        "Derbies and Spots: Dimmer/ Strobe",
+        "Derbies and Spots: Rotation"
+      ]
+    },
+    {
+      "name": "9 Channels",
+      "channels": 9,
+      "channelNames": [
+        "Derbies and Spots: Red",
+        "Derbies and Spots: Green",
+        "Derbies and Spots: Blue",
+        "Derbies and Spots: Dimmer/ Strobe",
+        "Derbies and Spots: Rotation",
+        "Laser: Red",
+        "Laser: Green",
+        "Laser: Rotation",
+        "Strobe LEDs"
+      ]
+    },
+    {
+      "name": "27 Channels",
+      "channels": 27,
+      "channelNames": [
+        "Derby 1: Red",
+        "Derby 1: Green",
+        "Derby 1: Blue",
+        "Derby 1: Brightness/Sound-Control",
+        "Derby 1: Strobe/Rotation",
+        "Spot 2: Red",
+        "Spot 2: Green",
+        "Spot 2: Blue",
+        "Spot 2: Strobe",
+        "Spot 2: Non/Rotation",
+        "Spot 3: Red",
+        "Spot 3: Green",
+        "Spot 3: Blue",
+        "Spot 3: Strobe",
+        "Spot 3: Non/Rotation",
+        "Derby 4: Red",
+        "Derby 4: Green",
+        "Derby 4: Blue",
+        "Derby 4: Brightness/Sound-Control",
+        "Derby 4: Strobe/Rotation",
+        "Laser: Red",
+        "Laser: Green",
+        "Laser: Rotation",
+        "Strobe LED 1",
+        "Strobe LED 2",
+        "Strobe LED 3",
+        "Strobe LED 4"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      1320,
+      320,
+      145
+    ],
+    "weight": 7.3,
+    "power": 50,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        8,
+        15
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

@@ -1,0 +1,96 @@
+{
+  "name": "Lux Ld01",
+  "brand": "QTX",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "13ch",
+      "channels": 13,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt Speed",
+        "Dimmer / Strobe",
+        "Red",
+        "Green",
+        "Blue",
+        "Color Macros",
+        "Vector Speed (Color)",
+        "Movement Macros",
+        "Gobo Wheel"
+      ]
+    },
+    {
+      "name": "12ch-wash",
+      "channels": 12,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt Speed",
+        "Dimmer / Strobe",
+        "Red",
+        "Green",
+        "Blue",
+        "Color Macros",
+        "Vector Speed (Color)",
+        "Movement Macros"
+      ]
+    },
+    {
+      "name": "5ch-spot",
+      "channels": 5,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Dimmer / Strobe",
+        "Color Macros",
+        "Gobo Wheel"
+      ]
+    },
+    {
+      "name": "4ch-wash",
+      "channels": 4,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Dimmer / Strobe",
+        "Color Macros"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      173,
+      249,
+      173
+    ],
+    "weight": 3.8,
+    "power": 83.6,
+    "dmxConnector": "3-pin",
+    "powerConnectors": [
+      "IEC C13 in"
+    ],
+    "bulb": {
+      "type": "14W RGB LED"
+    },
+    "lens": {
+      "degrees": [
+        13,
+        13
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://www.manualslib.com/manual/752487/Qtx-Lux-Ld01.html"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=EKwxFZwRC3M"
+    ]
+  },
+  "source": "ofl"
+}

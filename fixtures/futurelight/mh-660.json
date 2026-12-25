@@ -1,0 +1,51 @@
+{
+  "name": "MH-660",
+  "brand": "Futurelight",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Default",
+      "channels": 16,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Pan fine",
+        "Tilt fine",
+        "Pan/Tilt speed",
+        "Lamp switch, reset, fan speed",
+        "Color",
+        "None",
+        "Prism",
+        "Prism rotation",
+        "Gobo",
+        "Gobo orientation",
+        "None2",
+        "Focus",
+        "Shutter, strobe",
+        "Dimmer intensity"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      426,
+      447,
+      372
+    ],
+    "weight": 25,
+    "power": 450,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "MSD 250W"
+    },
+    "lens": {
+      "degrees": [
+        15,
+        15
+      ]
+    },
+    "panMax": 530,
+    "tiltMax": 280
+  },
+  "source": "qlcplus"
+}

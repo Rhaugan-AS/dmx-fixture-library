@@ -1,0 +1,56 @@
+{
+  "name": "FLAT PAR 7x12W 6in1",
+  "brand": "Mac Mah",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "4 Channel",
+      "channels": 4,
+      "channelNames": [
+        "Colors",
+        "Strobe",
+        "Auto / Sound",
+        "Auto DMX / Sound Speed"
+      ]
+    },
+    {
+      "name": "10 Channel",
+      "channels": 10,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber",
+        "UV",
+        "Dimming",
+        "LED Strobe",
+        "Auto / Sound",
+        "Auto DMX / Sound Speed"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      270,
+      90,
+      252
+    ],
+    "weight": 1.5,
+    "power": 48,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "lumens": 2520
+    },
+    "lens": {
+      "degrees": [
+        25,
+        25
+      ]
+    },
+    "panMax": 127,
+    "tiltMax": 127
+  },
+  "source": "qlcplus"
+}

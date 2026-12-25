@@ -1,0 +1,94 @@
+{
+  "name": "Flat Par TW12",
+  "brand": "American DJ",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "2 Channel",
+      "channels": 2,
+      "channelNames": [
+        "Color Macros",
+        "Master Dimmer"
+      ]
+    },
+    {
+      "name": "3 Channel",
+      "channels": 3,
+      "channelNames": [
+        "Warm White",
+        "Cool White",
+        "Amber"
+      ]
+    },
+    {
+      "name": "4 Channel",
+      "channels": 4,
+      "channelNames": [
+        "Warm White",
+        "Cool White",
+        "Amber",
+        "Master Dimmer"
+      ]
+    },
+    {
+      "name": "5 Channel",
+      "channels": 5,
+      "channelNames": [
+        "Warm White",
+        "Cool White",
+        "Amber",
+        "Master Dimmer",
+        "Strobing"
+      ]
+    },
+    {
+      "name": "8 Channel",
+      "channels": 8,
+      "channelNames": [
+        "Warm White",
+        "Cool White",
+        "Amber",
+        "Master Dimmer",
+        "Strobing",
+        "Color Macros",
+        "Programs",
+        "Program Speed / Sound Sensitive"
+      ]
+    },
+    {
+      "name": "9 Channel",
+      "channels": 9,
+      "channelNames": [
+        "Warm White",
+        "Cool White",
+        "Amber",
+        "Master Dimmer",
+        "Strobing",
+        "Color Macros",
+        "Programs",
+        "Program Speed / Sound Sensitive",
+        "Dimmer Curves"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      328,
+      280,
+      105
+    ],
+    "weight": 3.25,
+    "power": 61,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        40,
+        40
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

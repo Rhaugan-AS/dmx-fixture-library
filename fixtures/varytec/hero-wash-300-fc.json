@@ -1,0 +1,83 @@
+{
+  "name": "Hero Wash 300 FC",
+  "brand": "Varytec",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "15 Channel",
+      "channels": 15,
+      "channelNames": [
+        "Rotation Pan",
+        "Inclination Tilt",
+        "Rotation Speed",
+        "Zoom",
+        "Dimmer",
+        "Stroboscope",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Color Temperature",
+        "Segment Pattern",
+        "Pattern Transition",
+        "Zoom automatic programme with decreasing",
+        "Pan-Tilt Auto Program"
+      ]
+    },
+    {
+      "name": "26 Channel",
+      "channels": 26,
+      "channelNames": [
+        "Rotation Pan",
+        "Fine adjustment rotation (pan)",
+        "Inclination Tilt",
+        "Fine adjustment inclination (tilt)",
+        "Rotation Speed",
+        "Zoom",
+        "Dimmer",
+        "Stroboscope",
+        "Intensity red segment 1, 0 % to 100%",
+        "Intensity green segment 1, 0 % to 100%",
+        "Intensity blue segment 1, 0 % to 100%",
+        "Intensity white segment 1, 0 % to 100%",
+        "Intensity red segment 2, 0 % to 100%",
+        "Intensity green segment 2, 0 % to 100%",
+        "Intensity blue segment 2, 0 % to 100%",
+        "Intensity white segment 2, 0 % to 100%",
+        "Intensity red segment 3, 0 % to 100%",
+        "Intensity green segment 3, 0 % to 100%",
+        "Intensity blue segment 3, 0 % to 100%",
+        "Intensity white segment 3, 0 % to 100%",
+        "Color Temperature",
+        "Colour Macros",
+        "Segment pattern 1 to 18 (1 to 6 static,",
+        "Transitions of dynamic pattern",
+        "Zoom automatic programme with decreasing",
+        "Pan-Tilt Auto Program"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      310,
+      390,
+      208
+    ],
+    "weight": 10.1,
+    "power": 260,
+    "dmxConnector": "3-pin and 5-pin",
+    "bulb": {
+      "type": "LED",
+      "lumens": 7000
+    },
+    "lens": {
+      "degrees": [
+        6,
+        50
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 240
+  },
+  "source": "qlcplus"
+}

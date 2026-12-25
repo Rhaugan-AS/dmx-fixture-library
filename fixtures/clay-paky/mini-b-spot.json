@@ -1,0 +1,55 @@
+{
+  "name": "Mini-B Spot",
+  "brand": "Clay Paky",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Default",
+      "channels": 18,
+      "channelNames": [
+        "Color Wheel",
+        "Strobe",
+        "Dimmer",
+        "Dimmer Fine",
+        "Gobo Insertion",
+        "Gobo Rotation",
+        "Fine Gobo Rotation",
+        "4 Facet Prism",
+        "4 Facet Prism Rotation",
+        "Frost",
+        "Focus",
+        "Zoom",
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Reset",
+        "Function"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      220,
+      401,
+      186
+    ],
+    "weight": 8.5,
+    "power": 140,
+    "dmxConnector": "5-pin",
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 7000,
+      "lumens": 3450
+    },
+    "lens": {
+      "degrees": [
+        13,
+        43
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 270
+  },
+  "source": "qlcplus"
+}

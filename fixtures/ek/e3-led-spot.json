@@ -1,0 +1,105 @@
+{
+  "name": "E3 LED Spot",
+  "brand": "EK",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "23 Channel",
+      "channels": 23,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt speed",
+        "Reset All",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Colour",
+        "Gobo wheel",
+        "Gobo Rotation",
+        "Prism",
+        "Strobe (Shutter)",
+        "Focus",
+        "Dimmer",
+        "Colour Macro",
+        "Auto Program",
+        "Auto Program Speed",
+        "Motor Show",
+        "Motor Show Speed",
+        "Dimmer Speed Mode"
+      ]
+    },
+    {
+      "name": "18 Channel",
+      "channels": 18,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt speed",
+        "Reset All",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Colour",
+        "Gobo wheel",
+        "Gobo Rotation",
+        "Prism",
+        "Strobe (Shutter)",
+        "Focus",
+        "Dimmer",
+        "Dimmer Speed Mode"
+      ]
+    },
+    {
+      "name": "15 Channel",
+      "channels": 15,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt speed",
+        "Reset All",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Gobo wheel",
+        "Gobo Rotation",
+        "Prism",
+        "Strobe (Shutter)",
+        "Focus"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      250,
+      332,
+      208
+    ],
+    "weight": 6.87,
+    "power": 118,
+    "dmxConnector": "3-pin and 5-pin",
+    "bulb": {
+      "type": "LED",
+      "lumens": 1069
+    },
+    "lens": {
+      "name": "PC",
+      "degrees": [
+        18,
+        18
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 270
+  },
+  "source": "qlcplus"
+}

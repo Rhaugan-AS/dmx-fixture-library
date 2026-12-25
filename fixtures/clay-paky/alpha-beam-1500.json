@@ -1,0 +1,95 @@
+{
+  "name": "Alpha Beam 1500",
+  "brand": "Clay Paky",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Standard",
+      "channels": 24,
+      "channelNames": [
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "Colour Wheel",
+        "Stop / Strobe",
+        "Dimmer",
+        "Dimmer Fine",
+        "Iris",
+        "Static Gobo Change",
+        "Rotating Gobo Change",
+        "Gobo Rotation",
+        "Rotating Prism Change",
+        "Prism Rotation",
+        "Light Frost",
+        "Medium Frost",
+        "Heavy Frost",
+        "Focus",
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Function",
+        "Reset",
+        "Lamp Control"
+      ]
+    },
+    {
+      "name": "Vector",
+      "channels": 28,
+      "channelNames": [
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "Colour Wheel",
+        "Stop / Strobe",
+        "Dimmer",
+        "Dimmer Fine",
+        "Iris",
+        "Static Gobo Change",
+        "Rotating Gobo Change",
+        "Gobo Rotation",
+        "Rotating Prism Change",
+        "Prism Rotation",
+        "Light Frost",
+        "Medium Frost",
+        "Heavy Frost",
+        "Focus",
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Function",
+        "Reset",
+        "Lamp Control",
+        "Pan - Tilt Time",
+        "Colour Time",
+        "Beam Time",
+        "Gobo Time"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      488,
+      846,
+      480
+    ],
+    "weight": 40,
+    "power": 1500,
+    "dmxConnector": "3-pin and 5-pin",
+    "bulb": {
+      "type": "Osram Lok-it 1500W",
+      "colorTemperature": 6000,
+      "lumens": 135000
+    },
+    "lens": {
+      "degrees": [
+        4,
+        4
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 252
+  },
+  "source": "qlcplus"
+}

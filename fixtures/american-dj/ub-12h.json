@@ -1,0 +1,119 @@
+{
+  "name": "UB 12H",
+  "brand": "American DJ",
+  "category": "Pixel Bar",
+  "modes": [
+    {
+      "name": "6 Channel",
+      "channels": 6,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber",
+        "UV"
+      ]
+    },
+    {
+      "name": "10 Channel",
+      "channels": 10,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber",
+        "UV",
+        "Color macros",
+        "Strobing",
+        "Master Dimmer",
+        "Dimmer Curves"
+      ]
+    },
+    {
+      "name": "12 Channel",
+      "channels": 12,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber",
+        "UV",
+        "Color macros",
+        "Programs",
+        "Program Speed/Sound Sense",
+        "Strobing",
+        "Master Dimmer",
+        "Dimmer Curves"
+      ]
+    },
+    {
+      "name": "36 Channel",
+      "channels": 36,
+      "channelNames": [
+        "Red Section 1",
+        "Green Section 1",
+        "Blue Section 1",
+        "White Section 1",
+        "Amber Section 1",
+        "UV Section 1",
+        "Red Section 2",
+        "Green Section 2",
+        "Blue Section 2",
+        "White Section 2",
+        "Amber Section 2",
+        "UV Section 2",
+        "Red Section 3",
+        "Green Section 3",
+        "Blue Section 3",
+        "White Section 3",
+        "Amber Section 3",
+        "UV Section 3",
+        "Red Section 4",
+        "Green Section 4",
+        "Blue Section 4",
+        "White Section 4",
+        "Amber Section 4",
+        "UV Section 4",
+        "Red Section 5",
+        "Green Section 5",
+        "Blue Section 5",
+        "White Section 5",
+        "Amber Section 5",
+        "UV Section 5",
+        "Red Section 6",
+        "Green Section 6",
+        "Blue Section 6",
+        "White Section 6",
+        "Amber Section 6",
+        "UV Section 6"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      1060,
+      90,
+      63
+    ],
+    "weight": 2.7,
+    "power": 85,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 2800,
+      "lumens": 311
+    },
+    "lens": {
+      "degrees": [
+        30,
+        30
+      ]
+    },
+    "panMax": 1,
+    "tiltMax": 1
+  },
+  "source": "qlcplus"
+}

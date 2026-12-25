@@ -1,0 +1,63 @@
+{
+  "name": "Hero Spot 90",
+  "brand": "Varytec",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "6 Channel",
+      "channels": 6,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Dimmer",
+        "Shutter",
+        "Shows",
+        "Moving Programs"
+      ]
+    },
+    {
+      "name": "16 Channel",
+      "channels": 16,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Moving Speed",
+        "Dimmer",
+        "Shutter",
+        "Color",
+        "Gobo 1",
+        "Gobo 2",
+        "Gobo 2 Rotation",
+        "Focus",
+        "Prism",
+        "Shows",
+        "Moving Programs",
+        "Reset"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      255,
+      382,
+      187
+    ],
+    "weight": 7.2,
+    "power": 120,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        15,
+        15
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 270
+  },
+  "source": "qlcplus"
+}

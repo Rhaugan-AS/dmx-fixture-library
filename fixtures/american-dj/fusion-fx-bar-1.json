@@ -1,0 +1,32 @@
+{
+  "name": "Fusion FX Bar 1",
+  "brand": "American DJ",
+  "category": "Effect",
+  "modes": [
+    {
+      "name": "5 Channel (Default)",
+      "channels": 5,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Dimmer/Strobe",
+        "Moon Flower Rotation"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      538,
+      263,
+      143
+    ],
+    "weight": 3.7,
+    "power": 25,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    }
+  },
+  "source": "qlcplus"
+}

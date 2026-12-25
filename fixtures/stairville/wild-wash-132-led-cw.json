@@ -1,0 +1,60 @@
+{
+  "name": "Wild Wash 132 LED CW",
+  "brand": "Stairville",
+  "category": "Strobe",
+  "modes": [
+    {
+      "name": "1 Channel",
+      "channels": 1,
+      "channelNames": [
+        "Strobe 1"
+      ]
+    },
+    {
+      "name": "2 Channel",
+      "channels": 2,
+      "channelNames": [
+        "Dimmer",
+        "Strobe"
+      ]
+    },
+    {
+      "name": "3 Channel 1",
+      "channels": 3,
+      "channelNames": [
+        "Dimmer",
+        "Strobe",
+        "Flash impulse"
+      ]
+    },
+    {
+      "name": "3 Channel 2",
+      "channels": 3,
+      "channelNames": [
+        "Dimmer",
+        "Strobe 2",
+        "Sound control"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      310,
+      70,
+      70
+    ],
+    "weight": 1.05,
+    "power": 30,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        75,
+        75
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

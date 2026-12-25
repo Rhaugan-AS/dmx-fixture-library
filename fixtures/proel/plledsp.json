@@ -1,0 +1,31 @@
+{
+  "name": "PLLEDSP",
+  "brand": "Proel",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "RGB",
+      "channels": 4,
+      "channelNames": [
+        "Dimmer / Strobe",
+        "Red",
+        "Green",
+        "Blue"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      95,
+      160,
+      150
+    ],
+    "weight": 1,
+    "power": 5,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    }
+  },
+  "source": "qlcplus"
+}

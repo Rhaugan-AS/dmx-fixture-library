@@ -1,0 +1,33 @@
+{
+  "name": "LED Laser 4",
+  "brand": "Varytec",
+  "category": "Effect",
+  "modes": [
+    {
+      "name": "6-channel",
+      "channels": 6,
+      "channelNames": [
+        "Shutter",
+        "Red",
+        "Green",
+        "Blue",
+        "LED effects",
+        "Speed settings for programm channel"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      935,
+      155,
+      195
+    ],
+    "weight": 6.7,
+    "power": 45,
+    "dmxConnector": "5-pin",
+    "bulb": {
+      "type": "LED"
+    }
+  },
+  "source": "qlcplus"
+}

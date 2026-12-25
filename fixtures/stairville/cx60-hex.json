@@ -1,0 +1,79 @@
+{
+  "name": "CX60 Hex",
+  "brand": "Stairville",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "6ch",
+      "channels": 6,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber",
+        "UV"
+      ]
+    },
+    {
+      "name": "8ch",
+      "channels": 8,
+      "channelNames": [
+        "Effect",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber",
+        "UV",
+        "Effect Speed"
+      ]
+    },
+    {
+      "name": "10ch",
+      "channels": 10,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber",
+        "UV",
+        "Color Pattern",
+        "Strobe Speed",
+        "Fade Control",
+        "Dimmer"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      405,
+      275,
+      275
+    ],
+    "weight": 3.3,
+    "power": 170,
+    "dmxConnector": "3-pin",
+    "powerConnectors": [
+      "powerCON in/out"
+    ],
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 6700,
+      "lumens": 8500
+    }
+  },
+  "links": {
+    "manual": [
+      "https://images.static-thomann.de/pics/atg/atgdata/document/manual/c_469039_469040_469056_469058_523399_v2_en_online.pdf"
+    ],
+    "productPage": [
+      "https://www.thomann.de/intl/stairville_cx_60_hex.htm"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=FAIM-LrFix4"
+    ]
+  },
+  "source": "ofl"
+}

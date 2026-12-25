@@ -1,0 +1,81 @@
+{
+  "name": "MBAR 381 IP",
+  "brand": "Mark",
+  "category": "Pixel Bar",
+  "modes": [
+    {
+      "name": "3ch",
+      "channels": 3,
+      "channelNames": [
+        "Dimmer Master",
+        "Strobe",
+        "Color Presets"
+      ]
+    },
+    {
+      "name": "4ch",
+      "channels": 4,
+      "channelNames": [
+        "Dimmer Master",
+        "Red Master",
+        "Green Master",
+        "Blue Master"
+      ]
+    },
+    {
+      "name": "6ch",
+      "channels": 6,
+      "channelNames": [
+        "Dimmer Master",
+        "Red Master",
+        "Green Master",
+        "Blue Master",
+        "Strobe",
+        "Dimmer Curve"
+      ]
+    },
+    {
+      "name": "9ch",
+      "channels": 9,
+      "channelNames": [
+        "Dimmer Master",
+        "Red Master",
+        "Green Master",
+        "Blue Master",
+        "Strobe",
+        "Color Macros",
+        "Macro Speed",
+        "Color Presets",
+        "Dimmer Curve"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      1001,
+      68.78,
+      100
+    ],
+    "weight": 4.1,
+    "power": 60,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "3W RGB LEDs"
+    },
+    "lens": {
+      "degrees": [
+        45,
+        45
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://media.equipson.es/Docs/Manuales/MBAR381IP_MANUAL_V161001_20161028134808.pdf"
+    ],
+    "productPage": [
+      "https://www.equipson.es/static-lighting/mbar-381-ip"
+    ]
+  },
+  "source": "ofl"
+}

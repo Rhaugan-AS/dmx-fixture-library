@@ -1,0 +1,50 @@
+{
+  "name": "TourSpot 60",
+  "brand": "Expolite",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "12 Channel",
+      "channels": 12,
+      "channelNames": [
+        "Iris",
+        "Dimmer",
+        "Color",
+        "Gobo Pattern",
+        "Gobo Rotation",
+        "Focus",
+        "Prism + Rotating",
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Pan & Tilt Speed + Vector Mode"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      250,
+      401,
+      325
+    ],
+    "weight": 8.5,
+    "power": 60,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 6500,
+      "lumens": 2000
+    },
+    "lens": {
+      "name": "Fresnel",
+      "degrees": [
+        18,
+        18
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 270
+  },
+  "source": "qlcplus"
+}

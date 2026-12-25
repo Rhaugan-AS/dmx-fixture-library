@@ -1,0 +1,123 @@
+{
+  "name": "ColorSpot 250 AT",
+  "brand": "Robe",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "18 Channel",
+      "channels": 18,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "P/T speed; P/T Time",
+        "Power/Special function",
+        "Colour Wheel",
+        "Colour Wheel Fine",
+        "Gobos",
+        "Gobo indexing and rotation",
+        "Gobo Indexing Fine",
+        "Prism",
+        "Prism Rotation",
+        "Focus",
+        "Focus Fine",
+        "Shutter",
+        "Dimmer",
+        "Dimmer Fine"
+      ]
+    },
+    {
+      "name": "14 Channel",
+      "channels": 14,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "P/T speed; P/T Time",
+        "Power/Special function",
+        "Colour Wheel",
+        "Gobos",
+        "Gobo indexing and rotation",
+        "Prism",
+        "Prism Rotation",
+        "Focus",
+        "Shutter",
+        "Dimmer"
+      ]
+    },
+    {
+      "name": "20 Channel",
+      "channels": 20,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "P/T speed; P/T Time",
+        "Power/Special function",
+        "Pan/Tilt macro selection",
+        "Pan/Tilt macro speed",
+        "Colour Wheel",
+        "Colour Wheel Fine",
+        "Gobos",
+        "Gobo indexing and rotation",
+        "Gobo Indexing Fine",
+        "Prism",
+        "Prism Rotation",
+        "Focus",
+        "Focus Fine",
+        "Shutter",
+        "Dimmer",
+        "Dimmer Fine"
+      ]
+    },
+    {
+      "name": "16 Channel",
+      "channels": 16,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "P/T speed; P/T Time",
+        "Power/Special function",
+        "Pan/Tilt macro selection",
+        "Pan/Tilt macro speed",
+        "Colour Wheel",
+        "Gobos",
+        "Gobo indexing and rotation",
+        "Prism",
+        "Prism Rotation",
+        "Focus",
+        "Shutter",
+        "Dimmer"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      419,
+      494,
+      438
+    ],
+    "weight": 20.5,
+    "power": 410,
+    "dmxConnector": "3-pin and 5-pin",
+    "bulb": {
+      "type": "MSD 250W",
+      "colorTemperature": 5000,
+      "lumens": 18000
+    },
+    "lens": {
+      "degrees": [
+        15,
+        15
+      ]
+    },
+    "panMax": 530,
+    "tiltMax": 280
+  },
+  "source": "qlcplus"
+}

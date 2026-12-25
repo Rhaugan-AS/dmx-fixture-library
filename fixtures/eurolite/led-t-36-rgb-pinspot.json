@@ -1,0 +1,40 @@
+{
+  "name": "LED T-36 RGB Pinspot",
+  "brand": "Eurolite",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "Default",
+      "channels": 6,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Macro",
+        "Speed/strobe",
+        "Mode"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      155,
+      130,
+      180
+    ],
+    "weight": 1,
+    "power": 12,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 2000
+    },
+    "lens": {
+      "degrees": [
+        15,
+        15
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

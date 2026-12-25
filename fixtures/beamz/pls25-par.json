@@ -1,0 +1,47 @@
+{
+  "name": "PLS25 Par",
+  "brand": "BeamZ",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "6ch",
+      "channels": 6,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Dimmer",
+        "Strobe"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      160,
+      115,
+      120
+    ],
+    "weight": 0.6,
+    "power": 15,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "12× 1W LEDs (3× red, 3× green, 3× blue,"
+    },
+    "lens": {
+      "degrees": [
+        13,
+        13
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://www.tronios.com/fileuploader/download/download/?d=0&file=custom%2Fupload%2F153.252_153.255_153.258+PLS-Series+IRC+Batt+DMX+V1.1.pdf"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=Kd83PELCiGo"
+    ]
+  },
+  "source": "ofl"
+}

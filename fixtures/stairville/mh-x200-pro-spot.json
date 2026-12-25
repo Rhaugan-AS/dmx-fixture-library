@@ -1,0 +1,63 @@
+{
+  "name": "MH-x200 Pro Spot",
+  "brand": "Stairville",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "11 Channels",
+      "channels": 11,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Colour Wheel",
+        "Shutter",
+        "Dimmer",
+        "Gobo Wheel 1, Movable",
+        "Gobo Rotation",
+        "Gobo Wheel 2, Static",
+        "Focus",
+        "Aperture",
+        "Prism"
+      ]
+    },
+    {
+      "name": "16 Channels",
+      "channels": 16,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Pan Fine, 16 Bit",
+        "Tilt Fine, 16 Bit",
+        "Speed Rotation /Inclination",
+        "Colour Wheel",
+        "Shutter",
+        "Dimmer",
+        "Gobo Wheel 1, Movable",
+        "Gobo Rotation",
+        "Gobo Wheel 2, Static",
+        "Focus",
+        "Aperture",
+        "Prism",
+        "Functions",
+        "Effects"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      495,
+      482,
+      422
+    ],
+    "weight": 20.5,
+    "power": 200,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "lumens": 2096
+    },
+    "panMax": 540,
+    "tiltMax": 270
+  },
+  "source": "qlcplus"
+}

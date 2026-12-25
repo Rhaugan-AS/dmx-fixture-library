@@ -1,0 +1,58 @@
+{
+  "name": "LM70",
+  "brand": "Betopper",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "9 Channel",
+      "channels": 9,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Effects",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Speed",
+        "Reset"
+      ]
+    },
+    {
+      "name": "14 Channel",
+      "channels": 14,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Speed",
+        "Effects",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Color Choose",
+        "Color Speed",
+        "Movement (Auto & Effect)",
+        "Reset"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      176,
+      245,
+      180
+    ],
+    "weight": 3,
+    "power": 100,
+    "dmxConnector": "5-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "panMax": 540,
+    "tiltMax": 270
+  },
+  "source": "qlcplus"
+}

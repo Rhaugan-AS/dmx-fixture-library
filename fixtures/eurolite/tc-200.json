@@ -1,0 +1,38 @@
+{
+  "name": "TC-200",
+  "brand": "Eurolite",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "Normal",
+      "channels": 3,
+      "channelNames": [
+        "Colour",
+        "Dimmer",
+        "Shutter, strobe"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      280,
+      300,
+      290
+    ],
+    "weight": 7,
+    "power": 320,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "HTI 150W",
+      "colorTemperature": 4500,
+      "lumens": 9500
+    },
+    "lens": {
+      "degrees": [
+        18,
+        18
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

@@ -1,0 +1,107 @@
+{
+  "name": "Typhoon True Kid 720Z RGBW IP65",
+  "brand": "Varytec",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "2 Channel",
+      "channels": 2,
+      "channelNames": [
+        "Colour selection",
+        "Zoom"
+      ]
+    },
+    {
+      "name": "4 Channel",
+      "channels": 4,
+      "channelNames": [
+        "Saturation",
+        "Dimmer",
+        "Hue",
+        "Zoom"
+      ]
+    },
+    {
+      "name": "8 Channel",
+      "channels": 8,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Strobe Effect",
+        "Zoom",
+        "Motor speed"
+      ]
+    },
+    {
+      "name": "17 Channel",
+      "channels": 17,
+      "channelNames": [
+        "Dimmer",
+        "None",
+        "Red",
+        "Red fine",
+        "Green",
+        "Green fine",
+        "Blue",
+        "Blue fine",
+        "White",
+        "White fine",
+        "Dimmer curves with afterglow effect",
+        "Strobe Effect",
+        "Zoom",
+        "Motor speed",
+        "Automatic shows",
+        "Auto programme running speed",
+        "Motor Reset"
+      ]
+    },
+    {
+      "name": "19 Channel",
+      "channels": 19,
+      "channelNames": [
+        "Dimmer",
+        "None",
+        "Red",
+        "Red fine",
+        "Green",
+        "Green fine",
+        "Blue",
+        "Blue fine",
+        "White",
+        "White fine",
+        "Dimmer curves with afterglow effect",
+        "Colour macros 36 colours",
+        "Strobe Effect",
+        "Zoom",
+        "Motor speed",
+        "Device ID",
+        "Automatic shows",
+        "Auto programme running speed",
+        "Motor Reset"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      295,
+      189,
+      369
+    ],
+    "weight": 5,
+    "power": 150,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        8,
+        50
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

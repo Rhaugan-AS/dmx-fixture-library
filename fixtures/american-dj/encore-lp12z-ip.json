@@ -1,0 +1,151 @@
+{
+  "name": "Encore LP12Z IP",
+  "brand": "American DJ",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "6ch",
+      "channels": 6,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Lime",
+        "Zoom",
+        "Zoom Presets"
+      ]
+    },
+    {
+      "name": "9ch",
+      "channels": 9,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Lime",
+        "Shutter / Strobe",
+        "Dimmer",
+        "Dimmer fine",
+        "Zoom",
+        "Zoom Presets"
+      ]
+    },
+    {
+      "name": "10ch",
+      "channels": 10,
+      "channelNames": [
+        "Red",
+        "Red fine",
+        "Green",
+        "Green fine",
+        "Blue",
+        "Blue fine",
+        "Lime",
+        "Lime fine",
+        "Zoom",
+        "Zoom Presets"
+      ]
+    },
+    {
+      "name": "12ch",
+      "channels": 12,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Lime",
+        "Color Macros",
+        "Color Temperature",
+        "Color Temperature Macros",
+        "Shutter / Strobe",
+        "Dimmer",
+        "Dimmer fine",
+        "Zoom",
+        "Zoom Presets"
+      ]
+    },
+    {
+      "name": "15ch",
+      "channels": 15,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Lime",
+        "Color Macros",
+        "Color Temperature",
+        "Color Temperature Macros",
+        "Shutter / Strobe",
+        "Dimmer",
+        "Dimmer fine",
+        "Zoom",
+        "Zoom Presets",
+        "Dim mode",
+        "Dimmer Curve",
+        "Special Functions"
+      ]
+    },
+    {
+      "name": "18ch",
+      "channels": 18,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Lime",
+        "Color Macros",
+        "Color Temperature",
+        "Color Temperature Macros",
+        "Shutter / Strobe",
+        "Dimmer",
+        "Dimmer fine",
+        "Zoom",
+        "Zoom Presets",
+        "Auto Program",
+        "Auto Program Speed",
+        "Auto Program Fade",
+        "Dim mode",
+        "Dimmer Curve",
+        "Special Functions"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      371,
+      316,
+      346
+    ],
+    "weight": 7.5,
+    "power": 227,
+    "dmxConnector": "3-pin XLR IP65",
+    "bulb": {
+      "type": "LED",
+      "lumens": 4400
+    },
+    "lens": {
+      "degrees": [
+        5,
+        30
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://d295jznhem2tn9.cloudfront.net/ItemRelatedFiles/13583/ADJ%20Encore%20LP12Z%20IP%20-%20User%20Manual%2002-22-2024.pdf",
+      "https://d295jznhem2tn9.cloudfront.net/ItemRelatedFiles/13583/ADJ%20Encore%20LP12Z%20IP%20-%20DMX%20Traits.pdf"
+    ],
+    "productPage": [
+      "https://www.adj.com/products/encore-lp12z-ip"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=f_LbX1cYPYw",
+      "https://www.youtube.com/shorts/7YWwZOtYoiw",
+      "https://www.youtube.com/shorts/4KwpsqBNHNc"
+    ]
+  },
+  "images": [
+    "https://www.adj.com/cdn/shop/files/265349badd4c3136ad3a8df6fb6ab848cffbaaea_ENC395__IMG__002__851305f4fc1f.jpg?crop=center&height=1200&v=1775714586&width=1200"
+  ],
+  "source": "ofl"
+}

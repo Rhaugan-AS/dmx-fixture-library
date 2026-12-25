@@ -1,0 +1,121 @@
+{
+  "name": "CLHB400RGBW",
+  "brand": "cameo",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "6-Channel",
+      "channels": 6,
+      "channelNames": [
+        "Master Dimmer",
+        "Strobe",
+        "Show Mode",
+        "Show Mode Speed/Sound Sensitivity",
+        "Light Control - Automatic Colour Change/",
+        "Light Control - Automatic Colour Change"
+      ]
+    },
+    {
+      "name": "10-Channel",
+      "channels": 10,
+      "channelNames": [
+        "Master Control - Pan",
+        "Master Control - Tilt",
+        "Master Control - Master Dimmer",
+        "Strobe",
+        "Show Mode",
+        "Show Mode Speed/Sound Sensitivity",
+        "Light Control - Automatic Colour Change/",
+        "Light Control - Automatic Colour Change",
+        "Fine Control - Pan",
+        "Fine Control - Tilt"
+      ]
+    },
+    {
+      "name": "19-Channel",
+      "channels": 19,
+      "channelNames": [
+        "Master Dimmer",
+        "Strobe",
+        "Colour Control - Red",
+        "Colour Control - Green",
+        "Colour Control - Blue",
+        "Colour Control - White",
+        "First Head - Pan",
+        "First Head - Tilt",
+        "First Head - Dimmer",
+        "Second Head - Pan",
+        "Second Head - Tilt",
+        "Second Head - Dimmer",
+        "Third Head - Pan",
+        "Third Head - Tilt",
+        "Third Head - Dimmer",
+        "Fourth Head - Pan",
+        "Fourth Head - Tilt",
+        "Fourth Head - Dimmer",
+        "Head Speed"
+      ]
+    },
+    {
+      "name": "32-Channel",
+      "channels": 32,
+      "channelNames": [
+        "Master Dimmer",
+        "Strobe",
+        "First Head - Pan",
+        "First Head - Pan Fine",
+        "First Head - Tilt",
+        "First Head - Tilt Fine",
+        "First Head - Speed",
+        "First Head - Light Control",
+        "Second Head - Pan",
+        "Second Head - Pan Fine",
+        "Second Head - Tilt",
+        "Second Head - Tilt Fine",
+        "Second Head - Speed",
+        "Second Head - Light Control",
+        "Third Head - Pan",
+        "Third Head - Pan Fine",
+        "Third Head - Tilt",
+        "Third Head - Tilt Fine",
+        "Third Head - Speed",
+        "Third Head - Light Control",
+        "Fourth Head - Pan",
+        "Fourth Head - Pan Fine",
+        "Fourth Head - Tilt",
+        "Fourth Head - Tilt Fine",
+        "Fourth Head - Speed",
+        "Fourth Head - Light Control",
+        "Sound Mode/Reset",
+        "Sound Sensitivity in Sound Mode",
+        "Master Colour Selection - Red",
+        "Master Colour Selection - Green",
+        "Master Colour Selection - Blue",
+        "Master Colour Selection - White"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      810,
+      250,
+      130
+    ],
+    "weight": 7.6,
+    "power": 100,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "lumens": 1182
+    },
+    "lens": {
+      "degrees": [
+        4.5,
+        4.5
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 270
+  },
+  "source": "qlcplus"
+}

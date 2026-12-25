@@ -1,0 +1,61 @@
+{
+  "name": "ClubSpot 150 CT",
+  "brand": "Robe",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "16bit",
+      "channels": 8,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt Speed",
+        "Colour",
+        "Gobo",
+        "Shutter"
+      ]
+    },
+    {
+      "name": "8bit",
+      "channels": 6,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Pan/Tilt Speed",
+        "Colour",
+        "Gobo",
+        "Shutter"
+      ]
+    },
+    {
+      "name": "8bit Tracking",
+      "channels": 6,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Colour",
+        "Gobo",
+        "Reserved",
+        "Shutter"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      326,
+      419,
+      362
+    ],
+    "weight": 11,
+    "power": 200,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "HSD 150W"
+    },
+    "panMax": 530,
+    "tiltMax": 280
+  },
+  "source": "qlcplus"
+}

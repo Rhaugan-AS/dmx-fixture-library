@@ -1,0 +1,87 @@
+{
+  "name": "Generic RGBW",
+  "brand": "Generic",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "RGBW",
+      "channels": 4,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White"
+      ]
+    },
+    {
+      "name": "WRGB",
+      "channels": 4,
+      "channelNames": [
+        "White",
+        "Red",
+        "Green",
+        "Blue"
+      ]
+    },
+    {
+      "name": "RGBW Dimmer",
+      "channels": 5,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Dimmer"
+      ]
+    },
+    {
+      "name": "WRGB Dimmer",
+      "channels": 5,
+      "channelNames": [
+        "White",
+        "Red",
+        "Green",
+        "Blue",
+        "Dimmer"
+      ]
+    },
+    {
+      "name": "Dimmer RGBW",
+      "channels": 5,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "White"
+      ]
+    },
+    {
+      "name": "Dimmer WRGB",
+      "channels": 5,
+      "channelNames": [
+        "Dimmer",
+        "White",
+        "Red",
+        "Green",
+        "Blue"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      400,
+      300,
+      200
+    ],
+    "weight": 4,
+    "power": 200,
+    "dmxConnector": "5-pin",
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 6500,
+      "lumens": 4000
+    }
+  },
+  "source": "qlcplus"
+}

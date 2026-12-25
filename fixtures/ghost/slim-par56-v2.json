@@ -1,0 +1,52 @@
+{
+  "name": "SLIM PAR56 V2",
+  "brand": "Ghost",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "3 Channel",
+      "channels": 3,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue"
+      ]
+    },
+    {
+      "name": "4 Channel",
+      "channels": 4,
+      "channelNames": [
+        "Intensity",
+        "Red",
+        "Green",
+        "Blue"
+      ]
+    },
+    {
+      "name": "6 Channel",
+      "channels": 6,
+      "channelNames": [
+        "Intensity",
+        "Red",
+        "Green",
+        "Blue",
+        "Strobe",
+        "Color"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      238,
+      224,
+      51
+    ],
+    "weight": 1.2,
+    "power": 8,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    }
+  },
+  "source": "qlcplus"
+}

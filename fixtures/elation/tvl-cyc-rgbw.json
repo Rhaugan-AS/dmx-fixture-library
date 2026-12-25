@@ -1,0 +1,115 @@
+{
+  "name": "TVL CYC RGBW",
+  "brand": "Elation",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "14 Channel",
+      "channels": 14,
+      "channelNames": [
+        "Red",
+        "Red fine",
+        "Green",
+        "Green fine",
+        "Blue",
+        "Blue fine",
+        "White",
+        "White fine",
+        "Color macros",
+        "Shutter/Strobe",
+        "Master dimmer",
+        "Master dimmer fine",
+        "Color Temperature",
+        "Dimmer Curves"
+      ]
+    },
+    {
+      "name": "10 Channel",
+      "channels": 10,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Color macros",
+        "Shutter/Strobe",
+        "Master dimmer",
+        "Master dimmer fine",
+        "Color Temperature",
+        "Dimmer Curves"
+      ]
+    },
+    {
+      "name": "8 Channel",
+      "channels": 8,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Shutter/Strobe",
+        "Master dimmer",
+        "Master dimmer fine",
+        "Color Temperature"
+      ]
+    },
+    {
+      "name": "7 Channel",
+      "channels": 7,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Shutter/Strobe",
+        "Master dimmer",
+        "Master dimmer fine"
+      ]
+    },
+    {
+      "name": "6 Channel",
+      "channels": 6,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Master dimmer",
+        "Master dimmer fine"
+      ]
+    },
+    {
+      "name": "4 Channel",
+      "channels": 4,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      374,
+      419,
+      425
+    ],
+    "weight": 5.9,
+    "power": 170,
+    "dmxConnector": "5-pin",
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 7200,
+      "lumens": 3536
+    },
+    "lens": {
+      "name": "Fresnel",
+      "degrees": [
+        90,
+        113
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

@@ -1,0 +1,70 @@
+{
+  "name": "BAC302",
+  "brand": "BeamZ",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "11 Channel",
+      "channels": 11,
+      "channelNames": [
+        "Dimmer",
+        "Strobe",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber",
+        "UV",
+        "Preset colours",
+        "Mode",
+        "Colour temperature"
+      ]
+    },
+    {
+      "name": "3 Channel",
+      "channels": 3,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue"
+      ]
+    },
+    {
+      "name": "5 Channel",
+      "channels": 5,
+      "channelNames": [
+        "Dimmer",
+        "Strobe",
+        "Preset colours",
+        "Mode",
+        "Colour temperature"
+      ]
+    },
+    {
+      "name": "6 Channel",
+      "channels": 6,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber",
+        "UV"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      200,
+      200,
+      83
+    ],
+    "weight": 1.3,
+    "power": 72,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    }
+  },
+  "source": "qlcplus"
+}

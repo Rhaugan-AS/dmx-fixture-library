@@ -1,0 +1,87 @@
+{
+  "name": "4 Head Beam RGBW",
+  "brand": "U`King",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "28 Channel",
+      "channels": 28,
+      "channelNames": [
+        "Pan",
+        "X-axis",
+        "X-axis Speed",
+        "Tilt Head 1",
+        "Tilt Head 2",
+        "Tilt Head 3",
+        "Tilt Head 4",
+        "Y-axis speed",
+        "Master dimmer",
+        "Strobe",
+        "Red H1",
+        "Green H1",
+        "Blue H1",
+        "White H1",
+        "Red H2",
+        "Green H2",
+        "Blue H2",
+        "White H2",
+        "Red H3",
+        "Green H3",
+        "Blue H3",
+        "White H3",
+        "Red H4",
+        "Green H4",
+        "Blue H4",
+        "White H4",
+        "Auto Program",
+        "Reset"
+      ]
+    },
+    {
+      "name": "16 Channel",
+      "channels": 16,
+      "channelNames": [
+        "Pan",
+        "X-axis",
+        "X-axis Speed",
+        "Tilt Head 1",
+        "Tilt Head 2",
+        "Tilt Head 3",
+        "Tilt Head 4",
+        "Y-axis speed",
+        "Master dimmer",
+        "Strobe",
+        "Red H1",
+        "Green H1",
+        "Blue H1",
+        "White H1",
+        "Auto Program",
+        "Reset"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      510,
+      275,
+      170
+    ],
+    "weight": 6.1,
+    "power": 80,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 4800,
+      "lumens": 800
+    },
+    "lens": {
+      "degrees": [
+        5,
+        5
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 270
+  },
+  "source": "qlcplus"
+}

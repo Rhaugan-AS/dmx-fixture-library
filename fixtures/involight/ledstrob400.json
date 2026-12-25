@@ -1,0 +1,30 @@
+{
+  "name": "LEDSTROB400",
+  "brand": "Involight",
+  "category": "Strobe",
+  "modes": [
+    {
+      "name": "Basic",
+      "channels": 3,
+      "channelNames": [
+        "Brightness",
+        "Speed",
+        "Light duration"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      365,
+      144,
+      166
+    ],
+    "weight": 2.8,
+    "power": 60,
+    "dmxConnector": "5-pin",
+    "bulb": {
+      "type": "LED"
+    }
+  },
+  "source": "qlcplus"
+}

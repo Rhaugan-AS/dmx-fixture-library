@@ -1,0 +1,39 @@
+{
+  "name": "LED Par 56",
+  "brand": "lightmaXX",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "4ch",
+      "channels": 4,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Dimmer"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      220,
+      210,
+      220
+    ],
+    "weight": 1.4,
+    "power": 22,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "108x LED"
+    }
+  },
+  "links": {
+    "manual": [
+      "https://www.scherloc.com/_media/notice-par56led-10mm.pdf"
+    ],
+    "productPage": [
+      "https://www.musicstore.de/en_US/USD/lightmaXX-LED-Par-56-RGB-Short-Polish-10mm-LEDs/art-LIG0002658-000"
+    ]
+  },
+  "source": "ofl"
+}

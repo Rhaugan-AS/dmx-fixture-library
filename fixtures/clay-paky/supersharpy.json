@@ -1,0 +1,95 @@
+{
+  "name": "SuperSharpy",
+  "brand": "Clay Paky",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Vector",
+      "channels": 28,
+      "channelNames": [
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "Colour 1",
+        "Colour 2",
+        "Colour 3",
+        "Shutter / Strobe",
+        "Dimmer",
+        "Dimmer Fine",
+        "Static Gobo",
+        "Rotation Gobo",
+        "Gobo Rotation",
+        "Gobo Rotation Fine",
+        "Prism Insertion",
+        "Prism Rotation",
+        "Frost",
+        "Focus",
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Function",
+        "Reset",
+        "Lamp Control",
+        "Pan - Tilt Time",
+        "Colour Time",
+        "Beam Time",
+        "Gobo Time"
+      ]
+    },
+    {
+      "name": "Standard",
+      "channels": 24,
+      "channelNames": [
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "Colour 1",
+        "Colour 2",
+        "Colour 3",
+        "Shutter / Strobe",
+        "Dimmer",
+        "Dimmer Fine",
+        "Static Gobo",
+        "Rotation Gobo",
+        "Gobo Rotation",
+        "Gobo Rotation Fine",
+        "Prism Insertion",
+        "Prism Rotation",
+        "Frost",
+        "Focus",
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Function",
+        "Reset",
+        "Lamp Control"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      404,
+      628,
+      420
+    ],
+    "weight": 30,
+    "power": 700,
+    "dmxConnector": "3-pin and 5-pin",
+    "bulb": {
+      "type": "MSD Platinum 20R",
+      "colorTemperature": 7800,
+      "lumens": 24000
+    },
+    "lens": {
+      "degrees": [
+        4,
+        50
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 244
+  },
+  "source": "qlcplus"
+}

@@ -1,0 +1,99 @@
+{
+  "name": "Impression X4 S",
+  "brand": "GLP",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Normal",
+      "channels": 18,
+      "channelNames": [
+        "Pan coarse",
+        "Pan fine",
+        "Tilt coarse",
+        "Tilt fine",
+        "Color (fixed)",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Shutter",
+        "Dimmer",
+        "CTO",
+        "Special",
+        "Movement",
+        "Speed Pan / Tilt",
+        "Zoom",
+        "Pattern",
+        "Pattern Byte 1"
+      ]
+    },
+    {
+      "name": "Compress",
+      "channels": 14,
+      "channelNames": [
+        "Pan coarse",
+        "Pan fine",
+        "Tilt coarse",
+        "Tilt fine",
+        "Color (fixed)",
+        "Red",
+        "Green",
+        "Blue",
+        "Shutter",
+        "Dimmer",
+        "Special",
+        "Zoom",
+        "White",
+        "Pattern (Compress-Mode)"
+      ]
+    },
+    {
+      "name": "High-Resolution (Extended)",
+      "channels": 19,
+      "channelNames": [
+        "Pan coarse",
+        "Pan fine",
+        "Tilt coarse",
+        "Tilt fine",
+        "Red",
+        "Green",
+        "Blue",
+        "Shutter",
+        "Dimmer",
+        "Special",
+        "Red fine",
+        "Green fine",
+        "Blue fine",
+        "White",
+        "White fine",
+        "Dimmer fine",
+        "Zoom (Extended Mode)",
+        "Pattern",
+        "Pattern Byte 1"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      224,
+      323,
+      165
+    ],
+    "weight": 5.5,
+    "power": 200,
+    "dmxConnector": "5-pin",
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 5600
+    },
+    "lens": {
+      "degrees": [
+        7,
+        50
+      ]
+    },
+    "panMax": 630,
+    "tiltMax": 220
+  },
+  "source": "qlcplus"
+}

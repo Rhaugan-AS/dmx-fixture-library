@@ -1,0 +1,31 @@
+{
+  "name": "Electro 86",
+  "brand": "Eliminator Lighting",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "Mode 1",
+      "channels": 4,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Intensity and Strobe"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      217,
+      168,
+      182
+    ],
+    "weight": 1.26,
+    "power": 10,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    }
+  },
+  "source": "qlcplus"
+}

@@ -1,0 +1,42 @@
+{
+  "name": "Super Solar White",
+  "brand": "JB Systems",
+  "category": "Flower",
+  "modes": [
+    {
+      "name": "1 Channel",
+      "channels": 1,
+      "channelNames": [
+        "Function"
+      ]
+    },
+    {
+      "name": "2 Channel",
+      "channels": 2,
+      "channelNames": [
+        "Dimmer Strobe",
+        "Rotation"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      220,
+      180,
+      214
+    ],
+    "weight": 1.8,
+    "power": 27,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        1,
+        1
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

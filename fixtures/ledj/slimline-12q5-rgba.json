@@ -1,0 +1,85 @@
+{
+  "name": "Slimline 12Q5 RGBA",
+  "brand": "LEDJ",
+  "category": "Pixel Bar",
+  "modes": [
+    {
+      "name": "2ch",
+      "channels": 2,
+      "channelNames": [
+        "Dimmer / Strobe",
+        "Color Macros"
+      ]
+    },
+    {
+      "name": "3ch",
+      "channels": 3,
+      "channelNames": [
+        "Red Master",
+        "Green Master",
+        "Blue Master"
+      ]
+    },
+    {
+      "name": "4ch",
+      "channels": 4,
+      "channelNames": [
+        "Red Master",
+        "Green Master",
+        "Blue Master",
+        "Amber Master"
+      ]
+    },
+    {
+      "name": "7ch",
+      "channels": 7,
+      "channelNames": [
+        "Dimmer",
+        "Strobe",
+        "Red Master",
+        "Green Master",
+        "Blue Master",
+        "Amber Master",
+        "Color Macros"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      87,
+      1018,
+      63
+    ],
+    "weight": 2.2,
+    "power": 70,
+    "dmxConnector": "3-pin",
+    "powerConnectors": [
+      "IEC C13 in/out"
+    ],
+    "bulb": {
+      "type": "12x 5W RGBA LEDs"
+    },
+    "lens": {
+      "degrees": [
+        25,
+        25
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://prolight.co.uk/ftp-in/LEDJ67B_Manual.pdf"
+    ],
+    "productPage": [
+      "https://www.prolight.co.uk/Catalogue/Products/Lighting/Battens/LEDJ67XX?selected=LEDJ67B&ou=%2fproduct%2fslimline-12q5-rgba-batten-black-housing",
+      "https://www.prolight.co.uk/Catalogue/Products/Lighting/Battens/LEDJ67XX?selected=LEDJ67C&ou=%2fproduct%2fslimline-12q5-rgba-batten-white-housing"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=q9vZgmnNnco"
+    ]
+  },
+  "images": [
+    "https://plcgd-prolight-gob2b.b-cdn.net/imagecache/a75fb730-7910-4f4a-a0cc-fbd1290b15a9/LEDJ67B-U01_800x800.jpg"
+  ],
+  "source": "ofl"
+}

@@ -1,0 +1,135 @@
+{
+  "name": "Ultra Hex Bar 12",
+  "brand": "American DJ",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "6ch",
+      "channels": 6,
+      "channelNames": [
+        "Red Master",
+        "Green Master",
+        "Blue Master",
+        "White Master",
+        "Amber Master",
+        "UV Master"
+      ]
+    },
+    {
+      "name": "7ch",
+      "channels": 7,
+      "channelNames": [
+        "Red Master",
+        "Green Master",
+        "Blue Master",
+        "White Master",
+        "Amber Master",
+        "UV Master",
+        "Dimmer"
+      ]
+    },
+    {
+      "name": "8ch",
+      "channels": 8,
+      "channelNames": [
+        "Red Master",
+        "Green Master",
+        "Blue Master",
+        "White Master",
+        "Amber Master",
+        "UV Master",
+        "Strobe",
+        "Dimmer"
+      ]
+    },
+    {
+      "name": "12ch",
+      "channels": 12,
+      "channelNames": [
+        "Red Master",
+        "Green Master",
+        "Blue Master",
+        "White Master",
+        "Amber Master",
+        "UV Master",
+        "Color Macros",
+        "Strobe",
+        "Dimmer",
+        "Programs",
+        "Program Speed / Sound Sensitivity",
+        "Dimmer Mode"
+      ]
+    },
+    {
+      "name": "36ch",
+      "channels": 36,
+      "channelNames": [
+        "Red 1/6",
+        "Green 1/6",
+        "Blue 1/6",
+        "White 1/6",
+        "Amber 1/6",
+        "UV 1/6",
+        "Red 2/6",
+        "Green 2/6",
+        "Blue 2/6",
+        "White 2/6",
+        "Amber 2/6",
+        "UV 2/6",
+        "Red 3/6",
+        "Green 3/6",
+        "Blue 3/6",
+        "White 3/6",
+        "Amber 3/6",
+        "UV 3/6",
+        "Red 4/6",
+        "Green 4/6",
+        "Blue 4/6",
+        "White 4/6",
+        "Amber 4/6",
+        "UV 4/6",
+        "Red 5/6",
+        "Green 5/6",
+        "Blue 5/6",
+        "White 5/6",
+        "Amber 5/6",
+        "UV 5/6",
+        "Red 6/6",
+        "Green 6/6",
+        "Blue 6/6",
+        "White 6/6",
+        "Amber 6/6",
+        "UV 6/6"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      1020,
+      70,
+      122
+    ],
+    "weight": 4.74,
+    "power": 90,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED RGBWA + UV",
+      "lumens": 2438
+    },
+    "lens": {
+      "degrees": [
+        40,
+        40
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://d295jznhem2tn9.cloudfront.net/ItemRelatedFiles/8759/ADJ%20Ultra%20Hex%20Bar%2012%20-%20User%20Manual.pdf"
+    ],
+    "productPage": [
+      "https://www.adj.com/products/ultra-hex-bar-12"
+    ]
+  },
+  "source": "ofl"
+}

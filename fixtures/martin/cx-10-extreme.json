@@ -1,0 +1,43 @@
+{
+  "name": "CX-10 Extreme",
+  "brand": "Martin",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "Standard",
+      "channels": 10,
+      "channelNames": [
+        "Shutter, Strobe, Reset, Lamp On/Off",
+        "Dimmer",
+        "Color",
+        "Effects",
+        "Color Speed",
+        "Effect Speed",
+        "Frost",
+        "Focus",
+        "No Func",
+        "Effects Speed Dimmer, focus, frost"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      412,
+      326,
+      340
+    ],
+    "weight": 19,
+    "power": 360,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "HSD 250W"
+    },
+    "lens": {
+      "degrees": [
+        22,
+        22
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

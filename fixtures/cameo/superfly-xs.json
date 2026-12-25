@@ -1,0 +1,39 @@
+{
+  "name": "Superfly XS",
+  "brand": "cameo",
+  "category": "Flower",
+  "modes": [
+    {
+      "name": "1-Channel",
+      "channels": 1,
+      "channelNames": [
+        "Auto Programs"
+      ]
+    },
+    {
+      "name": "5-Channel",
+      "channels": 5,
+      "channelNames": [
+        "Master Dimmer",
+        "LED Colour",
+        "LED Strobe",
+        "LED Rotation",
+        "Strobe Programs"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      203,
+      158,
+      168
+    ],
+    "weight": 1.6,
+    "power": 35,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    }
+  },
+  "source": "qlcplus"
+}

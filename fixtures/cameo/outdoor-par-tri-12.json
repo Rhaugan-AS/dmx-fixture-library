@@ -1,0 +1,77 @@
+{
+  "name": "Outdoor PAR Tri 12",
+  "brand": "cameo",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "2ch",
+      "channels": 2,
+      "channelNames": [
+        "Master dimmer",
+        "Color Macro Simple"
+      ]
+    },
+    {
+      "name": "3ch1",
+      "channels": 3,
+      "channelNames": [
+        "Master dimmer",
+        "Strobe",
+        "Color Macro Advanced"
+      ]
+    },
+    {
+      "name": "3ch2",
+      "channels": 3,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue"
+      ]
+    },
+    {
+      "name": "6ch",
+      "channels": 6,
+      "channelNames": [
+        "Master dimmer",
+        "Strobe",
+        "Red",
+        "Green",
+        "Blue",
+        "Color Macro Advanced"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      203,
+      203,
+      193
+    ],
+    "weight": 4.25,
+    "power": 50,
+    "dmxConnector": "3-pin XLR IP65",
+    "powerConnectors": [
+      "Proprietary in/out"
+    ],
+    "bulb": {
+      "type": "LED",
+      "lumens": 911
+    },
+    "lens": {
+      "degrees": [
+        25,
+        25
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://adamhall.s3.amazonaws.com/media/MARKEN/CAMEO/CLPSTTRI12IP/CLPSTTRI12IP_CAMEO_Bedienungsanleitung_EN_DE_FR_ES_PL_IT.pdf"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=ln1KAzrTtl0"
+    ]
+  },
+  "source": "ofl"
+}

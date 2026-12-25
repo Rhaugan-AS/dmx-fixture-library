@@ -1,0 +1,32 @@
+{
+  "name": "EVO-5",
+  "brand": "Futurelight",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "Mode 1",
+      "channels": 5,
+      "channelNames": [
+        "Colour",
+        "Gobo",
+        "Gobo rotation",
+        "Prism rotation",
+        "Auto program"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      300,
+      290,
+      360
+    ],
+    "weight": 9.5,
+    "power": 200,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "HTI 150W"
+    }
+  },
+  "source": "qlcplus"
+}

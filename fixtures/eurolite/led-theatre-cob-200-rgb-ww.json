@@ -1,0 +1,94 @@
+{
+  "name": "LED Theatre COB 200 RGB+WW",
+  "brand": "Eurolite",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "3ch",
+      "channels": 3,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue"
+      ]
+    },
+    {
+      "name": "4ch",
+      "channels": 4,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Warm White"
+      ]
+    },
+    {
+      "name": "5ch",
+      "channels": 5,
+      "channelNames": [
+        "Master Dimmer",
+        "Strobe",
+        "Color Presets",
+        "Internal Programs",
+        "Program Speed"
+      ]
+    },
+    {
+      "name": "6ch",
+      "channels": 6,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Warm White",
+        "Master Dimmer",
+        "Strobe"
+      ]
+    },
+    {
+      "name": "10ch",
+      "channels": 10,
+      "channelNames": [
+        "Master Dimmer",
+        "Strobe",
+        "Red",
+        "Green",
+        "Blue",
+        "Warm White",
+        "Color Presets",
+        "Internal Programs",
+        "Program Speed",
+        "Color Temperature"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      260,
+      380,
+      200
+    ],
+    "weight": 4.11,
+    "power": 140,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "1 x COB (Chip-on-board) 4in1 QCL RGB/WW",
+      "lumens": 14000
+    },
+    "lens": {
+      "degrees": [
+        17,
+        35
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://www.steinigke.at/download/41602038-Anleitung-131953-1.000-eurolite-led-theatre-cob-200-rgb+ww-de_en.pdf"
+    ],
+    "productPage": [
+      "https://www.steinigke.at/de/mpn41602038-eurolite-led-theatre-cob-200-rgb+ww.html"
+    ]
+  },
+  "source": "ofl"
+}

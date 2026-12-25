@@ -1,0 +1,102 @@
+{
+  "name": "StormChaser",
+  "brand": "Blizzard",
+  "category": "Pixel Bar",
+  "modes": [
+    {
+      "name": "2 Channel",
+      "channels": 2,
+      "channelNames": [
+        "Mode and 2 Channel Mode",
+        "Speed"
+      ]
+    },
+    {
+      "name": "7 Channel",
+      "channels": 7,
+      "channelNames": [
+        "Channel Mode",
+        "Dimmer",
+        "Strobe",
+        "Global Red Intensity",
+        "Global Green Intensity",
+        "Global Blue Intensity",
+        "Global White Intensity"
+      ]
+    },
+    {
+      "name": "10 Channel",
+      "channels": 10,
+      "channelNames": [
+        "Channel Mode",
+        "Dimmer",
+        "Strobe",
+        "Pixel 1 Global Intensity",
+        "Pixel 2 Global Intensity",
+        "Pixel 3 Global Intensity",
+        "Pixel 4 Global Intensity",
+        "Pixel 5 Global Intensity",
+        "Pixel 6 Global Intensity",
+        "Pixel 7 Global Intensity"
+      ]
+    },
+    {
+      "name": "31 Channel",
+      "channels": 31,
+      "channelNames": [
+        "Channel Mode",
+        "Dimmer",
+        "Strobe",
+        "Pixel 1 Red Intensity",
+        "Pixel 1 Green Intensity",
+        "Pixel 1 Blue Intensity",
+        "Pixel 1 White Intensity",
+        "Pixel 2 Red Intensity",
+        "Pixel 2 Green Intensity",
+        "Pixel 2 Blue Intensity",
+        "Pixel 2 White Intensity",
+        "Pixel 3 Red Intensity",
+        "Pixel 3 Green Intensity",
+        "Pixel 3 Blue Intensity",
+        "Pixel 3 White Intensity",
+        "Pixel 4 Red Intensity",
+        "Pixel 4 Green Intensity",
+        "Pixel 4 Blue Intensity",
+        "Pixel 4 White Intensity",
+        "Pixel 5 Red Intensity",
+        "Pixel 5 Green Intensity",
+        "Pixel 5 Blue Intensity",
+        "Pixel 5 White Intensity",
+        "Pixel 6 Red Intensity",
+        "Pixel 6 Green Intensity",
+        "Pixel 6 Blue Intensity",
+        "Pixel 6 White Intensity",
+        "Pixel 7 Red Intensity",
+        "Pixel 7 Green Intensity",
+        "Pixel 7 Blue Intensity",
+        "Pixel 7 White Intensity"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      1074,
+      64,
+      64
+    ],
+    "weight": 1.6,
+    "power": 30,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "lumens": 731
+    },
+    "lens": {
+      "degrees": [
+        30,
+        30
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

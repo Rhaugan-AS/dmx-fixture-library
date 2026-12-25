@@ -1,0 +1,72 @@
+{
+  "name": "FXLD618C2I",
+  "brand": "Lightronics",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "1 Channel (P)",
+      "channels": 1,
+      "channelNames": [
+        "Master Dimmer"
+      ]
+    },
+    {
+      "name": "2 Channel (A)",
+      "channels": 2,
+      "channelNames": [
+        "Warm White Level",
+        "Cool White Level"
+      ]
+    },
+    {
+      "name": "3 Channel (F)",
+      "channels": 3,
+      "channelNames": [
+        "Master Dimmer",
+        "Warm White Level",
+        "Cool White Level"
+      ]
+    },
+    {
+      "name": "4 Channel (D)",
+      "channels": 4,
+      "channelNames": [
+        "Master Dimmer",
+        "Strobe Control",
+        "Warm White Level",
+        "Cool White Level"
+      ]
+    },
+    {
+      "name": "5 Channel (H)",
+      "channels": 5,
+      "channelNames": [
+        "Master Dimmer",
+        "Strobe Control",
+        "Warm White Level",
+        "Cool White Level",
+        "Color Temperature"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      251,
+      231,
+      251
+    ],
+    "weight": 4.5,
+    "power": 120,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        25,
+        25
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

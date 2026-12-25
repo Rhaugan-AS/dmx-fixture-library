@@ -1,0 +1,114 @@
+{
+  "name": "EYE-7.i",
+  "brand": "Futurelight",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Standard",
+      "channels": 15,
+      "channelNames": [
+        "Horizontal Movement (PAN)/Speed PAN func",
+        "Vertical Movement (TILT)/Speed TILT func",
+        "PAN/TILT speed",
+        "PAN/TILT function",
+        "Shutter, strobe function",
+        "Shutter, strobe normal shutter functions",
+        "Dimmer intensity",
+        "Color function",
+        "Color presets 1 color temperature correc",
+        "Color presets 2 (only for Color Bounce)",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Reset, display control"
+      ]
+    },
+    {
+      "name": "Extend",
+      "channels": 22,
+      "channelNames": [
+        "Horizontal Movement (PAN)/Speed PAN func",
+        "PAN-movement with 16-bit resolution",
+        "Vertical Movement (TILT)/Speed TILT func",
+        "TILT-movement with 16-bit resolution",
+        "PAN/TILT speed",
+        "PAN/TILT function",
+        "Shutter, strobe function",
+        "Shutter, strobe normal shutter functions",
+        "Dimmer intensity",
+        "Dimmer intensity fine",
+        "Color function",
+        "Color presets 1 color temperature correc",
+        "Color presets 2 (only for Color Bounce)",
+        "Red",
+        "Red fine",
+        "Green",
+        "Green fine",
+        "Blue",
+        "Blue fine",
+        "White",
+        "White fine",
+        "Reset, display control"
+      ]
+    },
+    {
+      "name": "Basic 8bit",
+      "channels": 14,
+      "channelNames": [
+        "Horizontal Movement (PAN)/Speed PAN func",
+        "Vertical Movement (TILT)/Speed TILT func",
+        "PAN/TILT speed",
+        "PAN/TILT function",
+        "Shutter, strobe",
+        "Dimmer intensity",
+        "Color function",
+        "Color presets 1 color temperature correc",
+        "Color presets 2 (only for Color Bounce)",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Reset, display control"
+      ]
+    },
+    {
+      "name": "Basic 16bit",
+      "channels": 16,
+      "channelNames": [
+        "Horizontal Movement (PAN)/Speed PAN func",
+        "PAN-movement with 16-bit resolution",
+        "Vertical Movement (TILT)/Speed TILT func",
+        "TILT-movement with 16-bit resolution",
+        "PAN/TILT speed",
+        "PAN/TILT function",
+        "Shutter, strobe",
+        "Dimmer intensity",
+        "Color function",
+        "Color presets 1 color temperature correc",
+        "Color presets 2 (only for Color Bounce)",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Reset, display control"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      1790,
+      350,
+      244
+    ],
+    "weight": 5.5,
+    "power": 110,
+    "dmxConnector": "5-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "panMax": 540,
+    "tiltMax": 270
+  },
+  "source": "qlcplus"
+}

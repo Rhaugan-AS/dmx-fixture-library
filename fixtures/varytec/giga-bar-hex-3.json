@@ -1,0 +1,95 @@
+{
+  "name": "Giga Bar HEX 3",
+  "brand": "Varytec",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "3ch",
+      "channels": 3,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue"
+      ]
+    },
+    {
+      "name": "4ch",
+      "channels": 4,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White"
+      ]
+    },
+    {
+      "name": "6ch",
+      "channels": 6,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber",
+        "UV"
+      ]
+    },
+    {
+      "name": "9ch",
+      "channels": 9,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber",
+        "UV",
+        "Intensity",
+        "Strobe",
+        "Auto Programs"
+      ]
+    },
+    {
+      "name": "11ch",
+      "channels": 11,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber",
+        "UV",
+        "Intensity",
+        "Strobe",
+        "Auto Program Selection",
+        "Program Speed / Sound Sensitivity",
+        "Color Macros"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      360,
+      150,
+      64
+    ],
+    "weight": 1.2,
+    "power": 36,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "3× 12W RGBAWUV LED"
+    }
+  },
+  "links": {
+    "manual": [
+      "https://images.static-thomann.de/pics/atg/atgdata/document/manual/472654_c_472654_472655_r2_en_online.pdf"
+    ],
+    "productPage": [
+      "https://www.thomann.de/intl/varytec_giga_bar_hex_3.htm"
+    ],
+    "video": [
+      "https://video2.thomann.de/vidiot/02591c1c/video_i8849p10_yd59vqpa.mp4"
+    ]
+  },
+  "source": "ofl"
+}

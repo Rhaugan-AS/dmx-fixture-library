@@ -1,0 +1,38 @@
+{
+  "name": "Mac Follow 1200",
+  "brand": "Mac Mah",
+  "category": "Scanner",
+  "modes": [
+    {
+      "name": "Default",
+      "channels": 4,
+      "channelNames": [
+        "Colour",
+        "Colour Temperature",
+        "Iris",
+        "Shutter"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      330,
+      500,
+      1250
+    ],
+    "weight": 40,
+    "power": 1400,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "HMI 1200W",
+      "colorTemperature": 5500
+    },
+    "lens": {
+      "degrees": [
+        12,
+        12
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

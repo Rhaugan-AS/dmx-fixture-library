@@ -1,0 +1,39 @@
+{
+  "name": "LED T-36 RGB Spot",
+  "brand": "Eurolite",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "5 Channel",
+      "channels": 5,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Dimmer",
+        "Flash"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      185,
+      115,
+      115
+    ],
+    "weight": 1.2,
+    "power": 8,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 2000
+    },
+    "lens": {
+      "degrees": [
+        25,
+        30
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

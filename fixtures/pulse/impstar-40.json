@@ -1,0 +1,78 @@
+{
+  "name": "Impstar 40",
+  "brand": "Pulse",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "16 Channel",
+      "channels": 16,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Pan/Tilt Speed",
+        "LED Dimmer",
+        "Strobe",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "5050 SMD Dimmer",
+        "5050 SMD Strobe",
+        "5050 SMD Section 1",
+        "5050 SMD Section 2",
+        "5050 SMD Section 3",
+        "5050 SMD Section 4",
+        "Special Functions 16"
+      ]
+    },
+    {
+      "name": "21 Channel",
+      "channels": 21,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Pan/Tilt Speed",
+        "LED Dimmer",
+        "Strobe",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "5050 SMD Dimmer",
+        "5050 SMD Strobe",
+        "5050 SMD Red",
+        "5050 SMD Green",
+        "5050 SMD Blue",
+        "5050 SMD Section 1",
+        "5050 SMD Section 2",
+        "5050 SMD Section 3",
+        "5050 SMD Section 4",
+        "Special Functions 21"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      155,
+      280,
+      160
+    ],
+    "weight": 4,
+    "power": 60,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        8,
+        8
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 210
+  },
+  "source": "qlcplus"
+}

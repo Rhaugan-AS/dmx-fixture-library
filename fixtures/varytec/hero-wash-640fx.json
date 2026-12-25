@@ -1,0 +1,85 @@
+{
+  "name": "Hero Wash 640FX",
+  "brand": "Varytec",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "13ch",
+      "channels": 13,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Dimmer",
+        "Strobe",
+        "Red Master",
+        "Green Master",
+        "Blue Master",
+        "White Master",
+        "Zoom",
+        "Lens Rotation",
+        "Color Macros",
+        "Automatic Zoom",
+        "Pan/Tilt Automatics"
+      ]
+    },
+    {
+      "name": "25ch",
+      "channels": 25,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt Speed",
+        "Dimmer",
+        "Strobe",
+        "Red Segment 1",
+        "Green Segment 1",
+        "Blue Segment 1",
+        "White Segment 1",
+        "Red Segment 2",
+        "Green Segment 2",
+        "Blue Segment 2",
+        "White Segment 2",
+        "Red Segment 3",
+        "Green Segment 3",
+        "Blue Segment 3",
+        "White Segment 3",
+        "Zoom",
+        "Lens Rotation",
+        "Color Macros",
+        "Automatic Zoom",
+        "Pan/Tilt Automatics",
+        "Reset"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      303,
+      425,
+      188
+    ],
+    "weight": 11,
+    "power": 290,
+    "dmxConnector": "3-pin and 5-pin",
+    "powerConnectors": [
+      "powerCON in/out"
+    ],
+    "bulb": {
+      "type": "LED"
+    }
+  },
+  "links": {
+    "manual": [
+      "https://images.static-thomann.de/pics/atg/atgdata/document/manual/c_477541_r3_en_online.pdf"
+    ],
+    "productPage": [
+      "https://www.thomann.de/intl/varytec_hero_wash_640fx.htm"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=Tu57rzAXifo"
+    ]
+  },
+  "source": "ofl"
+}

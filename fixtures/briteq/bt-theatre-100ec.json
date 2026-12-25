@@ -1,0 +1,45 @@
+{
+  "name": "BT Theatre 100EC",
+  "brand": "Briteq",
+  "category": "Strobe",
+  "modes": [
+    {
+      "name": "Dimmer+Strobe",
+      "channels": 2,
+      "channelNames": [
+        "Dimmer",
+        "Strobe"
+      ]
+    },
+    {
+      "name": "Dimmer",
+      "channels": 1,
+      "channelNames": [
+        "Dimmer"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      230,
+      280,
+      305
+    ],
+    "weight": 6,
+    "power": 120,
+    "dmxConnector": "3-pin and 5-pin",
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 3200,
+      "lumens": 6800
+    },
+    "lens": {
+      "name": "Fresnel",
+      "degrees": [
+        10,
+        50
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

@@ -1,0 +1,68 @@
+{
+  "name": "Compact Par 7 Q4",
+  "brand": "Showtec",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "6 Channel",
+      "channels": 6,
+      "channelNames": [
+        "Dimmer",
+        "Strobe",
+        "Red",
+        "Green",
+        "Blue",
+        "White"
+      ]
+    },
+    {
+      "name": "4 Channel",
+      "channels": 4,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White"
+      ]
+    },
+    {
+      "name": "11 Channel",
+      "channels": 11,
+      "channelNames": [
+        "Dimmer",
+        "Strobe",
+        "Random Strobe",
+        "Color Presets",
+        "Color Running",
+        "Speed color running",
+        "Sound mode",
+        "Red",
+        "Green",
+        "Blue",
+        "White"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      260,
+      92,
+      272
+    ],
+    "weight": 2.14,
+    "power": 32,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 4000,
+      "lumens": 681
+    },
+    "lens": {
+      "degrees": [
+        18,
+        18
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

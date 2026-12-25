@@ -1,0 +1,84 @@
+{
+  "name": "JUNO",
+  "brand": "CLF",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "4 Channel",
+      "channels": 4,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White"
+      ]
+    },
+    {
+      "name": "6 Channel",
+      "channels": 6,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Strobe"
+      ]
+    },
+    {
+      "name": "10 Channel",
+      "channels": 10,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Strobe",
+        "Color Macro+ White Balance",
+        "Auto programs",
+        "Auto speed",
+        "Dimmer Speed"
+      ]
+    },
+    {
+      "name": "HSV",
+      "channels": 3,
+      "channelNames": [
+        "Hue",
+        "Saturation",
+        "Value"
+      ]
+    },
+    {
+      "name": "HSI",
+      "channels": 3,
+      "channelNames": [
+        "Hue",
+        "Saturation",
+        "Lightness"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      312,
+      250,
+      108
+    ],
+    "weight": 5.5,
+    "power": 50,
+    "dmxConnector": "5-pin",
+    "bulb": {
+      "type": "LED",
+      "lumens": 721
+    },
+    "lens": {
+      "degrees": [
+        15,
+        30
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

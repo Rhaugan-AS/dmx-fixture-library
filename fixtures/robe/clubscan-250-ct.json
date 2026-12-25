@@ -1,0 +1,35 @@
+{
+  "name": "ClubScan 250 CT",
+  "brand": "Robe",
+  "category": "Scanner",
+  "modes": [
+    {
+      "name": "8bit",
+      "channels": 6,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Colour",
+        "Gobo",
+        "Gobo Rotation",
+        "Shutter"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      238,
+      310,
+      493
+    ],
+    "weight": 13,
+    "power": 300,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "HSD 250W"
+    },
+    "panMax": 187,
+    "tiltMax": 58
+  },
+  "source": "qlcplus"
+}

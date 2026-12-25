@@ -1,0 +1,143 @@
+{
+  "name": "Gigabar II",
+  "brand": "Varytec",
+  "category": "Pixel Bar",
+  "modes": [
+    {
+      "name": "3 Channel",
+      "channels": 3,
+      "channelNames": [
+        "Red 1",
+        "Green 1",
+        "Blue 1"
+      ]
+    },
+    {
+      "name": "5 Channel",
+      "channels": 5,
+      "channelNames": [
+        "Macros / Programs",
+        "Speed",
+        "Red 1",
+        "Green 1",
+        "Blue 1"
+      ]
+    },
+    {
+      "name": "8 Channel",
+      "channels": 8,
+      "channelNames": [
+        "Macros / Programs",
+        "Speed",
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "Red 2",
+        "Green 2",
+        "Blue 2"
+      ]
+    },
+    {
+      "name": "14 Channel",
+      "channels": 14,
+      "channelNames": [
+        "Macros / Programs",
+        "Speed",
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "Red 2",
+        "Green 2",
+        "Blue 2",
+        "Red 3",
+        "Green 3",
+        "Blue 3",
+        "Red 4",
+        "Green 4",
+        "Blue 4"
+      ]
+    },
+    {
+      "name": "24 Channel",
+      "channels": 24,
+      "channelNames": [
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "Red 2",
+        "Green 2",
+        "Blue 2",
+        "Red 3",
+        "Green 3",
+        "Blue 3",
+        "Red 4",
+        "Green 4",
+        "Blue 4",
+        "Red 5",
+        "Green 5",
+        "Blue 5",
+        "Red 6",
+        "Green 6",
+        "Blue 6",
+        "Red 7",
+        "Green 7",
+        "Blue 7",
+        "Red 8",
+        "Green 8",
+        "Blue 8"
+      ]
+    },
+    {
+      "name": "26 Channel",
+      "channels": 26,
+      "channelNames": [
+        "Macros / Programs",
+        "Speed",
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "Red 2",
+        "Green 2",
+        "Blue 2",
+        "Red 3",
+        "Green 3",
+        "Blue 3",
+        "Red 4",
+        "Green 4",
+        "Blue 4",
+        "Red 5",
+        "Green 5",
+        "Blue 5",
+        "Red 6",
+        "Green 6",
+        "Blue 6",
+        "Red 7",
+        "Green 7",
+        "Blue 7",
+        "Red 8",
+        "Green 8",
+        "Blue 8"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      965,
+      64,
+      64
+    ],
+    "weight": 4.3,
+    "power": 20,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        40,
+        40
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

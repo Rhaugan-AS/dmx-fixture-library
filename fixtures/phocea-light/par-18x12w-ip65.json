@@ -1,0 +1,64 @@
+{
+  "name": "PAR 18x12W IP65",
+  "brand": "Phocea Light",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "5ch",
+      "channels": 5,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber"
+      ]
+    },
+    {
+      "name": "9ch",
+      "channels": 9,
+      "channelNames": [
+        "Master Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber",
+        "Strobe",
+        "Program",
+        "Program Speed"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      310,
+      310,
+      130
+    ],
+    "weight": 3.9,
+    "power": 160,
+    "dmxConnector": "3-pin XLR IP65",
+    "bulb": {
+      "type": "18×12W RGBWA 5-in-1 LEDs"
+    },
+    "lens": {
+      "degrees": [
+        25,
+        25
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://www.phocealight.fr/wp-content/uploads/2024/08/Manuel-dutilisation-PAR-18x12W-IP-65-Phocea-Light.pdf"
+    ],
+    "productPage": [
+      "https://www.phocealight.fr/produit/par-18x12w-ip65-2/"
+    ]
+  },
+  "images": [
+    "https://www.phocealight.fr/wp-content/uploads/2023/09/Par-18x12W-RGBWA-IP65-Phocea-Light-2023-1024x1024.png"
+  ],
+  "source": "ofl"
+}

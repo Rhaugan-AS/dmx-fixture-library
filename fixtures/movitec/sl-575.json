@@ -1,0 +1,73 @@
+{
+  "name": "SL-575",
+  "brand": "Movitec",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "16bit",
+      "channels": 16,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Speed of movement",
+        "Lamp On/Off, reset, fan",
+        "Colour 1",
+        "Colour 2",
+        "Prism rotation",
+        "Gobo 1",
+        "Gobo 2",
+        "Gobo 2 rotation",
+        "Iris",
+        "Focus/zoom",
+        "Shutter, strobe",
+        "Dimmer"
+      ]
+    },
+    {
+      "name": "8bit",
+      "channels": 14,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Speed of movement",
+        "Lamp On/Off, reset, fan",
+        "Colour 1",
+        "Colour 2",
+        "Prism rotation",
+        "Gobo 1",
+        "Gobo 2",
+        "Gobo 2 rotation",
+        "Iris",
+        "Focus/zoom",
+        "Shutter, strobe",
+        "Dimmer"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      449,
+      582,
+      489
+    ],
+    "weight": 38,
+    "power": 900,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "MSD 575W",
+      "colorTemperature": 7200,
+      "lumens": 43000
+    },
+    "lens": {
+      "degrees": [
+        15,
+        22
+      ]
+    },
+    "panMax": 530,
+    "tiltMax": 280
+  },
+  "source": "qlcplus"
+}

@@ -1,0 +1,68 @@
+{
+  "name": "VL3500 Spot",
+  "brand": "Vari-Lite",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "16 bit Enhanced",
+      "channels": 31,
+      "channelNames": [
+        "Dimmer",
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Edge",
+        "Zoom",
+        "CTO",
+        "Cyan",
+        "Yellow",
+        "Magenta",
+        "Color Wheel",
+        "Gobo Wheel 1",
+        "Gobo 1 Rotation",
+        "Gobo 1 Rotation Fine",
+        "Gobo Wheel 2",
+        "Strobe",
+        "Shutter 1a",
+        "Shutter 1b",
+        "Shutter 2a",
+        "Shutter 2b",
+        "Shutter 3a",
+        "Shutter 3b",
+        "Shutter 4a",
+        "Shutter 4b",
+        "Shutter Rotation",
+        "Focus Time",
+        "Color Time",
+        "Beam Time",
+        "Gobo Time",
+        "Control"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      457,
+      802,
+      502
+    ],
+    "weight": 41,
+    "power": 1500,
+    "dmxConnector": "3-pin and 5-pin",
+    "bulb": {
+      "type": "MSR 1200W",
+      "colorTemperature": 6000,
+      "lumens": 20000
+    },
+    "lens": {
+      "degrees": [
+        9,
+        46
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 270
+  },
+  "source": "qlcplus"
+}

@@ -1,0 +1,93 @@
+{
+  "name": "Spot 575 XT",
+  "brand": "Robe",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Mode 1 (16 Channel)",
+      "channels": 16,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Pan Fine",
+        "Tilt Fine",
+        "Speed of Pan/Tilt Movement",
+        "Lamp On/Off, Reset, Fans Speed Control",
+        "Colours 1/Colour Macro Function (Channel",
+        "Colours 2",
+        "3-Facet Prism Rotation Control, Prism Ma",
+        "Static/Shaking Gobos",
+        "Rotating Gobos",
+        "Rotating Gobo Index, Rotation",
+        "Iris",
+        "Focus, Multistep Zoom",
+        "Shutter, Strobe",
+        "Dimmer Intensity"
+      ]
+    },
+    {
+      "name": "Mode 2 (16 Channel)",
+      "channels": 16,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Speed of Pan/Tilt Movement",
+        "Lamp On/Off, Reset, Fans Speed Control",
+        "Colours 1/Colour Macro Function (Channel",
+        "Colours 2",
+        "3-Facet Prism Rotation Control, Prism Ma",
+        "Static/Shaking Gobos",
+        "Rotating Gobos",
+        "Rotating Gobo Index, Rotation",
+        "Iris",
+        "Focus, Multistep Zoom",
+        "Shutter, Strobe",
+        "Dimmer Intensity"
+      ]
+    },
+    {
+      "name": "8-Bit (14 Channel)",
+      "channels": 14,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Speed of Pan/Tilt Movement",
+        "Lamp On/Off, Reset, Fans Speed Control",
+        "Colours 1/Colour Macro Function (Channel",
+        "Colours 2",
+        "3-Facet Prism Rotation Control, Prism Ma",
+        "Static/Shaking Gobos",
+        "Rotating Gobos",
+        "Rotating Gobo Index, Rotation",
+        "Iris",
+        "Focus, Multistep Zoom",
+        "Shutter, Strobe",
+        "Dimmer Intensity"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      449,
+      583,
+      467
+    ],
+    "weight": 36,
+    "power": 900,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "MSR 575W"
+    },
+    "lens": {
+      "degrees": [
+        15,
+        22
+      ]
+    },
+    "panMax": 530,
+    "tiltMax": 280
+  },
+  "source": "qlcplus"
+}

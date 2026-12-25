@@ -1,0 +1,84 @@
+{
+  "name": "Intimidator Wash Zoom 350 IRC",
+  "brand": "Chauvet DJ",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "29-Ch",
+      "channels": 29,
+      "channelNames": [
+        "Pan",
+        "Fine Pan",
+        "Tilt",
+        "Fine Tilt",
+        "Speed",
+        "Red - Zone 1",
+        "Green - Zone 1",
+        "Blue - Zone 1",
+        "White - Zone 1",
+        "Red - Zone 2",
+        "Green - Zone 2",
+        "Blue - Zone 2",
+        "White - Zone 2",
+        "Red - Zone 3",
+        "Green - Zone 3",
+        "Blue - Zone 3",
+        "White - Zone 3",
+        "Red - Zone 4",
+        "Green - Zone 4",
+        "Blue - Zone 4",
+        "White - Zone 4",
+        "Colors",
+        "Built-in Control",
+        "Buil-in Speed",
+        "Dimmer",
+        "Shutter",
+        "Zoom",
+        "Control functions",
+        "Movement macros"
+      ]
+    },
+    {
+      "name": "14-Ch",
+      "channels": 14,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Speed",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Built-in Control",
+        "Buil-in Speed",
+        "Dimmer",
+        "Shutter",
+        "Zoom",
+        "Control functions",
+        "Movement macros"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      194,
+      363,
+      270
+    ],
+    "weight": 7.3,
+    "power": 240,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        14,
+        58
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 270
+  },
+  "source": "qlcplus"
+}

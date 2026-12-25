@@ -1,0 +1,132 @@
+{
+  "name": "COB-4BAR",
+  "brand": "JB Systems",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "3 Channel",
+      "channels": 3,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue"
+      ]
+    },
+    {
+      "name": "5 Channel",
+      "channels": 5,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Extra power output 1",
+        "Extra power output 2"
+      ]
+    },
+    {
+      "name": "8 Channel",
+      "channels": 8,
+      "channelNames": [
+        "Dimmer",
+        "Strobe Modes",
+        "Automatic color mode",
+        "Red",
+        "Green",
+        "Blue",
+        "Extra power output 1",
+        "Extra power output 2"
+      ]
+    },
+    {
+      "name": "12 Channel",
+      "channels": 12,
+      "channelNames": [
+        "Red 1 (effect color 1/not used)",
+        "Green 1 (effect color 2/not used)",
+        "Blue 1/not used",
+        "Red 2/not used",
+        "Green 2/not used",
+        "Blue 2/not used",
+        "Red 3/not used",
+        "Green 3/not used",
+        "Blue 3/not used",
+        "Red 4/not used",
+        "Green 4/not used",
+        "Blue 4/not used"
+      ]
+    },
+    {
+      "name": "17 Channel",
+      "channels": 17,
+      "channelNames": [
+        "Color macros and automatic color modes",
+        "Dimmer/speed/sound",
+        "Strobe",
+        "Red 1 (effect color 1/not used)",
+        "Green 1 (effect color 2/not used)",
+        "Blue 1/not used",
+        "Red 2/not used",
+        "Green 2/not used",
+        "Blue 2/not used",
+        "Red 3/not used",
+        "Green 3/not used",
+        "Blue 3/not used",
+        "Red 4/not used",
+        "Green 4/not used",
+        "Blue 4/not used",
+        "Extra power output 1",
+        "Extra power output 2"
+      ]
+    },
+    {
+      "name": "6 Channel",
+      "channels": 6,
+      "channelNames": [
+        "Red 1 & 2",
+        "Green 1 & 2",
+        "Blue 1 & 2",
+        "Red 3 & 4",
+        "Green 3 & 4",
+        "Blue 3 & 4"
+      ]
+    },
+    {
+      "name": "18 Channel",
+      "channels": 18,
+      "channelNames": [
+        "Red 1 (effect color 1/not used)",
+        "Green 1 (effect color 2/not used)",
+        "Blue 1/not used",
+        "Dim strobe music mode 1",
+        "Red 2/not used",
+        "Green 2/not used",
+        "Blue 2/not used",
+        "Dim strobe music mode 2",
+        "Red 3/not used",
+        "Green 3/not used",
+        "Blue 3/not used",
+        "Dim strobe music mode 3",
+        "Red 4/not used",
+        "Green 4/not used",
+        "Blue 4/not used",
+        "Dim strobe music mode 4",
+        "Extra power output 1",
+        "Extra power output 2"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      1000,
+      320,
+      82
+    ],
+    "weight": 7.6,
+    "power": 120,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    }
+  },
+  "source": "qlcplus"
+}

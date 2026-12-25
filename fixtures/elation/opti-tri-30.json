@@ -1,0 +1,88 @@
+{
+  "name": "OPTI TRI 30",
+  "brand": "Elation",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "1 Channel",
+      "channels": 1,
+      "channelNames": [
+        "Color Macro"
+      ]
+    },
+    {
+      "name": "2 Channel",
+      "channels": 2,
+      "channelNames": [
+        "Color Macro",
+        "Dimming"
+      ]
+    },
+    {
+      "name": "3 Channel",
+      "channels": 3,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue"
+      ]
+    },
+    {
+      "name": "4 Channel",
+      "channels": 4,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Master Dimmer"
+      ]
+    },
+    {
+      "name": "6 Channel",
+      "channels": 6,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Color Macro",
+        "Shutter",
+        "Master Dimmer"
+      ]
+    },
+    {
+      "name": "7 Channel",
+      "channels": 7,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Color Macro",
+        "Shutter",
+        "Mode",
+        "Master Dimmer"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      191,
+      140,
+      254
+    ],
+    "weight": 2.4,
+    "power": 30,
+    "dmxConnector": "5-pin",
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 2800,
+      "lumens": 325
+    },
+    "lens": {
+      "degrees": [
+        10,
+        10
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

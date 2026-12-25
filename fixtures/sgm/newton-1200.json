@@ -1,0 +1,34 @@
+{
+  "name": "Newton 1200",
+  "brand": "SGM",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "Default",
+      "channels": 5,
+      "channelNames": [
+        "Iris",
+        "Colour",
+        "Dimmer",
+        "Strobe",
+        "Colour Mode"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      270,
+      270,
+      390
+    ],
+    "weight": 4,
+    "power": 1500,
+    "dmxConnector": "5-pin",
+    "bulb": {
+      "type": "HMI 1200W",
+      "colorTemperature": 6000,
+      "lumens": 110000
+    }
+  },
+  "source": "qlcplus"
+}

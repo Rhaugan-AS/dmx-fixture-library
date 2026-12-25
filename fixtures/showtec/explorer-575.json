@@ -1,0 +1,52 @@
+{
+  "name": "Explorer 575",
+  "brand": "Showtec",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Default",
+      "channels": 16,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Pan Fine",
+        "Tilt Fine",
+        "Scan Speed Adjustment",
+        "Focus",
+        "Rainbow Color Wheel",
+        "Static Color Wheel",
+        "Prism rotating control",
+        "Static Gobo Wheel",
+        "Rotating Gobo Wheel",
+        "Gobo rotation",
+        "Iris",
+        "Zoom",
+        "Shutter",
+        "Lamp ON OFF, Reset & dimmer"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      450,
+      580,
+      379
+    ],
+    "weight": 36.5,
+    "power": 850,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "MSR 575W",
+      "colorTemperature": 7200
+    },
+    "lens": {
+      "degrees": [
+        15,
+        22
+      ]
+    },
+    "panMax": 530,
+    "tiltMax": 280
+  },
+  "source": "qlcplus"
+}

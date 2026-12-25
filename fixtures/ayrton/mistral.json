@@ -1,0 +1,142 @@
+{
+  "name": "Mistral",
+  "brand": "Ayrton",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Standard",
+      "channels": 28,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt Speed",
+        "Shutter / Strobe",
+        "Dimmer",
+        "Reserved0",
+        "Reserved 1",
+        "Reserved 2",
+        "Zoom",
+        "Focus",
+        "Auto Focus",
+        "Auto Focus fine",
+        "Color Wheel",
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "CTO",
+        "Rotating Gobo Wheel",
+        "Gobo1 Rotation",
+        "Fixed Gobo Wheel",
+        "Animation Wheel",
+        "Iris",
+        "Prism",
+        "Prism Rotation",
+        "Frost",
+        "Maintenance / Programs"
+      ]
+    },
+    {
+      "name": "Basic",
+      "channels": 26,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Pan/Tilt Speed",
+        "Shutter / Strobe",
+        "Dimmer",
+        "Reserved0",
+        "Reserved 1",
+        "Reserved 2",
+        "Zoom",
+        "Focus",
+        "Auto Focus",
+        "Auto Focus fine",
+        "Color Wheel",
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "CTO",
+        "Rotating Gobo Wheel",
+        "Gobo1 Rotation",
+        "Fixed Gobo Wheel",
+        "Animation Wheel",
+        "Iris",
+        "Prism",
+        "Prism Rotation",
+        "Frost",
+        "Maintenance / Programs"
+      ]
+    },
+    {
+      "name": "Extended",
+      "channels": 39,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt Speed",
+        "Shutter / Strobe",
+        "Dimmer",
+        "Dimmer fine",
+        "Reserved0",
+        "Reserved 1",
+        "Reserved 2",
+        "Zoom",
+        "Zoom fine",
+        "Focus",
+        "Focus fine",
+        "Auto Focus",
+        "Auto Focus fine",
+        "Color Wheel",
+        "Color Wheel fine",
+        "Cyan",
+        "Cyan fine",
+        "Magenta",
+        "Magenta fine",
+        "Yellow",
+        "Yellow fine",
+        "CTO",
+        "CTO fine",
+        "Rotating Gobo Wheel",
+        "Gobo1 Rotation",
+        "Gobo Rotation fine",
+        "Fixed Gobo Wheel",
+        "Animation Wheel",
+        "Iris",
+        "Iris fine",
+        "Prism",
+        "Prism Rotation",
+        "Prism Rotation fine",
+        "Frost",
+        "Maintenance / Programs"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      365,
+      591,
+      211
+    ],
+    "weight": 21.8,
+    "power": 300,
+    "dmxConnector": "5-pin",
+    "bulb": {
+      "type": "White LED",
+      "colorTemperature": 7000,
+      "lumens": 18000
+    },
+    "lens": {
+      "degrees": [
+        6.7,
+        53
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 270
+  },
+  "source": "qlcplus"
+}

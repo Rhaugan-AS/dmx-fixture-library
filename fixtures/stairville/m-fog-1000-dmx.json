@@ -1,0 +1,27 @@
+{
+  "name": "M-Fog 1000 DMX",
+  "brand": "Stairville",
+  "category": "Smoke",
+  "modes": [
+    {
+      "name": "Standard",
+      "channels": 3,
+      "channelNames": [
+        "Volume",
+        "Delay",
+        "Duration"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      234,
+      227,
+      415
+    ],
+    "weight": 6,
+    "power": 1000,
+    "dmxConnector": "3-pin"
+  },
+  "source": "qlcplus"
+}

@@ -1,0 +1,122 @@
+{
+  "name": "Sniper 2R",
+  "brand": "Elation",
+  "category": "Scanner",
+  "modes": [
+    {
+      "name": "Mode 14 chanels",
+      "channels": 14,
+      "channelNames": [
+        "Pan 1",
+        "Tilt 1",
+        "Colors",
+        "Gobos",
+        "Pattern Macros",
+        "Pattern Rotation - Clockwise / Countercl",
+        "Pattern Rotation - Horizontal / Vertical",
+        "Pattern Zoom",
+        "Beam Rotation",
+        "Prism",
+        "Prism Rotation",
+        "Shutter - Strobe",
+        "Dimmer",
+        "Functions"
+      ]
+    },
+    {
+      "name": "Mode 16 chanels",
+      "channels": 16,
+      "channelNames": [
+        "Pan 1",
+        "Pan Fine",
+        "Tilt 1",
+        "Tilt Fine",
+        "Colors",
+        "Gobos",
+        "Pattern Macros",
+        "Pattern Rotation - Clockwise / Countercl",
+        "Pattern Rotation - Horizontal / Vertical",
+        "Pattern Zoom",
+        "Beam Rotation",
+        "Prism",
+        "Prism Rotation",
+        "Shutter - Strobe",
+        "Dimmer",
+        "Functions"
+      ]
+    },
+    {
+      "name": "Mode 18 chanels",
+      "channels": 18,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Pan shaking movement speed",
+        "Tilt shaking movement speed",
+        "Colors",
+        "Gobos",
+        "Pattern Macros",
+        "Pattern Rotation - Clockwise / Countercl",
+        "Pattern Rotation - Horizontal / Vertical",
+        "Pattern Zoom",
+        "Beam Rotation",
+        "Prism",
+        "Prism Rotation",
+        "Dimmer",
+        "Functions",
+        "Shutter - Strobe"
+      ]
+    },
+    {
+      "name": "Mode 20 chanels",
+      "channels": 20,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Pan shaking movement speed",
+        "Tilt shaking movement speed",
+        "Colors",
+        "Gobos",
+        "Pattern Macros",
+        "Pattern Rotation - Clockwise / Countercl",
+        "Pattern Rotation - Horizontal / Vertical",
+        "Pattern Zoom",
+        "Beam Rotation",
+        "Prism",
+        "Prism Rotation",
+        "Shutter - Strobe",
+        "Dimmer",
+        "Functions",
+        "Pan Shaking Movement Range",
+        "Tilt Shaking Movement Range"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      305,
+      295,
+      361
+    ],
+    "weight": 9.5,
+    "power": 220,
+    "dmxConnector": "5-pin",
+    "bulb": {
+      "type": "132W Platinum 2R",
+      "lumens": 45000
+    },
+    "lens": {
+      "degrees": [
+        3,
+        3
+      ]
+    },
+    "panMax": 180,
+    "tiltMax": 180
+  },
+  "source": "qlcplus"
+}

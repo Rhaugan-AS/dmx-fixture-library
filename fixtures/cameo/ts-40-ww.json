@@ -1,0 +1,55 @@
+{
+  "name": "TS 40 WW",
+  "brand": "cameo",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "5 Channel",
+      "channels": 5,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer Fine",
+        "Strobe",
+        "Set Dimmer Curve",
+        "Device Settings"
+      ]
+    },
+    {
+      "name": "3 Channel",
+      "channels": 3,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer Fine",
+        "Strobe"
+      ]
+    },
+    {
+      "name": "1 Channel",
+      "channels": 1,
+      "channelNames": [
+        "Dimmer"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      145,
+      205,
+      240
+    ],
+    "weight": 3.8,
+    "power": 40,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "lumens": 1567
+    },
+    "lens": {
+      "degrees": [
+        15,
+        38
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

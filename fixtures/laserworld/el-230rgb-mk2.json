@@ -1,0 +1,35 @@
+{
+  "name": "EL-230RGB MK2",
+  "brand": "Laserworld",
+  "category": "Laser",
+  "modes": [
+    {
+      "name": "9 Channel",
+      "channels": 9,
+      "channelNames": [
+        "Mode",
+        "Pattern selection",
+        "X axis",
+        "Y axis",
+        "Scanning speed",
+        "Dynamic pattern speed",
+        "Zoom / size",
+        "Color",
+        "Color segment"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      145,
+      75,
+      205
+    ],
+    "weight": 2,
+    "power": 30,
+    "dmxConnector": "3-pin",
+    "panMax": 30,
+    "tiltMax": 30
+  },
+  "source": "qlcplus"
+}

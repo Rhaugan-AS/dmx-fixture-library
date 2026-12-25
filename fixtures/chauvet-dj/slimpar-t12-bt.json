@@ -1,0 +1,64 @@
+{
+  "name": "SlimPAR T12 BT",
+  "brand": "Chauvet DJ",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "3ch",
+      "channels": 3,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue"
+      ]
+    },
+    {
+      "name": "7ch",
+      "channels": 7,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Strobe",
+        "Auto Program",
+        "Auto Program Speed",
+        "Dimmer"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      214,
+      77,
+      264
+    ],
+    "weight": 1.2,
+    "power": 42,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "12x 2.5W RGBA LED",
+      "lumens": 1000
+    },
+    "lens": {
+      "degrees": [
+        14,
+        27
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://www.chauvetdj.com/wp-content/uploads/2018/03/SlimPAR_T12BT_UM_Rev4.pdf"
+    ],
+    "productPage": [
+      "https://www.chauvetdj.com/products/slimpar-t12-bt/"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=A2SgybnQo7k"
+    ]
+  },
+  "images": [
+    "https://www.chauvetdj.com/wp-content/uploads/2017/12/cat-SlimPAR-T12BT.jpg"
+  ],
+  "source": "ofl"
+}

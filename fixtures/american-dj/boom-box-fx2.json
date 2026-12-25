@@ -1,0 +1,61 @@
+{
+  "name": "Boom Box Fx2",
+  "brand": "American DJ",
+  "category": "Laser",
+  "modes": [
+    {
+      "name": "3ch",
+      "channels": 3,
+      "channelNames": [
+        "Show mode",
+        "Show speed",
+        "Special Functions"
+      ]
+    },
+    {
+      "name": "19ch",
+      "channels": 19,
+      "channelNames": [
+        "Center LED",
+        "Red Laser",
+        "Green Laser",
+        "Laser Patterns",
+        "Red Beam",
+        "Green Beam",
+        "Blue Beam",
+        "White Beam",
+        "Beam Strobe",
+        "Beam Dimmer",
+        "Beam Rotation",
+        "Red Gobo Effect",
+        "Green Gobo Effect",
+        "Blue Gobo Effect",
+        "White Gobo Effect",
+        "Gobo Rotation",
+        "Show mode",
+        "Show speed",
+        "Special Functions"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      634,
+      319,
+      232
+    ],
+    "weight": 8,
+    "power": 62,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "8x3W LEDs, 8x1W LEDs, 8x10W RGBW LEDs"
+    }
+  },
+  "links": {
+    "video": [
+      "https://www.youtube.com/watch?v=E3-njFee518",
+      "https://www.youtube.com/watch?v=DXzJ8QSDcmw"
+    ]
+  },
+  "source": "ofl"
+}

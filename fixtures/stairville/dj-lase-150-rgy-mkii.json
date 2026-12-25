@@ -1,0 +1,34 @@
+{
+  "name": "DJ Lase 150-RGY MkII",
+  "brand": "Stairville",
+  "category": "Laser",
+  "modes": [
+    {
+      "name": "DMX",
+      "channels": 10,
+      "channelNames": [
+        "Mode Selection",
+        "Pattern Selection",
+        "Colour Selection",
+        "Colour Changing Speed",
+        "Zoom",
+        "X Axis Rotation",
+        "Y Axis Rotation",
+        "Z Axis Rotation",
+        "X Axis Moving",
+        "Y Axis Moving"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      160,
+      80,
+      160
+    ],
+    "weight": 1.3,
+    "power": 12,
+    "dmxConnector": "3-pin"
+  },
+  "source": "qlcplus"
+}

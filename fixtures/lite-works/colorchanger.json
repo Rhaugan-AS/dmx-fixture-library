@@ -1,0 +1,25 @@
+{
+  "name": "ColorChanger",
+  "brand": "Lite-Works",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "Mode 1",
+      "channels": 3,
+      "channelNames": [
+        "Dimming",
+        "Color",
+        "Fade time"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      30,
+      30,
+      30
+    ],
+    "weight": 10
+  },
+  "source": "qlcplus"
+}

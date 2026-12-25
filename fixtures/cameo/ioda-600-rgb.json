@@ -1,0 +1,56 @@
+{
+  "name": "IODA 600 RGB",
+  "brand": "cameo",
+  "category": "Laser",
+  "modes": [
+    {
+      "name": "4ch",
+      "channels": 4,
+      "channelNames": [
+        "Program",
+        "Color Presets",
+        "Pattern Select",
+        "Zoom"
+      ]
+    },
+    {
+      "name": "11ch",
+      "channels": 11,
+      "channelNames": [
+        "Program",
+        "Color Presets",
+        "Pattern Select",
+        "Rotation",
+        "X Axis Rolling",
+        "Y Axis Rolling",
+        "X Axis Moving",
+        "Y Axis Moving",
+        "Zoom",
+        "Drawing",
+        "Scanning Speed"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      188,
+      201,
+      210
+    ],
+    "weight": 5.8,
+    "power": 100,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "110 mW red laser (637 nm), 120 mW green"
+    }
+  },
+  "links": {
+    "manual": [
+      "https://www.cameolight.com/en/downloads/file/id/-1031133774"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=LwszbJE4mg4"
+    ]
+  },
+  "source": "ofl"
+}

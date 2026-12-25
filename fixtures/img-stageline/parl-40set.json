@@ -1,0 +1,71 @@
+{
+  "name": "PARL-40SET",
+  "brand": "IMG Stageline",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "D",
+      "channels": 16,
+      "channelNames": [
+        "first spotlight: red",
+        "first spotlight: green",
+        "first spotlight: blue",
+        "first spotlight: dimmer and stroboscope",
+        "second spotlight: red",
+        "second spotlight: green",
+        "second spotlight: blue",
+        "second spotlight: dimmer and stroboscope",
+        "third spotlight: red",
+        "third spotlight: green",
+        "third spotlight: blue",
+        "third spotlight: dimmer and stroboscope",
+        "fourth spotlight: red",
+        "fourth spotlight: green",
+        "fourth spotlight: blue",
+        "fourth spotlight: dimmer and stroboscope"
+      ]
+    },
+    {
+      "name": "DR",
+      "channels": 16,
+      "channelNames": [
+        "fourth spotlight: red",
+        "fourth spotlight: green",
+        "fourth spotlight: blue",
+        "fourth spotlight: dimmer and stroboscope",
+        "third spotlight: red",
+        "third spotlight: green",
+        "third spotlight: blue",
+        "third spotlight: dimmer and stroboscope",
+        "second spotlight: red",
+        "second spotlight: green",
+        "second spotlight: blue",
+        "second spotlight: dimmer and stroboscope",
+        "first spotlight: red",
+        "first spotlight: green",
+        "first spotlight: blue",
+        "first spotlight: dimmer and stroboscope"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      915,
+      275,
+      62
+    ],
+    "weight": 9.1,
+    "power": 70,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        20,
+        20
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

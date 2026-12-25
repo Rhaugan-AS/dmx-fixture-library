@@ -1,0 +1,48 @@
+{
+  "name": "LUX-LD30W",
+  "brand": "QTX",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "10ch",
+      "channels": 10,
+      "channelNames": [
+        "Color Wheel",
+        "Gobo Wheel",
+        "Gobo rotation",
+        "Dimmer / Strobe",
+        "Pan",
+        "Tilt",
+        "Pan/Tilt Speed",
+        "Pan fine",
+        "Tilt fine",
+        "Reset"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      345,
+      435,
+      340
+    ],
+    "weight": 6.8,
+    "dmxConnector": "5-pin",
+    "bulb": {
+      "type": "1x 30W White LED",
+      "lumens": 265
+    },
+    "lens": {
+      "degrees": [
+        12,
+        12
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://www.discoworld.dk/manuals/avsl/150447.pdf"
+    ]
+  },
+  "source": "ofl"
+}

@@ -1,0 +1,58 @@
+{
+  "name": "Inno Spot Pro",
+  "brand": "American DJ",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "14ch",
+      "channels": 14,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Color Wheel",
+        "Gobo Wheel",
+        "Gobo Stencil Rotation",
+        "Prism",
+        "Prism Rotation",
+        "Focus",
+        "Shutter / Strobe",
+        "Dimmer",
+        "Pan/Tilt Speed",
+        "Blackout/Reset"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      288,
+      425,
+      167
+    ],
+    "weight": 8.5,
+    "power": 140,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "1× 80W White LED"
+    },
+    "lens": {
+      "degrees": [
+        12,
+        17
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://d295jznhem2tn9.cloudfront.net/ItemRelatedFiles/6922/inno_spot_pro.pdf"
+    ],
+    "productPage": [
+      "https://www.adj.com/products/inno-spot-pro"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=qZIVSOfQyBE"
+    ]
+  },
+  "source": "ofl"
+}

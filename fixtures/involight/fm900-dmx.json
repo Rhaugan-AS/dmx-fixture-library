@@ -1,0 +1,25 @@
+{
+  "name": "FM900 DMX",
+  "brand": "Involight",
+  "category": "Smoke",
+  "modes": [
+    {
+      "name": "Normal",
+      "channels": 1,
+      "channelNames": [
+        "Smoke"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      190,
+      330,
+      140
+    ],
+    "weight": 3.5,
+    "power": 900,
+    "dmxConnector": "3-pin"
+  },
+  "source": "qlcplus"
+}

@@ -1,0 +1,81 @@
+{
+  "name": "LED TL-4 QCL",
+  "brand": "Eurolite",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "3ch",
+      "channels": 3,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue"
+      ]
+    },
+    {
+      "name": "4ch1",
+      "channels": 4,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "UV"
+      ]
+    },
+    {
+      "name": "4ch",
+      "channels": 4,
+      "channelNames": [
+        "Master Dimmer",
+        "Strobe",
+        "Color Presets",
+        "Auto Mode / Sound Control"
+      ]
+    },
+    {
+      "name": "8ch",
+      "channels": 8,
+      "channelNames": [
+        "Master Dimmer",
+        "Strobe",
+        "Red",
+        "Green",
+        "Blue",
+        "UV",
+        "Color Presets",
+        "Auto Mode / Sound Control"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      145,
+      130,
+      155
+    ],
+    "weight": 1.3,
+    "power": 15,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "4× 8W 4in1 QCL RGB+UV LED"
+    },
+    "lens": {
+      "degrees": [
+        13,
+        30
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://www.steinigke.de/download/51915448-Manual-122742-1.000-eurolite-led-tl-4-qcl-rgb+uv-trusslight-de_en.pdf"
+    ],
+    "productPage": [
+      "https://www.steinigke.de/en/mpn51915448-eurolite-led-tl-4-qcl-rgb+uv-trusslight.html"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=FZe4SH3rlaQ"
+    ]
+  },
+  "source": "ofl"
+}

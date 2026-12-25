@@ -1,0 +1,42 @@
+{
+  "name": "LED SCY-100 RGBW DMX",
+  "brand": "Eurolite",
+  "category": "Effect",
+  "modes": [
+    {
+      "name": "Default",
+      "channels": 9,
+      "channelNames": [
+        "Lens 1",
+        "Lens 2",
+        "Lens 3",
+        "Lens 4",
+        "Lens 5",
+        "Lens 6",
+        "Lens 7",
+        "Strobe",
+        "Internal Programs, Auto Mode, Sound Cont"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      460,
+      155,
+      355
+    ],
+    "weight": 4,
+    "power": 25,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        15,
+        15
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

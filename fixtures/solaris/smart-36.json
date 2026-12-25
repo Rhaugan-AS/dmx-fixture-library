@@ -1,0 +1,39 @@
+{
+  "name": "SMART 36",
+  "brand": "Solaris",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "6ch",
+      "channels": 6,
+      "channelNames": [
+        "Master Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "Strobe",
+        "Mode Change"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      118,
+      237,
+      230
+    ],
+    "weight": 3,
+    "power": 150,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "36x 3W LEDs"
+    },
+    "lens": {
+      "degrees": [
+        25,
+        25
+      ]
+    }
+  },
+  "source": "ofl"
+}

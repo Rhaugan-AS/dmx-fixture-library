@@ -1,0 +1,67 @@
+{
+  "name": "Servocolor 600",
+  "brand": "Starway",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Advanced",
+      "channels": 15,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Pan/Tilt Speed",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Macro Color",
+        "Dimmer",
+        "Shutter Strobe",
+        "Zoom",
+        "Dimmer Speed",
+        "Control"
+      ]
+    },
+    {
+      "name": "Basic",
+      "channels": 11,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Macro Color",
+        "Dimmer",
+        "Shutter Strobe",
+        "Zoom",
+        "Control"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      339,
+      232,
+      361
+    ],
+    "weight": 11,
+    "power": 310,
+    "dmxConnector": "3-pin and 5-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        8,
+        40
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 270
+  },
+  "source": "qlcplus"
+}

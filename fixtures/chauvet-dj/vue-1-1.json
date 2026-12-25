@@ -1,0 +1,39 @@
+{
+  "name": "Vue 1.1",
+  "brand": "Chauvet DJ",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "Default",
+      "channels": 6,
+      "channelNames": [
+        "Control/Operating Mode",
+        "Red",
+        "Green",
+        "Blue",
+        "Standalone Speed/Strobing Speed",
+        "Dimmer"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      216,
+      190,
+      254
+    ],
+    "weight": 2.3,
+    "power": 19,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        34,
+        34
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

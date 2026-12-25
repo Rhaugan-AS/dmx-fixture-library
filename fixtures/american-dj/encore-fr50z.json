@@ -1,0 +1,81 @@
+{
+  "name": "Encore FR50z",
+  "brand": "American DJ",
+  "category": "Dimmer",
+  "modes": [
+    {
+      "name": "1-Channel",
+      "channels": 1,
+      "channelNames": [
+        "Master Dimmer"
+      ]
+    },
+    {
+      "name": "2-Channel",
+      "channels": 2,
+      "channelNames": [
+        "Master Dimmer",
+        "Strobe"
+      ]
+    },
+    {
+      "name": "3-Channel",
+      "channels": 3,
+      "channelNames": [
+        "Master Dimmer",
+        "Strobe",
+        "Dim Mode"
+      ]
+    },
+    {
+      "name": "4-Channel",
+      "channels": 4,
+      "channelNames": [
+        "Master Dimmer",
+        "Dimmer Fine",
+        "Strobe",
+        "Dim Mode"
+      ]
+    },
+    {
+      "name": "2-2-Channel",
+      "channels": 2,
+      "channelNames": [
+        "Master Dimmer",
+        "Dimmer Fine"
+      ]
+    },
+    {
+      "name": "3-2-Channel",
+      "channels": 3,
+      "channelNames": [
+        "Master Dimmer",
+        "Dimmer Fine",
+        "Dim Mode"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      232,
+      237,
+      298
+    ],
+    "weight": 6.8,
+    "power": 50,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 3000,
+      "lumens": 5500
+    },
+    "lens": {
+      "name": "Fresnel",
+      "degrees": [
+        14,
+        30
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

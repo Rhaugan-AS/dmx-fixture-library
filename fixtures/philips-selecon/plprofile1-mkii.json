@@ -1,0 +1,77 @@
+{
+  "name": "PLProfile1 MkII",
+  "brand": "Philips Selecon",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "16-Bit",
+      "channels": 15,
+      "channelNames": [
+        "Intensity - High Byte",
+        "Intenisty - Low Byte",
+        "Red - High Byte",
+        "Red - Low Byte",
+        "Green - High Byte",
+        "Green - Low Byte",
+        "Blue - High Byte",
+        "Blue - Low Byte",
+        "White - High Byte",
+        "White - Low Byte",
+        "Preset Color Selection",
+        "Not used (for future use)",
+        "Intensity Time",
+        "Color Time",
+        "Control"
+      ]
+    },
+    {
+      "name": "8-Bit",
+      "channels": 9,
+      "channelNames": [
+        "Intensity",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Preset Color Selection",
+        "Not used (for future use)",
+        "Timing",
+        "Control"
+      ]
+    },
+    {
+      "name": "5-Channel",
+      "channels": 5,
+      "channelNames": [
+        "Intensity",
+        "Red",
+        "Green",
+        "Blue",
+        "White"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      310,
+      405,
+      665
+    ],
+    "weight": 7.8,
+    "power": 140,
+    "dmxConnector": "5-pin",
+    "bulb": {
+      "type": "True RGBW 120 Watt LED chip",
+      "lumens": 2000
+    },
+    "lens": {
+      "degrees": [
+        18,
+        44
+      ]
+    },
+    "panMax": 360,
+    "tiltMax": 90
+  },
+  "source": "qlcplus"
+}

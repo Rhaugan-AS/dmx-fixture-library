@@ -1,0 +1,37 @@
+{
+  "name": "AFH-600",
+  "brand": "Stairville",
+  "category": "Hazer",
+  "modes": [
+    {
+      "name": "1ch",
+      "channels": 1,
+      "channelNames": [
+        "Haze"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      290,
+      265,
+      450
+    ],
+    "weight": 5.5,
+    "power": 1290,
+    "dmxConnector": "3-pin"
+  },
+  "links": {
+    "manual": [
+      "https://images.static-thomann.de/pics/atg/atgdata/document/manual/306309_c_306309_r4_en_online.pdf"
+    ],
+    "productPage": [
+      "https://www.thomann.de/intl/stairville_afh_600_dmx_hazer.htm"
+    ],
+    "video": [
+      "https://video1.thomann.de/vidiot/02591c1c/video_i4312p10_yd59vqpa.mp4",
+      "https://video1.thomann.de/vidiot/02591c1c/video_i2169p10_yd59vqpa.mp4"
+    ]
+  },
+  "source": "ofl"
+}

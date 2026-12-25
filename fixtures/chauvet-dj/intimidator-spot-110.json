@@ -1,0 +1,71 @@
+{
+  "name": "Intimidator Spot 110",
+  "brand": "Chauvet DJ",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "12ch",
+      "channels": 12,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt Speed",
+        "Color Wheel",
+        "Strobe",
+        "Dimmer",
+        "Gobo Wheel",
+        "Function",
+        "Movement Macro",
+        "Movement Macro Speed"
+      ]
+    },
+    {
+      "name": "6ch",
+      "channels": 6,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Color Wheel",
+        "Strobe",
+        "Dimmer",
+        "Gobo Wheel"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      190,
+      279,
+      127
+    ],
+    "weight": 2.3,
+    "power": 41,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "1× 10W cool white LED"
+    },
+    "lens": {
+      "degrees": [
+        13,
+        13
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://www.chauvetdj.com/wp-content/uploads/2018/08/Intimidator_Spot_110_UM_Rev2.pdf"
+    ],
+    "productPage": [
+      "https://www.chauvetdj.com/products/intimidator-spot-110/"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=JV7529ecHxo"
+    ]
+  },
+  "images": [
+    "https://www.chauvetdj.com/wp-content/uploads/2018/07/cat-Intimidator-Spot-110.jpg"
+  ],
+  "source": "ofl"
+}

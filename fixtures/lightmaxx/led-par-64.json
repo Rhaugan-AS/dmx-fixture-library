@@ -1,0 +1,37 @@
+{
+  "name": "LED PAR 64",
+  "brand": "lightmaXX",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "Default",
+      "channels": 4,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Shutter"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      230,
+      230,
+      290
+    ],
+    "weight": 2,
+    "power": 28,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        30,
+        30
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

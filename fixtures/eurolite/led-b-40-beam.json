@@ -1,0 +1,32 @@
+{
+  "name": "LED B-40 Beam",
+  "brand": "Eurolite",
+  "category": "Flower",
+  "modes": [
+    {
+      "name": "4 channel",
+      "channels": 4,
+      "channelNames": [
+        "Pan/Rotation",
+        "LED colours",
+        "Strobe",
+        "Internal program"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      320,
+      380,
+      320
+    ],
+    "weight": 3,
+    "power": 30,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "panMax": 360
+  },
+  "source": "qlcplus"
+}

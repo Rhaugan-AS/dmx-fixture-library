@@ -1,0 +1,46 @@
+{
+  "name": "Scorpion Dual RGB",
+  "brand": "Chauvet DJ",
+  "category": "Laser",
+  "modes": [
+    {
+      "name": "10-Channel",
+      "channels": 10,
+      "channelNames": [
+        "Control Mode",
+        "Pattern",
+        "Color",
+        "Strobe",
+        "Zoom",
+        "Pan",
+        "Tilt",
+        "X-Axis Rolling",
+        "Y-Axis Rolling",
+        "Z-Axis Rolling"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      161,
+      180,
+      216
+    ],
+    "weight": 1.7,
+    "power": 20,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "Laser: Class 3R",
+      "lumens": 2
+    },
+    "lens": {
+      "degrees": [
+        1,
+        29
+      ]
+    },
+    "panMax": 30,
+    "tiltMax": 30
+  },
+  "source": "qlcplus"
+}

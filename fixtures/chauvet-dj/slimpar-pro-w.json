@@ -1,0 +1,78 @@
+{
+  "name": "SlimPAR Pro W",
+  "brand": "Chauvet DJ",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "9ch",
+      "channels": 9,
+      "channelNames": [
+        "Dimmer",
+        "Warm White",
+        "Cool White",
+        "Amber",
+        "Color Macros",
+        "Strobe",
+        "Programs",
+        "Program Speed / Sound Sensitivity",
+        "Dimmer Speed"
+      ]
+    },
+    {
+      "name": "4ch",
+      "channels": 4,
+      "channelNames": [
+        "Dimmer",
+        "Warm White",
+        "Cool White",
+        "Amber"
+      ]
+    },
+    {
+      "name": "3ch",
+      "channels": 3,
+      "channelNames": [
+        "Warm White",
+        "Cool White",
+        "Amber"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      253,
+      290,
+      98
+    ],
+    "weight": 3.2,
+    "power": 58,
+    "dmxConnector": "3-pin",
+    "powerConnectors": [
+      "powerCON in/out"
+    ],
+    "bulb": {
+      "type": "12x 6W LED"
+    },
+    "lens": {
+      "degrees": [
+        17,
+        17
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://www.chauvetdj.com/wp-content/uploads/2016/01/SlimPAR_PRO_W_USB_UM_Rev5.pdf"
+    ],
+    "productPage": [
+      "https://www.chauvetdj.com/products/slimpar-pro-w-usb/"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=wV-9zR6L5sE"
+    ]
+  },
+  "images": [
+    "https://www.chauvetdj.com/wp-content/uploads/2016/01/SlimPAR-Pro-W-USB-featured.jpg"
+  ],
+  "source": "ofl"
+}

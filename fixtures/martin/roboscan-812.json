@@ -1,0 +1,60 @@
+{
+  "name": "RoboScan 812",
+  "brand": "Martin",
+  "category": "Scanner",
+  "modes": [
+    {
+      "name": "tracking",
+      "channels": 5,
+      "channelNames": [
+        "Strobe",
+        "Color Wheel",
+        "Gobo Wheel",
+        "Pan",
+        "Tilt"
+      ]
+    },
+    {
+      "name": "vector",
+      "channels": 7,
+      "channelNames": [
+        "Strobe",
+        "Color Wheel",
+        "Gobo Wheel",
+        "Pan",
+        "Tilt",
+        "Movement Speed",
+        "Color/Gobo Speed"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      190,
+      165,
+      436
+    ],
+    "weight": 9.4,
+    "power": 170,
+    "dmxConnector": "3-pin (swapped +/-)",
+    "powerConnectors": [
+      "IEC C13 in"
+    ],
+    "lens": {
+      "degrees": [
+        15.5,
+        15.5
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://www.martin.com/files/files/productdocuments/11_MANUALS/999/UM_RoboScan812_EN_C.PDF"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=C2AqCvZnVes",
+      "https://www.youtube.com/watch?v=8l6v8Ndsyp4"
+    ]
+  },
+  "source": "ofl"
+}

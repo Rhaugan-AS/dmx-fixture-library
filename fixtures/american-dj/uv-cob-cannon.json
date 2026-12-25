@@ -1,0 +1,51 @@
+{
+  "name": "UV COB Cannon",
+  "brand": "American DJ",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "1 Channel",
+      "channels": 1,
+      "channelNames": [
+        "Dimming"
+      ]
+    },
+    {
+      "name": "2 Channel",
+      "channels": 2,
+      "channelNames": [
+        "Dimming",
+        "Strobing"
+      ]
+    },
+    {
+      "name": "3 Channel",
+      "channels": 3,
+      "channelNames": [
+        "Dimming",
+        "Strobing",
+        "Dimmer Curves"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      320,
+      200,
+      278
+    ],
+    "weight": 4.98,
+    "power": 120,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        33,
+        33
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

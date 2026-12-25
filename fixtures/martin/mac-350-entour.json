@@ -1,0 +1,74 @@
+{
+  "name": "MAC 350 Entour",
+  "brand": "Martin",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "8 Bit",
+      "channels": 14,
+      "channelNames": [
+        "Shutter Strobe",
+        "Dimmer",
+        "Color",
+        "Gobo",
+        "Gobo Rotating",
+        "Iris",
+        "Focus",
+        "Pan/Tilt Macros",
+        "Effects macros",
+        "Pan",
+        "Tilt",
+        "Pan/Tilt Speed",
+        "Effects Speed",
+        "Fixture control settings"
+      ]
+    },
+    {
+      "name": "16 Bit",
+      "channels": 17,
+      "channelNames": [
+        "Shutter Strobe",
+        "Dimmer",
+        "Color",
+        "Gobo",
+        "Gobo Rotating",
+        "Gobo Rot Fine",
+        "Iris",
+        "Focus",
+        "Pan/Tilt Macros",
+        "Effects macros",
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Pan/Tilt Speed",
+        "Effects Speed",
+        "Fixture control settings"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      377,
+      471,
+      220
+    ],
+    "weight": 16.6,
+    "power": 463,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 6500,
+      "lumens": 8000
+    },
+    "lens": {
+      "degrees": [
+        8,
+        16
+      ]
+    },
+    "panMax": 630,
+    "tiltMax": 300
+  },
+  "source": "qlcplus"
+}

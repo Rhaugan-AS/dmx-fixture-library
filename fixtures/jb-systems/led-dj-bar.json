@@ -1,0 +1,78 @@
+{
+  "name": "LED DJ-BAR",
+  "brand": "JB Systems",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "16 Channel",
+      "channels": 16,
+      "channelNames": [
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "Dimmer 1",
+        "Red 2",
+        "Green 2",
+        "Blue 2",
+        "Dimmer 2",
+        "Red 3",
+        "Green 3",
+        "Blue 3",
+        "Dimmer 3",
+        "Red 4",
+        "Green 4",
+        "Blue 4",
+        "Dimmer 4"
+      ]
+    },
+    {
+      "name": "13 Channel",
+      "channels": 13,
+      "channelNames": [
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "Red 2",
+        "Green 2",
+        "Blue 2",
+        "Red 3",
+        "Green 3",
+        "Blue 3",
+        "Red 4",
+        "Green 4",
+        "Blue 4",
+        "Dimmer Strobe"
+      ]
+    },
+    {
+      "name": "4 Channel",
+      "channels": 4,
+      "channelNames": [
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "Dimmer Strobe"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      1060,
+      321,
+      89
+    ],
+    "weight": 8,
+    "power": 67,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        15,
+        15
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

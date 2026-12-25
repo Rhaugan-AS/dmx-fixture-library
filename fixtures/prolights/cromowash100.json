@@ -1,0 +1,64 @@
+{
+  "name": "CromoWash100",
+  "brand": "Prolights",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Basic",
+      "channels": 9,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Red",
+        "Green",
+        "Blue",
+        "Color macro",
+        "Dimmer",
+        "Strobe",
+        "Control"
+      ]
+    },
+    {
+      "name": "Advanced",
+      "channels": 12,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt speed",
+        "Red",
+        "Green",
+        "Blue",
+        "Color macro",
+        "Dimmer",
+        "Strobe",
+        "Control"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      296,
+      344,
+      184
+    ],
+    "weight": 6.5,
+    "power": 130,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 3200,
+      "lumens": 2800
+    },
+    "lens": {
+      "degrees": [
+        6,
+        6
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 270
+  },
+  "source": "qlcplus"
+}

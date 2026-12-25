@@ -1,0 +1,37 @@
+{
+  "name": "MP 60 Mk1",
+  "brand": "Elumen8",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "Standard",
+      "channels": 1,
+      "channelNames": [
+        "Master dimmer"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      210,
+      250,
+      265
+    ],
+    "weight": 3.8,
+    "power": 70,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 3000,
+      "lumens": 2900
+    },
+    "lens": {
+      "name": "Fresnel",
+      "degrees": [
+        10,
+        50
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

@@ -1,0 +1,71 @@
+{
+  "name": "smartMAC",
+  "brand": "Martin",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "16-bit",
+      "channels": 15,
+      "channelNames": [
+        "Shutter / Strobe",
+        "Shutter Fading",
+        "Color Wheel",
+        "Gobo",
+        "Gobo Rotation",
+        "Gobo Rotation Fine",
+        "Focus",
+        "Pan/Tilt Macros",
+        "Effect Macros",
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Pan/Tilt Speed",
+        "Effects Speed (Shutter, focus)"
+      ]
+    },
+    {
+      "name": "8-bit",
+      "channels": 12,
+      "channelNames": [
+        "Shutter / Strobe",
+        "Shutter Fading",
+        "Color Wheel",
+        "Gobo",
+        "Gobo Rotation",
+        "Focus",
+        "Pan/Tilt Macros",
+        "Effect Macros",
+        "Pan",
+        "Tilt",
+        "Pan/Tilt Speed",
+        "Effects Speed (Shutter, focus)"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      352,
+      454,
+      387
+    ],
+    "weight": 21,
+    "power": 216,
+    "dmxConnector": "3-pin and 5-pin",
+    "bulb": {
+      "type": "MSD or CMD",
+      "colorTemperature": 8500,
+      "lumens": 4600
+    },
+    "lens": {
+      "name": "PC",
+      "degrees": [
+        25,
+        25
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 256
+  },
+  "source": "qlcplus"
+}

@@ -1,0 +1,39 @@
+{
+  "name": "Tarkus 575 Spot",
+  "brand": "Proel",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Default",
+      "channels": 10,
+      "channelNames": [
+        "Shutter",
+        "Colors",
+        "Gobo",
+        "RotoGobo",
+        "Focus",
+        "Prism",
+        "RotoPrism",
+        "Speed",
+        "Pan",
+        "Tilt"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      467,
+      563,
+      362
+    ],
+    "weight": 27,
+    "power": 675,
+    "dmxConnector": "5-pin",
+    "bulb": {
+      "type": "HMI 575W"
+    },
+    "panMax": 540,
+    "tiltMax": 280
+  },
+  "source": "qlcplus"
+}

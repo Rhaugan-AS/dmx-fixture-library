@@ -1,0 +1,125 @@
+{
+  "name": "MAC Viper Performance",
+  "brand": "Martin",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "bas",
+      "channels": 32,
+      "channelNames": [
+        "Strobe / Shutter",
+        "Dimmer fade",
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "CTO",
+        "Color Wheel",
+        "Gobo Wheel",
+        "Gobo indexing angle / rotation speed",
+        "Gobo indexing angle / rotation speed fin",
+        "Animation Wheel",
+        "Animation Wheel Indexing/Rotation",
+        "Framing blade 1, position",
+        "Framing blade 1, angle",
+        "Framing blade 2, position",
+        "Framing blade 2, angle",
+        "Framing blade 3, position",
+        "Framing blade 3, angle",
+        "Framing blade 4, position",
+        "Framing blade 4, angle",
+        "Framing indexing angle",
+        "Frost",
+        "Prism",
+        "Prism indexing/rotation",
+        "Iris",
+        "Zoom",
+        "Focus",
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Fixture control/settings"
+      ]
+    },
+    {
+      "name": "ext",
+      "channels": 40,
+      "channelNames": [
+        "Strobe / Shutter",
+        "Dimmer fade",
+        "Dimmer fade fine",
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "CTO",
+        "Color Wheel",
+        "Gobo Wheel",
+        "Gobo indexing angle / rotation speed",
+        "Gobo indexing angle / rotation speed fin",
+        "Animation Wheel",
+        "Animation Wheel Indexing/Rotation",
+        "Framing blade 1, position",
+        "Framing blade 1, angle",
+        "Framing blade 2, position",
+        "Framing blade 2, angle",
+        "Framing blade 3, position",
+        "Framing blade 3, angle",
+        "Framing blade 4, position",
+        "Framing blade 4, angle",
+        "Framing indexing angle",
+        "Frost",
+        "Prism",
+        "Prism indexing/rotation",
+        "Iris",
+        "Zoom",
+        "Zoom fine",
+        "Focus",
+        "Focus fine",
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Fixture control/settings",
+        "Reserved for future use",
+        "Reserved for future use",
+        "Reserved for future use",
+        "Reserved for future use",
+        "Reserved for future use"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      472,
+      748,
+      566
+    ],
+    "weight": 37.9,
+    "power": 1225,
+    "dmxConnector": "5-pin",
+    "bulb": {
+      "type": "1000 W short-arc discharge",
+      "colorTemperature": 6000,
+      "lumens": 26000
+    },
+    "lens": {
+      "degrees": [
+        10,
+        44
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://www.martin.com/files/files/productdocuments/11_MANUALS/999/35000275c%20UM_MACViperPerf_EN_C.pdf"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=KfvX_vPbLc0"
+    ]
+  },
+  "rdm": {
+    "manufacturerId": 19792,
+    "modelId": 65
+  },
+  "source": "ofl"
+}

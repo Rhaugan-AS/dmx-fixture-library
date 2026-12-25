@@ -1,0 +1,65 @@
+{
+  "name": "iMove 250W",
+  "brand": "iSolution",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "16 channels",
+      "channels": 16,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Pan/Tilt speed",
+        "Dimmer",
+        "Shutter",
+        "Color",
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "CYM Color Mix",
+        "CMY Speed",
+        "Effect Wheel",
+        "No function",
+        "Pan 16 bit",
+        "Tilt 16 bit",
+        "Lamp On/Off/Reset"
+      ]
+    },
+    {
+      "name": "8 channels",
+      "channels": 8,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Shutter",
+        "Effect Wheel",
+        "Color",
+        "CYM Color Mix",
+        "Dimmer",
+        "CMY Speed"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      428,
+      481,
+      369
+    ],
+    "weight": 24.2,
+    "power": 390,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "MSD 250W"
+    },
+    "lens": {
+      "degrees": [
+        16,
+        26
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 270
+  },
+  "source": "qlcplus"
+}

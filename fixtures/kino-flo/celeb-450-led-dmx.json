@@ -1,0 +1,436 @@
+{
+  "name": "Celeb 450 LED DMX",
+  "brand": "Kino Flo",
+  "category": "Dimmer",
+  "modes": [
+    {
+      "name": "P1",
+      "channels": 2,
+      "channelNames": [
+        "Dimmer",
+        "Color Temperature"
+      ]
+    },
+    {
+      "name": "P2",
+      "channels": 6,
+      "channelNames": [
+        "Dimmer",
+        "Color Temperature",
+        "Green-Magenta Point",
+        "Gel",
+        "Hue",
+        "Saturation"
+      ]
+    },
+    {
+      "name": "P3",
+      "channels": 6,
+      "channelNames": [
+        "Dimmer",
+        "Color Temperature",
+        "Green-Magenta Point",
+        "Red",
+        "Green",
+        "Blue"
+      ]
+    },
+    {
+      "name": "P4",
+      "channels": 8,
+      "channelNames": [
+        "Dimmer",
+        "Effect",
+        "Color Temperature",
+        "FX Param 1",
+        "FX Param 2",
+        "FX Param 3",
+        "FX Param 4",
+        "FX Param 5"
+      ]
+    },
+    {
+      "name": "P5",
+      "channels": 3,
+      "channelNames": [
+        "Dimmer",
+        "CIE x",
+        "CIE y"
+      ]
+    },
+    {
+      "name": "P6",
+      "channels": 4,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer fine",
+        "Color Temperature",
+        "Green-Magenta Point"
+      ]
+    },
+    {
+      "name": "P7",
+      "channels": 7,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer fine",
+        "Color Temperature",
+        "Green-Magenta Point",
+        "Gel",
+        "Hue",
+        "Saturation"
+      ]
+    },
+    {
+      "name": "P8",
+      "channels": 7,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer fine",
+        "Color Temperature",
+        "Green-Magenta Point",
+        "Red",
+        "Green",
+        "Blue"
+      ]
+    },
+    {
+      "name": "P9",
+      "channels": 9,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer fine",
+        "Effect",
+        "Color Temperature",
+        "FX Param 1",
+        "FX Param 2",
+        "FX Param 3",
+        "FX Param 4",
+        "FX Param 5"
+      ]
+    },
+    {
+      "name": "P10",
+      "channels": 4,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer fine",
+        "CIE x",
+        "CIE y"
+      ]
+    },
+    {
+      "name": "P11",
+      "channels": 3,
+      "channelNames": [
+        "Dimmer",
+        "Color Temperature",
+        "Green-Magenta Point"
+      ]
+    },
+    {
+      "name": "P12",
+      "channels": 5,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer fine",
+        "Color Temperature",
+        "Color Temperature fine",
+        "Green-Magenta Point"
+      ]
+    },
+    {
+      "name": "P13",
+      "channels": 3,
+      "channelNames": [
+        "Dimmer",
+        "Color Temperature",
+        "Gel"
+      ]
+    },
+    {
+      "name": "P14",
+      "channels": 5,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer fine",
+        "Color Temperature",
+        "Color Temperature fine",
+        "Gel"
+      ]
+    },
+    {
+      "name": "P15",
+      "channels": 4,
+      "channelNames": [
+        "Dimmer",
+        "Color Temperature",
+        "Hue",
+        "Saturation"
+      ]
+    },
+    {
+      "name": "P16",
+      "channels": 8,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer fine",
+        "Color Temperature",
+        "Color Temperature fine",
+        "Hue",
+        "Hue fine",
+        "Saturation",
+        "Saturation fine"
+      ]
+    },
+    {
+      "name": "P17",
+      "channels": 5,
+      "channelNames": [
+        "Dimmer",
+        "Color Temperature",
+        "Red",
+        "Green",
+        "Blue"
+      ]
+    },
+    {
+      "name": "P18",
+      "channels": 10,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer fine",
+        "Color Temperature",
+        "Color Temperature fine",
+        "Red",
+        "Red fine",
+        "Green",
+        "Green fine",
+        "Blue",
+        "Blue fine"
+      ]
+    },
+    {
+      "name": "P19",
+      "channels": 3,
+      "channelNames": [
+        "Dimmer",
+        "CIE x",
+        "CIE y"
+      ]
+    },
+    {
+      "name": "P20",
+      "channels": 6,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer fine",
+        "CIE x",
+        "CIE x fine",
+        "CIE y",
+        "CIE y fine"
+      ]
+    },
+    {
+      "name": "P21",
+      "channels": 8,
+      "channelNames": [
+        "Dimmer",
+        "Effect",
+        "Color Temperature",
+        "FX Param 1",
+        "FX Param 2",
+        "FX Param 3",
+        "FX Param 4",
+        "FX Param 5"
+      ]
+    },
+    {
+      "name": "P22",
+      "channels": 10,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer fine",
+        "Effect",
+        "Color Temperature",
+        "Color Temperature fine",
+        "FX Param 1",
+        "FX Param 2",
+        "FX Param 3",
+        "FX Param 4",
+        "FX Param 5"
+      ]
+    },
+    {
+      "name": "P23",
+      "channels": 7,
+      "channelNames": [
+        "Dimmer",
+        "Color Temperature",
+        "Green-Magenta Point",
+        "Crossfade",
+        "Color Temperature 2",
+        "Hue",
+        "Saturation"
+      ]
+    },
+    {
+      "name": "P24",
+      "channels": 13,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer fine",
+        "Color Temperature",
+        "Color Temperature fine",
+        "Green-Magenta Point",
+        "Crossfade",
+        "Crossfade fine",
+        "Color Temperature 2",
+        "Color Temperature 2 fine",
+        "Hue",
+        "Hue fine",
+        "Saturation",
+        "Saturation fine"
+      ]
+    },
+    {
+      "name": "P25",
+      "channels": 8,
+      "channelNames": [
+        "Dimmer",
+        "Color Temperature",
+        "Green-Magenta Point",
+        "Crossfade",
+        "Color Temperature 2",
+        "Red",
+        "Green",
+        "Blue"
+      ]
+    },
+    {
+      "name": "P26",
+      "channels": 15,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer fine",
+        "Color Temperature",
+        "Color Temperature fine",
+        "Green-Magenta Point",
+        "Crossfade",
+        "Crossfade fine",
+        "Color Temperature 2",
+        "Color Temperature 2 fine",
+        "Red",
+        "Red fine",
+        "Green",
+        "Green fine",
+        "Blue",
+        "Blue fine"
+      ]
+    },
+    {
+      "name": "P27",
+      "channels": 6,
+      "channelNames": [
+        "Dimmer",
+        "CIE x",
+        "CIE y",
+        "Crossfade",
+        "CIE x2",
+        "CIE y2"
+      ]
+    },
+    {
+      "name": "P28",
+      "channels": 12,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer fine",
+        "CIE x",
+        "CIE x fine",
+        "CIE y",
+        "CIE y fine",
+        "Crossfade",
+        "Crossfade fine",
+        "CIE x2",
+        "CIE x2 fine",
+        "CIE y2",
+        "CIE y2 fine"
+      ]
+    },
+    {
+      "name": "P29",
+      "channels": 9,
+      "channelNames": [
+        "Dimmer",
+        "Color Temperature",
+        "Green-Magenta Point",
+        "Crossfade",
+        "Tungsten",
+        "Daylight",
+        "Red",
+        "Green",
+        "Blue"
+      ]
+    },
+    {
+      "name": "P30",
+      "channels": 17,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer fine",
+        "Color Temperature",
+        "Color Temperature fine",
+        "Green-Magenta Point",
+        "Crossfade",
+        "Crossfade fine",
+        "Tungsten",
+        "Tungsten fine",
+        "Daylight",
+        "Daylight fine",
+        "Red",
+        "Red fine",
+        "Green",
+        "Green fine",
+        "Blue",
+        "Blue fine"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      1145,
+      360,
+      130
+    ],
+    "weight": 12,
+    "power": 300,
+    "dmxConnector": "5-pin",
+    "powerConnectors": [
+      "IEC C13 in"
+    ],
+    "bulb": {
+      "type": "LED"
+    }
+  },
+  "links": {
+    "manual": [
+      "https://kinoflo.com/wp-content/uploads/2022/07/3100105-Rev-D-Celeb%C2%AE-250450450@-LED-DMX-05-13-2022-1.pdf",
+      "https://kinoflo.com/wp-content/uploads/2022/07/True-Match-Firmware-5.0-RDM-DMX-Personalities-May-2021-40.pdf"
+    ],
+    "productPage": [
+      "https://kinoflo.com/celeb-450-led-dmx/"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=WIFVkzYkArE"
+    ]
+  },
+  "images": [
+    "https://kinoflo.com/wp-content/uploads/2022/07/1-4-1.gif"
+  ],
+  "rdm": {
+    "manufacturerId": 19270,
+    "modelId": 258
+  },
+  "source": "ofl"
+}

@@ -1,0 +1,62 @@
+{
+  "name": "Stormy CC",
+  "brand": "Clay Paky",
+  "category": "Strobe",
+  "modes": [
+    {
+      "name": "Independent",
+      "channels": 14,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Blue Duration",
+        "Blue Rate",
+        "White Duration",
+        "White Rate",
+        "Green Duration",
+        "Green Rate",
+        "Red Duration",
+        "Red Rate",
+        "Mask"
+      ]
+    },
+    {
+      "name": "Standard",
+      "channels": 7,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Dimmer",
+        "Duration",
+        "Rate"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      482,
+      305,
+      182
+    ],
+    "weight": 7.5,
+    "power": 800,
+    "dmxConnector": "5-pin",
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 5700,
+      "lumens": 80000
+    },
+    "lens": {
+      "degrees": [
+        42,
+        130
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

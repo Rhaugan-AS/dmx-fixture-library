@@ -1,0 +1,45 @@
+{
+  "name": "LED PAR 18x3W UV",
+  "brand": "Light4me",
+  "category": "Effect",
+  "modes": [
+    {
+      "name": "7ch",
+      "channels": 7,
+      "channelNames": [
+        "Dimmer",
+        "UV 1",
+        "UV 2",
+        "UV 3",
+        "Macro Speed",
+        "Strobe",
+        "Macros"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      175,
+      175,
+      100
+    ],
+    "weight": 0.8,
+    "power": 55,
+    "dmxConnector": "3-pin",
+    "powerConnectors": [
+      "Hardwired in"
+    ],
+    "bulb": {
+      "type": "18x3W UV LED"
+    }
+  },
+  "links": {
+    "productPage": [
+      "https://light4me.pl/en/product/light4me-led-par-18x3w-uv/"
+    ]
+  },
+  "images": [
+    "https://light4me.pl/wp-content/uploads/2021/09/light4meledpar18x3wuvultrafioletowyreflektorslimledparuv01.jpg"
+  ],
+  "source": "ofl"
+}

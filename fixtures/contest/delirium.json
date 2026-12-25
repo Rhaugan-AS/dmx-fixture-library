@@ -1,0 +1,31 @@
+{
+  "name": "Delirium",
+  "brand": "Contest",
+  "category": "Flower",
+  "modes": [
+    {
+      "name": "4 Channel",
+      "channels": 4,
+      "channelNames": [
+        "Functions",
+        "Combos",
+        "Speed",
+        "Strobe"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      310,
+      205,
+      310
+    ],
+    "weight": 3.8,
+    "power": 40,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    }
+  },
+  "source": "qlcplus"
+}

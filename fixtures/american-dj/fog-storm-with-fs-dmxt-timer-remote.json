@@ -1,0 +1,34 @@
+{
+  "name": "Fog Storm (with FS-DMXT Timer Remote)",
+  "brand": "American DJ",
+  "category": "Smoke",
+  "modes": [
+    {
+      "name": "Fog Storm 1200HD",
+      "channels": 2,
+      "channelNames": [
+        "Duration",
+        "Interval"
+      ]
+    },
+    {
+      "name": "Fog Storm 1700HD",
+      "channels": 2,
+      "channelNames": [
+        "Duration",
+        "Interval"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      220,
+      160,
+      300
+    ],
+    "weight": 5.4,
+    "power": 1200,
+    "dmxConnector": "3-pin"
+  },
+  "source": "qlcplus"
+}

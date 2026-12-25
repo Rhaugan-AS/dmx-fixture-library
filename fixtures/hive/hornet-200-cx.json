@@ -1,0 +1,48 @@
+{
+  "name": "Hornet 200-CX",
+  "brand": "Hive Lighting",
+  "category": "Dimmer",
+  "modes": [
+    {
+      "name": "HSI",
+      "channels": 4,
+      "channelNames": [
+        "Intensity",
+        "CCT",
+        "Saturation",
+        "Hue"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      100,
+      100,
+      222
+    ],
+    "weight": 2.2,
+    "power": 150,
+    "dmxConnector": "5-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        19,
+        180
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://drive.google.com/file/d/1pJK6BaAhvOGTwMP1VhfO8GH25YicCDwS/view"
+    ],
+    "productPage": [
+      "https://hivelighting.com/hornet-200-cx/"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=n0JaoCZWXVc"
+    ]
+  },
+  "source": "ofl"
+}

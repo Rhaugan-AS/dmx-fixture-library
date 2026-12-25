@@ -1,0 +1,149 @@
+{
+  "name": "Multi PAR COB 1",
+  "brand": "cameo",
+  "category": "Stand",
+  "modes": [
+    {
+      "name": "3ch",
+      "channels": 3,
+      "channelNames": [
+        "Red Master",
+        "Green Master",
+        "Blue Master"
+      ]
+    },
+    {
+      "name": "4ch",
+      "channels": 4,
+      "channelNames": [
+        "Color Macros 1",
+        "Color Macros 2",
+        "Color Macros 3",
+        "Color Macros 4"
+      ]
+    },
+    {
+      "name": "5ch",
+      "channels": 5,
+      "channelNames": [
+        "Red Master",
+        "Green Master",
+        "Blue Master",
+        "Power Out 1",
+        "Power Out 2"
+      ]
+    },
+    {
+      "name": "6ch",
+      "channels": 6,
+      "channelNames": [
+        "Red 1+2",
+        "Green 1+2",
+        "Blue 1+2",
+        "Red 3+4",
+        "Green 3+4",
+        "Blue 3+4"
+      ]
+    },
+    {
+      "name": "7ch",
+      "channels": 7,
+      "channelNames": [
+        "Red Master",
+        "Green Master",
+        "Blue Master",
+        "Master Dimmer",
+        "Sound / Strobe",
+        "Power Out 1",
+        "Power Out 2"
+      ]
+    },
+    {
+      "name": "8ch",
+      "channels": 8,
+      "channelNames": [
+        "Macros",
+        "Dimmer / Speed / Sensitivity",
+        "Strobe",
+        "Red Master",
+        "Green Master",
+        "Blue Master",
+        "Power Out 1",
+        "Power Out 2"
+      ]
+    },
+    {
+      "name": "12ch",
+      "channels": 12,
+      "channelNames": [
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "Red 2",
+        "Green 2",
+        "Blue 2",
+        "Red 3",
+        "Green 3",
+        "Blue 3",
+        "Red 4",
+        "Green 4",
+        "Blue 4"
+      ]
+    },
+    {
+      "name": "17ch",
+      "channels": 17,
+      "channelNames": [
+        "Macros",
+        "Dimmer / Speed / Sensitivity",
+        "Strobe",
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "Red 2",
+        "Green 2",
+        "Blue 2",
+        "Red 3",
+        "Green 3",
+        "Blue 3",
+        "Red 4",
+        "Green 4",
+        "Blue 4",
+        "Power Out 1",
+        "Power Out 2"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      1005,
+      258,
+      80
+    ],
+    "weight": 9,
+    "power": 120,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "RGB COB LED"
+    },
+    "lens": {
+      "name": "Fesnel Lens",
+      "degrees": [
+        25,
+        50
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://adamhall.s3.amazonaws.com/media/MARKEN/CAMEO/CLMPARCOB1/CLMPARCOB1_Cameo_Bedienungsanleitung_EN_DE_FR_ES_PL_IT.pdf"
+    ],
+    "productPage": [
+      "https://www.musikhaus-korn.de/en/cameo-multi-par-cob-1-set/pd/60366"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=LeBgnYJFcGA"
+    ]
+  },
+  "source": "ofl"
+}

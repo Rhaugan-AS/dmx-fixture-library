@@ -1,0 +1,44 @@
+{
+  "name": "CMY Fader",
+  "brand": "Generic",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "8bit",
+      "channels": 3,
+      "channelNames": [
+        "Cyan",
+        "Magenta",
+        "Yellow"
+      ]
+    },
+    {
+      "name": "16bit",
+      "channels": 6,
+      "channelNames": [
+        "Cyan",
+        "Cyan fine",
+        "Magenta",
+        "Magenta fine",
+        "Yellow",
+        "Yellow fine"
+      ]
+    },
+    {
+      "name": "24bit",
+      "channels": 9,
+      "channelNames": [
+        "Cyan",
+        "Cyan fine",
+        "Cyan fine^2",
+        "Magenta",
+        "Magenta fine",
+        "Magenta fine^2",
+        "Yellow",
+        "Yellow fine",
+        "Yellow fine^2"
+      ]
+    }
+  ],
+  "source": "ofl"
+}

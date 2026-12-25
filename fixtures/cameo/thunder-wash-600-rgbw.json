@@ -1,0 +1,131 @@
+{
+  "name": "Thunder Wash 600 RGBW",
+  "brand": "cameo",
+  "category": "Strobe",
+  "modes": [
+    {
+      "name": "1ch",
+      "channels": 1,
+      "channelNames": [
+        "Strobe"
+      ]
+    },
+    {
+      "name": "2ch1",
+      "channels": 2,
+      "channelNames": [
+        "Dimmer",
+        "Color Macros"
+      ]
+    },
+    {
+      "name": "2ch2",
+      "channels": 2,
+      "channelNames": [
+        "Dimmer",
+        "Strobe"
+      ]
+    },
+    {
+      "name": "3ch1",
+      "channels": 3,
+      "channelNames": [
+        "Dimmer",
+        "Strobe",
+        "Flash Duration"
+      ]
+    },
+    {
+      "name": "3ch2",
+      "channels": 3,
+      "channelNames": [
+        "Dimmer",
+        "Strobe",
+        "Color Macros"
+      ]
+    },
+    {
+      "name": "4ch1",
+      "channels": 4,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White"
+      ]
+    },
+    {
+      "name": "4ch2",
+      "channels": 4,
+      "channelNames": [
+        "Dimmer",
+        "Strobe",
+        "Color Macros",
+        "Sound Control"
+      ]
+    },
+    {
+      "name": "7ch1",
+      "channels": 7,
+      "channelNames": [
+        "Dimmer",
+        "Strobe",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Sound Control"
+      ]
+    },
+    {
+      "name": "7ch2",
+      "channels": 7,
+      "channelNames": [
+        "Dimmer",
+        "Strobe",
+        "Flash Duration",
+        "Red",
+        "Green",
+        "Blue",
+        "White"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      338,
+      197,
+      87
+    ],
+    "weight": 3.1,
+    "power": 160,
+    "dmxConnector": "3-pin",
+    "powerConnectors": [
+      "powerCON in/out"
+    ],
+    "bulb": {
+      "type": "648× 0.2W quad LEDs"
+    },
+    "lens": {
+      "degrees": [
+        75,
+        75
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://www.cameolight.com/en/downloads/file/id/1645193924"
+    ],
+    "productPage": [
+      "https://www.cameolight.com/en/solutions/dj-musicians/static-lighting/floodlights/20046/thunder-wash-600-rgbw"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=25oJ8szwaIg"
+    ]
+  },
+  "images": [
+    "https://cdn.adamhall.com/media/article/productbrand_cameo/CLTW600RGBW/CLTW600RGBW_1.jpg"
+  ],
+  "source": "ofl"
+}

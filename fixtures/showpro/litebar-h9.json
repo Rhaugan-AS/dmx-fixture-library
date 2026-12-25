@@ -1,0 +1,138 @@
+{
+  "name": "Litebar H9",
+  "brand": "ShowPRO",
+  "category": "Pixel Bar",
+  "modes": [
+    {
+      "name": "6ch",
+      "channels": 6,
+      "channelNames": [
+        "Red Master",
+        "Green Master",
+        "Blue Master",
+        "Amber Master",
+        "White Master",
+        "UV Master"
+      ]
+    },
+    {
+      "name": "9ch",
+      "channels": 9,
+      "channelNames": [
+        "Red Master",
+        "Green Master",
+        "Blue Master",
+        "Amber Master",
+        "White Master",
+        "UV Master",
+        "Dimmer",
+        "Strobe",
+        "Dimmer Speed"
+      ]
+    },
+    {
+      "name": "11ch",
+      "channels": 11,
+      "channelNames": [
+        "Red Master",
+        "Green Master",
+        "Blue Master",
+        "Amber Master",
+        "White Master",
+        "UV Master",
+        "Color Macros",
+        "Strobe / Speed / Sound Sensitivity",
+        "Effects",
+        "Dimmer",
+        "Dimmer Speed"
+      ]
+    },
+    {
+      "name": "18ch",
+      "channels": 18,
+      "channelNames": [
+        "Red Segment 1",
+        "Green Segment 1",
+        "Blue Segment 1",
+        "Amber Segment 1",
+        "White Segment 1",
+        "UV Segment 1",
+        "Red Segment 2",
+        "Green Segment 2",
+        "Blue Segment 2",
+        "Amber Segment 2",
+        "White Segment 2",
+        "UV Segment 2",
+        "Red Segment 3",
+        "Green Segment 3",
+        "Blue Segment 3",
+        "Amber Segment 3",
+        "White Segment 3",
+        "UV Segment 3"
+      ]
+    },
+    {
+      "name": "23ch",
+      "channels": 23,
+      "channelNames": [
+        "Red Segment 1",
+        "Green Segment 1",
+        "Blue Segment 1",
+        "Amber Segment 1",
+        "White Segment 1",
+        "UV Segment 1",
+        "Red Segment 2",
+        "Green Segment 2",
+        "Blue Segment 2",
+        "Amber Segment 2",
+        "White Segment 2",
+        "UV Segment 2",
+        "Red Segment 3",
+        "Green Segment 3",
+        "Blue Segment 3",
+        "Amber Segment 3",
+        "White Segment 3",
+        "UV Segment 3",
+        "Color Macros",
+        "Strobe / Speed / Sound Sensitivity",
+        "Effects",
+        "Dimmer",
+        "Dimmer Speed"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      1000,
+      56,
+      168
+    ],
+    "weight": 3.2,
+    "power": 77,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "9× 10W RGBAW+UV LED"
+    },
+    "lens": {
+      "degrees": [
+        29,
+        29
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://www.showtech.com.au/webdata/LEDNIT150/downloads/LEDNIT150%20-%20Lite%20Bar%20Hex%209%20Manual.pdf"
+    ],
+    "productPage": [
+      "https://www.showtech.com.au/product/litebar-h9/"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=2tAa6qg27mw"
+    ]
+  },
+  "images": [
+    "https://www.showtech.com.au/wp-content/uploads/2026/03/litebarH9.jpg"
+  ],
+  "source": "ofl"
+}

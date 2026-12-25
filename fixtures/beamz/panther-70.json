@@ -1,0 +1,62 @@
+{
+  "name": "Panther 70",
+  "brand": "BeamZ",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "16 Bits",
+      "channels": 11,
+      "channelNames": [
+        "Pan",
+        "Fine Pan",
+        "Tilt",
+        "Fine Tilt",
+        "Colour",
+        "Gobos",
+        "Shutter",
+        "Dimmer",
+        "Pan-Tilt Speed",
+        "Functions",
+        "Dim Mode"
+      ]
+    },
+    {
+      "name": "8 Bits",
+      "channels": 9,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Colour",
+        "Gobos",
+        "Shutter",
+        "Dimmer",
+        "Pan-Tilt Speed",
+        "Functions",
+        "Dim Mode"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      160,
+      200,
+      190
+    ],
+    "weight": 3.2,
+    "power": 70,
+    "dmxConnector": "3-pin IP65",
+    "bulb": {
+      "type": "LED",
+      "lumens": 31700
+    },
+    "lens": {
+      "degrees": [
+        10,
+        10
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 270
+  },
+  "source": "qlcplus"
+}

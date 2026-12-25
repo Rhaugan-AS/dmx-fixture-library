@@ -1,0 +1,79 @@
+{
+  "name": "Vizi BSW 300",
+  "brand": "American DJ",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "17 Channel",
+      "channels": 17,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Color Wheel 1",
+        "Color Wheel 2",
+        "Gobo Wheel 1 (Glass Gobos)",
+        "Gobo Wheel 1 Rotation",
+        "Gobo Wheel 2",
+        "Shutter",
+        "Master Dimmer",
+        "Prism (6 Facet)",
+        "Prism Rotation",
+        "Frost",
+        "Focus",
+        "Shows",
+        "Dimmer Curve",
+        "Pan/Tilt Speed",
+        "Special Functions"
+      ]
+    },
+    {
+      "name": "20 Channel",
+      "channels": 20,
+      "channelNames": [
+        "Pan",
+        "Pan (Fine)",
+        "Tilt",
+        "Tilt (Fine)",
+        "Color Wheel 1",
+        "Color Wheel 2",
+        "Gobo Wheel 1 (Glass Gobos)",
+        "Gobo Wheel 1 Rotation",
+        "Gobo Wheel 2",
+        "Shutter",
+        "Master Dimmer",
+        "Dimmer (Fine)",
+        "Prism (6 Facet)",
+        "Prism Rotation",
+        "Frost",
+        "Focus",
+        "Shows",
+        "Dimmer Curve",
+        "Pan/Tilt Speed",
+        "Special Functions"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      376,
+      545,
+      325
+    ],
+    "weight": 22,
+    "power": 345,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 8000
+    },
+    "lens": {
+      "degrees": [
+        1,
+        26
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 240
+  },
+  "source": "qlcplus"
+}

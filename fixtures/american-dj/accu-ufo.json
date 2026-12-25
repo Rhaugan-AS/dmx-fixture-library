@@ -1,0 +1,45 @@
+{
+  "name": "Accu UFO",
+  "brand": "American DJ",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "10-CH Mode",
+      "channels": 10,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Pan/Tilt Speed",
+        "Lens Indexing & Rotation",
+        "LED Effects",
+        "LED Speed",
+        "Strobing",
+        "Reset & Internal Programs"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      452,
+      354,
+      415
+    ],
+    "weight": 12.2,
+    "power": 240,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        24,
+        24
+      ]
+    },
+    "panMax": 360,
+    "tiltMax": 265
+  },
+  "source": "qlcplus"
+}

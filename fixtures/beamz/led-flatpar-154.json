@@ -1,0 +1,35 @@
+{
+  "name": "LED FlatPAR-154",
+  "brand": "BeamZ",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "8 channels",
+      "channels": 8,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Strobe",
+        "Color control",
+        "Color / Sound control",
+        "Speed"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      200,
+      180,
+      105
+    ],
+    "weight": 1,
+    "power": 20,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    }
+  },
+  "source": "qlcplus"
+}

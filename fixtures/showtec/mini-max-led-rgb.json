@@ -1,0 +1,46 @@
+{
+  "name": "Mini Max LED RGB",
+  "brand": "Showtec",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Mode 1",
+      "channels": 11,
+      "channelNames": [
+        "Pan coarse",
+        "Tilt coarse",
+        "Speed",
+        "Red",
+        "Green",
+        "Blue",
+        "RGB Control Mode",
+        "Dimmer",
+        "Strobe / Auto speed",
+        "Pan Fine",
+        "Tilt Fine"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      260,
+      350,
+      220
+    ],
+    "weight": 5.68,
+    "power": 160,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        9,
+        9
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 230
+  },
+  "source": "qlcplus"
+}

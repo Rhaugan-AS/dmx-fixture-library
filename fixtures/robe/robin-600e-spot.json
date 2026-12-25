@@ -1,0 +1,146 @@
+{
+  "name": "Robin 600E Spot",
+  "brand": "Robe",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "32ch",
+      "channels": 32,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt Speed",
+        "Control",
+        "Color Wheel",
+        "Color Wheel fine",
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "CTO Filter",
+        "CMY Macros",
+        "Effect Speed",
+        "Static Gobo Wheel",
+        "Static Gobo Wheel fine",
+        "Rotating Gobo Wheel",
+        "Rotating Gobo Control",
+        "Rotating Gobo Control fine",
+        "Prism",
+        "Prism Rotation",
+        "Frost",
+        "Iris",
+        "Iris fine",
+        "Zoom",
+        "Zoom fine",
+        "Focus",
+        "Focus fine",
+        "Hot Spot",
+        "Shutter",
+        "Dimmer",
+        "Dimmer fine"
+      ]
+    },
+    {
+      "name": "25ch",
+      "channels": 25,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt Speed",
+        "Control",
+        "Color Wheel",
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "CTO Filter",
+        "CMY Macros",
+        "Effect Speed",
+        "Static Gobo Wheel",
+        "Rotating Gobo Wheel",
+        "Rotating Gobo Control",
+        "Prism",
+        "Prism Rotation",
+        "Frost",
+        "Iris",
+        "Zoom",
+        "Focus",
+        "Hot Spot",
+        "Shutter",
+        "Dimmer"
+      ]
+    },
+    {
+      "name": "23ch",
+      "channels": 23,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Pan/Tilt Speed",
+        "Control",
+        "Color Wheel",
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "CTO Filter",
+        "CMY Macros",
+        "Effect Speed",
+        "Static Gobo Wheel",
+        "Rotating Gobo Wheel",
+        "Rotating Gobo Control",
+        "Prism",
+        "Prism Rotation",
+        "Frost",
+        "Iris",
+        "Zoom",
+        "Focus",
+        "Hot Spot",
+        "Shutter",
+        "Dimmer"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      432.6,
+      515.8,
+      469.1
+    ],
+    "weight": 21.7,
+    "power": 750,
+    "dmxConnector": "3-pin and 5-pin",
+    "powerConnectors": [
+      "Hardwired in"
+    ],
+    "bulb": {
+      "type": "MSR 575W/2",
+      "colorTemperature": 7500,
+      "lumens": 37000
+    },
+    "lens": {
+      "degrees": [
+        10,
+        45
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://www.robe.cz/res/downloads/user_manuals/User_manual_Robin_600E_Spot.pdf",
+      "https://www.robe.cz/res/downloads/dmx_charts/Robin_600E_Spot_DMX_charts.pdf"
+    ],
+    "productPage": [
+      "https://www.robe.cz/robin-600e-spot"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=2osNE5rpbi8"
+    ]
+  },
+  "rdm": {
+    "manufacturerId": 21075,
+    "modelId": 57
+  },
+  "source": "ofl"
+}

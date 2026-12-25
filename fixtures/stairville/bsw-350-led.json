@@ -1,0 +1,100 @@
+{
+  "name": "BSW-350 LED",
+  "brand": "Stairville",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "32-channel",
+      "channels": 32,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt-fine",
+        "Dimmer",
+        "Dimmer fine",
+        "Strobe",
+        "Cyan",
+        "Cyan fine",
+        "Magenta",
+        "Magenta fine",
+        "Yellow",
+        "Yellow fine",
+        "Amber",
+        "Amber fine",
+        "Color wheel",
+        "CRI",
+        "Gobo wheel",
+        "Gobo rotation",
+        "Gobo rotation fine",
+        "Gobo wheel 2",
+        "Zoom",
+        "Zoom fine",
+        "Focus",
+        "Focus fine",
+        "Prism",
+        "Prism rotation",
+        "Frost filter",
+        "Macro pan and tilt",
+        "Pan/Tilt speed",
+        "DimmerCurve",
+        "Special functions"
+      ]
+    },
+    {
+      "name": "26-channel",
+      "channels": 26,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt-fine",
+        "Dimmer",
+        "Dimmer fine",
+        "Strobe",
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "Amber",
+        "Color wheel",
+        "CRI",
+        "Gobo wheel",
+        "Gobo rotation",
+        "Gobo rotation fine",
+        "Gobo wheel 2",
+        "Zoom",
+        "Focus",
+        "Prism",
+        "Prism rotation",
+        "Frost filter",
+        "Macro pan and tilt",
+        "Pan/Tilt speed",
+        "DimmerCurve",
+        "Special functions"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      420,
+      698,
+      265
+    ],
+    "weight": 25.8,
+    "power": 370,
+    "dmxConnector": "3-pin and 5-pin",
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degrees": [
+        5,
+        35
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 270
+  },
+  "source": "qlcplus"
+}

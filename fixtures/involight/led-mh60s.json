@@ -1,0 +1,64 @@
+{
+  "name": "LED MH60S",
+  "brand": "Involight",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Mode 14 ch",
+      "channels": 14,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Pan fine",
+        "Tilt fine",
+        "Speed",
+        "Colour Wheel",
+        "Shutter",
+        "Dimmer",
+        "Gobo wheel",
+        "Gobo rotation",
+        "Channel function",
+        "Program built-in",
+        "Prism",
+        "Focus"
+      ]
+    },
+    {
+      "name": "Mode 8 ch",
+      "channels": 8,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Colour Wheel",
+        "Shutter",
+        "Gobo wheel",
+        "Gobo rotation",
+        "Prism",
+        "Focus"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      370,
+      340,
+      340
+    ],
+    "weight": 7.2,
+    "power": 102,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "lumens": 20000
+    },
+    "lens": {
+      "degrees": [
+        14,
+        17
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 270
+  },
+  "source": "qlcplus"
+}

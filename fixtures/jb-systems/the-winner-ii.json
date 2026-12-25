@@ -1,0 +1,41 @@
+{
+  "name": "The Winner II",
+  "brand": "JB Systems",
+  "category": "Scanner",
+  "modes": [
+    {
+      "name": "Mode 1",
+      "channels": 5,
+      "channelNames": [
+        "Shutter",
+        "Gobo",
+        "Color",
+        "Pan",
+        "Tilt"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      200,
+      155,
+      500
+    ],
+    "weight": 10,
+    "power": 350,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "ELC 250W",
+      "lumens": 1800
+    },
+    "lens": {
+      "degrees": [
+        13,
+        13
+      ]
+    },
+    "panMax": 180,
+    "tiltMax": 90
+  },
+  "source": "qlcplus"
+}

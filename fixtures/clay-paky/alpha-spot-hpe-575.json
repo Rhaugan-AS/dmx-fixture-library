@@ -1,0 +1,141 @@
+{
+  "name": "Alpha Spot HPE 575",
+  "brand": "Clay Paky",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Option 16b",
+      "channels": 32,
+      "channelNames": [
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "CTO",
+        "Colour wheel",
+        "Stop/strobe",
+        "Dimmer",
+        "Iris",
+        "Fixed gobo change",
+        "Rotating Gobo 1 change",
+        "Gobo 1 rotation",
+        "Rotating Gobo 2 change",
+        "Gobo 2 rotation",
+        "Graphic disk insert",
+        "Graphic disk rotation",
+        "Prisms lens change",
+        "Prism rotation",
+        "Frost",
+        "Focus",
+        "Zoom",
+        "Pan",
+        "Tilt",
+        "Reset",
+        "Lamp control",
+        "Pan fine",
+        "Tilt fine",
+        "Gobo 1 fine",
+        "Gobo 2 fine",
+        "Pan - Tilt time",
+        "Colour time",
+        "Beam time",
+        "Gobo time"
+      ]
+    },
+    {
+      "name": "Option Stnd",
+      "channels": 28,
+      "channelNames": [
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "CTO",
+        "Colour wheel",
+        "Stop/strobe",
+        "Dimmer",
+        "Iris",
+        "Fixed gobo change",
+        "Rotating Gobo 1 change",
+        "Gobo 1 rotation",
+        "Rotating Gobo 2 change",
+        "Gobo 2 rotation",
+        "Graphic disk insert",
+        "Graphic disk rotation",
+        "Prisms lens change",
+        "Prism rotation",
+        "Frost",
+        "Focus",
+        "Zoom",
+        "Pan",
+        "Tilt",
+        "Reset",
+        "Lamp control",
+        "Pan - Tilt time",
+        "Colour time",
+        "Beam time",
+        "Gobo time"
+      ]
+    },
+    {
+      "name": "Option Extn",
+      "channels": 32,
+      "channelNames": [
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "CTO",
+        "Colour wheel",
+        "Stop/strobe",
+        "Dimmer",
+        "Iris",
+        "Fixed gobo change",
+        "Rotating Gobo 1 change",
+        "Gobo 1 rotation",
+        "Gobo 1 fine",
+        "Rotating Gobo 2 change",
+        "Gobo 2 rotation",
+        "Gobo 2 fine",
+        "Graphic disk insert",
+        "Graphic disk rotation",
+        "Prisms lens change",
+        "Prism rotation",
+        "Frost",
+        "Focus",
+        "Zoom",
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Reset",
+        "Lamp control",
+        "Pan - Tilt time",
+        "Colour time",
+        "Beam time",
+        "Gobo time"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      432,
+      710,
+      427
+    ],
+    "weight": 33,
+    "power": 950,
+    "dmxConnector": "3-pin and 5-pin",
+    "bulb": {
+      "type": "HMI 575W",
+      "colorTemperature": 6000,
+      "lumens": 49000
+    },
+    "lens": {
+      "degrees": [
+        10,
+        40
+      ]
+    },
+    "panMax": 450,
+    "tiltMax": 252
+  },
+  "source": "qlcplus"
+}

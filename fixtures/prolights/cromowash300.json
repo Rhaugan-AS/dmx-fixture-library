@@ -1,0 +1,70 @@
+{
+  "name": "CromoWash300",
+  "brand": "Prolights",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Basic",
+      "channels": 12,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber",
+        "Color macro",
+        "Dimmer",
+        "Strobe",
+        "Zoom",
+        "Control"
+      ]
+    },
+    {
+      "name": "Advanced",
+      "channels": 15,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt speed",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber",
+        "Color macro",
+        "Dimmer",
+        "Strobe",
+        "Zoom",
+        "Control"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      340,
+      361,
+      232
+    ],
+    "weight": 11,
+    "power": 310,
+    "dmxConnector": "3-pin and 5-pin",
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 3200,
+      "lumens": 4500
+    },
+    "lens": {
+      "degrees": [
+        8,
+        40
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 270
+  },
+  "source": "qlcplus"
+}

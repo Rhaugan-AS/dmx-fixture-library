@@ -1,0 +1,32 @@
+{
+  "name": "Cyclone 4",
+  "brand": "Showtec",
+  "category": "Flower",
+  "modes": [
+    {
+      "name": "4 Channel",
+      "channels": 4,
+      "channelNames": [
+        "Programs",
+        "Strobe",
+        "Speed",
+        "Motor Rotation"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      270,
+      245,
+      210
+    ],
+    "weight": 3.62,
+    "power": 110,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "lumens": 100
+    }
+  },
+  "source": "qlcplus"
+}

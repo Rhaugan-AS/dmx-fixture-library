@@ -1,0 +1,37 @@
+{
+  "name": "Tiger Scan HMI 575",
+  "brand": "Clay Paky",
+  "category": "Scanner",
+  "modes": [
+    {
+      "name": "6 Channel",
+      "channels": 6,
+      "channelNames": [
+        "Gobo Rotation",
+        "Color Wheel",
+        "Gobo Selection",
+        "Dimmer / Strobe",
+        "Pan",
+        "Tilt"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      1105,
+      445,
+      435
+    ],
+    "weight": 25,
+    "power": 675,
+    "dmxConnector": "5-pin",
+    "bulb": {
+      "type": "HMI 575W",
+      "colorTemperature": 6000,
+      "lumens": 49000
+    },
+    "panMax": 150,
+    "tiltMax": 110
+  },
+  "source": "qlcplus"
+}

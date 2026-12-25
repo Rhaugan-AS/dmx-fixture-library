@@ -1,0 +1,194 @@
+{
+  "name": "Hydrabeam 400 RGBW",
+  "brand": "cameo",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "6ch",
+      "channels": 6,
+      "channelNames": [
+        "Dimmer All",
+        "Strobe All",
+        "Show mode All",
+        "Show mode speed All / Sound sensitivity",
+        "Light control",
+        "Auto color change speed"
+      ]
+    },
+    {
+      "name": "10ch",
+      "channels": 10,
+      "channelNames": [
+        "Pan All",
+        "Tilt All",
+        "Dimmer All",
+        "Strobe All",
+        "Show mode All",
+        "Show mode speed All / Sound sensitivity",
+        "Light control",
+        "Auto color change speed",
+        "Pan All fine",
+        "Tilt All fine"
+      ]
+    },
+    {
+      "name": "19ch",
+      "channels": 19,
+      "channelNames": [
+        "Dimmer All",
+        "Strobe All",
+        "Red All",
+        "Green All",
+        "Blue All",
+        "White All",
+        "Pan 1",
+        "Tilt 1",
+        "Dimmer 1",
+        "Pan 2",
+        "Tilt 2",
+        "Dimmer 2",
+        "Pan 3",
+        "Tilt 3",
+        "Dimmer 3",
+        "Pan 4",
+        "Tilt 4",
+        "Dimmer 4",
+        "Head Speed"
+      ]
+    },
+    {
+      "name": "32ch",
+      "channels": 32,
+      "channelNames": [
+        "Dimmer All",
+        "Strobe All",
+        "Pan 1",
+        "Pan 1 fine",
+        "Tilt 1",
+        "Tilt 1 fine",
+        "Head Speed 1 simple",
+        "Color 1",
+        "Pan 2",
+        "Pan 2 fine",
+        "Tilt 2",
+        "Tilt 2 fine",
+        "Head Speed 2",
+        "Color 2",
+        "Pan 3",
+        "Pan 3 fine",
+        "Tilt 3",
+        "Tilt 3 fine",
+        "Head Speed 3",
+        "Color 3",
+        "Pan 4",
+        "Pan 4 fine",
+        "Tilt 4",
+        "Tilt 4 fine",
+        "Head Speed 4",
+        "Color 4",
+        "Sound mode / Reset",
+        "Sound sensitivity All",
+        "Red All",
+        "Green All",
+        "Blue All",
+        "White All"
+      ]
+    },
+    {
+      "name": "56ch",
+      "channels": 56,
+      "channelNames": [
+        "Pan 1",
+        "Pan 1 fine",
+        "Tilt 1",
+        "Tilt 1 fine",
+        "Head Speed 1 simple",
+        "Dimmer 1",
+        "Strobe 1",
+        "Color 1",
+        "Show mode 1",
+        "Show mode speed 1 / Sound sensitivity 1",
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "White 1",
+        "Pan 2",
+        "Pan 2 fine",
+        "Tilt 2",
+        "Tilt 2 fine",
+        "Head Speed 2",
+        "Dimmer 2",
+        "Strobe 2",
+        "Color 2",
+        "Show mode 2",
+        "Show mode speed 2 / Sound sensitivity 2",
+        "Red 2",
+        "Green 2",
+        "Blue 2",
+        "White 2",
+        "Pan 3",
+        "Pan 3 fine",
+        "Tilt 3",
+        "Tilt 3 fine",
+        "Head Speed 3",
+        "Dimmer 3",
+        "Strobe 3",
+        "Color 3",
+        "Show mode 3",
+        "Show mode speed 3 / Sound sensitivity 3",
+        "Red 3",
+        "Green 3",
+        "Blue 3",
+        "White 3",
+        "Pan 4",
+        "Pan 4 fine",
+        "Tilt 4",
+        "Tilt 4 fine",
+        "Head Speed 4",
+        "Dimmer 4",
+        "Strobe 4",
+        "Color 4",
+        "Show mode 4",
+        "Show mode speed 4 / Sound sensitivity 4",
+        "Red 4",
+        "Green 4",
+        "Blue 4",
+        "White 4"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      810,
+      250,
+      130
+    ],
+    "weight": 7.5,
+    "power": 100,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "4× 10W Cree RGBW LED"
+    },
+    "lens": {
+      "degrees": [
+        4.5,
+        4.5
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://www.cameolight.com/en/downloads/file/id/1380290362"
+    ],
+    "productPage": [
+      "https://www.cameolight.com/en/solutions/dj-musicians/moving-lights/lighting-effects/2140/hydrabeam-400-rgbw"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=c2tkXBbGLMY"
+    ]
+  },
+  "images": [
+    "https://cdn.adamhall.com/media/article/productbrand_cameo/CLHB400RGBW/CLHB400RGBW_1.jpg"
+  ],
+  "source": "ofl"
+}

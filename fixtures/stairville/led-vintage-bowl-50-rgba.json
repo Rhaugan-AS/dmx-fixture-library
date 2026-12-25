@@ -1,0 +1,57 @@
+{
+  "name": "LED Vintage Bowl 50 RGBA",
+  "brand": "Stairville",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "4 Channel",
+      "channels": 4,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Amber"
+      ]
+    },
+    {
+      "name": "6 Channel",
+      "channels": 6,
+      "channelNames": [
+        "Color Macros",
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "Effect speed"
+      ]
+    },
+    {
+      "name": "8 Channel",
+      "channels": 8,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "Color Macros",
+        "Strobe",
+        "Function",
+        "Dimmer"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      515,
+      670,
+      330
+    ],
+    "weight": 5.2,
+    "power": 60,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    }
+  },
+  "source": "qlcplus"
+}

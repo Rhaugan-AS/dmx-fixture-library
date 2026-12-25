@@ -1,0 +1,69 @@
+{
+  "name": "Constellaser 12W Waterproof Scan Laser",
+  "brand": "Shehds",
+  "category": "Laser",
+  "modes": [
+    {
+      "name": "18 Channel",
+      "channels": 18,
+      "channelNames": [
+        "Laser source on",
+        "Strobe",
+        "Linear Pattern Size",
+        "X coordinate",
+        "Y coordinate",
+        "Color",
+        "Scan Mode",
+        "Library select",
+        "Pattern Animation library",
+        "Play Speed",
+        "Z rotation",
+        "X rotation",
+        "Y rotation",
+        "X axis move",
+        "Y axis move",
+        "Zoom",
+        "Draw Effect",
+        "Twisted Waves"
+      ]
+    },
+    {
+      "name": "10 Channel",
+      "channels": 10,
+      "channelNames": [
+        "Laser source on",
+        "Strobe",
+        "Linear Pattern Size",
+        "X coordinate",
+        "Y coordinate",
+        "Color",
+        "Scan Mode",
+        "Library select",
+        "Pattern Animation library",
+        "Play Speed"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      250,
+      330,
+      180
+    ],
+    "weight": 8.82,
+    "power": 250,
+    "dmxConnector": "3-pin IP65",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        60,
+        60
+      ]
+    },
+    "panMax": 90,
+    "tiltMax": 75
+  },
+  "source": "qlcplus"
+}

@@ -1,0 +1,40 @@
+{
+  "name": "AHS-150",
+  "brand": "Futurelight",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Mode 1",
+      "channels": 11,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Pan/tilt speed",
+        "Focus",
+        "Gobo",
+        "Gobo index",
+        "Gobo rotation",
+        "Shutter",
+        "Lamp switch, reset, programs",
+        "Pan fine",
+        "Tilt fine"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      320,
+      485,
+      330
+    ],
+    "weight": 13,
+    "power": 285,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "HSD 150W"
+    },
+    "panMax": 540,
+    "tiltMax": 265
+  },
+  "source": "qlcplus"
+}

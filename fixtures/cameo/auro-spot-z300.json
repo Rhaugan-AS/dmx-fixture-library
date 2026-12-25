@@ -1,0 +1,95 @@
+{
+  "name": "Auro Spot Z300",
+  "brand": "cameo",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "17ch",
+      "channels": 17,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Dimmer",
+        "Dimmer fine",
+        "Strobe",
+        "Color Wheel",
+        "Rotating Gobo Wheel",
+        "Gobo Rotation",
+        "Static Gobo Wheel",
+        "Zoom",
+        "Focus",
+        "Prism",
+        "Prism Rotation",
+        "Frost",
+        "Device settings"
+      ]
+    },
+    {
+      "name": "20ch",
+      "channels": 20,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Dimmer",
+        "Dimmer fine",
+        "Strobe",
+        "Color Wheel",
+        "Rotating Gobo Wheel",
+        "Gobo Rotation",
+        "Static Gobo Wheel",
+        "Zoom",
+        "Focus",
+        "Prism",
+        "Prism Rotation",
+        "Frost",
+        "Auto Program",
+        "Pan/Tilt Auto Movement",
+        "Pan/Tilt speed",
+        "Device settings"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      282,
+      469,
+      186
+    ],
+    "weight": 11.2,
+    "power": 200,
+    "dmxConnector": "3-pin and 5-pin",
+    "powerConnectors": [
+      "powerCON in/out"
+    ],
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 4000,
+      "lumens": 7500
+    },
+    "lens": {
+      "degrees": [
+        10,
+        25
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://portal.adamhall.com/api/v1/customer-dlc/article/download/8120dbc1-c7b8-4ccf-84dd-1712846cd277"
+    ],
+    "productPage": [
+      "https://www.cameolight.com/en/solutions/dj-musicians/moving-lights/moving-heads/20393/auro-spot-z300"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=mQZL-_6MVaE"
+    ]
+  },
+  "images": [
+    "https://cdn.adamhall.com/media/article/productbrand_cameo/CLASZ300/CLASZ300_1.jpg"
+  ],
+  "source": "ofl"
+}

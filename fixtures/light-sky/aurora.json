@@ -1,0 +1,87 @@
+{
+  "name": "Aurora",
+  "brand": "LIGHT SKY",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "33ch",
+      "channels": 33,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt Speed",
+        "Control",
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "Color Wheel",
+        "Color Wheel fine",
+        "Effect Disk Positioning",
+        "Effect Disk Rotation",
+        "Static Gobo Wheel",
+        "Rotating Gobo Wheel",
+        "Gobo Rotation",
+        "Prism 1 Selection",
+        "Prism 1 Indexing/Rotation",
+        "Prism 2 Selection",
+        "Prism 2 Indexing/Rotation",
+        "Prism Macro Selection",
+        "Prism Macro Indexing/Rotation",
+        "Frost",
+        "Zoom",
+        "Zoom fine",
+        "Focus",
+        "Focus fine",
+        "Focus 2",
+        "Autofocus",
+        "Shutter / Strobe",
+        "Dimmer",
+        "Dimmer fine",
+        "No function"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      401,
+      646,
+      300
+    ],
+    "weight": 58,
+    "power": 620,
+    "dmxConnector": "3-pin and 5-pin",
+    "powerConnectors": [
+      "powerCON in/out"
+    ],
+    "bulb": {
+      "type": "Osram Sirius HRI 471W SN",
+      "colorTemperature": 6300,
+      "lumens": 695400
+    },
+    "lens": {
+      "name": "φ160 Optical lens with high precision",
+      "degrees": [
+        3,
+        42
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://en.lightsky.com.cn/wp-content/uploads/2021/06/AURORA-UserManual.pdf"
+    ],
+    "productPage": [
+      "https://en.lightsky.com.cn/product/aurora/"
+    ]
+  },
+  "images": [
+    "https://en.lightsky.com.cn/upload/goodsgallery/2026-11/6b093cf078803.png"
+  ],
+  "rdm": {
+    "manufacturerId": 14472,
+    "modelId": 39
+  },
+  "source": "ofl"
+}

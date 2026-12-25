@@ -1,0 +1,29 @@
+{
+  "name": "Starball LED DMX",
+  "brand": "American DJ",
+  "category": "Flower",
+  "modes": [
+    {
+      "name": "Standard",
+      "channels": 2,
+      "channelNames": [
+        "Dimmer/Strobe",
+        "Dome Rotation"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      210,
+      179,
+      210
+    ],
+    "weight": 1.8,
+    "power": 10,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    }
+  },
+  "source": "qlcplus"
+}

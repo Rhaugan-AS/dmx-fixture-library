@@ -1,0 +1,59 @@
+{
+  "name": "Giotto Spot 250",
+  "brand": "SGM",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Mode 1",
+      "channels": 22,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Iris",
+        "Colour (Modified By Channel 20)",
+        "Gobo",
+        "Shutter",
+        "Dimmer",
+        "Gobo rotation",
+        "Prism",
+        "Prism rotation",
+        "Focus",
+        "Zoom",
+        "Effects Gobos",
+        "Frost",
+        "Movement speed",
+        "Reset",
+        "Gobo shake speed",
+        "Colour mode",
+        "Gobo mode",
+        "Macro"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      360,
+      680,
+      412
+    ],
+    "weight": 24.8,
+    "power": 350,
+    "dmxConnector": "5-pin",
+    "bulb": {
+      "type": "MSD 250W",
+      "colorTemperature": 8500,
+      "lumens": 18000
+    },
+    "lens": {
+      "degrees": [
+        9,
+        24
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 270
+  },
+  "source": "qlcplus"
+}

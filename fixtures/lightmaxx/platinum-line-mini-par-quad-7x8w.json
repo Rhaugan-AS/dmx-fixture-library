@@ -1,0 +1,67 @@
+{
+  "name": "Platinum Line Mini PAR QUAD 7x8W",
+  "brand": "lightmaXX",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "7 channel",
+      "channels": 7,
+      "channelNames": [
+        "Master",
+        "Strobe",
+        "Red",
+        "Green",
+        "Blue",
+        "7ch Macro",
+        "White"
+      ]
+    },
+    {
+      "name": "4 channel",
+      "channels": 4,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White"
+      ]
+    },
+    {
+      "name": "3 channel",
+      "channels": 3,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue"
+      ]
+    },
+    {
+      "name": "2 channel",
+      "channels": 2,
+      "channelNames": [
+        "2ch Macro 1",
+        "2ch Macro 2"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      170,
+      160,
+      170
+    ],
+    "weight": 2,
+    "power": 59,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        25,
+        25
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

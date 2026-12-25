@@ -1,0 +1,33 @@
+{
+  "name": "SB200 Stage Blinder 2x50W",
+  "brand": "BeamZ",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "6 Channel",
+      "channels": 6,
+      "channelNames": [
+        "Dimmer",
+        "Strobe",
+        "Macro",
+        "Macro Speed",
+        "LED 1 dimmer",
+        "LED 2 dimmer"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      275,
+      275,
+      125
+    ],
+    "weight": 2.85,
+    "power": 50,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    }
+  },
+  "source": "qlcplus"
+}

@@ -1,0 +1,77 @@
+{
+  "name": "Wasp 100-C",
+  "brand": "Hive Lighting",
+  "category": "Dimmer",
+  "modes": [
+    {
+      "name": "HSI",
+      "channels": 4,
+      "channelNames": [
+        "Intensity",
+        "CCT",
+        "Saturation",
+        "Hue"
+      ]
+    },
+    {
+      "name": "RGB+CCT",
+      "channels": 5,
+      "channelNames": [
+        "Intensity",
+        "CCT",
+        "Red",
+        "Green",
+        "Blue"
+      ]
+    },
+    {
+      "name": "FX+",
+      "channels": 8,
+      "channelNames": [
+        "Intensity",
+        "CCT",
+        "Saturation",
+        "Hue",
+        "Pre-Mixed Color",
+        "Gel Color",
+        "Effect",
+        "Effect Speed"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      100,
+      100,
+      199
+    ],
+    "weight": 1.1,
+    "power": 75,
+    "dmxConnector": "5-pin",
+    "powerConnectors": [
+      "Proprietary in"
+    ],
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        13,
+        180
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://hivelighting.com/wp-content/uploads/2018/07/MANUAL-C-SERIES-draft-727.pdf"
+    ],
+    "productPage": [
+      "https://hivelighting.com/c-series/wasp-100-c/"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=IkXY_vIUm8U",
+      "https://www.youtube.com/watch?v=5JuWHXsTSXI"
+    ]
+  },
+  "source": "ofl"
+}

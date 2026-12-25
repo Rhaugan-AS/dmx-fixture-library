@@ -1,0 +1,120 @@
+{
+  "name": "Fuze Wash Z350",
+  "brand": "Elation",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "15 RGBW",
+      "channels": 15,
+      "channelNames": [
+        "Pan movement",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Shutter / Strobe",
+        "Dimmer intensity",
+        "Dimmer intensity fine",
+        "Program macros",
+        "Dimming curve modes",
+        "Pan-tilt movement speed",
+        "Lamp on/off reset internal programs"
+      ]
+    },
+    {
+      "name": "16 HSI",
+      "channels": 16,
+      "channelNames": [
+        "Pan movement",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Shutter / Strobe",
+        "Hue",
+        "Saturation",
+        "Intensity",
+        "Colour presets",
+        "Zoom",
+        "Program macros",
+        "Program macros speed",
+        "Program macro fade",
+        "Dimming curve modes",
+        "Pan-tilt movement speed",
+        "Lamp on/off reset internal programs"
+      ]
+    },
+    {
+      "name": "17 RGBI",
+      "channels": 17,
+      "channelNames": [
+        "Pan movement",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Shutter / Strobe",
+        "Red",
+        "Green",
+        "Blue",
+        "Intensity",
+        "Colour presets",
+        "Zoom",
+        "Program macros",
+        "Program macros speed",
+        "Program macro fade",
+        "Dimming curve modes",
+        "Pan-tilt movement speed",
+        "Lamp on/off reset internal programs"
+      ]
+    },
+    {
+      "name": "19 RGBW",
+      "channels": 19,
+      "channelNames": [
+        "Pan movement",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Colour presets",
+        "Shutter / Strobe",
+        "Dimmer intensity",
+        "Dimmer intensity fine",
+        "Zoom",
+        "Program macros",
+        "Program macros speed",
+        "Program macro fade",
+        "Dimming curve modes",
+        "Pan-tilt movement speed",
+        "Lamp on/off reset internal programs"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      294,
+      461,
+      414
+    ],
+    "weight": 19.5,
+    "power": 399,
+    "dmxConnector": "3-pin and 5-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        6,
+        46
+      ]
+    },
+    "panMax": 630,
+    "tiltMax": 270
+  },
+  "source": "qlcplus"
+}

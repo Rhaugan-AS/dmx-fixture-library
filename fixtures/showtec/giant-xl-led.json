@@ -1,0 +1,84 @@
+{
+  "name": "Giant XL LED",
+  "brand": "Showtec",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "8 Channel",
+      "channels": 8,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Colour",
+        "Shutter/Strobe",
+        "Rotating Gobo",
+        "Gobo Rotation",
+        "Rotating Prism",
+        "Focus"
+      ]
+    },
+    {
+      "name": "14 Channel",
+      "channels": 14,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Pan/Tilt Speed",
+        "Colour",
+        "Shutter/Strobe",
+        "Dimmer",
+        "Rotating Gobo",
+        "Gobo Rotation",
+        "Channel Functions",
+        "Built-In Programs and Sound-Controlled P",
+        "Rotating Prism",
+        "Focus"
+      ]
+    },
+    {
+      "name": "14 Channel (revB)",
+      "channels": 14,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Pan Fine",
+        "Tilt Fine",
+        "Pan/Tilt Speed",
+        "Colour",
+        "Shutter/Strobe",
+        "Dimmer",
+        "Rotating Gobo",
+        "Gobo Rotation",
+        "Channel Functions",
+        "Built-In Programs and Sound-Controlled P",
+        "Rotating Prism",
+        "Focus"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      240,
+      300,
+      250
+    ],
+    "weight": 8.75,
+    "power": 102,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "name": "PC",
+      "degrees": [
+        17,
+        17
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 270
+  },
+  "source": "qlcplus"
+}

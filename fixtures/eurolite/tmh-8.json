@@ -1,0 +1,54 @@
+{
+  "name": "TMH-8",
+  "brand": "Eurolite",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "8bit",
+      "channels": 5,
+      "channelNames": [
+        "Horizontal movement",
+        "Vertical movement",
+        "Dimmer/strobe",
+        "Color macros",
+        "Gobos/Gobo shake"
+      ]
+    },
+    {
+      "name": "16bit",
+      "channels": 14,
+      "channelNames": [
+        "Horizontal movement",
+        "Horizontal movement 16Bit",
+        "Vertical movement",
+        "Vertical movement 16Bit",
+        "Pan/Tilt-Speed",
+        "Dimmer/strobe 16Bit",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Color macros",
+        "RGB W-Speed",
+        "Motion macros",
+        "Gobos/Gobo shake"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      175,
+      245,
+      170
+    ],
+    "weight": 3,
+    "power": 35,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "panMax": 540,
+    "tiltMax": 230
+  },
+  "source": "qlcplus"
+}

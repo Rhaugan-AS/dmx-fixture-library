@@ -1,0 +1,76 @@
+{
+  "name": "Hornet 200-C",
+  "brand": "Hive Lighting",
+  "category": "Dimmer",
+  "modes": [
+    {
+      "name": "HSI",
+      "channels": 4,
+      "channelNames": [
+        "Intensity",
+        "CCT",
+        "Saturation",
+        "Hue"
+      ]
+    },
+    {
+      "name": "RGB+CCT",
+      "channels": 5,
+      "channelNames": [
+        "Intensity",
+        "CCT",
+        "Red",
+        "Green",
+        "Blue"
+      ]
+    },
+    {
+      "name": "FX+",
+      "channels": 8,
+      "channelNames": [
+        "Intensity",
+        "CCT",
+        "Saturation",
+        "Hue",
+        "Pre-Mixed Color",
+        "Gel Color",
+        "Effect",
+        "Effect Speed"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      100,
+      100,
+      224
+    ],
+    "weight": 2.6,
+    "power": 150,
+    "dmxConnector": "5-pin",
+    "powerConnectors": [
+      "Proprietary in"
+    ],
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        19,
+        180
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://hivelighting.com/wp-content/uploads/2018/07/MANUAL-C-SERIES-draft-727.pdf"
+    ],
+    "productPage": [
+      "https://hivelighting.com/c-series/hornet-200-c/"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=B9-TKGy25mQ"
+    ]
+  },
+  "source": "ofl"
+}

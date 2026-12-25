@@ -1,0 +1,48 @@
+{
+  "name": "CS-1000RGB Mk3",
+  "brand": "Laserworld",
+  "category": "Laser",
+  "modes": [
+    {
+      "name": "13 channel",
+      "channels": 13,
+      "channelNames": [
+        "Operation Mode",
+        "Pattern Select",
+        "Z Rotation",
+        "X Rotation",
+        "Y Rotation",
+        "Offset X",
+        "Offset Y",
+        "Size X",
+        "Size Y",
+        "Drawing effect",
+        "Scan speed / Points",
+        "Color Change",
+        "Color speed"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      200,
+      150,
+      116
+    ],
+    "weight": 2.5,
+    "power": 20,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "RGB Laser"
+    },
+    "lens": {
+      "degrees": [
+        40,
+        40
+      ]
+    },
+    "panMax": 40,
+    "tiltMax": 40
+  },
+  "source": "qlcplus"
+}

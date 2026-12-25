@@ -1,0 +1,47 @@
+{
+  "name": "DCL Flat Par 18x4W CW/WW",
+  "brand": "Stairville",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "2 Channel",
+      "channels": 2,
+      "channelNames": [
+        "Warm White",
+        "Cold White"
+      ]
+    },
+    {
+      "name": "6 Channel",
+      "channels": 6,
+      "channelNames": [
+        "Master Dimmer",
+        "Warm White, if Channel 4 = 0",
+        "Cold White, if Channel 4 = 0",
+        "Programs",
+        "Colour Setting / Process Speed / Sound-C",
+        "Strobe"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      164,
+      164,
+      105
+    ],
+    "weight": 2.34,
+    "power": 68,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        25,
+        25
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

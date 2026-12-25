@@ -1,0 +1,112 @@
+{
+  "name": "VL2202 Spot",
+  "brand": "Vari-Lite",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Standard 16bit",
+      "channels": 14,
+      "channelNames": [
+        "Intensity",
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Fixed Gobo",
+        "Color",
+        "Iris",
+        "Edge",
+        "Strobe",
+        "Zoom",
+        "Rot Wheel",
+        "Gobo Index",
+        "Control"
+      ]
+    },
+    {
+      "name": "Standard 8bit",
+      "channels": 12,
+      "channelNames": [
+        "Intensity",
+        "Pan",
+        "Tilt",
+        "Fixed Gobo",
+        "Color",
+        "Iris",
+        "Edge",
+        "Strobe",
+        "Zoom",
+        "Rot Wheel",
+        "Gobo Index",
+        "Control"
+      ]
+    },
+    {
+      "name": "Enhanced 16bit",
+      "channels": 17,
+      "channelNames": [
+        "Intensity",
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Fixed Gobo",
+        "Color",
+        "Iris",
+        "Edge",
+        "Strobe",
+        "Zoom",
+        "Rot Wheel",
+        "Gobo Index",
+        "Focus Timing",
+        "Color Timing",
+        "Beam Timing",
+        "Control"
+      ]
+    },
+    {
+      "name": "Enhanced 8bit",
+      "channels": 15,
+      "channelNames": [
+        "Intensity",
+        "Pan",
+        "Tilt",
+        "Fixed Gobo",
+        "Color",
+        "Iris",
+        "Edge",
+        "Strobe",
+        "Zoom",
+        "Rot Wheel",
+        "Gobo Index",
+        "Focus Timing",
+        "Color Timing",
+        "Beam Timing",
+        "Control"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      470,
+      645,
+      470
+    ],
+    "weight": 22.7,
+    "power": 1000,
+    "dmxConnector": "5-pin",
+    "bulb": {
+      "type": "MSR 700W",
+      "colorTemperature": 5600
+    },
+    "lens": {
+      "degrees": [
+        15,
+        42.5
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 270
+  },
+  "source": "qlcplus"
+}

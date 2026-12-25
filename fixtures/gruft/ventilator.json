@@ -1,0 +1,37 @@
+{
+  "name": "Ventilator",
+  "brand": "Gruft",
+  "category": "Fan",
+  "modes": [
+    {
+      "name": "5ch",
+      "channels": 5,
+      "channelNames": [
+        "Motor Speed",
+        "Red",
+        "Green",
+        "Blue",
+        "Strobe"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      1000,
+      1000,
+      160
+    ],
+    "weight": 10,
+    "power": 48,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    }
+  },
+  "links": {
+    "productPage": [
+      "https://codeberg.org/FloEdelmann/DMX-Ventilator"
+    ]
+  },
+  "source": "ofl"
+}

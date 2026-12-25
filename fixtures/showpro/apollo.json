@@ -1,0 +1,96 @@
+{
+  "name": "Apollo",
+  "brand": "ShowPRO",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "HSV",
+      "channels": 3,
+      "channelNames": [
+        "Hue",
+        "Saturation",
+        "Value"
+      ]
+    },
+    {
+      "name": "HSI",
+      "channels": 3,
+      "channelNames": [
+        "Hue",
+        "Saturation",
+        "Intensity"
+      ]
+    },
+    {
+      "name": "4ch",
+      "channels": 4,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White"
+      ]
+    },
+    {
+      "name": "6ch",
+      "channels": 6,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Strobe"
+      ]
+    },
+    {
+      "name": "10ch",
+      "channels": 10,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Strobe",
+        "Color Macros",
+        "Effects",
+        "Effect Speed",
+        "Dimmer Mode"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      138,
+      138,
+      202
+    ],
+    "weight": 3.68,
+    "power": 44,
+    "powerConnectors": [
+      "Proprietary in"
+    ],
+    "bulb": {
+      "type": "4× 12W RGBW LED"
+    },
+    "lens": {
+      "degrees": [
+        11,
+        11
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://www.showtech.com.au/webdata/LEDSET009/downloads/manual/LEDSET009%20-%20Apollo%20Manual.pdf"
+    ],
+    "productPage": [
+      "https://www.showtech.com.au/product/led-apollo-6-units-inc-charging-case/"
+    ]
+  },
+  "images": [
+    "https://www.showtech.com.au/wp-content/uploads/2026/03/Apollo-05-2.jpg"
+  ],
+  "source": "ofl"
+}

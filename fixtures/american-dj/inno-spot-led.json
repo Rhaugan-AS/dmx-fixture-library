@@ -1,0 +1,46 @@
+{
+  "name": "Inno Spot LED",
+  "brand": "American DJ",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "10 channel mode",
+      "channels": 10,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Colours",
+        "Gobo wheel",
+        "Gobo rotation",
+        "Shutter/strobe",
+        "Dimmer",
+        "Moving head movement",
+        "Movement speed fast - slow",
+        "Prism effect"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      206,
+      285,
+      242
+    ],
+    "weight": 6.5,
+    "power": 93,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "lumens": 22300
+    },
+    "lens": {
+      "degrees": [
+        17,
+        17
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 270
+  },
+  "source": "qlcplus"
+}

@@ -1,0 +1,139 @@
+{
+  "name": "COLORado 2 Solo",
+  "brand": "Chauvet Professional",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "Std. Y",
+      "channels": 17,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer fine / Step Duration",
+        "Red / Fade Duration",
+        "Red fine",
+        "Green",
+        "Green fine",
+        "Blue",
+        "Blue fine",
+        "White",
+        "White fine",
+        "Color Macros",
+        "Strobe",
+        "Programs",
+        "Auto Speed",
+        "Zoom",
+        "Zoom",
+        "Dimmer Speed"
+      ]
+    },
+    {
+      "name": "TR16",
+      "channels": 17,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer fine / Step Duration",
+        "Red / Fade Duration",
+        "Red fine",
+        "Green",
+        "Green fine",
+        "Blue",
+        "Blue fine",
+        "White",
+        "White fine",
+        "Color Macros",
+        "Strobe",
+        "Programs",
+        "Auto Speed",
+        "Zoom",
+        "Zoom",
+        "Dimmer Speed"
+      ]
+    },
+    {
+      "name": "TOUR",
+      "channels": 12,
+      "channelNames": [
+        "Dimmer",
+        "Red / Step Duration",
+        "Green / Fade Duration",
+        "Blue",
+        "White",
+        "Color Macros",
+        "Strobe",
+        "Programs",
+        "Auto Speed",
+        "Zoom",
+        "Zoom",
+        "Dimmer Speed"
+      ]
+    },
+    {
+      "name": "SSP",
+      "channels": 9,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Strobe",
+        "Zoom",
+        "Zoom",
+        "Dimmer Speed"
+      ]
+    },
+    {
+      "name": "HSIC",
+      "channels": 9,
+      "channelNames": [
+        "Dimmer",
+        "Hue",
+        "Hue fine",
+        "Saturation",
+        "White Color Macros",
+        "Strobe",
+        "Zoom",
+        "Zoom",
+        "Dimmer Speed"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      274,
+      387,
+      210
+    ],
+    "weight": 7.3,
+    "power": 130,
+    "dmxConnector": "3-pin and 5-pin",
+    "powerConnectors": [
+      "powerCON in/out"
+    ],
+    "bulb": {
+      "type": "3× 40W RGBW LEDs"
+    },
+    "lens": {
+      "name": "Zoom",
+      "degrees": [
+        5,
+        27
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://chauvetprofessional.com/wp-content/uploads/2018/01/Colorado_2_Solo_UM_Rev5.pdf"
+    ],
+    "productPage": [
+      "https://chauvetprofessional.com/product/colorado-2-solo/"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=0hqRufKRupk"
+    ]
+  },
+  "images": [
+    "https://chauvetprofessional.com/wp-content/uploads/2025/10/COLORADO-2-SOLO-FRONT-FEAT.png"
+  ],
+  "source": "ofl"
+}

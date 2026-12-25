@@ -1,0 +1,67 @@
+{
+  "name": "LED 230W Beam Moving Head",
+  "brand": "Shehds",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "6 Channel",
+      "channels": 6,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt speed",
+        "Master dimmer"
+      ]
+    },
+    {
+      "name": "18 Channel",
+      "channels": 18,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt speed",
+        "Master dimmer",
+        "Strobe",
+        "Color",
+        "Gobo #1",
+        "Gobo #2",
+        "Gobo #2 rotation",
+        "Zoom",
+        "Focus",
+        "Prism",
+        "Prism rotate",
+        "Macro function",
+        "Motor auto",
+        "Reset"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      343,
+      537,
+      239
+    ],
+    "weight": 12.5,
+    "power": 260,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 7500,
+      "lumens": 20000
+    },
+    "lens": {
+      "degrees": [
+        8,
+        23
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 270
+  },
+  "source": "qlcplus"
+}

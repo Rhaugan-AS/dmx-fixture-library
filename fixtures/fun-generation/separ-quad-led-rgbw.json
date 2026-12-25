@@ -1,0 +1,82 @@
+{
+  "name": "SePar Quad LED RGBW",
+  "brand": "Fun Generation",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "2ch",
+      "channels": 2,
+      "channelNames": [
+        "Colors / Programs",
+        "Program Speed / Sound Sensitivity"
+      ]
+    },
+    {
+      "name": "4ch",
+      "channels": 4,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White"
+      ]
+    },
+    {
+      "name": "6ch",
+      "channels": 6,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Intensity",
+        "Strobe"
+      ]
+    },
+    {
+      "name": "8ch",
+      "channels": 8,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Intensity",
+        "Strobe",
+        "Colors / Programs",
+        "Program Speed / Sound Sensitivity"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      228,
+      227,
+      112
+    ],
+    "weight": 1.1,
+    "power": 25,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "5x 4W RGBW LEDs"
+    },
+    "lens": {
+      "degrees": [
+        20,
+        20
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://images.static-thomann.de/pics/atg/atgdata/document/manual/399539_c_399539_399604_r4_en_online.pdf"
+    ],
+    "productPage": [
+      "https://www.thomann.de/intl/fun_generation_separ_quad_led_rgbw_ir.htm"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=p6xEum0o_jA"
+    ]
+  },
+  "source": "ofl"
+}

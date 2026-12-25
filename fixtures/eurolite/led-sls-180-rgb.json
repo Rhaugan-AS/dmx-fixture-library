@@ -1,0 +1,41 @@
+{
+  "name": "LED SLS-180 RGB",
+  "brand": "Eurolite",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "Normal",
+      "channels": 7,
+      "channelNames": [
+        "Intensity",
+        "Red",
+        "Green",
+        "Blue",
+        "Strobe",
+        "Functions",
+        "Colours"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      100,
+      200,
+      225
+    ],
+    "weight": 1.2,
+    "power": 13,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "lumens": 1
+    },
+    "lens": {
+      "degrees": [
+        35,
+        35
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

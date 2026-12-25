@@ -1,0 +1,33 @@
+{
+  "name": "Colorlab 250",
+  "brand": "SGM",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "Mode 1",
+      "channels": 6,
+      "channelNames": [
+        "Dimmer",
+        "Colour",
+        "Gobo",
+        "Shutter",
+        "Palette",
+        "Colour mode"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      350,
+      460,
+      180
+    ],
+    "weight": 13.3,
+    "power": 300,
+    "dmxConnector": "5-pin",
+    "bulb": {
+      "type": "250W 24V-EVC"
+    }
+  },
+  "source": "qlcplus"
+}

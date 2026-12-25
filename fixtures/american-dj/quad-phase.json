@@ -1,0 +1,37 @@
+{
+  "name": "Quad Phase",
+  "brand": "American DJ",
+  "category": "Flower",
+  "modes": [
+    {
+      "name": "4-CH Mode",
+      "channels": 4,
+      "channelNames": [
+        "Color",
+        "Rotation",
+        "Strobing",
+        "Shutter"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      306,
+      334,
+      184
+    ],
+    "weight": 3.8,
+    "power": 27,
+    "dmxConnector": "5-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        65,
+        65
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

@@ -1,0 +1,28 @@
+{
+  "name": "Strob LED W",
+  "brand": "Nicols",
+  "category": "Effect",
+  "modes": [
+    {
+      "name": "DMX Mode",
+      "channels": 1,
+      "channelNames": [
+        "Dimmer / Strobe"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      315,
+      181,
+      114
+    ],
+    "weight": 0.84,
+    "power": 18,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    }
+  },
+  "source": "qlcplus"
+}

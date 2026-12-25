@@ -1,0 +1,63 @@
+{
+  "name": "30W LED Spot",
+  "brand": "Stage Right",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "9 Channel",
+      "channels": 9,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Color wheel",
+        "Gobo Wheel",
+        "Strobe",
+        "Master dimmer",
+        "Pan/Tilt speed",
+        "Mode Effect",
+        "Pan/Tilt Effect 9"
+      ]
+    },
+    {
+      "name": "12 Channel",
+      "channels": 12,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt speed",
+        "Master dimmer",
+        "Strobe",
+        "Color wheel",
+        "Gobo Wheel",
+        "Mode Effect",
+        "Pan/Tilt Effect 12",
+        "Reset"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      270,
+      323,
+      250
+    ],
+    "weight": 2.5,
+    "power": 42,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "lumens": 1140
+    },
+    "lens": {
+      "degrees": [
+        13,
+        13
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 190
+  },
+  "source": "qlcplus"
+}

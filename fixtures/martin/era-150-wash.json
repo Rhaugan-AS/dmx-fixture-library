@@ -1,0 +1,55 @@
+{
+  "name": "ERA 150 Wash",
+  "brand": "Martin",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "18 Channel",
+      "channels": 18,
+      "channelNames": [
+        "Shutter",
+        "Master dimmer",
+        "Master dimmer fine",
+        "Red",
+        "Red fine",
+        "Green",
+        "Green fine",
+        "Blue",
+        "Blue fine",
+        "CTC",
+        "Color Presets",
+        "Zoom",
+        "Zoom fine",
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Control/Settings"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      176,
+      356,
+      276
+    ],
+    "weight": 7.3,
+    "power": 315,
+    "dmxConnector": "5-pin",
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 6500,
+      "lumens": 3900
+    },
+    "lens": {
+      "degrees": [
+        5.1,
+        58.6
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 260
+  },
+  "source": "qlcplus"
+}

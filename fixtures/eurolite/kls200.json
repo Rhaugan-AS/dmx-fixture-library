@@ -1,0 +1,48 @@
+{
+  "name": "KLS200",
+  "brand": "Eurolite",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "Mode 1",
+      "channels": 15,
+      "channelNames": [
+        "Internal Programs, Auto Mode, Sound Coun",
+        "Master Dimmer",
+        "Strobe",
+        "Spot 1: Red",
+        "Spot 1: Green",
+        "Spot 1: Blue",
+        "Spot 2: Red",
+        "Spot 2: Green",
+        "Spot 2: Blue",
+        "Spot 3: Red",
+        "Spot 3: Green",
+        "Spot 3: Blue",
+        "Spot 4: Red",
+        "Spot 4: Green",
+        "Spot 4: Blue"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      1110,
+      295,
+      59
+    ],
+    "weight": 3,
+    "power": 55,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        25,
+        25
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

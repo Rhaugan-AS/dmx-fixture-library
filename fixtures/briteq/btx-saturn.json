@@ -1,0 +1,95 @@
+{
+  "name": "BTX-Saturn",
+  "brand": "Briteq",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "25 Channels",
+      "channels": 25,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Pan / Tilt Speed",
+        "Special Functions",
+        "Color Wheel",
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "Color Macro",
+        "Gobo wheel 1 - select (rotating gobos)",
+        "Gobo wheel 1 - rotation",
+        "Gobo wheel 1 - rotation fine",
+        "Gobo wheel 2 - select (static gobos)",
+        "Prism",
+        "Prism - rotation",
+        "Zoom (manual control + effects)",
+        "Focus",
+        "Focus Fine",
+        "Frost",
+        "Iris (manual control+ effects)",
+        "Strobe/Shutter effect",
+        "Dimmer",
+        "Dimmer fine"
+      ]
+    },
+    {
+      "name": "27 Channels",
+      "channels": 29,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Pan / Tilt Speed",
+        "Special Functions",
+        "Color Wheel",
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "Color Macro",
+        "Gobo wheel 1 - select (rotating gobos)",
+        "Gobo wheel 1 - rotation",
+        "Gobo wheel 1 - rotation fine",
+        "Gobo wheel 2 - select (static gobos)",
+        "Prism",
+        "Prism - rotation",
+        "Zoom (manual control + effects)",
+        "Zoom Narrow->Wide (manual)",
+        "Zoom fine Narrow->Wide (manual)",
+        "Focus",
+        "Focus Fine",
+        "Frost",
+        "Iris (manual control+ effects)",
+        "Iris",
+        "Iris fine",
+        "Strobe/Shutter effect",
+        "Dimmer",
+        "Dimmer fine"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      350,
+      625,
+      250
+    ],
+    "weight": 22.7,
+    "power": 392,
+    "dmxConnector": "3-pin and 5-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        8,
+        45
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 270
+  },
+  "source": "qlcplus"
+}

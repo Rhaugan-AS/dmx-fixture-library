@@ -1,0 +1,61 @@
+{
+  "name": "Easy Move LED XS Spot",
+  "brand": "Varytec",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "13 channels",
+      "channels": 13,
+      "channelNames": [
+        "Pan coarse",
+        "Pan fine",
+        "Tilt coarse",
+        "Tilt fine",
+        "Vector speed",
+        "Dimmer/Strobe",
+        "Red",
+        "Green",
+        "Blue",
+        "Colour macros",
+        "Colour speed",
+        "Movement macros",
+        "Gobo"
+      ]
+    },
+    {
+      "name": "5 channels",
+      "channels": 5,
+      "channelNames": [
+        "Pan coarse",
+        "Tilt coarse",
+        "Dimmer/Strobe",
+        "Colour macros",
+        "Gobo"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      173,
+      249,
+      173
+    ],
+    "weight": 4,
+    "power": 50,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "lumens": 100
+    },
+    "lens": {
+      "name": "PC",
+      "degrees": [
+        15,
+        15
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 270
+  },
+  "source": "qlcplus"
+}

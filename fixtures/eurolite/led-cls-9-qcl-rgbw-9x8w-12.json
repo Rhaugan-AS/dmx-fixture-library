@@ -1,0 +1,88 @@
+{
+  "name": "LED CLS-9 QCL RGBW 9x8W 12",
+  "brand": "Eurolite",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "4-Channel",
+      "channels": 4,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White"
+      ]
+    },
+    {
+      "name": "6-Channel",
+      "channels": 6,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Dimmer",
+        "Sound Control/Shutter"
+      ]
+    },
+    {
+      "name": "12-Channel",
+      "channels": 12,
+      "channelNames": [
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "White 1",
+        "Red 2",
+        "Green 2",
+        "Blue 2",
+        "White 2",
+        "Red 3",
+        "Green 3",
+        "Blue 3",
+        "White 3"
+      ]
+    },
+    {
+      "name": "15-Channel",
+      "channels": 15,
+      "channelNames": [
+        "Color Macros/Programs",
+        "Dimmer/Speed/Sensitivity",
+        "Flash",
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "White 1",
+        "Red 2",
+        "Green 2",
+        "Blue 2",
+        "White 2",
+        "Red 3",
+        "Green 3",
+        "Blue 3",
+        "White 3"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      335,
+      210,
+      185
+    ],
+    "weight": 5,
+    "power": 75,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        12,
+        12
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

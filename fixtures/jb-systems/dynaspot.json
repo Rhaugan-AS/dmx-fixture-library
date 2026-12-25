@@ -1,0 +1,53 @@
+{
+  "name": "Dynaspot",
+  "brand": "JB Systems",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "8-Ch",
+      "channels": 8,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Pan / Tilt Speed",
+        "Dimmer",
+        "Strobe / Shutter Effect",
+        "Color Wheel",
+        "Gobo Wheel",
+        "Special Functions"
+      ]
+    },
+    {
+      "name": "10-Ch",
+      "channels": 10,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Pan / Tilt Speed",
+        "Dimmer",
+        "Strobe / Shutter Effect",
+        "Color Wheel",
+        "Gobo Wheel",
+        "Special Functions"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      175,
+      261,
+      141
+    ],
+    "weight": 2.8,
+    "power": 37,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "panMax": 540,
+    "tiltMax": 270
+  },
+  "source": "qlcplus"
+}

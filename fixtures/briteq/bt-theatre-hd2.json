@@ -1,0 +1,102 @@
+{
+  "name": "BT Theatre HD2",
+  "brand": "Briteq",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "HSIC",
+      "channels": 8,
+      "channelNames": [
+        "Master Dimmer",
+        "Hue",
+        "Hue Fine",
+        "Saturation",
+        "CCT",
+        "Strobe",
+        "Zoom",
+        "Control"
+      ]
+    },
+    {
+      "name": "SSP",
+      "channels": 9,
+      "channelNames": [
+        "Master Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "Lime",
+        "Strobe",
+        "Zoom",
+        "Control"
+      ]
+    },
+    {
+      "name": "TOUR",
+      "channels": 13,
+      "channelNames": [
+        "Master Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "Lime",
+        "Preset Color",
+        "CCT",
+        "Strobe",
+        "Zoom",
+        "Auto",
+        "Auto Speed Adjustment",
+        "Control"
+      ]
+    },
+    {
+      "name": "TR16",
+      "channels": 19,
+      "channelNames": [
+        "Master Dimmer",
+        "Master Dimmer Fine",
+        "Red",
+        "Red Fine",
+        "Green",
+        "Green Fine",
+        "Blue",
+        "Blue Fine",
+        "Amber",
+        "Amber Fine",
+        "Lime",
+        "Lime Fine",
+        "Preset Color",
+        "CCT",
+        "Strobe",
+        "Zoom",
+        "Auto",
+        "Auto Speed Adjustment",
+        "Control"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      442,
+      260,
+      285
+    ],
+    "weight": 7.6,
+    "power": 240,
+    "dmxConnector": "3-pin and 5-pin",
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 8000
+    },
+    "lens": {
+      "name": "Fresnel",
+      "degrees": [
+        14,
+        45
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

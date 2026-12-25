@@ -1,0 +1,43 @@
+{
+  "name": "LED Blinder 4",
+  "brand": "lightmaXX",
+  "category": "Blinder",
+  "modes": [
+    {
+      "name": "8ch",
+      "channels": 8,
+      "channelNames": [
+        "Dimmer",
+        "Strobe",
+        "Effect",
+        "No function",
+        "Intensity 1",
+        "Intensity 2",
+        "Intensity 3",
+        "Intensity 4"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      195,
+      315,
+      315
+    ],
+    "weight": 4.5,
+    "power": 210,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    }
+  },
+  "links": {
+    "productPage": [
+      "https://www.musicstore.com/en_OT/EUR/lightmaXX-LED-Blinder-4/art-LIG0016527-000"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=QpehbQvLv7c&pp=ygUXbGlnaHRtYXh4IGxlZCBibGluZGVyIDQ%3D"
+    ]
+  },
+  "source": "ofl"
+}

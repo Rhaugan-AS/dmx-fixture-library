@@ -1,0 +1,179 @@
+{
+  "name": "P2 FC",
+  "brand": "cameo",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "2 Channel CCT",
+      "channels": 2,
+      "channelNames": [
+        "Dimmer",
+        "Colour Temperature"
+      ]
+    },
+    {
+      "name": "3 Channel RGB (calibrated)",
+      "channels": 3,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue"
+      ]
+    },
+    {
+      "name": "5 Channel RGBAL",
+      "channels": 5,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "Lime"
+      ]
+    },
+    {
+      "name": "10 Channel RGBAL 16-bit",
+      "channels": 10,
+      "channelNames": [
+        "Red",
+        "Red fine",
+        "Green",
+        "Green fine",
+        "Blue",
+        "Blue fine",
+        "Amber",
+        "Amber fine",
+        "Lime",
+        "Lime fine"
+      ]
+    },
+    {
+      "name": "4 Channel CCT",
+      "channels": 4,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer fine",
+        "Colour Temperature",
+        "Tint"
+      ]
+    },
+    {
+      "name": "6 Channel HSI CCT",
+      "channels": 6,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer fine",
+        "Hue",
+        "Saturation",
+        "Colour Temperature",
+        "Tint"
+      ]
+    },
+    {
+      "name": "7 Channel RGB CCT (calibrated)",
+      "channels": 7,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer fine",
+        "Red",
+        "Green",
+        "Blue",
+        "Colour Temperature",
+        "Tint"
+      ]
+    },
+    {
+      "name": "1 Channel Dim",
+      "channels": 1,
+      "channelNames": [
+        "Dimmer"
+      ]
+    },
+    {
+      "name": "2 Channel Dim 16bit",
+      "channels": 2,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer fine"
+      ]
+    },
+    {
+      "name": "11 Channel Direct CCT",
+      "channels": 11,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer fine",
+        "Strobe Functions",
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "Lime",
+        "Colour Temperature",
+        "Tint",
+        "Device Settings"
+      ]
+    },
+    {
+      "name": "10 Channel HSI CCT",
+      "channels": 10,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer fine",
+        "Strobe Functions",
+        "Hue",
+        "Saturation",
+        "Colour Temperature",
+        "Tint",
+        "Colour Presets",
+        "Colour Preset Crossfade",
+        "Device Settings"
+      ]
+    },
+    {
+      "name": "18 Channel Full Access",
+      "channels": 18,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer fine",
+        "Strobe Functions",
+        "Red",
+        "Red fine",
+        "Green",
+        "Green fine",
+        "Blue",
+        "Blue fine",
+        "Amber",
+        "Amber fine",
+        "Lime",
+        "Lime fine",
+        "Colour Temperature",
+        "Tint",
+        "Colour Presets",
+        "Colour Preset Crossfade",
+        "Device Settings"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      245,
+      202,
+      462
+    ],
+    "weight": 10.5,
+    "power": 230,
+    "dmxConnector": "5-pin",
+    "bulb": {
+      "type": "LED",
+      "lumens": 17000
+    },
+    "lens": {
+      "degrees": [
+        25,
+        50
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

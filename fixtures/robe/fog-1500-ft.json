@@ -1,0 +1,28 @@
+{
+  "name": "Fog 1500 FT",
+  "brand": "Robe",
+  "category": "Smoke",
+  "modes": [
+    {
+      "name": "1 Channel",
+      "channels": 1,
+      "channelNames": [
+        "Fog Volume Control"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      240,
+      190,
+      646
+    ],
+    "weight": 15.5,
+    "power": 1500,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "Fogger"
+    }
+  },
+  "source": "qlcplus"
+}

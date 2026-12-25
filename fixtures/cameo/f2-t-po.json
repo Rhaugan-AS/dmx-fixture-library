@@ -1,0 +1,82 @@
+{
+  "name": "F2 T PO",
+  "brand": "cameo",
+  "category": "Dimmer",
+  "modes": [
+    {
+      "name": "1 Channel",
+      "channels": 1,
+      "channelNames": [
+        "Dimmer"
+      ]
+    },
+    {
+      "name": "2 Channel",
+      "channels": 2,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer fine"
+      ]
+    },
+    {
+      "name": "2 Channel 2",
+      "channels": 2,
+      "channelNames": [
+        "Dimmer",
+        "Multifunctional Strobe"
+      ]
+    },
+    {
+      "name": "3 Channel",
+      "channels": 3,
+      "channelNames": [
+        "Dimmer",
+        "Multifunctional Strobe",
+        "Device Settings"
+      ]
+    },
+    {
+      "name": "4 Channel",
+      "channels": 4,
+      "channelNames": [
+        "Dimmer",
+        "Multifunctional Strobe",
+        "Set dimmer curve",
+        "Device Settings (5s pulse only)"
+      ]
+    },
+    {
+      "name": "5 Channel",
+      "channels": 5,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer fine",
+        "Multifunctional Strobe",
+        "Set dimmer curve",
+        "Device Settings (5s pulse only)"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      357,
+      573,
+      322
+    ],
+    "weight": 11.6,
+    "power": 210,
+    "dmxConnector": "5-pin",
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 3200,
+      "lumens": 12500
+    },
+    "lens": {
+      "degrees": [
+        15,
+        40
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

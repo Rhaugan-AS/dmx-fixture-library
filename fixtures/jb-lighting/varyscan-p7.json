@@ -1,0 +1,138 @@
+{
+  "name": "Varyscan P7",
+  "brand": "JB-Lighting",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "M1",
+      "channels": 26,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Control",
+        "Shutter",
+        "Dimmer",
+        "Focus",
+        "Zoom",
+        "Iris",
+        "Gobo Wheel 1",
+        "Gobo Wheel 2",
+        "Gobo Wheel 2 Position / Rotation",
+        "Color Wheel",
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "Sparkle",
+        "Sparkle Speed",
+        "Prism",
+        "Prism Position / Rotation",
+        "Frost",
+        "Macro",
+        "Pan/Tilt Speed",
+        "Effect Speed",
+        "Blackout on Move"
+      ]
+    },
+    {
+      "name": "M2",
+      "channels": 31,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Control",
+        "Shutter",
+        "Dimmer",
+        "Focus",
+        "Zoom",
+        "Iris",
+        "Gobo Wheel 1",
+        "Gobo Wheel 2",
+        "Gobo Wheel 2 Position / Rotation",
+        "Gobo Wheel 2 Position / Rotation fine",
+        "Color Wheel",
+        "Cyan",
+        "Cyan fine",
+        "Magenta",
+        "Magenta fine",
+        "Yellow",
+        "Yellow fine",
+        "Sparkle",
+        "Sparkle Speed",
+        "Prism",
+        "Prism Position / Rotation",
+        "Prism Position / Rotation fine",
+        "Frost",
+        "Macro",
+        "Pan/Tilt Speed",
+        "Effect Speed",
+        "Blackout on Move"
+      ]
+    },
+    {
+      "name": "M3",
+      "channels": 24,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Control",
+        "Shutter",
+        "Dimmer",
+        "Focus",
+        "Zoom",
+        "Iris",
+        "Gobo Wheel 1",
+        "Gobo Wheel 2",
+        "Gobo Wheel 2 Position / Rotation",
+        "Color Wheel",
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "Sparkle",
+        "Sparkle Speed",
+        "Prism",
+        "Prism Position / Rotation",
+        "Frost",
+        "Macro",
+        "Blackout on Move"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      380,
+      580,
+      264
+    ],
+    "weight": 17,
+    "power": 380,
+    "dmxConnector": "3-pin and 5-pin",
+    "powerConnectors": [
+      "powerCON in/out"
+    ],
+    "bulb": {
+      "type": "White light LED module 270W",
+      "lumens": 11020
+    },
+    "lens": {
+      "degrees": [
+        8,
+        48
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://www.jb-lighting.de/download/Handbuch/Varyscan_P7_Manual.pdf"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=Xhadeddd1h8"
+    ]
+  },
+  "source": "ofl"
+}

@@ -1,0 +1,122 @@
+{
+  "name": "LB-4390",
+  "brand": "Showlite",
+  "category": "Stand",
+  "modes": [
+    {
+      "name": "3ch",
+      "channels": 3,
+      "channelNames": [
+        "Mode",
+        "Program",
+        "Program Speed"
+      ]
+    },
+    {
+      "name": "5ch",
+      "channels": 5,
+      "channelNames": [
+        "Red PAR LEDs",
+        "Green PAR LEDs",
+        "Blue PAR LEDs",
+        "Dimmer / Strobe",
+        "Flash LEDs Sound Strobe"
+      ]
+    },
+    {
+      "name": "12ch",
+      "channels": 12,
+      "channelNames": [
+        "Red PAR 1",
+        "Green PAR 1",
+        "Blue PAR 1",
+        "Red PAR 2",
+        "Green PAR 2",
+        "Blue PAR 2",
+        "Red PAR 3",
+        "Green PAR 3",
+        "Blue PAR 3",
+        "Red PAR 4",
+        "Green PAR 4",
+        "Blue PAR 4"
+      ]
+    },
+    {
+      "name": "12ch (LED on)",
+      "channels": 12,
+      "channelNames": [
+        "Red PAR 1",
+        "Green PAR 1",
+        "Blue PAR 1",
+        "Red PAR 2",
+        "Green PAR 2",
+        "Blue PAR 2",
+        "Red PAR 3",
+        "Green PAR 3",
+        "Blue PAR 3",
+        "Red PAR 4",
+        "Green PAR 4",
+        "Blue PAR 4"
+      ]
+    },
+    {
+      "name": "24ch",
+      "channels": 24,
+      "channelNames": [
+        "Red PAR 1",
+        "Green PAR 1",
+        "Blue PAR 1",
+        "Dimmer PAR 1",
+        "Strobe PAR 1",
+        "Red PAR 2",
+        "Green PAR 2",
+        "Blue PAR 2",
+        "Dimmer PAR 2",
+        "Strobe PAR 2",
+        "Red PAR 3",
+        "Green PAR 3",
+        "Blue PAR 3",
+        "Dimmer PAR 3",
+        "Strobe PAR 3",
+        "Red PAR 4",
+        "Green PAR 4",
+        "Blue PAR 4",
+        "Dimmer PAR 4",
+        "Strobe PAR 4",
+        "Flash 1 Strobe",
+        "Flash 2 Strobe",
+        "Flash 3 Strobe",
+        "Flash 4 Strobe"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      1032,
+      235,
+      71
+    ],
+    "weight": 10.2,
+    "power": 84,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "12× 9W RGB LEDs, 4× 1W white LEDs",
+      "lumens": 100
+    },
+    "lens": {
+      "degrees": [
+        15,
+        15
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://www.kirstein.de/docs/manuals/sl-lb4390-en-0615.pdf"
+    ],
+    "productPage": [
+      "https://www.kirstein.de/en/Live-Studio/Light/Lighting-systems/Showlite-LB-4390-LED-Complete-System-RGB-Lighting-System.html"
+    ]
+  },
+  "source": "ofl"
+}

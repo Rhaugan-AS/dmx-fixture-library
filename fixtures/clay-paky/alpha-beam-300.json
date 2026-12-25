@@ -1,0 +1,175 @@
+{
+  "name": "Alpha Beam 300",
+  "brand": "Clay Paky",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Option Stnd 1 - LinC Off, FulC Off, Rain On",
+      "channels": 14,
+      "channelNames": [
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "Colour Wheel 1",
+        "Strobe",
+        "Dimmer",
+        "Fixed Gobo Change",
+        "Frost",
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Reset",
+        "Lamp Control"
+      ]
+    },
+    {
+      "name": "Option Stnd 2 - LinC Off, FulC On, Rain On",
+      "channels": 14,
+      "channelNames": [
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "Colour Wheel 2",
+        "Strobe",
+        "Dimmer",
+        "Fixed Gobo Change",
+        "Frost",
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Reset",
+        "Lamp Control"
+      ]
+    },
+    {
+      "name": "Option Stnd 3 - LinC On, Rain On",
+      "channels": 14,
+      "channelNames": [
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "Colour Wheel 3",
+        "Strobe",
+        "Dimmer",
+        "Fixed Gobo Change",
+        "Frost",
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Reset",
+        "Lamp Control"
+      ]
+    },
+    {
+      "name": "Option Stnd 4 - LinC Off, FulC Off, Rain Off",
+      "channels": 14,
+      "channelNames": [
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "Colour Wheel 4",
+        "Strobe",
+        "Dimmer",
+        "Fixed Gobo Change",
+        "Frost",
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Reset",
+        "Lamp Control"
+      ]
+    },
+    {
+      "name": "Option Stnd 5 - LinC Off, FulC On, Rain Off",
+      "channels": 14,
+      "channelNames": [
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "Colour Wheel 5",
+        "Strobe",
+        "Dimmer",
+        "Fixed Gobo Change",
+        "Frost",
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Reset",
+        "Lamp Control"
+      ]
+    },
+    {
+      "name": "Option Stnd 6 - LinC On, Rain Off",
+      "channels": 14,
+      "channelNames": [
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "Colour Wheel 6",
+        "Strobe",
+        "Dimmer",
+        "Fixed Gobo Change",
+        "Frost",
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Reset",
+        "Lamp Control"
+      ]
+    },
+    {
+      "name": "Option Vect",
+      "channels": 18,
+      "channelNames": [
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "Colour Wheel 1",
+        "Strobe",
+        "Dimmer",
+        "Fixed Gobo Change",
+        "Frost",
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Reset",
+        "Lamp Control",
+        "Pan - Tilt Time",
+        "Colour Time",
+        "Beam Time",
+        "Gobo Time"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      385,
+      630,
+      405
+    ],
+    "weight": 19.1,
+    "power": 300,
+    "dmxConnector": "5-pin",
+    "bulb": {
+      "type": "HTI 300W",
+      "colorTemperature": 9300,
+      "lumens": 23000
+    },
+    "lens": {
+      "degrees": [
+        8,
+        8
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 250
+  },
+  "source": "qlcplus"
+}

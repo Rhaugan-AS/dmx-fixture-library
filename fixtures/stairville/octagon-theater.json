@@ -1,0 +1,32 @@
+{
+  "name": "Octagon Theater",
+  "brand": "Stairville",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "5 channels",
+      "channels": 5,
+      "channelNames": [
+        "Cold White",
+        "Warm White",
+        "Strobe",
+        "Colour Macros",
+        "Dimmer"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      301,
+      215,
+      248
+    ],
+    "weight": 2.3,
+    "power": 42,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    }
+  },
+  "source": "qlcplus"
+}

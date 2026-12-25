@@ -1,0 +1,25 @@
+{
+  "name": "Z-1000 MKII",
+  "brand": "Antari",
+  "category": "Smoke",
+  "modes": [
+    {
+      "name": "1 Channel",
+      "channels": 1,
+      "channelNames": [
+        "Fog"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      198,
+      214,
+      433
+    ],
+    "weight": 6.6,
+    "power": 1000,
+    "dmxConnector": "3-pin"
+  },
+  "source": "qlcplus"
+}

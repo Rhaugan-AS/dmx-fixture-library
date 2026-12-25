@@ -1,0 +1,35 @@
+{
+  "name": "Power LED Beam 38 Narrow",
+  "brand": "GLX",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "7ch",
+      "channels": 7,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Macro Colors (By LED Levels)",
+        "Strobe or Speed",
+        "Preset Programs",
+        "Dimmer"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      200,
+      145,
+      175
+    ],
+    "weight": 0.8,
+    "power": 13,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "lumens": 1310
+    }
+  },
+  "source": "qlcplus"
+}

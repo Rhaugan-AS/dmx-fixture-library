@@ -1,0 +1,127 @@
+{
+  "name": "Alien S",
+  "brand": "Alien Pro",
+  "category": "Pixel Bar",
+  "modes": [
+    {
+      "name": "d-P1",
+      "channels": 3,
+      "channelNames": [
+        "Red Master",
+        "Green Master",
+        "Blue Master"
+      ]
+    },
+    {
+      "name": "d-P2",
+      "channels": 4,
+      "channelNames": [
+        "Red Master",
+        "Green Master",
+        "Blue Master",
+        "Master Dimmer"
+      ]
+    },
+    {
+      "name": "d-P3",
+      "channels": 14,
+      "channelNames": [
+        "Red 1/4",
+        "Green 1/4",
+        "Blue 1/4",
+        "Red 2/4",
+        "Green 2/4",
+        "Blue 2/4",
+        "Red 3/4",
+        "Green 3/4",
+        "Blue 3/4",
+        "Red 4/4",
+        "Green 4/4",
+        "Blue 4/4",
+        "Flash Speed",
+        "Master Dimmer"
+      ]
+    },
+    {
+      "name": "d-P4",
+      "channels": 26,
+      "channelNames": [
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "Red 2",
+        "Green 2",
+        "Blue 2",
+        "Red 3",
+        "Green 3",
+        "Blue 3",
+        "Red 4",
+        "Green 4",
+        "Blue 4",
+        "Red 5",
+        "Green 5",
+        "Blue 5",
+        "Red 6",
+        "Green 6",
+        "Blue 6",
+        "Red 7",
+        "Green 7",
+        "Blue 7",
+        "Red 8",
+        "Green 8",
+        "Blue 8",
+        "Flash Speed",
+        "Master Dimmer"
+      ]
+    },
+    {
+      "name": "d-P5",
+      "channels": 2,
+      "channelNames": [
+        "Macros",
+        "Program Speed / Sound Sensitivity"
+      ]
+    },
+    {
+      "name": "d-P6",
+      "channels": 7,
+      "channelNames": [
+        "Red Master",
+        "Green Master",
+        "Blue Master",
+        "Macros",
+        "Program Speed / Sound Sensitivity",
+        "Flash Speed",
+        "Master Dimmer"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      1070,
+      65,
+      88
+    ],
+    "weight": 2.6,
+    "power": 30,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "240× 10mm LED (96 red, 72 green, 72 blue"
+    },
+    "lens": {
+      "degrees": [
+        30,
+        30
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://alienpro.com.mx/wp-content/uploads/Manual-Bar-Alien-S.pdf"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=iuyEvc5mtj4"
+    ]
+  },
+  "source": "ofl"
+}

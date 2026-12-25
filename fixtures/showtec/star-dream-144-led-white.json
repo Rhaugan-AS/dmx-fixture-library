@@ -1,0 +1,50 @@
+{
+  "name": "Star Dream 144 LED White",
+  "brand": "Showtec",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "5 Channel",
+      "channels": 5,
+      "channelNames": [
+        "Dimmer",
+        "Strobe",
+        "Programs",
+        "Program speed",
+        "No function 1-8"
+      ]
+    },
+    {
+      "name": "12 Channel",
+      "channels": 12,
+      "channelNames": [
+        "Dimmer",
+        "Strobe",
+        "Programs",
+        "Program speed",
+        "No function 1",
+        "No function 2",
+        "No function 3",
+        "No function 4",
+        "No function 5",
+        "No function 6",
+        "No function 7",
+        "No function 8"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      6000,
+      3000,
+      50
+    ],
+    "weight": 12.5,
+    "power": 100,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    }
+  },
+  "source": "qlcplus"
+}

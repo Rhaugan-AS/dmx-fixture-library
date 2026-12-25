@@ -1,0 +1,49 @@
+{
+  "name": "StagePar Hex18",
+  "brand": "AVE",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "10 Channel",
+      "channels": 10,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber",
+        "UV",
+        "Dimming",
+        "Strobe",
+        "Functions",
+        "Auto/Sound speed"
+      ]
+    },
+    {
+      "name": "6 Channel",
+      "channels": 6,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber",
+        "UV"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      147,
+      205,
+      160
+    ],
+    "weight": 1.85,
+    "power": 72,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    }
+  },
+  "source": "qlcplus"
+}

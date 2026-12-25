@@ -1,0 +1,175 @@
+{
+  "name": "LED Giga Bar 4 MKII",
+  "brand": "Varytec",
+  "category": "Pixel Bar",
+  "modes": [
+    {
+      "name": "Mode 1 - 4 Channels",
+      "channels": 4,
+      "channelNames": [
+        "Red 1-16",
+        "Green 1-16",
+        "Blue 1-16",
+        "White 1-16"
+      ]
+    },
+    {
+      "name": "Mode 2 - 8 Channels",
+      "channels": 8,
+      "channelNames": [
+        "Dimmer 1-16",
+        "LED Functions",
+        "Function Speed",
+        "Strobe",
+        "Red 1-16",
+        "Green 1-16",
+        "Blue 1-16",
+        "White 1-16"
+      ]
+    },
+    {
+      "name": "Mode 3 - 12 Channels",
+      "channels": 12,
+      "channelNames": [
+        "Dimmer 1-16",
+        "LED Functions",
+        "Function Speed",
+        "Strobe",
+        "Red 1-8",
+        "Green 1-8",
+        "Blue 1-8",
+        "White 1-8",
+        "Red 8-16",
+        "Green 8-16",
+        "Blue 8-16",
+        "White 8-16"
+      ]
+    },
+    {
+      "name": "Mode 4 - 20 Channels",
+      "channels": 20,
+      "channelNames": [
+        "Dimmer 1-16",
+        "LED Functions",
+        "Function Speed",
+        "Strobe",
+        "Red 1-4",
+        "Green 1-4",
+        "Blue 1-4",
+        "White 1-4",
+        "White 5-8",
+        "Blue 5-8",
+        "Green 5-8",
+        "Red 5-8",
+        "Red 9-12",
+        "Green 9-12",
+        "Blue 9-12",
+        "White 9-12",
+        "Red 13-16",
+        "Green 13-16",
+        "Blue 13-16",
+        "White 13-16"
+      ]
+    },
+    {
+      "name": "Mode 5 - 32 Channels",
+      "channels": 32,
+      "channelNames": [
+        "Red 1-2",
+        "Green 1-2",
+        "Blue 1-2",
+        "White 1-2",
+        "Red 3-4",
+        "Green 3-4",
+        "Blue 3-4",
+        "White 3-4",
+        "Red 5-6",
+        "Green 5-6",
+        "Blue 5-6",
+        "White 5-6",
+        "Red 7-8",
+        "Green 7-8",
+        "Blue 7-8",
+        "White 7-8",
+        "Red 9-10",
+        "Green 9-10",
+        "Blue 9-10",
+        "White 9-10",
+        "Red 11-12",
+        "Green 11-12",
+        "Blue 11-12",
+        "White 11-12",
+        "Red 13-14",
+        "Green 13-14",
+        "Blue 13-14",
+        "White 13-14",
+        "Red 15-16",
+        "Green 15-16",
+        "Blue 15-16",
+        "White 15-16"
+      ]
+    },
+    {
+      "name": "Mode 6 - 36 Channels",
+      "channels": 36,
+      "channelNames": [
+        "Dimmer 1-16",
+        "LED Functions",
+        "Function Speed",
+        "Strobe",
+        "Red 1-2",
+        "Green 1-2",
+        "Blue 1-2",
+        "White 1-2",
+        "Red 3-4",
+        "Green 3-4",
+        "Blue 3-4",
+        "White 3-4",
+        "Red 5-6",
+        "Green 5-6",
+        "Blue 5-6",
+        "White 5-6",
+        "Red 7-8",
+        "Green 7-8",
+        "Blue 7-8",
+        "White 7-8",
+        "Red 9-10",
+        "Green 9-10",
+        "Blue 9-10",
+        "White 9-10",
+        "Red 11-12",
+        "Green 11-12",
+        "Blue 11-12",
+        "White 11-12",
+        "Red 13-14",
+        "Green 13-14",
+        "Blue 13-14",
+        "White 13-14",
+        "Red 15-16",
+        "Green 15-16",
+        "Blue 15-16",
+        "White 15-16"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      1030,
+      90,
+      180
+    ],
+    "weight": 5.45,
+    "power": 140,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        25,
+        25
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

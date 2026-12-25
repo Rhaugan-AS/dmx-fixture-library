@@ -1,0 +1,84 @@
+{
+  "name": "Hepikos",
+  "brand": "Clay Paky",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Standard",
+      "channels": 20,
+      "channelNames": [
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "Colour Wheel 1",
+        "Colour Wheel 2",
+        "Stopper / Strobe",
+        "Dimmer",
+        "Dimmer Fine",
+        "Iris",
+        "Prism Insertion",
+        "Prism Rotation",
+        "Frost",
+        "Zoom",
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Function",
+        "Reset",
+        "Lamp Control"
+      ]
+    },
+    {
+      "name": "Vector",
+      "channels": 23,
+      "channelNames": [
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "Colour Wheel 1",
+        "Colour Wheel 2",
+        "Stopper / Strobe",
+        "Dimmer",
+        "Dimmer Fine",
+        "Iris",
+        "Prism Insertion",
+        "Prism Rotation",
+        "Frost",
+        "Zoom",
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Function",
+        "Reset",
+        "Lamp Control",
+        "Pan-Tilt Time",
+        "Colour Time",
+        "Beam Time"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      420,
+      628,
+      380
+    ],
+    "weight": 28.9,
+    "power": 550,
+    "dmxConnector": "5-pin",
+    "bulb": {
+      "type": "OSRAM Sirius HRI 440W"
+    },
+    "lens": {
+      "degrees": [
+        5,
+        40
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 244
+  },
+  "source": "qlcplus"
+}

@@ -1,0 +1,37 @@
+{
+  "name": "PHS-150",
+  "brand": "Futurelight",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Mode 1",
+      "channels": 8,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Pan/tilt speed",
+        "Colour",
+        "Gobo",
+        "Gobo rotation",
+        "Shutter",
+        "Lamp switch, reset, programs"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      320,
+      485,
+      330
+    ],
+    "weight": 13,
+    "power": 285,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "CDM 150W"
+    },
+    "panMax": 540,
+    "tiltMax": 265
+  },
+  "source": "qlcplus"
+}

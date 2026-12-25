@@ -1,0 +1,63 @@
+{
+  "name": "Mini Par 12",
+  "brand": "Solena",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "5ch",
+      "channels": 5,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Strobe"
+      ]
+    },
+    {
+      "name": "8ch",
+      "channels": 8,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Color Change",
+        "Color Select / Program Speed",
+        "Strobe"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      137,
+      115,
+      153
+    ],
+    "weight": 0.3,
+    "power": 12,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "12x 1W LEDs (3x red, 3x green, 3x blue,"
+    },
+    "lens": {
+      "degrees": [
+        25,
+        25
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://cdn.shopify.com/s/files/1/0277/2631/5568/files/MINI-PAR-12.pdf"
+    ],
+    "productPage": [
+      "https://web.archive.org/web/20221207234839/https://www.pssl.com/products/solena-mini-par-12-12x1-watt-rgbw-led-wash-light"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=qX840Po0jrE"
+    ]
+  },
+  "source": "ofl"
+}

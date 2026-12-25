@@ -1,0 +1,40 @@
+{
+  "name": "Gasprojector GX2",
+  "brand": "Explo",
+  "category": "Effect",
+  "modes": [
+    {
+      "name": "Standard",
+      "channels": 2,
+      "channelNames": [
+        "Ignition",
+        "Valve Opening Time"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      260,
+      390,
+      260
+    ],
+    "weight": 6.8,
+    "dmxConnector": "3-pin"
+  },
+  "links": {
+    "manual": [
+      "https://explo.at/wp-content/uploads/2025/06/GX2-v2.0-ENG.pdf"
+    ],
+    "productPage": [
+      "https://explo.at/product/gx2-12v/"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=nRJiaLzVk0Y",
+      "https://www.youtube.com/watch?v=ut26zDS3Z4c"
+    ]
+  },
+  "images": [
+    "https://explo.at/wp-content/uploads/2025/06/Gx2-12VDMX.png"
+  ],
+  "source": "ofl"
+}

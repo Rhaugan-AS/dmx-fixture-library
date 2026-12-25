@@ -1,0 +1,64 @@
+{
+  "name": "Hero Wash 715 HEX LED",
+  "brand": "Varytec",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "7 Channel",
+      "channels": 7,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Pan/Tilt speed",
+        "Dimmer",
+        "Shutter",
+        "Colour macros",
+        "Auto programs"
+      ]
+    },
+    {
+      "name": "16 Channel",
+      "channels": 16,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Pan/Tilt speed",
+        "Dimmer",
+        "Shutter",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber",
+        "UV",
+        "Colour temperature",
+        "Colour macros",
+        "Auto programs"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      210,
+      295,
+      145
+    ],
+    "weight": 3.8,
+    "power": 100,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        25,
+        25
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 190
+  },
+  "source": "qlcplus"
+}

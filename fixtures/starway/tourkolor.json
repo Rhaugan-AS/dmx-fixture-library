@@ -1,0 +1,58 @@
+{
+  "name": "TourKolor",
+  "brand": "Starway",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "Stage 11 Channels",
+      "channels": 11,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Color Macro",
+        "Strobe",
+        "Auto",
+        "Auto Speed",
+        "Dimmer Speed",
+        "ID Address"
+      ]
+    },
+    {
+      "name": "Ar2.s 6 Channels",
+      "channels": 6,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Strobe"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      305,
+      230,
+      276
+    ],
+    "weight": 9.1,
+    "power": 180,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 10000,
+      "lumens": 20000
+    },
+    "lens": {
+      "degrees": [
+        15,
+        30
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

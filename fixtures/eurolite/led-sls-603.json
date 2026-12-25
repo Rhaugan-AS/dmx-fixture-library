@@ -1,0 +1,51 @@
+{
+  "name": "LED SLS-603",
+  "brand": "Eurolite",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "4-Channel",
+      "channels": 4,
+      "channelNames": [
+        "Color Presets",
+        "Strobe",
+        "Programs",
+        "Speed"
+      ]
+    },
+    {
+      "name": "8-Channel",
+      "channels": 8,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "UV",
+        "Master dimmer",
+        "Strobe",
+        "Programs",
+        "Speed"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      230,
+      230,
+      110
+    ],
+    "weight": 1,
+    "power": 20,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        11,
+        11
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

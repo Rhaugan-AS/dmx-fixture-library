@@ -1,0 +1,59 @@
+{
+  "name": "Giotto Spot 400",
+  "brand": "SGM",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Mode 1",
+      "channels": 22,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Iris",
+        "Colour",
+        "Gobo 1",
+        "Shutter/Strobe",
+        "Dimmer",
+        "Gobo 1 rotation or MSB position",
+        "Prism",
+        "Prism rotation",
+        "Focus",
+        "Zoom",
+        "Effect",
+        "Frost",
+        "Movement speed",
+        "On-Off and Reset",
+        "Gobo 1 shake",
+        "Colour mode",
+        "Gobo 1 rotation mode",
+        "Macro"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      360,
+      743,
+      412
+    ],
+    "weight": 33,
+    "power": 570,
+    "dmxConnector": "5-pin",
+    "bulb": {
+      "type": "MSR 400W",
+      "colorTemperature": 6000,
+      "lumens": 32000
+    },
+    "lens": {
+      "degrees": [
+        9,
+        24
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 240
+  },
+  "source": "qlcplus"
+}

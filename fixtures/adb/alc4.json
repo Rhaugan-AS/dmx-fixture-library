@@ -1,0 +1,155 @@
+{
+  "name": "ALC4",
+  "brand": "ADB",
+  "category": "Blinder",
+  "modes": [
+    {
+      "name": "std-lin",
+      "channels": 5,
+      "channelNames": [
+        "Dimmer Master",
+        "Color Temperature Master",
+        "Red Master",
+        "Green Master",
+        "Blue Master"
+      ]
+    },
+    {
+      "name": "matrix-lin",
+      "channels": 20,
+      "channelNames": [
+        "Dimmer 1",
+        "Color Temperature 1",
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "Dimmer 2",
+        "Color Temperature 2",
+        "Red 2",
+        "Green 2",
+        "Blue 2",
+        "Dimmer 3",
+        "Color Temperature 3",
+        "Red 3",
+        "Green 3",
+        "Blue 3",
+        "Dimmer 4",
+        "Color Temperature 4",
+        "Red 4",
+        "Green 4",
+        "Blue 4"
+      ]
+    },
+    {
+      "name": "ext-lin",
+      "channels": 21,
+      "channelNames": [
+        "Master",
+        "Dimmer 1",
+        "Color Temperature 1",
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "Dimmer 2",
+        "Color Temperature 2",
+        "Red 2",
+        "Green 2",
+        "Blue 2",
+        "Dimmer 3",
+        "Color Temperature 3",
+        "Red 3",
+        "Green 3",
+        "Blue 3",
+        "Dimmer 4",
+        "Color Temperature 4",
+        "Red 4",
+        "Green 4",
+        "Blue 4"
+      ]
+    },
+    {
+      "name": "std-presets",
+      "channels": 5,
+      "channelNames": [
+        "Dimmer Master",
+        "Color Temperature Master",
+        "Red Master",
+        "Green Master",
+        "Blue Master"
+      ]
+    },
+    {
+      "name": "matrix-presets",
+      "channels": 20,
+      "channelNames": [
+        "Dimmer 1",
+        "Color Temperature 1",
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "Dimmer 2",
+        "Color Temperature 2",
+        "Red 2",
+        "Green 2",
+        "Blue 2",
+        "Dimmer 3",
+        "Color Temperature 3",
+        "Red 3",
+        "Green 3",
+        "Blue 3",
+        "Dimmer 4",
+        "Color Temperature 4",
+        "Red 4",
+        "Green 4",
+        "Blue 4"
+      ]
+    },
+    {
+      "name": "ext-presets",
+      "channels": 21,
+      "channelNames": [
+        "Master",
+        "Dimmer 1",
+        "Color Temperature 1",
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "Dimmer 2",
+        "Color Temperature 2",
+        "Red 2",
+        "Green 2",
+        "Blue 2",
+        "Dimmer 3",
+        "Color Temperature 3",
+        "Red 3",
+        "Green 3",
+        "Blue 3",
+        "Dimmer 4",
+        "Color Temperature 4",
+        "Red 4",
+        "Green 4",
+        "Blue 4"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      496,
+      268,
+      182
+    ],
+    "weight": 10,
+    "power": 200,
+    "dmxConnector": "5-pin",
+    "bulb": {
+      "type": "LED",
+      "lumens": 4000
+    }
+  },
+  "links": {
+    "manual": [
+      "https://www.manualslib.com/manual/983476/Adb-Alc4.html"
+    ]
+  },
+  "source": "ofl"
+}

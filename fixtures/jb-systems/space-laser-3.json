@@ -1,0 +1,44 @@
+{
+  "name": "Space Laser 3",
+  "brand": "JB Systems",
+  "category": "Laser",
+  "modes": [
+    {
+      "name": "1 Channel",
+      "channels": 1,
+      "channelNames": [
+        "Mode 1"
+      ]
+    },
+    {
+      "name": "8 Channel",
+      "channels": 8,
+      "channelNames": [
+        "Mode 2",
+        "Pattern Group",
+        "Pattern Select",
+        "Rotation",
+        "Size",
+        "Pan",
+        "Tilt",
+        "Option"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      200,
+      90,
+      240
+    ],
+    "weight": 1.85,
+    "power": 10,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "panMax": 90,
+    "tiltMax": 90
+  },
+  "source": "qlcplus"
+}

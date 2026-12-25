@@ -1,0 +1,62 @@
+{
+  "name": "Smart DL Wash",
+  "brand": "Sagitter",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "15 Channel",
+      "channels": 15,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Speed Pan-Tilt",
+        "Dimmer",
+        "Strobe",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "UV",
+        "Amber",
+        "Macro",
+        "Macro Speed or Sound Sensitivity"
+      ]
+    },
+    {
+      "name": "6 Channel",
+      "channels": 6,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Dimmer",
+        "Strobe",
+        "Macro",
+        "Macro Speed or Sound Sensitivity"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      175,
+      250,
+      175
+    ],
+    "weight": 4.8,
+    "power": 135,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        25,
+        25
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 180
+  },
+  "source": "qlcplus"
+}

@@ -1,0 +1,50 @@
+{
+  "name": "Varyscan P2",
+  "brand": "JB-Lighting",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "16bit",
+      "channels": 21,
+      "channelNames": [
+        "Pan coarse",
+        "Pan fine",
+        "Tilt coarse",
+        "Tilt fine",
+        "Lamp/Reset",
+        "Shutter",
+        "Dimmer",
+        "No function 6",
+        "Focus",
+        "No function 10",
+        "No function 11",
+        "Gobo",
+        "Gobo rotation",
+        "Colour",
+        "Effect",
+        "No function 16",
+        "Prism",
+        "Prism positioning",
+        "No function 19",
+        "Movement speed",
+        "Effect speed"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      389,
+      559,
+      320
+    ],
+    "weight": 21,
+    "power": 480,
+    "dmxConnector": "3-pin and 5-pin",
+    "bulb": {
+      "type": "HTI 250W"
+    },
+    "panMax": 540,
+    "tiltMax": 270
+  },
+  "source": "qlcplus"
+}

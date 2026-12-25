@@ -1,0 +1,25 @@
+{
+  "name": "FM1500 DMX",
+  "brand": "Involight",
+  "category": "Smoke",
+  "modes": [
+    {
+      "name": "Normal",
+      "channels": 1,
+      "channelNames": [
+        "Smoke"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      450,
+      230,
+      150
+    ],
+    "weight": 5.8,
+    "power": 1500,
+    "dmxConnector": "3-pin"
+  },
+  "source": "qlcplus"
+}

@@ -1,0 +1,51 @@
+{
+  "name": "EFX-600",
+  "brand": "Martin",
+  "category": "Scanner",
+  "modes": [
+    {
+      "name": "Normal",
+      "channels": 6,
+      "channelNames": [
+        "Strobe",
+        "Gobo",
+        "Gobo shake",
+        "Mirror dish rotation",
+        "Pan",
+        "Tilt"
+      ]
+    },
+    {
+      "name": "Extended",
+      "channels": 8,
+      "channelNames": [
+        "Strobe",
+        "Gobo",
+        "Gobo shake",
+        "Mirror dish rotation",
+        "Pan",
+        "Tilt",
+        "Macro",
+        "Effects speed"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      500,
+      230,
+      410
+    ],
+    "weight": 15,
+    "power": 204,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "HTI 150W",
+      "colorTemperature": 5000,
+      "lumens": 9500
+    },
+    "panMax": 180,
+    "tiltMax": 360
+  },
+  "source": "qlcplus"
+}

@@ -1,0 +1,95 @@
+{
+  "name": "Ultra Hex Par3",
+  "brand": "American DJ",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "6 channel mode",
+      "channels": 6,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber",
+        "UV"
+      ]
+    },
+    {
+      "name": "7 channel mode",
+      "channels": 7,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber",
+        "UV",
+        "Master dimmer"
+      ]
+    },
+    {
+      "name": "8 channel mode",
+      "channels": 8,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber",
+        "UV",
+        "Master dimmer",
+        "Strobing"
+      ]
+    },
+    {
+      "name": "11 channel mode",
+      "channels": 11,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber",
+        "UV",
+        "Master dimmer",
+        "Strobing",
+        "Program selection mode",
+        "Color macros/programs/sound activity",
+        "Program speed/sound sensitive"
+      ]
+    },
+    {
+      "name": "12 channel mode",
+      "channels": 12,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber",
+        "UV",
+        "Master dimmer",
+        "Strobing",
+        "Program selection mode",
+        "Color macros/programs/sound activity",
+        "Program speed/sound sensitive",
+        "Dimmer mode"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      213,
+      120,
+      224
+    ],
+    "weight": 2.02,
+    "power": 26,
+    "dmxConnector": "3-pin",
+    "lens": {
+      "name": "LED"
+    }
+  },
+  "source": "qlcplus"
+}

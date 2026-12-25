@@ -1,0 +1,79 @@
+{
+  "name": "EVE P-130 RGB",
+  "brand": "Chauvet DJ",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "3ch",
+      "channels": 3,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue"
+      ]
+    },
+    {
+      "name": "4ch",
+      "channels": 4,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue"
+      ]
+    },
+    {
+      "name": "9ch",
+      "channels": 9,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "Color Macros",
+        "Strobe",
+        "Auto Programs",
+        "Speed / Sensitivity",
+        "Dimmer Speed Mode"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      245,
+      305,
+      220
+    ],
+    "weight": 3.5,
+    "power": 122,
+    "dmxConnector": "3-pin and 5-pin",
+    "powerConnectors": [
+      "powerCON in/out"
+    ],
+    "bulb": {
+      "type": "13 red LEDs, 13 green LEDs, 14 blue LEDs",
+      "lumens": 1390
+    },
+    "lens": {
+      "degrees": [
+        25,
+        45
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://www.chauvetdj.com/wp-content/uploads/2017/10/EVE_P-130_RGB_UM_Rev3_WO.pdf"
+    ],
+    "productPage": [
+      "https://www.chauvetdj.com/products/eve-p-130-rgb/"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=JtAzheSvCG4"
+    ]
+  },
+  "images": [
+    "https://www.chauvetdj.com/wp-content/uploads/2017/10/eve_p_feature2.jpg"
+  ],
+  "source": "ofl"
+}

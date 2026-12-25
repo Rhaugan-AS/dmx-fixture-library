@@ -1,0 +1,137 @@
+{
+  "name": "Mini-B",
+  "brand": "Clay Paky",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Basic RGBW",
+      "channels": 16,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "CTO",
+        "Macro Color",
+        "Strobe",
+        "Dimmer",
+        "Dimmer fine",
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Zoom",
+        "Function",
+        "Reset"
+      ]
+    },
+    {
+      "name": "Basic RGBW 16bit",
+      "channels": 20,
+      "channelNames": [
+        "Red",
+        "Red fine",
+        "Green",
+        "Green fine",
+        "Blue",
+        "Blue fine",
+        "White",
+        "White fine",
+        "CTO",
+        "Macro Color",
+        "Strobe",
+        "Dimmer",
+        "Dimmer fine",
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Zoom",
+        "Function",
+        "Reset"
+      ]
+    },
+    {
+      "name": "Extended RGBW",
+      "channels": 20,
+      "channelNames": [
+        "Red Circle",
+        "Green Circle",
+        "Blue Circle",
+        "White Circle",
+        "Red Centre",
+        "Green Centre",
+        "Blue Centre",
+        "White Centre",
+        "CTO",
+        "Macro Color",
+        "Strobe",
+        "Dimmer",
+        "Dimmer fine",
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Zoom",
+        "Function",
+        "Reset"
+      ]
+    },
+    {
+      "name": "Extended RGBW 16bit",
+      "channels": 28,
+      "channelNames": [
+        "Red Circle",
+        "Red Circle fine",
+        "Green Circle",
+        "Green Circle fine",
+        "Blue Circle",
+        "Blue Circle fine",
+        "White Circle",
+        "White Circle fine",
+        "Red Centre",
+        "Red Centre fine",
+        "Green Centre",
+        "Green Centre fine",
+        "Blue Centre",
+        "Blue Centre fine",
+        "White Centre",
+        "White Centre fine",
+        "CTO",
+        "Macro Color",
+        "Strobe",
+        "Dimmer",
+        "Dimmer fine",
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Zoom",
+        "Function",
+        "Reset"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      224,
+      340,
+      186
+    ],
+    "weight": 6.5,
+    "power": 145,
+    "dmxConnector": "5-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        4,
+        54
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 260
+  },
+  "source": "qlcplus"
+}

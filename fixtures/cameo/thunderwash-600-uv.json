@@ -1,0 +1,59 @@
+{
+  "name": "Thunderwash 600 UV",
+  "brand": "cameo",
+  "category": "Strobe",
+  "modes": [
+    {
+      "name": "1 Channel 1",
+      "channels": 1,
+      "channelNames": [
+        "Strobe"
+      ]
+    },
+    {
+      "name": "1 Channel 2",
+      "channels": 1,
+      "channelNames": [
+        "Dimmer"
+      ]
+    },
+    {
+      "name": "2 Channel",
+      "channels": 2,
+      "channelNames": [
+        "Dimmer",
+        "Strobe"
+      ]
+    },
+    {
+      "name": "4 Channel",
+      "channels": 4,
+      "channelNames": [
+        "Dimmer",
+        "Strobe",
+        "Duration",
+        "Sound"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      335,
+      93,
+      197
+    ],
+    "weight": 4.1,
+    "power": 160,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        75,
+        75
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

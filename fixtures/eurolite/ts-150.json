@@ -1,0 +1,42 @@
+{
+  "name": "TS-150",
+  "brand": "Eurolite",
+  "category": "Scanner",
+  "modes": [
+    {
+      "name": "Normal",
+      "channels": 5,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Colour",
+        "Gobo",
+        "Shutter, strobe"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      285,
+      555,
+      270
+    ],
+    "weight": 8,
+    "power": 320,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "HTI 150W",
+      "colorTemperature": 4500,
+      "lumens": 18000
+    },
+    "lens": {
+      "degrees": [
+        18,
+        18
+      ]
+    },
+    "panMax": 180,
+    "tiltMax": 90
+  },
+  "source": "qlcplus"
+}

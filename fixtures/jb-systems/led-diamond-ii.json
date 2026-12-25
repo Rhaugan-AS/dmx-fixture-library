@@ -1,0 +1,40 @@
+{
+  "name": "LED Diamond II",
+  "brand": "JB Systems",
+  "category": "Flower",
+  "modes": [
+    {
+      "name": "6 Channel (manual + automatic)",
+      "channels": 6,
+      "channelNames": [
+        "Strobe",
+        "Red + orange",
+        "Green + white",
+        "Blue + purple",
+        "Motor",
+        "Automatic"
+      ]
+    },
+    {
+      "name": "1 Channel (automatic)",
+      "channels": 1,
+      "channelNames": [
+        "Automatic (single channel)"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      190,
+      175,
+      190
+    ],
+    "weight": 0.42,
+    "power": 24,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    }
+  },
+  "source": "qlcplus"
+}

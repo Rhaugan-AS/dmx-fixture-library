@@ -1,0 +1,37 @@
+{
+  "name": "PAR 56 LED Full RGB 18x3W",
+  "brand": "Electroconcept",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "Default mode",
+      "channels": 4,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      240,
+      192,
+      260
+    ],
+    "weight": 1.8,
+    "power": 40,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        25,
+        25
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

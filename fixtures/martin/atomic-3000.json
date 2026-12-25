@@ -1,0 +1,56 @@
+{
+  "name": "Atomic 3000",
+  "brand": "Martin",
+  "category": "Strobe",
+  "modes": [
+    {
+      "name": "1ch",
+      "channels": 1,
+      "channelNames": [
+        "Strobe"
+      ]
+    },
+    {
+      "name": "3ch",
+      "channels": 3,
+      "channelNames": [
+        "Intensity",
+        "Flash Duration",
+        "Flash Rate"
+      ]
+    },
+    {
+      "name": "4ch",
+      "channels": 4,
+      "channelNames": [
+        "Intensity",
+        "Flash Duration",
+        "Flash Rate",
+        "Effects"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      450,
+      239,
+      234
+    ],
+    "weight": 7.5,
+    "power": 3000,
+    "dmxConnector": "3-pin and 5-pin",
+    "bulb": {
+      "type": "Xenon 3000W",
+      "colorTemperature": 5600
+    }
+  },
+  "links": {
+    "manual": [
+      "https://www.martin.com/files/files/productdocuments/11_MANUALS/999/35000094G%20UM_Atomic3000DMX_EN_G.pdf"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=GMW1aEkfQYQ"
+    ]
+  },
+  "source": "ofl"
+}

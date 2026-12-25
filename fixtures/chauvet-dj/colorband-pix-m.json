@@ -1,0 +1,237 @@
+{
+  "name": "ColorBand Pix-M",
+  "brand": "Chauvet DJ",
+  "category": "Pixel Bar",
+  "modes": [
+    {
+      "name": "5 Channel",
+      "channels": 5,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Tilt",
+        "Tilt Speed"
+      ]
+    },
+    {
+      "name": "6 Channel",
+      "channels": 6,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Dimmer",
+        "Tilt",
+        "Tilt Speed"
+      ]
+    },
+    {
+      "name": "8 Channel",
+      "channels": 8,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Red 2",
+        "Green 2",
+        "Blue 2",
+        "Tilt",
+        "Tilt Speed"
+      ]
+    },
+    {
+      "name": "10 Channel",
+      "channels": 10,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Color Macros",
+        "Speed / Strobe",
+        "Auto Programs",
+        "Dimmer",
+        "Tilt",
+        "Tilt Speed",
+        "Dimmer Mode"
+      ]
+    },
+    {
+      "name": "11 Channel",
+      "channels": 11,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Red 2",
+        "Green 2",
+        "Blue 2",
+        "Red 3",
+        "Green 3",
+        "Blue 3",
+        "Tilt",
+        "Tilt Speed"
+      ]
+    },
+    {
+      "name": "14 Channel",
+      "channels": 14,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Red 2",
+        "Green 2",
+        "Blue 2",
+        "Red 3",
+        "Green 3",
+        "Blue 3",
+        "Red 4",
+        "Green 4",
+        "Blue 4",
+        "Tilt",
+        "Tilt Speed"
+      ]
+    },
+    {
+      "name": "20 Channel",
+      "channels": 20,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Red 2",
+        "Green 2",
+        "Blue 2",
+        "Red 3",
+        "Green 3",
+        "Blue 3",
+        "Red 4",
+        "Green 4",
+        "Blue 4",
+        "Red 5",
+        "Green 5",
+        "Blue 5",
+        "Red 6",
+        "Green 6",
+        "Blue 6",
+        "Tilt",
+        "Tilt Speed"
+      ]
+    },
+    {
+      "name": "38 Channel",
+      "channels": 38,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Red 2",
+        "Green 2",
+        "Blue 2",
+        "Red 3",
+        "Green 3",
+        "Blue 3",
+        "Red 4",
+        "Green 4",
+        "Blue 4",
+        "Red 5",
+        "Green 5",
+        "Blue 5",
+        "Red 6",
+        "Green 6",
+        "Blue 6",
+        "Red 7",
+        "Green 7",
+        "Blue 7",
+        "Red 8",
+        "Green 8",
+        "Blue 8",
+        "Red 9",
+        "Green 9",
+        "Blue 9",
+        "Red 10",
+        "Green 10",
+        "Blue 10",
+        "Red 11",
+        "Green 11",
+        "Blue 11",
+        "Red 12",
+        "Green 12",
+        "Blue 12",
+        "Tilt",
+        "Tilt Speed"
+      ]
+    },
+    {
+      "name": "42 Channel",
+      "channels": 42,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Red 2",
+        "Green 2",
+        "Blue 2",
+        "Red 3",
+        "Green 3",
+        "Blue 3",
+        "Red 4",
+        "Green 4",
+        "Blue 4",
+        "Red 5",
+        "Green 5",
+        "Blue 5",
+        "Red 6",
+        "Green 6",
+        "Blue 6",
+        "Red 7",
+        "Green 7",
+        "Blue 7",
+        "Red 8",
+        "Green 8",
+        "Blue 8",
+        "Red 9",
+        "Green 9",
+        "Blue 9",
+        "Red 10",
+        "Green 10",
+        "Blue 10",
+        "Red 11",
+        "Green 11",
+        "Blue 11",
+        "Red 12",
+        "Green 12",
+        "Blue 12",
+        "Speed / Strobe",
+        "Auto Programs",
+        "Dimmer",
+        "Tilt",
+        "Tilt Speed",
+        "Dimmer Mode"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      1040,
+      188,
+      67
+    ],
+    "weight": 4.7,
+    "power": 113,
+    "dmxConnector": "3-pin and 5-pin",
+    "bulb": {
+      "type": "LED",
+      "lumens": 2321
+    },
+    "lens": {
+      "degrees": [
+        20,
+        34
+      ]
+    },
+    "tiltMax": 270
+  },
+  "source": "qlcplus"
+}

@@ -1,0 +1,161 @@
+{
+  "name": "Legend 412Z",
+  "brand": "Chauvet Professional",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "15-channel",
+      "channels": 15,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Pan/Tilt Speed",
+        "Dimmer",
+        "Strobe",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Color Macro",
+        "Macro Speed",
+        "Zoom",
+        "Reset"
+      ]
+    },
+    {
+      "name": "27-channel",
+      "channels": 27,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Pan/Tilt Speed",
+        "Dimmer",
+        "Strobe",
+        "Red Quadrant 1",
+        "Green Quadrant 1",
+        "Blue Quadrant 1",
+        "White Quadrant 1",
+        "Red Quadrant 2",
+        "Green Quadrant 2",
+        "Blue Quadrant 2",
+        "White Quadrant 2",
+        "Red Quadrant 3",
+        "Green Quadrant 3",
+        "Blue Quadrant 3",
+        "White Quadrant 3",
+        "Red Quadrant 4",
+        "Green Quadrant 4",
+        "Blue Quadrant 4",
+        "White Quadrant 4",
+        "Color Macro",
+        "Macro Speed",
+        "Zoom",
+        "Reset"
+      ]
+    },
+    {
+      "name": "31-channel",
+      "channels": 31,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Pan/Tilt Speed",
+        "Dimmer",
+        "Strobe",
+        "Red Quadrant 1",
+        "Green Quadrant 1",
+        "Blue Quadrant 1",
+        "White Quadrant 1",
+        "Dimmer Quadrant 1",
+        "Red Quadrant 2",
+        "Green Quadrant 2",
+        "Blue Quadrant 2",
+        "White Quadrant 2",
+        "Dimmer Quadrant 2",
+        "Red Quadrant 3",
+        "Green Quadrant 3",
+        "Blue Quadrant 3",
+        "White Quadrant 3",
+        "Dimmer Quadrant 3",
+        "Red Quadrant 4",
+        "Green Quadrant 4",
+        "Blue Quadrant 4",
+        "White Quadrant 4",
+        "Dimmer Quadrant 4",
+        "Color Macro",
+        "Macro Speed",
+        "Zoom",
+        "Reset"
+      ]
+    },
+    {
+      "name": "34-channel",
+      "channels": 34,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Pan/Tilt Speed",
+        "Dimmer",
+        "Red Quadrant 1",
+        "Green Quadrant 1",
+        "Blue Quadrant 1",
+        "White Quadrant 1",
+        "Dimmer Quadrant 1",
+        "Strobe Quadrant 1",
+        "Red Quadrant 2",
+        "Green Quadrant 2",
+        "Blue Quadrant 2",
+        "White Quadrant 2",
+        "Dimmer Quadrant 2",
+        "Strobe Quadrant 2",
+        "Red Quadrant 3",
+        "Green Quadrant 3",
+        "Blue Quadrant 3",
+        "White Quadrant 3",
+        "Dimmer Quadrant 3",
+        "Strobe Quadrant 3",
+        "Red Quadrant 4",
+        "Green Quadrant 4",
+        "Blue Quadrant 4",
+        "White Quadrant 4",
+        "Dimmer Quadrant 4",
+        "Strobe Quadrant 4",
+        "Color Macro",
+        "Macro Speed",
+        "Zoom",
+        "Reset"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      271,
+      355,
+      183
+    ],
+    "weight": 7.5,
+    "power": 188,
+    "dmxConnector": "3-pin and 5-pin",
+    "bulb": {
+      "type": "LED",
+      "lumens": 330
+    },
+    "lens": {
+      "degrees": [
+        8,
+        33
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 270
+  },
+  "source": "qlcplus"
+}

@@ -1,0 +1,74 @@
+{
+  "name": "WashX.21",
+  "brand": "Litecraft",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "4ch",
+      "channels": 4,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White"
+      ]
+    },
+    {
+      "name": "6ch",
+      "channels": 6,
+      "channelNames": [
+        "Master Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Strobe"
+      ]
+    },
+    {
+      "name": "11ch",
+      "channels": 11,
+      "channelNames": [
+        "Master Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Strobe",
+        "Color Macro",
+        "Color Temperature",
+        "Auto Program",
+        "Program Speed",
+        "Dimmer Mode"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      493,
+      320,
+      99
+    ],
+    "weight": 8.8,
+    "power": 184,
+    "dmxConnector": "5-pin",
+    "bulb": {
+      "type": "21× RGBW LEDs"
+    },
+    "lens": {
+      "degrees": [
+        40,
+        40
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://images.static-thomann.de/pics/atg/atgdata/document/manual/426053_washx21_de_uk.pdf"
+    ],
+    "productPage": [
+      "https://www.thomann.de/intl/litecraft_washx.21.htm"
+    ]
+  },
+  "source": "ofl"
+}

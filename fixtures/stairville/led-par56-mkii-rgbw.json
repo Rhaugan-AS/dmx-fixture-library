@@ -1,0 +1,63 @@
+{
+  "name": "LED Par56 MKII RGBW",
+  "brand": "Stairville",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "RGBW",
+      "channels": 4,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White"
+      ]
+    },
+    {
+      "name": "RGBW/Chase",
+      "channels": 6,
+      "channelNames": [
+        "Mode",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Chase"
+      ]
+    },
+    {
+      "name": "Full",
+      "channels": 8,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Macros",
+        "Strobe / Fade speed",
+        "Mode",
+        "Master"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      220,
+      205,
+      210
+    ],
+    "weight": 1.6,
+    "power": 21,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        45,
+        45
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

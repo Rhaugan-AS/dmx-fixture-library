@@ -1,0 +1,82 @@
+{
+  "name": "LED Beam+Wash 19x15W RGBW Zoom Lighting",
+  "brand": "Shehds",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "16 Channel",
+      "channels": 16,
+      "channelNames": [
+        "X axis rotation",
+        "X-axis fine-tuning",
+        "Y axis rotation",
+        "Y-axis fine-tuning",
+        "XY speed adjustment",
+        "Master Dimmer",
+        "Strobe",
+        "Red Dimmer",
+        "Green Dimmer",
+        "Blue Dimmer",
+        "White Dimmer",
+        "Focus",
+        "Program Selection",
+        "Program Speed",
+        "Program Activation",
+        "Reset"
+      ]
+    },
+    {
+      "name": "24 Channel",
+      "channels": 24,
+      "channelNames": [
+        "X axis rotation",
+        "X-axis fine-tuning",
+        "Y axis rotation",
+        "Y-axis fine-tuning",
+        "XY speed adjustment",
+        "Focus",
+        "Master Dimmer",
+        "Strobe",
+        "Red 1 Dimmer",
+        "Green 1 Dimmer",
+        "Blue 1 Dimmer",
+        "White 1 Dimmer",
+        "Red 2 Dimmer",
+        "Green 2 Dimmer",
+        "Blue 2 Dimmer",
+        "White 2 Dimmer",
+        "Red 3 Dimmer",
+        "Green 3 Dimmer",
+        "Blue 3 Dimmer",
+        "White 3 Dimmer",
+        "Program Selection",
+        "Program Speed",
+        "Program Activation",
+        "Reset"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      310,
+      400,
+      220
+    ],
+    "weight": 7.7,
+    "power": 285,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "lumens": 8000
+    },
+    "lens": {
+      "degrees": [
+        8,
+        55
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 180
+  },
+  "source": "qlcplus"
+}

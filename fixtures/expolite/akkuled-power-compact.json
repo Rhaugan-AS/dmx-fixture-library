@@ -1,0 +1,125 @@
+{
+  "name": "AkkuLED Power Compact",
+  "brand": "Expolite",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "TOUR",
+      "channels": 10,
+      "channelNames": [
+        "Master dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "Color Macro & White",
+        "Special/Classic Strobe",
+        "Automation",
+        "Automation Speed",
+        "Dimmer Speed"
+      ]
+    },
+    {
+      "name": "TR16",
+      "channels": 15,
+      "channelNames": [
+        "Master dimmer",
+        "Master dimmer fine",
+        "Red",
+        "Red fine",
+        "Green",
+        "Green fine",
+        "Blue",
+        "Blue fine",
+        "Amber",
+        "Amber fine",
+        "Color Macro & White",
+        "Special/Classic Strobe",
+        "Automation",
+        "Automation Speed",
+        "Dimmer Speed"
+      ]
+    },
+    {
+      "name": "ARC1",
+      "channels": 3,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue"
+      ]
+    },
+    {
+      "name": "AR1.D",
+      "channels": 4,
+      "channelNames": [
+        "Master dimmer",
+        "Red",
+        "Green",
+        "Blue"
+      ]
+    },
+    {
+      "name": "ARC2",
+      "channels": 4,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Amber"
+      ]
+    },
+    {
+      "name": "AR2.D",
+      "channels": 5,
+      "channelNames": [
+        "Master dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "Amber"
+      ]
+    },
+    {
+      "name": "AR2.S",
+      "channels": 6,
+      "channelNames": [
+        "Master dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "Strobe"
+      ]
+    },
+    {
+      "name": "HSV",
+      "channels": 3,
+      "channelNames": [
+        "Hue",
+        "Saturation",
+        "Value"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      154,
+      154,
+      280
+    ],
+    "weight": 5.5,
+    "power": 40,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        15,
+        30
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

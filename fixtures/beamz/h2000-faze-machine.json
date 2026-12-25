@@ -1,0 +1,37 @@
+{
+  "name": "H2000 Faze Machine",
+  "brand": "BeamZ",
+  "category": "Hazer",
+  "modes": [
+    {
+      "name": "2ch",
+      "channels": 2,
+      "channelNames": [
+        "Smoke",
+        "Fan"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      185,
+      350,
+      360
+    ],
+    "weight": 6.8,
+    "power": 1700,
+    "dmxConnector": "3-pin"
+  },
+  "links": {
+    "manual": [
+      "https://www.tronios.com/fileuploader/download/download/?d=0&file=custom%2Fupload%2F160.512+Beamz+Fazer+H2000+V1.4.pdf"
+    ],
+    "productPage": [
+      "https://www.beamzlighting.com/product/h2000-faze-machine-with-dmx/"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=Fxl80HCGqjA"
+    ]
+  },
+  "source": "ofl"
+}

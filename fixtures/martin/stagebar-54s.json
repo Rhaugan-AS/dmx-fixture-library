@@ -1,0 +1,320 @@
+{
+  "name": "Stagebar 54S",
+  "brand": "Martin",
+  "category": "Pixel Bar",
+  "modes": [
+    {
+      "name": "RGB All",
+      "channels": 3,
+      "channelNames": [
+        "Red Master",
+        "Green Master",
+        "Blue Master"
+      ]
+    },
+    {
+      "name": "RGBAW All",
+      "channels": 5,
+      "channelNames": [
+        "Red Master",
+        "Green Master",
+        "Blue Master",
+        "Amber Master",
+        "White Master"
+      ]
+    },
+    {
+      "name": "HSI All",
+      "channels": 3,
+      "channelNames": [
+        "Hue Master",
+        "Saturation Master",
+        "Intensity Master"
+      ]
+    },
+    {
+      "name": "HSIC All",
+      "channels": 4,
+      "channelNames": [
+        "Hue Master",
+        "Saturation Master",
+        "Intensity Master",
+        "Color Temperature Master"
+      ]
+    },
+    {
+      "name": "RGB Halves",
+      "channels": 6,
+      "channelNames": [
+        "Red 1/2",
+        "Green 1/2",
+        "Blue 1/2",
+        "Red 2/2",
+        "Green 2/2",
+        "Blue 2/2"
+      ]
+    },
+    {
+      "name": "RGBAW Halves",
+      "channels": 10,
+      "channelNames": [
+        "Red 1/2",
+        "Green 1/2",
+        "Blue 1/2",
+        "Amber 1/2",
+        "White 1/2",
+        "Red 2/2",
+        "Green 2/2",
+        "Blue 2/2",
+        "Amber 2/2",
+        "White 2/2"
+      ]
+    },
+    {
+      "name": "HSI Halves",
+      "channels": 6,
+      "channelNames": [
+        "Hue 1/2",
+        "Saturation 1/2",
+        "Intensity 1/2",
+        "Hue 2/2",
+        "Saturation 2/2",
+        "Intensity 2/2"
+      ]
+    },
+    {
+      "name": "HSIC Halves",
+      "channels": 8,
+      "channelNames": [
+        "Hue 1/2",
+        "Saturation 1/2",
+        "Intensity 1/2",
+        "Color Temperature 1/2",
+        "Hue 2/2",
+        "Saturation 2/2",
+        "Intensity 2/2",
+        "Color Temperature 2/2"
+      ]
+    },
+    {
+      "name": "RGB Thirds",
+      "channels": 9,
+      "channelNames": [
+        "Red 1/3",
+        "Green 1/3",
+        "Blue 1/3",
+        "Red 2/3",
+        "Green 2/3",
+        "Blue 2/3",
+        "Red 3/3",
+        "Green 3/3",
+        "Blue 3/3"
+      ]
+    },
+    {
+      "name": "RGBAW Thirds",
+      "channels": 15,
+      "channelNames": [
+        "Red 1/3",
+        "Green 1/3",
+        "Blue 1/3",
+        "Amber 1/3",
+        "White 1/3",
+        "Red 2/3",
+        "Green 2/3",
+        "Blue 2/3",
+        "Amber 2/3",
+        "White 2/3",
+        "Red 3/3",
+        "Green 3/3",
+        "Blue 3/3",
+        "Amber 3/3",
+        "White 3/3"
+      ]
+    },
+    {
+      "name": "HSI Thirds",
+      "channels": 9,
+      "channelNames": [
+        "Hue 1/3",
+        "Saturation 1/3",
+        "Intensity 1/3",
+        "Hue 2/3",
+        "Saturation 2/3",
+        "Intensity 2/3",
+        "Hue 3/3",
+        "Saturation 3/3",
+        "Intensity 3/3"
+      ]
+    },
+    {
+      "name": "HSIC Thirds",
+      "channels": 12,
+      "channelNames": [
+        "Hue 1/3",
+        "Saturation 1/3",
+        "Intensity 1/3",
+        "Color Temperature 1/3",
+        "Hue 2/3",
+        "Saturation 2/3",
+        "Intensity 2/3",
+        "Color Temperature 2/3",
+        "Hue 3/3",
+        "Saturation 3/3",
+        "Intensity 3/3",
+        "Color Temperature 3/3"
+      ]
+    },
+    {
+      "name": "RGB Individual",
+      "channels": 18,
+      "channelNames": [
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "Red 2",
+        "Green 2",
+        "Blue 2",
+        "Red 3",
+        "Green 3",
+        "Blue 3",
+        "Red 4",
+        "Green 4",
+        "Blue 4",
+        "Red 5",
+        "Green 5",
+        "Blue 5",
+        "Red 6",
+        "Green 6",
+        "Blue 6"
+      ]
+    },
+    {
+      "name": "RGBAW Individual",
+      "channels": 30,
+      "channelNames": [
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "Amber 1",
+        "White 1",
+        "Red 2",
+        "Green 2",
+        "Blue 2",
+        "Amber 2",
+        "White 2",
+        "Red 3",
+        "Green 3",
+        "Blue 3",
+        "Amber 3",
+        "White 3",
+        "Red 4",
+        "Green 4",
+        "Blue 4",
+        "Amber 4",
+        "White 4",
+        "Red 5",
+        "Green 5",
+        "Blue 5",
+        "Amber 5",
+        "White 5",
+        "Red 6",
+        "Green 6",
+        "Blue 6",
+        "Amber 6",
+        "White 6"
+      ]
+    },
+    {
+      "name": "HSI Individual",
+      "channels": 18,
+      "channelNames": [
+        "Hue 1",
+        "Saturation 1",
+        "Intensity 1",
+        "Hue 2",
+        "Saturation 2",
+        "Intensity 2",
+        "Hue 3",
+        "Saturation 3",
+        "Intensity 3",
+        "Hue 4",
+        "Saturation 4",
+        "Intensity 4",
+        "Hue 5",
+        "Saturation 5",
+        "Intensity 5",
+        "Hue 6",
+        "Saturation 6",
+        "Intensity 6"
+      ]
+    },
+    {
+      "name": "HSIC Individual",
+      "channels": 24,
+      "channelNames": [
+        "Hue 1",
+        "Saturation 1",
+        "Intensity 1",
+        "Color Temperature 1",
+        "Hue 2",
+        "Saturation 2",
+        "Intensity 2",
+        "Color Temperature 2",
+        "Hue 3",
+        "Saturation 3",
+        "Intensity 3",
+        "Color Temperature 3",
+        "Hue 4",
+        "Saturation 4",
+        "Intensity 4",
+        "Color Temperature 4",
+        "Hue 5",
+        "Saturation 5",
+        "Intensity 5",
+        "Color Temperature 5",
+        "Hue 6",
+        "Saturation 6",
+        "Intensity 6",
+        "Color Temperature 6"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      420,
+      105,
+      190
+    ],
+    "weight": 5.5,
+    "power": 230,
+    "powerConnectors": [
+      "powerCON in/out"
+    ],
+    "bulb": {
+      "type": "Luxeon K2 LEDs",
+      "lumens": 650
+    },
+    "lens": {
+      "degrees": [
+        29,
+        29
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://www.martin.com/files/files/productdocuments/11_MANUALS/999/UM_Stagebar54_EN_C.pdf"
+    ],
+    "productPage": [
+      "https://www.martin.com/en/products/stagebar-54"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=kxgCK4c4baU"
+    ]
+  },
+  "images": [
+    "https://adn.harmanpro.com/productattachment/6180/product_attachment/x_large-d4c87bd1c2fc7009f458b33d58fe7a20.webp"
+  ],
+  "source": "ofl"
+}

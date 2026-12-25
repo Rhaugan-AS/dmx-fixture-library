@@ -1,0 +1,129 @@
+{
+  "name": "Moonstone",
+  "brand": "Prolights",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "14 Channel",
+      "channels": 14,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Movement Speed",
+        "Shutter (14/16 channel)",
+        "Dimmer",
+        "Color (14/16 Channel)",
+        "Rotating Gobo/Stop to Fastest Spin/Conti",
+        "Gobo Rotating - Continuous/Forward/Rever",
+        "Fixed Gobo (14/16 Channel)",
+        "Prism",
+        "Prism Rotation",
+        "Focus - Continuous/Autofocus",
+        "Iris",
+        "Control"
+      ]
+    },
+    {
+      "name": "16 Channel",
+      "channels": 16,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Movement Speed",
+        "Shutter (14/16 channel)",
+        "Dimmer",
+        "Color (14/16 Channel)",
+        "Rotating Gobo/Stop to Fastest Spin/Conti",
+        "Gobo Rotating - Continuous/Forward/Rever",
+        "Fixed Gobo (14/16 Channel)",
+        "Prism",
+        "Prism Rotation",
+        "Focus - Continuous/Autofocus",
+        "Iris",
+        "Control"
+      ]
+    },
+    {
+      "name": "21 Channel",
+      "channels": 21,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Movement Speed",
+        "Shutter Function",
+        "Shutter (21/24 Channel)",
+        "Dimmer",
+        "Color Function",
+        "Color (21/24 Channel)/Forward/Reverse Sp",
+        "Rotating Gobo Function",
+        "Rotating Gobo/Stop to Fastest Spin/Conti",
+        "Gobo Rotating Function",
+        "Gobo Rotating - Continuous/Forward/Rever",
+        "Fixed Gobo Function",
+        "Fixed Gobo (21/24 Channel) - Indexed/For",
+        "Prism",
+        "Prism Rotation",
+        "Focus Function",
+        "Focus - Continuous/Autofocus",
+        "Iris Function",
+        "Iris - Indexed/Pulse Opening with Revers",
+        "Control"
+      ]
+    },
+    {
+      "name": "24 Channel",
+      "channels": 24,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Movement Speed",
+        "Movement Function",
+        "Shutter Function",
+        "Shutter (21/24 Channel)",
+        "Dimmer",
+        "Color Function",
+        "Color (21/24 Channel)/Forward/Reverse Sp",
+        "Rotating Gobo Function",
+        "Rotating Gobo/Stop to Fastest Spin/Conti",
+        "Gobo Rotating Function",
+        "Gobo Rotating - Continuous/Forward/Rever",
+        "Fixed Gobo Function",
+        "Fixed Gobo (21/24 Channel) - Indexed/For",
+        "Prism",
+        "Prism Rotation",
+        "Focus Function",
+        "Focus - Continuous/Autofocus",
+        "Iris Function",
+        "Iris",
+        "Control"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      338,
+      472,
+      235
+    ],
+    "weight": 13,
+    "power": 210,
+    "dmxConnector": "3-pin and 5-pin",
+    "bulb": {
+      "type": "LED",
+      "lumens": 5000
+    },
+    "lens": {
+      "degrees": [
+        12,
+        12
+      ]
+    },
+    "panMax": 630,
+    "tiltMax": 265
+  },
+  "source": "qlcplus"
+}

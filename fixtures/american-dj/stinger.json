@@ -1,0 +1,34 @@
+{
+  "name": "Stinger",
+  "brand": "American DJ",
+  "category": "Flower",
+  "modes": [
+    {
+      "name": "10 channels",
+      "channels": 10,
+      "channelNames": [
+        "Auto Run/Sound Active",
+        "Flower",
+        "Auto Run Speed",
+        "LED Strobe",
+        "White LEDs",
+        "White LED Strobe",
+        "Lasers",
+        "Laser Strobe Control",
+        "LED Rotation",
+        "Laser rotation"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      229,
+      248,
+      305
+    ],
+    "weight": 5,
+    "power": 70,
+    "dmxConnector": "3-pin"
+  },
+  "source": "qlcplus"
+}

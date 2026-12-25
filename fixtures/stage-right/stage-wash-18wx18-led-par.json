@@ -1,0 +1,85 @@
+{
+  "name": "Stage Wash 18Wx18 LED PAR",
+  "brand": "Stage Right",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "10-Channel",
+      "channels": 10,
+      "channelNames": [
+        "Master Dimming",
+        "Flash/Strobe",
+        "Built-in Programs",
+        "Program Speed",
+        "Red Dimming",
+        "Green Dimming",
+        "Blue Dimming",
+        "White Dimming",
+        "Amber Dimming",
+        "Ultraviolet Dimming"
+      ]
+    },
+    {
+      "name": "6-Channel",
+      "channels": 6,
+      "channelNames": [
+        "Red Dimming",
+        "Green Dimming",
+        "Blue Dimming",
+        "White Dimming",
+        "Amber Dimming",
+        "Ultraviolet Dimming"
+      ]
+    },
+    {
+      "name": "11-Channel",
+      "channels": 11,
+      "channelNames": [
+        "Master Dimming",
+        "Flash/Strobe",
+        "Built-in Programs",
+        "Program Speed",
+        "Red Dimming",
+        "Green Dimming",
+        "Blue Dimming",
+        "White Dimming",
+        "Amber Dimming",
+        "Ultraviolet Dimming",
+        "Zoom"
+      ]
+    },
+    {
+      "name": "7-Channel",
+      "channels": 7,
+      "channelNames": [
+        "Red Dimming",
+        "Green Dimming",
+        "Blue Dimming",
+        "White Dimming",
+        "Amber Dimming",
+        "Ultraviolet Dimming",
+        "Zoom"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      216,
+      292,
+      304
+    ],
+    "weight": 3.4,
+    "power": 335,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        45,
+        45
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

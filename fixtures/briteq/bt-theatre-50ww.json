@@ -1,0 +1,60 @@
+{
+  "name": "BT-Theatre 50WW",
+  "brand": "Briteq",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "1CH 8b",
+      "channels": 1,
+      "channelNames": [
+        "Master dimmer"
+      ]
+    },
+    {
+      "name": "2CH 8b",
+      "channels": 2,
+      "channelNames": [
+        "Master dimmer",
+        "Strobe"
+      ]
+    },
+    {
+      "name": "2CH 16b",
+      "channels": 2,
+      "channelNames": [
+        "Master dimmer",
+        "Master dimmer fine"
+      ]
+    },
+    {
+      "name": "3CH 16b",
+      "channels": 3,
+      "channelNames": [
+        "Master dimmer",
+        "Master dimmer fine",
+        "Strobe"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      195,
+      173,
+      241
+    ],
+    "weight": 36,
+    "power": 50,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 3200
+    },
+    "lens": {
+      "degrees": [
+        10,
+        50
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

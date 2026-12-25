@@ -1,0 +1,151 @@
+{
+  "name": "MEGA HEX L PAR",
+  "brand": "Eliminator Lighting",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "6 Channel",
+      "channels": 6,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Lime",
+        "Amber",
+        "Ultra Violet"
+      ]
+    },
+    {
+      "name": "8 Channel",
+      "channels": 8,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Lime",
+        "Amber",
+        "Ultra Violet",
+        "Shutter, Strobe",
+        "Dimmer Intensity"
+      ]
+    },
+    {
+      "name": "9 Channel",
+      "channels": 9,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Lime",
+        "Amber",
+        "Ultra Violet",
+        "Shutter, Strobe",
+        "Dimmer Intensity",
+        "Dimmer fine"
+      ]
+    },
+    {
+      "name": "12 Channel",
+      "channels": 12,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Lime",
+        "Amber",
+        "Ultra Violet",
+        "Color Macros",
+        "Color Temperature",
+        "White color presets",
+        "Shutter, Strobe",
+        "Dimmer Intensity",
+        "Dimmer fine"
+      ]
+    },
+    {
+      "name": "14 Channel",
+      "channels": 14,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Lime",
+        "Amber",
+        "Ultra Violet",
+        "Shutter, Strobe",
+        "Dimmer Intensity",
+        "Dimmer fine",
+        "Auto Programs",
+        "Auto Programs Speed",
+        "Auto Programs Fade",
+        "Dim Mode",
+        "Dim Curves"
+      ]
+    },
+    {
+      "name": "15 Channel",
+      "channels": 15,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Lime",
+        "Amber",
+        "Ultra Violet",
+        "Color Macros",
+        "Color Temperature",
+        "White color presets",
+        "Shutter, Strobe",
+        "Dimmer Intensity",
+        "Dimmer fine",
+        "Auto Programs",
+        "Auto Programs Speed",
+        "Auto Programs Fade"
+      ]
+    },
+    {
+      "name": "17 Channel",
+      "channels": 17,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Lime",
+        "Amber",
+        "Ultra Violet",
+        "Color Macros",
+        "Color Temperature",
+        "White color presets",
+        "Shutter, Strobe",
+        "Dimmer Intensity",
+        "Dimmer fine",
+        "Auto Programs",
+        "Auto Programs Speed",
+        "Auto Programs Fade",
+        "Dim Mode",
+        "Dim Curves"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      260,
+      261,
+      110
+    ],
+    "weight": 1.87,
+    "power": 80,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "lumens": 1100
+    },
+    "lens": {
+      "degrees": [
+        17,
+        20
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

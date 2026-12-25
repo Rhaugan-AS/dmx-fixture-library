@@ -1,0 +1,101 @@
+{
+  "name": "CLB4 RGB Compact LED Bar 4",
+  "brand": "Stairville",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "2 Channel",
+      "channels": 2,
+      "channelNames": [
+        "AutoShow2",
+        "Speed and Mode Controller"
+      ]
+    },
+    {
+      "name": "3 Channel",
+      "channels": 3,
+      "channelNames": [
+        "Red 1234",
+        "Green 1234",
+        "Blue 1234"
+      ]
+    },
+    {
+      "name": "4 Channel",
+      "channels": 4,
+      "channelNames": [
+        "Red 1234",
+        "Green 1234",
+        "Blue 1234",
+        "Dimmer"
+      ]
+    },
+    {
+      "name": "7 Channel",
+      "channels": 7,
+      "channelNames": [
+        "Red 1234",
+        "Green 1234",
+        "Blue 1234",
+        "AutoShow7",
+        "Speed and Mode Controller",
+        "Strobe",
+        "Dimmer"
+      ]
+    },
+    {
+      "name": "8 Channel",
+      "channels": 8,
+      "channelNames": [
+        "Red 12",
+        "Green 12",
+        "Blue 12",
+        "Red 34",
+        "Green 34",
+        "Blue 34",
+        "Strobe",
+        "Dimmer"
+      ]
+    },
+    {
+      "name": "14 Channel",
+      "channels": 14,
+      "channelNames": [
+        "Red Spot 1",
+        "Green Spot 1",
+        "Blue Spot 1",
+        "Red Spot 2",
+        "Green Spot 2",
+        "Blue Spot 2",
+        "Red Spot 3",
+        "Green Spot 3",
+        "Blue Spot 3",
+        "Red Spot 4",
+        "Green Spot 4",
+        "Blue Spot 4",
+        "Strobe",
+        "Dimmer"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      682,
+      270,
+      60
+    ],
+    "weight": 5.4,
+    "power": 80,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        45,
+        45
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

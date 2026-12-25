@@ -1,0 +1,26 @@
+{
+  "name": "SwirlFan II",
+  "brand": "MagicFX",
+  "category": "Fan",
+  "modes": [
+    {
+      "name": "DMX",
+      "channels": 2,
+      "channelNames": [
+        "Safety",
+        "Effect density"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      604,
+      618,
+      550
+    ],
+    "weight": 19,
+    "power": 850,
+    "dmxConnector": "5-pin"
+  },
+  "source": "qlcplus"
+}

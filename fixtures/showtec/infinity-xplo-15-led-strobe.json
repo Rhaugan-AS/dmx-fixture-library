@@ -1,0 +1,101 @@
+{
+  "name": "Infinity XPLO-15 LED Strobe",
+  "brand": "Showtec",
+  "category": "Strobe",
+  "modes": [
+    {
+      "name": "1 channel",
+      "channels": 1,
+      "channelNames": [
+        "Strobe"
+      ]
+    },
+    {
+      "name": "3 channel",
+      "channels": 3,
+      "channelNames": [
+        "Dimmer intensity",
+        "Strobe duration",
+        "Strobe"
+      ]
+    },
+    {
+      "name": "4 channel",
+      "channels": 4,
+      "channelNames": [
+        "Dimmer intensity",
+        "Strobe duration",
+        "Strobe",
+        "Effects"
+      ]
+    },
+    {
+      "name": "6 channel",
+      "channels": 6,
+      "channelNames": [
+        "Dimmer intensity",
+        "16-bit dimmer intensity",
+        "Effects",
+        "Dimming curves",
+        "Strobe duration",
+        "Strobe"
+      ]
+    },
+    {
+      "name": "28 channel",
+      "channels": 28,
+      "channelNames": [
+        "Dimmer intensity",
+        "16-bit dimmer intensity",
+        "Effects",
+        "Dimming curves",
+        "Zone 1 - Dimmer intensity",
+        "Zone 1 - Strobe duration",
+        "Zone 1 - Strobe",
+        "Zone 2 - Dimmer intensity",
+        "Zone 2 - Strobe duration",
+        "Zone 2 - Strobe",
+        "Zone 3 - Dimmer intensity",
+        "Zone 3 - Strobe duration",
+        "Zone 3 - Strobe",
+        "Zone 4 - Dimmer intensity",
+        "Zone 4 - Strobe duration",
+        "Zone 4 - Strobe",
+        "Zone 5 - Dimmer intensity",
+        "Zone 5 - Strobe duration",
+        "Zone 5 - Strobe",
+        "Zone 6 - Dimmer intensity",
+        "Zone 6 - Strobe duration",
+        "Zone 6 - Strobe",
+        "Zone 7 - Dimmer intensity",
+        "Zone 7 - Strobe duration",
+        "Zone 7 - Strobe",
+        "Zone 8 - Dimmer intensity",
+        "Zone 8 - Strobe duration",
+        "Zone 8 - Strobe"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      319,
+      130,
+      255
+    ],
+    "weight": 5.4,
+    "power": 132,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 6500,
+      "lumens": 28000
+    },
+    "lens": {
+      "degrees": [
+        115,
+        115
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

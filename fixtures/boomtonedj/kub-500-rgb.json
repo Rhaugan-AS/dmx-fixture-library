@@ -1,0 +1,39 @@
+{
+  "name": "KUB 500 RGB",
+  "brand": "BoomToneDJ",
+  "category": "Laser",
+  "modes": [
+    {
+      "name": "12 Channel",
+      "channels": 12,
+      "channelNames": [
+        "Pattern controlling mode",
+        "Pattern selection A",
+        "Pattern selection B",
+        "Pattern rotation",
+        "Pattern left and right reverse rotation",
+        "Pattern up and down reverse rotation",
+        "Pattern left and right movement",
+        "Pattern up and down movement",
+        "Pattern size",
+        "Pattern gradual drawing",
+        "Pattern controlling",
+        "Color selection"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      193,
+      136,
+      215
+    ],
+    "weight": 2.5,
+    "power": 50,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "Laser"
+    }
+  },
+  "source": "qlcplus"
+}

@@ -1,0 +1,86 @@
+{
+  "name": "Thunder Wash 600 W",
+  "brand": "cameo",
+  "category": "Strobe",
+  "modes": [
+    {
+      "name": "1ch",
+      "channels": 1,
+      "channelNames": [
+        "Strobe"
+      ]
+    },
+    {
+      "name": "2ch",
+      "channels": 2,
+      "channelNames": [
+        "Dimmer",
+        "Strobe"
+      ]
+    },
+    {
+      "name": "3ch",
+      "channels": 3,
+      "channelNames": [
+        "Dimmer",
+        "Strobe",
+        "Flash Duration"
+      ]
+    },
+    {
+      "name": "5ch",
+      "channels": 5,
+      "channelNames": [
+        "Dimmer",
+        "Strobe",
+        "Programs",
+        "Program Speed",
+        "Sound Control"
+      ]
+    },
+    {
+      "name": "7ch",
+      "channels": 7,
+      "channelNames": [
+        "Dimmer",
+        "Strobe",
+        "Flash Duration",
+        "LED1 Dimmer",
+        "LED2 Dimmer",
+        "LED3 Dimmer",
+        "LED4 Dimmer"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      335,
+      182,
+      93
+    ],
+    "weight": 3.25,
+    "power": 130,
+    "dmxConnector": "3-pin",
+    "powerConnectors": [
+      "IEC C13 in"
+    ],
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        75,
+        75
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://adamhall.s3.amazonaws.com/media/MARKEN/CAMEO/CLTW600W/CLTW600W_Cameo_Bedienungsanleitung_EN_DE_FR_ES_PL_IT.pdf"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=bAnmeHVZfe0"
+    ]
+  },
+  "source": "ofl"
+}

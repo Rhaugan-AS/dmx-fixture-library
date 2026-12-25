@@ -1,0 +1,76 @@
+{
+  "name": "TMH XB-130",
+  "brand": "Eurolite",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "11ch",
+      "channels": 11,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Pan/Tilt Speed",
+        "Shutter / Strobe",
+        "Dimmer",
+        "Color Wheel",
+        "Gobo Wheel",
+        "Prism + Frost",
+        "Prism Rotation",
+        "Focus",
+        "Reset"
+      ]
+    },
+    {
+      "name": "14ch",
+      "channels": 14,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt Speed",
+        "Pan/Tilt Function",
+        "Shutter / Strobe",
+        "Dimmer",
+        "Color Wheel",
+        "Gobo Wheel",
+        "Prism + Frost",
+        "Prism Rotation",
+        "Focus",
+        "Reset"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      299,
+      435,
+      252
+    ],
+    "weight": 10,
+    "power": 170,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "Osram Sirius HRI 132W discharge lamp",
+      "colorTemperature": 4000
+    },
+    "lens": {
+      "degrees": [
+        1,
+        1
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://www.steinigke.de/download/51786810-Anleitung-114498-1.100-eurolite-tmh-xb-130-moving-head-beam-de_en.pdf"
+    ],
+    "productPage": [
+      "https://www.steinigke.de/en/mpn51786810-eurolite-tmh-xb-130-moving-head-beam.html"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=4KPILAbN-0M"
+    ]
+  },
+  "source": "ofl"
+}

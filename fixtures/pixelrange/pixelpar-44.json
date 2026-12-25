@@ -1,0 +1,132 @@
+{
+  "name": "PixelPar 44",
+  "brand": "PixelRANGE",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "DMX (res=3Ch)",
+      "channels": 3,
+      "channelNames": [
+        "Red + Amber",
+        "Green",
+        "Blue"
+      ]
+    },
+    {
+      "name": "4+E",
+      "channels": 11,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "C 1 Effect",
+        "C 1 Speed",
+        "C 1 Xfade",
+        "C 2 Effect",
+        "C 2 Speed",
+        "C 2 Xfade",
+        "Master Int"
+      ]
+    },
+    {
+      "name": "16bT (res=3Ch)",
+      "channels": 6,
+      "channelNames": [
+        "Red + Amber",
+        "Red + Amber (fine)",
+        "Green",
+        "Green (fine)",
+        "Blue",
+        "Blue (fine)"
+      ]
+    },
+    {
+      "name": "DMX (res=4Ch)",
+      "channels": 4,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Amber"
+      ]
+    },
+    {
+      "name": "DMX (res=4Ch) MAST",
+      "channels": 5,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "Master Int"
+      ]
+    },
+    {
+      "name": "DMX (res=3Ch) MAST",
+      "channels": 4,
+      "channelNames": [
+        "Red + Amber",
+        "Green",
+        "Blue",
+        "Master Int"
+      ]
+    },
+    {
+      "name": "16bT (res=3Ch) MAST",
+      "channels": 7,
+      "channelNames": [
+        "Red + Amber",
+        "Red + Amber (fine)",
+        "Green",
+        "Green (fine)",
+        "Blue",
+        "Blue (fine)",
+        "Master Int"
+      ]
+    },
+    {
+      "name": "16bT (res=4Ch)",
+      "channels": 8,
+      "channelNames": [
+        "Red",
+        "Red (fine)",
+        "Green",
+        "Green (fine)",
+        "Blue",
+        "Blue (fine)",
+        "Amber",
+        "Amber (fine)"
+      ]
+    },
+    {
+      "name": "16bT (res=4Ch) MAST",
+      "channels": 9,
+      "channelNames": [
+        "Red",
+        "Red (fine)",
+        "Green",
+        "Green (fine)",
+        "Blue",
+        "Blue (fine)",
+        "Amber",
+        "Amber (fine)",
+        "Master Int"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      275,
+      317,
+      181
+    ],
+    "weight": 6.8,
+    "power": 127,
+    "dmxConnector": "5-pin",
+    "bulb": {
+      "type": "LED"
+    }
+  },
+  "source": "qlcplus"
+}

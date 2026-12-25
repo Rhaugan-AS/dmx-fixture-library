@@ -1,0 +1,118 @@
+{
+  "name": "KL PAR FC",
+  "brand": "Elation",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "Dimmer 1CH",
+      "channels": 1,
+      "channelNames": [
+        "Dimmer"
+      ]
+    },
+    {
+      "name": "Dimmer Colour 6CH",
+      "channels": 6,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer Fine",
+        "Strobe",
+        "CTO",
+        "Colour Wheel",
+        "Control"
+      ]
+    },
+    {
+      "name": "Extended 18 CH",
+      "channels": 18,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer Fine",
+        "Strobe",
+        "Red",
+        "Red fine",
+        "Green",
+        "Green fine",
+        "Blue",
+        "Blue fine",
+        "Mint",
+        "Mint fine",
+        "Amber",
+        "Amber fine",
+        "CTO",
+        "Colour Wheel",
+        "Green Shift",
+        "Dim Modes",
+        "Control"
+      ]
+    },
+    {
+      "name": "Standard 11 CH",
+      "channels": 11,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer Fine",
+        "Strobe",
+        "Red",
+        "Green",
+        "Blue",
+        "Mint",
+        "Amber",
+        "CTO",
+        "Colour Wheel",
+        "Control"
+      ]
+    },
+    {
+      "name": "CMY Extended 14 CH",
+      "channels": 14,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer Fine",
+        "Strobe",
+        "Cyan",
+        "Cyan fine",
+        "Magenta",
+        "Magenta fine",
+        "Yellow",
+        "Yellow fine",
+        "CTO",
+        "Colour Wheel",
+        "Green Shift",
+        "Dim Modes",
+        "Control"
+      ]
+    },
+    {
+      "name": "CMY 9 CH",
+      "channels": 9,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer Fine",
+        "Strobe",
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "CTO",
+        "Colour Wheel",
+        "Control"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      304,
+      380,
+      354
+    ],
+    "weight": 7.25,
+    "power": 280,
+    "dmxConnector": "3-pin and 5-pin",
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 6500,
+      "lumens": 11000
+    }
+  },
+  "source": "qlcplus"
+}

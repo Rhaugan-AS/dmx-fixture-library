@@ -1,0 +1,98 @@
+{
+  "name": "E Spot III",
+  "brand": "Elation",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Basic",
+      "channels": 14,
+      "channelNames": [
+        "Pan Movement",
+        "Tilt Movement",
+        "Color Wheel",
+        "Rotating Gobo",
+        "Rotating Gobos Index Rotation",
+        "Frost, Trapezoid 3-Facet Rotating Prisms",
+        "Trapezoid 3-Facet Rotating Prism Index R",
+        "Focus",
+        "Shutter Strobe",
+        "Dimmer intensity",
+        "Dimming Mode",
+        "Iris",
+        "Pan/Tilt Speed",
+        "Special Functions"
+      ]
+    },
+    {
+      "name": "Standard",
+      "channels": 16,
+      "channelNames": [
+        "Pan Movement",
+        "Fine Control of PAN Movement",
+        "Tilt Movement",
+        "Fine Control of TILT Movement",
+        "Color Wheel",
+        "Rotating Gobo",
+        "Rotating Gobos Index Rotation",
+        "Frost, Trapezoid 3-Facet Rotating Prisms",
+        "Trapezoid 3-Facet Rotating Prism Index R",
+        "Focus",
+        "Shutter Strobe",
+        "Dimmer intensity",
+        "Dimming Mode",
+        "Iris",
+        "Pan/Tilt Speed",
+        "Special Functions"
+      ]
+    },
+    {
+      "name": "Extended",
+      "channels": 20,
+      "channelNames": [
+        "Pan Movement",
+        "Fine Control of PAN Movement",
+        "Tilt Movement",
+        "Fine Control of TILT Movement",
+        "Color Wheel",
+        "Color Wheel Fine Adjustment",
+        "Rotating Gobo",
+        "Rotating Gobos Index Rotation",
+        "Rotating Gobos Fine Index Rotation",
+        "Frost, Trapezoid 3-Facet Rotating Prisms",
+        "Trapezoid 3-Facet Rotating Prism Index R",
+        "Trapezoid 3-Facet Rotating Prism Fine In",
+        "Focus",
+        "Shutter Strobe",
+        "Dimmer intensity",
+        "Dimmer Intensity Fine",
+        "Dimming Mode",
+        "Iris",
+        "Pan/Tilt Speed",
+        "Special Functions"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      245,
+      437,
+      300
+    ],
+    "weight": 10.4,
+    "power": 180,
+    "dmxConnector": "3-pin and 5-pin",
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 7000
+    },
+    "lens": {
+      "degrees": [
+        19,
+        19
+      ]
+    },
+    "panMax": 630,
+    "tiltMax": 270
+  },
+  "source": "qlcplus"
+}

@@ -1,0 +1,61 @@
+{
+  "name": "RUSH Par 1 RGBW",
+  "brand": "Martin",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "4-Channel",
+      "channels": 4,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White"
+      ]
+    },
+    {
+      "name": "5-Channel",
+      "channels": 5,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Dimmer"
+      ]
+    },
+    {
+      "name": "7-Channel",
+      "channels": 7,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Colour Presets",
+        "Dimmer",
+        "Strobe"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      260,
+      195,
+      293
+    ],
+    "weight": 6,
+    "power": 78,
+    "dmxConnector": "5-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        20,
+        20
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

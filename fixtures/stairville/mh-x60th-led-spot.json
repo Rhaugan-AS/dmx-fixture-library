@@ -1,0 +1,58 @@
+{
+  "name": "MH-X60th LED Spot",
+  "brand": "Stairville",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "14 ch mode",
+      "channels": 14,
+      "channelNames": [
+        "Rotation",
+        "Inclination",
+        "Fine Adjustment Rotation",
+        "Fine Adjustment Inclination",
+        "Response Speed",
+        "Colour Wheel",
+        "Shutter",
+        "Electronic Dimmer",
+        "Gobo Wheel",
+        "Gobo Rotation",
+        "Special Functions",
+        "Built in Programs",
+        "Prism",
+        "Sharpness"
+      ]
+    },
+    {
+      "name": "8 ch mode",
+      "channels": 8,
+      "channelNames": [
+        "Rotation",
+        "Inclination",
+        "Colour Wheel",
+        "Shutter",
+        "Gobo Wheel",
+        "Gobo Rotation",
+        "Prism",
+        "Sharpness"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      325,
+      435,
+      290
+    ],
+    "weight": 10.4,
+    "power": 170,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "lumens": 1019
+    },
+    "panMax": 540,
+    "tiltMax": 270
+  },
+  "source": "qlcplus"
+}

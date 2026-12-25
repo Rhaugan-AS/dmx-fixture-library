@@ -1,0 +1,74 @@
+{
+  "name": "NanoSpot 300",
+  "brand": "cameo",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "5 Channel",
+      "channels": 5,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Pan/Tilt speed",
+        "Colour",
+        "Dimmer"
+      ]
+    },
+    {
+      "name": "9 Channel",
+      "channels": 9,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Pan fine",
+        "Tilt fine",
+        "Pan/Tilt speed",
+        "Colour",
+        "Gobo",
+        "Dimmer",
+        "Strobe"
+      ]
+    },
+    {
+      "name": "11 Channel",
+      "channels": 11,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Pan fine",
+        "Tilt fine",
+        "Pan/Tilt speed",
+        "Colour",
+        "Gobo",
+        "Dimmer",
+        "Strobe",
+        "Sound Auto Mode",
+        "Speed/Sensitivity"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      165,
+      280,
+      155
+    ],
+    "weight": 3,
+    "power": 100,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 6500,
+      "lumens": 650
+    },
+    "lens": {
+      "degrees": [
+        13,
+        13
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 230
+  },
+  "source": "qlcplus"
+}

@@ -1,0 +1,70 @@
+{
+  "name": "SonicPulse MH Wash 1208",
+  "brand": "Stairville",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "10 channel",
+      "channels": 10,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Pan/Tilt Speed",
+        "Dimmer",
+        "Strobe",
+        "Red (All LEDS)",
+        "Green (All LEDS)",
+        "Blue (All LEDS)",
+        "White (All LEDs)",
+        "Special functions (hold for at least 5 s"
+      ]
+    },
+    {
+      "name": "19 channel",
+      "channels": 19,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt Speed",
+        "Dimmer",
+        "Strobe",
+        "Colour settings",
+        "Colour change",
+        "Colour effect",
+        "Red (LED 1)",
+        "Green (LED 1)",
+        "Blue (LED 1)",
+        "White (LED 1)",
+        "Red (LED 2)",
+        "Green (LED 2)",
+        "Blue (LED 2)",
+        "White (LED 2)",
+        "Special functions (hold for at least 5 s"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      198,
+      271,
+      159
+    ],
+    "weight": 3.3,
+    "power": 82,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        9,
+        9
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 220
+  },
+  "source": "qlcplus"
+}

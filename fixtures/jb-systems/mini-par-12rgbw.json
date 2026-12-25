@@ -1,0 +1,49 @@
+{
+  "name": "MINI-PAR 12RGBW",
+  "brand": "JB Systems",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "4 Channel",
+      "channels": 4,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White"
+      ]
+    },
+    {
+      "name": "6 Channel",
+      "channels": 6,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Master Dimmer",
+        "Effect"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      150,
+      160,
+      90
+    ],
+    "weight": 0.4,
+    "power": 10,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        25,
+        25
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

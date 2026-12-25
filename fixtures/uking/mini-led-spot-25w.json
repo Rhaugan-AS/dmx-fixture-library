@@ -1,0 +1,50 @@
+{
+  "name": "Mini LED Spot 25W",
+  "brand": "U`King",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "10ch",
+      "channels": 10,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt Speed",
+        "Dimmer",
+        "Strobe",
+        "Color Macros",
+        "Gobo Wheel",
+        "Auto Programs"
+      ]
+    },
+    {
+      "name": "7ch",
+      "channels": 7,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Dimmer",
+        "Strobe",
+        "Color Macros",
+        "Gobo Wheel",
+        "Auto Programs"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      178,
+      250,
+      178
+    ],
+    "weight": 2.8,
+    "power": 25,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "10W RGBW LED"
+    }
+  },
+  "source": "ofl"
+}

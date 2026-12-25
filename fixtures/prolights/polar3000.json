@@ -1,0 +1,88 @@
+{
+  "name": "POLAR3000",
+  "brand": "Prolights",
+  "category": "Strobe",
+  "modes": [
+    {
+      "name": "3ch",
+      "channels": 3,
+      "channelNames": [
+        "Dimmer Master",
+        "Strobe",
+        "Dimmer Mode"
+      ]
+    },
+    {
+      "name": "6ch",
+      "channels": 6,
+      "channelNames": [
+        "Dimmer 1",
+        "Dimmer 2",
+        "Dimmer 3",
+        "Dimmer 4",
+        "Dimmer 5",
+        "Dimmer 6"
+      ]
+    },
+    {
+      "name": "5ch",
+      "channels": 5,
+      "channelNames": [
+        "Dimmer Master",
+        "Strobe",
+        "Auto Programs",
+        "Auto Speed",
+        "Dimmer Mode"
+      ]
+    },
+    {
+      "name": "11ch",
+      "channels": 11,
+      "channelNames": [
+        "Dimmer 1",
+        "Dimmer 2",
+        "Dimmer 3",
+        "Dimmer 4",
+        "Dimmer 5",
+        "Dimmer 6",
+        "Auto Programs",
+        "Auto Speed",
+        "Dimmer Master",
+        "Strobe",
+        "Dimmer Mode"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      455,
+      221,
+      80
+    ],
+    "weight": 4.5,
+    "power": 462,
+    "dmxConnector": "3-pin and 5-pin",
+    "powerConnectors": [
+      "powerCON in/out"
+    ],
+    "bulb": {
+      "type": "882x0.5W SMD LEDs",
+      "colorTemperature": 6500
+    },
+    "lens": {
+      "degrees": [
+        120,
+        120
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://www.musiclights.it/download.php?id=2545"
+    ],
+    "productPage": [
+      "https://www.musiclights.it/product/POLAR3000?lang=EN"
+    ]
+  },
+  "source": "ofl"
+}

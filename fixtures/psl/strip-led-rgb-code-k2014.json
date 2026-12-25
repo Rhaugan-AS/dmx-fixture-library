@@ -1,0 +1,71 @@
+{
+  "name": "Strip Led RGB code K2014",
+  "brand": "PSL",
+  "category": "Pixel Bar",
+  "modes": [
+    {
+      "name": "5Ch F Mode",
+      "channels": 5,
+      "channelNames": [
+        "Strobe/Chaser",
+        "Main Dimmer",
+        "Red",
+        "Green",
+        "Blue"
+      ]
+    },
+    {
+      "name": "8Ch P Mode (2 Section)",
+      "channels": 8,
+      "channelNames": [
+        "Strobe/Chaser",
+        "Main Dimmer",
+        "Red 1st Half Bar",
+        "Green 1st Half Bar",
+        "Blue 1st Half Bar",
+        "Red 2nd Half Bar",
+        "Green 2nd Half Bar",
+        "Blue 2nd Half Bar"
+      ]
+    },
+    {
+      "name": "14Ch A Mode (4 Section)",
+      "channels": 14,
+      "channelNames": [
+        "Strobe/Chaser",
+        "Main Dimmer",
+        "Red 1st Segment",
+        "Green 1st Segment",
+        "Blue 1st Segment",
+        "Red 2nd Segment",
+        "Green 2nd Segment",
+        "Blue 2nd Segment",
+        "Red 3rd Segment",
+        "Green 3rd Segment",
+        "Blue 3rd Segment",
+        "Red 4th Segment",
+        "Green 4th Segment",
+        "Blue 4th Segment"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      1080,
+      120,
+      115
+    ],
+    "weight": 4,
+    "power": 50,
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        30,
+        30
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

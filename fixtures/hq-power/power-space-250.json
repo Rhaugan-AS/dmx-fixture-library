@@ -1,0 +1,35 @@
+{
+  "name": "Power Space 250",
+  "brand": "HQ Power",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Main mode",
+      "channels": 6,
+      "channelNames": [
+        "Colour",
+        "Gobo",
+        "Strobe",
+        "Pan",
+        "Tilt",
+        "Intensity"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      270,
+      160,
+      500
+    ],
+    "weight": 9,
+    "power": 250,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "MSD 250W"
+    },
+    "panMax": 175,
+    "tiltMax": 80
+  },
+  "source": "qlcplus"
+}

@@ -1,0 +1,105 @@
+{
+  "name": "Auro Spot 300",
+  "brand": "cameo",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "5ch",
+      "channels": 5,
+      "channelNames": [
+        "Dimmer",
+        "Strobe",
+        "Auto Programs",
+        "Auto Program Speed",
+        "Reset"
+      ]
+    },
+    {
+      "name": "15ch",
+      "channels": 15,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Dimmer",
+        "Strobe Functions",
+        "Color Wheel",
+        "Gobo Wheel 1",
+        "Gobo 1 Rotation",
+        "Gobo 1 Shake",
+        "Gobo Wheel 2",
+        "Gobo 2 Shake",
+        "Prism",
+        "Focus",
+        "Reset"
+      ]
+    },
+    {
+      "name": "24ch",
+      "channels": 24,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Dimmer",
+        "Dimmer fine",
+        "Strobe Functions",
+        "Color Wheel",
+        "Gobo Wheel 1",
+        "Gobo 1 Rotation",
+        "Gobo 1 Shake",
+        "Gobo Wheel 2",
+        "Gobo 2 Shake",
+        "Prism",
+        "Focus",
+        "Focus fine",
+        "Auto Programs",
+        "Auto Program Speed",
+        "Pan/Tilt Macro",
+        "Pan/Tilt Macro Speed",
+        "Dimmer Curve",
+        "Pan/Tilt Speed",
+        "Device Settings",
+        "Reset"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      285,
+      485,
+      180
+    ],
+    "weight": 8.75,
+    "power": 320,
+    "dmxConnector": "3-pin and 5-pin",
+    "powerConnectors": [
+      "powerCON in/out"
+    ],
+    "bulb": {
+      "type": "180W white LED",
+      "colorTemperature": 9300,
+      "lumens": 4371
+    },
+    "lens": {
+      "degrees": [
+        12,
+        12
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://www.adamhall.com/shop/us-en/downloads/file/id/-354715156"
+    ],
+    "productPage": [
+      "https://www.adamhall.com/shop/us-en/archiv/2074/auro-spot-300?c=5621"
+    ]
+  },
+  "images": [
+    "https://cdn.adamhall.com/media/1200x1200/article/productbrand_cameo/CLAS300/CLAS300_1.jpg"
+  ],
+  "source": "ofl"
+}

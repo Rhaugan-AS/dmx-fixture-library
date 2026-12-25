@@ -1,0 +1,173 @@
+{
+  "name": "Gesture Beam/Wash 102",
+  "brand": "MARQ",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "22 channel (Beam)",
+      "channels": 22,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt Speed",
+        "Pan Continuous Rotation",
+        "Tilt Continuous Rotation",
+        "Master Dimmer",
+        "Shutter A&B",
+        "A Red Dimmer",
+        "A Green Dimmer",
+        "A Blue Dimmer",
+        "A White Dimmer",
+        "B Red Dimmer",
+        "B Green Dimmer 1",
+        "B Blue Dimmer",
+        "B White Dimmer",
+        "Color Presets- Overrides Ch. 10–17",
+        "Color Programs",
+        "Program Speed / Microphone Sensitivity",
+        "Macro Functions",
+        "Control Functions"
+      ]
+    },
+    {
+      "name": "22 channel (Wash)",
+      "channels": 22,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt Speed",
+        "Pan Continuous Rotation",
+        "Tilt Continuous Rotation",
+        "Master Dimmer",
+        "Shutter A&B",
+        "A Red Dimmer",
+        "A Green Dimmer",
+        "A Blue Dimmer",
+        "A White Dimmer",
+        "B Red Dimmer",
+        "B Green Dimmer 1",
+        "B Blue Dimmer",
+        "B White Dimmer",
+        "Color Presets- Overrides Ch. 10–17",
+        "Color Programs",
+        "Program Speed / Microphone Sensitivity",
+        "Macro Functions",
+        "Control Functions"
+      ]
+    },
+    {
+      "name": "15 channel (Beam)",
+      "channels": 15,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Pan Continuous Rotation",
+        "Tilt Continuous Rotation",
+        "A Master Dimmer",
+        "B Master Dimmer",
+        "Shutter A&B",
+        "Red Dimmer A&B",
+        "Green Dimmer A&B",
+        "Blue Dimmer A&B",
+        "White Dimmer A&B",
+        "Color Presets- Overrides Ch. 10–17",
+        "Color Programs",
+        "Program Speed / Microphone Sensitivity",
+        "Macro Functions"
+      ]
+    },
+    {
+      "name": "15 channel (Wash)",
+      "channels": 15,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Pan Continuous Rotation",
+        "Tilt Continuous Rotation",
+        "A Master Dimmer",
+        "B Master Dimmer",
+        "Shutter A&B",
+        "Red Dimmer A&B",
+        "Green Dimmer A&B",
+        "Blue Dimmer A&B",
+        "White Dimmer A&B",
+        "Color Presets- Overrides Ch. 10–17",
+        "Color Programs",
+        "Program Speed / Microphone Sensitivity",
+        "Macro Functions"
+      ]
+    },
+    {
+      "name": "7 channel (Beam)",
+      "channels": 7,
+      "channelNames": [
+        "A Master Dimmer",
+        "B Master Dimmer",
+        "Shutter A&B",
+        "Color Presets- Overrides Ch. 10–17",
+        "Color Programs",
+        "Program Speed / Microphone Sensitivity",
+        "Macro Functions"
+      ]
+    },
+    {
+      "name": "7 channel (Wash)",
+      "channels": 7,
+      "channelNames": [
+        "A Master Dimmer",
+        "B Master Dimmer",
+        "Shutter A&B",
+        "Color Presets- Overrides Ch. 10–17",
+        "Color Programs",
+        "Program Speed / Microphone Sensitivity",
+        "Macro Functions"
+      ]
+    },
+    {
+      "name": "3 channel (Beam)",
+      "channels": 3,
+      "channelNames": [
+        "Master Dimmer",
+        "Color Presets- Overrides Ch. 10–17",
+        "Macro Functions"
+      ]
+    },
+    {
+      "name": "3 channel (Wash)",
+      "channels": 3,
+      "channelNames": [
+        "Master Dimmer",
+        "Color Presets- Overrides Ch. 10–17",
+        "Macro Functions"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      190,
+      150,
+      230
+    ],
+    "weight": 2.4,
+    "power": 40,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 6500,
+      "lumens": 24400
+    },
+    "lens": {
+      "degrees": [
+        3.4,
+        3.4
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 270
+  },
+  "source": "qlcplus"
+}

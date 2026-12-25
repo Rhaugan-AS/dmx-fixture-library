@@ -1,0 +1,50 @@
+{
+  "name": "XP250",
+  "brand": "Prolights",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "XP250 Scanner",
+      "channels": 13,
+      "channelNames": [
+        "Dimmer",
+        "Shutter",
+        "Colours",
+        "Gobo",
+        "Gobo Rotation",
+        "Prism",
+        "Focus",
+        "Pan",
+        "Tilt",
+        "Pan Fine",
+        "Tilt Fine",
+        "Reset",
+        "Lamp Switch"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      400,
+      540,
+      380
+    ],
+    "weight": 30,
+    "power": 480,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "MSD 250W",
+      "colorTemperature": 5500
+    },
+    "lens": {
+      "name": "PC",
+      "degrees": [
+        17,
+        35
+      ]
+    },
+    "panMax": 570,
+    "tiltMax": 270
+  },
+  "source": "qlcplus"
+}

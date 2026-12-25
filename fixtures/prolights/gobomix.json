@@ -1,0 +1,31 @@
+{
+  "name": "GoboMix",
+  "brand": "Prolights",
+  "category": "Flower",
+  "modes": [
+    {
+      "name": "3-Channel",
+      "channels": 3,
+      "channelNames": [
+        "Dimmer",
+        "Strobe",
+        "Gobo Rotating"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      236,
+      108,
+      205
+    ],
+    "weight": 2.5,
+    "power": 30,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "lumens": 1200
+    }
+  },
+  "source": "qlcplus"
+}

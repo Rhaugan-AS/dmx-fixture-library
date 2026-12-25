@@ -1,0 +1,67 @@
+{
+  "name": "LED TMH-9",
+  "brand": "Eurolite",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "4ch",
+      "channels": 4,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Color macros",
+        "Shutter"
+      ]
+    },
+    {
+      "name": "12ch",
+      "channels": 12,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Pan / Tilt Speed",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Color macros",
+        "Shutter",
+        "Dimmer Intensity",
+        "Pan fine",
+        "Tilt fine"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      175,
+      245,
+      175
+    ],
+    "weight": 3,
+    "power": 50,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "7x 8W QCL LED"
+    },
+    "lens": {
+      "degrees": [
+        18,
+        18
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://www.steinigke.de/download/51785964-Anleitung-96748-1.1000-eurolite-led-tmh-9-moving-head-wash-de_en.pdf"
+    ],
+    "productPage": [
+      "https://www.steinigke.de/en/mpn51785964-eurolite-led-tmh-9-moving-head-wash.html"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=-QyjBCmLol0",
+      "https://www.youtube.com/watch?v=qofMKVKaikc"
+    ]
+  },
+  "source": "ofl"
+}

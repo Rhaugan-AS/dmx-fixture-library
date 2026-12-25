@@ -1,0 +1,55 @@
+{
+  "name": "Mini Gobo Moving Head",
+  "brand": "Lixada",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "11 Channel",
+      "channels": 11,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Color Control",
+        "Gobo Selection",
+        "Lamp Control",
+        "Master dimmer fine",
+        "Pan/Tilt speed",
+        "Function Controls",
+        "Effects"
+      ]
+    },
+    {
+      "name": "9 Channel",
+      "channels": 9,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Color Control",
+        "Gobo Selection",
+        "Lamp Control",
+        "Master dimmer fine",
+        "Pan/Tilt speed",
+        "Function Controls",
+        "Effects"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      210,
+      260,
+      280
+    ],
+    "weight": 3.4,
+    "power": 25,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "panMax": 540,
+    "tiltMax": 180
+  },
+  "source": "qlcplus"
+}

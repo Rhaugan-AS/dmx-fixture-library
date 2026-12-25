@@ -1,0 +1,102 @@
+{
+  "name": "WiFly EXR HEX5 IP",
+  "brand": "American DJ",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "6 Channel",
+      "channels": 6,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber",
+        "UV"
+      ]
+    },
+    {
+      "name": "7 Channel",
+      "channels": 7,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber",
+        "UV",
+        "Master Dimmer"
+      ]
+    },
+    {
+      "name": "8 Channel",
+      "channels": 8,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber",
+        "UV",
+        "Master Dimmer",
+        "Strobing"
+      ]
+    },
+    {
+      "name": "11 Channel",
+      "channels": 11,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber",
+        "UV",
+        "Master Dimmer",
+        "Strobing",
+        "Program Selection Mode",
+        "Color Macros/Programs/Auto Run",
+        "Program & Auto Run Speed"
+      ]
+    },
+    {
+      "name": "12 Channel",
+      "channels": 12,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber",
+        "UV",
+        "Master Dimmer",
+        "Strobing",
+        "Program Selection Mode",
+        "Color Macros/Programs/Auto Run",
+        "Program & Auto Run Speed",
+        "Dimmer Curves"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      280,
+      194,
+      310
+    ],
+    "weight": 5.4,
+    "power": 56,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "lumens": 1600
+    },
+    "lens": {
+      "degrees": [
+        40,
+        40
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

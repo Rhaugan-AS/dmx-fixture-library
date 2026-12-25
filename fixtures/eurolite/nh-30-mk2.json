@@ -1,0 +1,25 @@
+{
+  "name": "NH-30 MK2",
+  "brand": "Eurolite",
+  "category": "Hazer",
+  "modes": [
+    {
+      "name": "1 Channel",
+      "channels": 1,
+      "channelNames": [
+        "Fog Output"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      200,
+      230,
+      370
+    ],
+    "weight": 3.8,
+    "power": 720,
+    "dmxConnector": "3-pin"
+  },
+  "source": "qlcplus"
+}

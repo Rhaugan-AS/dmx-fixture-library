@@ -1,0 +1,42 @@
+{
+  "name": "LED KLS-401",
+  "brand": "Eurolite",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "DMX protocol",
+      "channels": 15,
+      "channelNames": [
+        "Preset programs, automatic mode, sound c",
+        "Master control",
+        "Strobe control",
+        "Spot 1: Brightness red or running speed",
+        "Spot 1: Brightness green or fade time",
+        "Spot 1: Brightness blue",
+        "Spot 2: Brightness red",
+        "Spot 2: Brightness green",
+        "Spot 2: Brightness blue",
+        "Spot 3: Brightness red",
+        "Spot 3: Brightness green",
+        "Spot 3: Brightness blue",
+        "Spot 4: Brightness red",
+        "Spot 4: Brightness green",
+        "Spot 4: Brightness blue"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      1200,
+      310,
+      55
+    ],
+    "weight": 8.5,
+    "power": 100,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    }
+  },
+  "source": "qlcplus"
+}

@@ -1,0 +1,47 @@
+{
+  "name": "XP575 Spot",
+  "brand": "Prolights",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "XP575-Spot",
+      "channels": 14,
+      "channelNames": [
+        "Dimmer",
+        "Shutter",
+        "Colour 1",
+        "Colour 2",
+        "Fixed Gobo",
+        "Gobo",
+        "Gobo Rotation",
+        "Prism",
+        "Iris",
+        "Focus",
+        "Pan",
+        "Tilt",
+        "Reset",
+        "Lamp Switch"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      400,
+      540,
+      380
+    ],
+    "weight": 28.5,
+    "power": 800,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "HTI 575W",
+      "colorTemperature": 5600
+    },
+    "lens": {
+      "name": "PC"
+    },
+    "panMax": 570,
+    "tiltMax": 270
+  },
+  "source": "qlcplus"
+}

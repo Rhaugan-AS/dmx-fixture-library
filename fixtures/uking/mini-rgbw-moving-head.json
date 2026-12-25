@@ -1,0 +1,66 @@
+{
+  "name": "Mini RGBW Moving Head",
+  "brand": "U`King",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "14 Channel",
+      "channels": 14,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "XY Speed",
+        "Shutter",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Colour",
+        "Colour Jumping Speed",
+        "Mode",
+        "Reset"
+      ]
+    },
+    {
+      "name": "9 Channel",
+      "channels": 9,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Shutter",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "XY Speed",
+        "Reset"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      180,
+      240,
+      180
+    ],
+    "weight": 0.45,
+    "power": 70,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "lumens": 4000
+    },
+    "lens": {
+      "name": "PC",
+      "degrees": [
+        15,
+        15
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 180
+  },
+  "source": "qlcplus"
+}

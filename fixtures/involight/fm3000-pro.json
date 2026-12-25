@@ -1,0 +1,25 @@
+{
+  "name": "FM3000 PRO",
+  "brand": "Involight",
+  "category": "Smoke",
+  "modes": [
+    {
+      "name": "Normal",
+      "channels": 1,
+      "channelNames": [
+        "Smoke"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      730,
+      330,
+      200
+    ],
+    "weight": 18,
+    "power": 3000,
+    "dmxConnector": "3-pin"
+  },
+  "source": "qlcplus"
+}

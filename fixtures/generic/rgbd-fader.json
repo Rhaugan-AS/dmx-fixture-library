@@ -1,0 +1,73 @@
+{
+  "name": "RGBD Fader",
+  "brand": "Generic",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "8bit",
+      "channels": 4,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Dimmer"
+      ]
+    },
+    {
+      "name": "16bit-dimmer",
+      "channels": 5,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Dimmer",
+        "Dimmer fine"
+      ]
+    },
+    {
+      "name": "16bit",
+      "channels": 8,
+      "channelNames": [
+        "Red",
+        "Red fine",
+        "Green",
+        "Green fine",
+        "Blue",
+        "Blue fine",
+        "Dimmer",
+        "Dimmer fine"
+      ]
+    },
+    {
+      "name": "24bit-dimmer",
+      "channels": 6,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Dimmer",
+        "Dimmer fine",
+        "Dimmer fine^2"
+      ]
+    },
+    {
+      "name": "24bit",
+      "channels": 12,
+      "channelNames": [
+        "Red",
+        "Red fine",
+        "Red fine^2",
+        "Green",
+        "Green fine",
+        "Green fine^2",
+        "Blue",
+        "Blue fine",
+        "Blue fine^2",
+        "Dimmer",
+        "Dimmer fine",
+        "Dimmer fine^2"
+      ]
+    }
+  ],
+  "source": "ofl"
+}

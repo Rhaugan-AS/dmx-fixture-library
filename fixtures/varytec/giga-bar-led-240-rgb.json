@@ -1,0 +1,85 @@
+{
+  "name": "Giga Bar LED 240 RGB",
+  "brand": "Varytec",
+  "category": "Pixel Bar",
+  "modes": [
+    {
+      "name": "2 Channel",
+      "channels": 2,
+      "channelNames": [
+        "Automatic Modes",
+        "Options Ch1"
+      ]
+    },
+    {
+      "name": "3 Channel",
+      "channels": 3,
+      "channelNames": [
+        "Red [all]",
+        "Green [all]",
+        "Blue [all]"
+      ]
+    },
+    {
+      "name": "5 Channel",
+      "channels": 5,
+      "channelNames": [
+        "Red [all]",
+        "Green [all]",
+        "Blue [all]",
+        "Master dimmer",
+        "Strobe"
+      ]
+    },
+    {
+      "name": "24 Channel",
+      "channels": 24,
+      "channelNames": [
+        "Red [1]",
+        "Green [1]",
+        "Blue [1]",
+        "Red [2]",
+        "Green [2]",
+        "Blue [2]",
+        "Red [3]",
+        "Green [3]",
+        "Blue [3]",
+        "Red [4]",
+        "Green [4]",
+        "Blue [4]",
+        "Red [5]",
+        "Green [5]",
+        "Blue [5]",
+        "Red [6]",
+        "Green [6]",
+        "Blue [6]",
+        "Red [7]",
+        "Green [7]",
+        "Blue [7]",
+        "Red [8]",
+        "Green [8]",
+        "Blue [8]"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      1084,
+      88,
+      65
+    ],
+    "weight": 2.6,
+    "power": 25,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        30,
+        30
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

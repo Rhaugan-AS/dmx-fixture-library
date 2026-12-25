@@ -1,0 +1,298 @@
+{
+  "name": "Spectral ZP-5",
+  "brand": "Showtec",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "35 Channels (FULL) (Special Strobe)",
+      "channels": 35,
+      "channelNames": [
+        "Dimmer Intensity",
+        "Fine Dimmer",
+        "Pixel 1 Red",
+        "Pixel 1 Red Fine",
+        "Pixel 1 Green",
+        "Pixel 1 Green Fine",
+        "Pixel 1 Blue",
+        "Pixel 1 Blue Fine",
+        "Pixel 1 White",
+        "Pixel 1 White Fine",
+        "Pixel 2 Red",
+        "Pixel 2 Red Fine",
+        "Pixel 2 Green",
+        "Pixel 2 Green Fine",
+        "Pixel 2 Blue",
+        "Pixel 2 Blue Fine",
+        "Pixel 2 White",
+        "Pixel 2 White Fine",
+        "Pixel 3 Red",
+        "Pixel 3 Red Fine",
+        "Pixel 3 Green",
+        "Pixel 3 Green Fine",
+        "Pixel 3 Blue",
+        "Pixel 3 Blue Fine",
+        "Pixel 3 White",
+        "Pixel 3 White Fine",
+        "Colour Macros",
+        "Colour Macros 2",
+        "Special Strobe",
+        "Built-in programs/Custom programs",
+        "Auto speed",
+        "Dimmer speed",
+        "Pixel selection",
+        "Zoom",
+        "Zoom reset"
+      ]
+    },
+    {
+      "name": "14 Channels (TOUR) (Classic Strobe)",
+      "channels": 14,
+      "channelNames": [
+        "Dimmer Intensity",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Colour Macros",
+        "Colour Macros 2",
+        "Classic Strobe",
+        "Built-in programs/Custom programs",
+        "Auto speed",
+        "Dimmer speed",
+        "Pixel selection",
+        "Zoom",
+        "Zoom reset"
+      ]
+    },
+    {
+      "name": "14 Channels (TOUR) (Special Strobe)",
+      "channels": 14,
+      "channelNames": [
+        "Dimmer Intensity",
+        "Colour Macros",
+        "Colour Macros 2",
+        "Built-in programs/Custom programs",
+        "Auto speed",
+        "Dimmer speed",
+        "Pixel selection",
+        "Special Strobe",
+        "Zoom",
+        "Zoom reset",
+        "Red",
+        "Green",
+        "Blue",
+        "White"
+      ]
+    },
+    {
+      "name": "35 Channels (FULL) (Classic Strobe)",
+      "channels": 35,
+      "channelNames": [
+        "Dimmer Intensity",
+        "Fine Dimmer",
+        "Pixel 1 Red",
+        "Pixel 1 Red Fine",
+        "Pixel 1 Green",
+        "Pixel 1 Green Fine",
+        "Pixel 1 Blue",
+        "Pixel 1 Blue Fine",
+        "Pixel 1 White",
+        "Pixel 1 White Fine",
+        "Pixel 2 Red",
+        "Pixel 2 Red Fine",
+        "Pixel 2 Green",
+        "Pixel 2 Green Fine",
+        "Pixel 2 Blue",
+        "Pixel 2 Blue Fine",
+        "Pixel 2 White",
+        "Pixel 2 White Fine",
+        "Pixel 3 Red",
+        "Pixel 3 Red Fine",
+        "Pixel 3 Green",
+        "Pixel 3 Green Fine",
+        "Pixel 3 Blue",
+        "Pixel 3 Blue Fine",
+        "Pixel 3 White",
+        "Pixel 3 White Fine",
+        "Colour Macros",
+        "Colour Macros 2",
+        "Classic Strobe",
+        "Built-in programs/Custom programs",
+        "Auto speed",
+        "Dimmer speed",
+        "Pixel selection",
+        "Zoom",
+        "Zoom reset"
+      ]
+    },
+    {
+      "name": "5 Channels (ARC.2)",
+      "channels": 5,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Colour Macros"
+      ]
+    },
+    {
+      "name": "6 Channels (AR2.D)",
+      "channels": 6,
+      "channelNames": [
+        "Dimmer Intensity",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Colour Macros"
+      ]
+    },
+    {
+      "name": "7 Channels (AR2.S)",
+      "channels": 7,
+      "channelNames": [
+        "Dimmer Intensity",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Colour Macros",
+        "Classic Strobe"
+      ]
+    },
+    {
+      "name": "4 Channels (HSV)",
+      "channels": 4,
+      "channelNames": [
+        "Dimmer Intensity",
+        "Hue (colour variations)",
+        "Colour Saturation",
+        "Colour Macros"
+      ]
+    },
+    {
+      "name": "19 Channels (TR16) (Classic Strobe)",
+      "channels": 16,
+      "channelNames": [
+        "Dimmer Intensity",
+        "Fine Dimmer",
+        "Red",
+        "Red Fine",
+        "Green",
+        "Green Fine",
+        "Blue",
+        "Blue Fine",
+        "White",
+        "White Fine",
+        "Colour Macros",
+        "Colour Macros 2",
+        "Classic Strobe",
+        "Built-in programs/Custom programs",
+        "Auto speed",
+        "Dimmer speed"
+      ]
+    },
+    {
+      "name": "19 Channels (TR16) (Special Strobe)",
+      "channels": 16,
+      "channelNames": [
+        "Dimmer Intensity",
+        "Fine Dimmer",
+        "Colour Macros",
+        "Colour Macros 2",
+        "Built-in programs/Custom programs",
+        "Auto speed",
+        "Dimmer speed",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Special Strobe",
+        "Red Fine",
+        "Green Fine",
+        "Blue Fine",
+        "White Fine"
+      ]
+    },
+    {
+      "name": "8 Channels (AR2.Z)",
+      "channels": 8,
+      "channelNames": [
+        "Dimmer Intensity",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Colour Macros",
+        "Classic Strobe",
+        "Zoom reset"
+      ]
+    },
+    {
+      "name": "13 Channels (PIX1)",
+      "channels": 13,
+      "channelNames": [
+        "Dimmer Intensity",
+        "Pixel 1 Red",
+        "Pixel 1 Green",
+        "Pixel 1 Blue",
+        "Colour Macros Pixel 1",
+        "Pixel 2 Red",
+        "Pixel 2 Green",
+        "Pixel 2 Blue",
+        "Colour Macros Pixel 2",
+        "Pixel 3 Red",
+        "Pixel 3 Green",
+        "Pixel 3 Blue",
+        "Colour Macros Pixel 3"
+      ]
+    },
+    {
+      "name": "19 Channels (PIX2)",
+      "channels": 19,
+      "channelNames": [
+        "Dimmer Intensity",
+        "Pixel 1 Red",
+        "Pixel 1 Green",
+        "Pixel 1 Blue",
+        "Pixel 1 White",
+        "Colour Macros Pixel 1",
+        "Pixel 2 Red",
+        "Pixel 2 Green",
+        "Pixel 2 Blue",
+        "Pixel 2 White",
+        "Colour Macros Pixel 2",
+        "Pixel 3 Red",
+        "Pixel 3 Green",
+        "Pixel 3 Blue",
+        "Pixel 3 White",
+        "Colour Macros Pixel 3",
+        "Classic Strobe",
+        "Zoom",
+        "Zoom reset"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      600,
+      340,
+      213
+    ],
+    "weight": 13.4,
+    "power": 295,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "lumens": 9982
+    },
+    "lens": {
+      "degrees": [
+        10,
+        30
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

@@ -1,0 +1,41 @@
+{
+  "name": "DJ Scan LED",
+  "brand": "lightmaXX",
+  "category": "Scanner",
+  "modes": [
+    {
+      "name": "Normal",
+      "channels": 7,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Color Wheel",
+        "Gobo Wheel",
+        "Shutter",
+        "Dimmer",
+        "Function/Program"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      465,
+      150,
+      150
+    ],
+    "weight": 3,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "25W LED"
+    }
+  },
+  "links": {
+    "manual": [
+      "https://www.musicstore.de/INTERSHOP/web/WFS/MusicStore-MusicStoreShop-Site/de_DE/-/EUR/ViewProductAttachment-ResolveManualURL?File=DE_LIG0007774-000.pdf"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=eNepec8pVrg"
+    ]
+  },
+  "source": "ofl"
+}

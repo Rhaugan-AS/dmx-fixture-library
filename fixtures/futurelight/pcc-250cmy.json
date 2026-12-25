@@ -1,0 +1,45 @@
+{
+  "name": "PCC-250CMY",
+  "brand": "Futurelight",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "Mode 1",
+      "channels": 12,
+      "channelNames": [
+        "Colour",
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "Speed of CMY and dimmer",
+        "Colour macros",
+        "Effect",
+        "Zoom",
+        "Free",
+        "Shutter, strobe",
+        "Dimmer intensity",
+        "Lamp switch, reset, fan speed"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      435,
+      350,
+      325
+    ],
+    "weight": 13,
+    "power": 440,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "MSD 250W"
+    },
+    "lens": {
+      "degrees": [
+        7,
+        28
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

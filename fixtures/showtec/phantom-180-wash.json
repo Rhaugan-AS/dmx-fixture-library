@@ -1,0 +1,84 @@
+{
+  "name": "Phantom 180 Wash",
+  "brand": "Showtec",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "29 Channel",
+      "channels": 29,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Pan fine",
+        "Tilt fine",
+        "Pan/Tilt speed",
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "White 1",
+        "Red 2",
+        "Green 2",
+        "Blue 2",
+        "White 2",
+        "Red 3",
+        "Green 3",
+        "Blue 3",
+        "White 3",
+        "Red 4",
+        "Green 4",
+        "Blue 4",
+        "White 4",
+        "Color macros",
+        "LED built-in programs",
+        "LED built-in program speed",
+        "Dimmer",
+        "Strobe",
+        "Zoom",
+        "Functions",
+        "Pan/Tilt + Sound control built-in progra"
+      ]
+    },
+    {
+      "name": "14 Channel",
+      "channels": 14,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Pan/Tilt speed",
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "White 1",
+        "LED built-in programs",
+        "LED built-in program speed",
+        "Dimmer",
+        "Strobe",
+        "Zoom",
+        "Functions",
+        "Pan/Tilt + Sound control built-in progra"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      290,
+      366,
+      200
+    ],
+    "weight": 8.2,
+    "power": 200,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        7,
+        50
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 270
+  },
+  "source": "qlcplus"
+}

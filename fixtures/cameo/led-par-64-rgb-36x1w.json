@@ -1,0 +1,49 @@
+{
+  "name": "LED PAR 64 RGB 36x1W",
+  "brand": "cameo",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "4 Channel",
+      "channels": 4,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Master dimmer"
+      ]
+    },
+    {
+      "name": "6 Channel",
+      "channels": 6,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Master dimmer",
+        "Adjustment",
+        "Settings"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      260,
+      280,
+      300
+    ],
+    "weight": 2.7,
+    "power": 50,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        30,
+        30
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

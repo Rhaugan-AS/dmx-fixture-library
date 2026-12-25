@@ -1,0 +1,59 @@
+{
+  "name": "B117 Par Can 4in1 RGBW 18 LEDs",
+  "brand": "U`King",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "8ch",
+      "channels": 8,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Strobe",
+        "Effect",
+        "Color Presets / Effect Speed"
+      ]
+    },
+    {
+      "name": "4ch",
+      "channels": 4,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      225,
+      225,
+      115
+    ],
+    "weight": 3.2,
+    "power": 200,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        25,
+        25
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://web.archive.org/web/20240413151514id_/https://www.uking-online.com/wp-content/uploads/2020/10/ZQ-B117.pdf"
+    ],
+    "productPage": [
+      "https://www.uking-online.com/product/b117-par-can-4in1-rgbw-18-leds/"
+    ]
+  },
+  "source": "ofl"
+}

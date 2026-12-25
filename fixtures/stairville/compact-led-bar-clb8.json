@@ -1,0 +1,67 @@
+{
+  "name": "Compact LED-Bar CLB8",
+  "brand": "Stairville",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "18 Channel",
+      "channels": 18,
+      "channelNames": [
+        "Intensity Red Spot 1",
+        "Intensity Green Spot 1",
+        "Intensity Blue Spot 1",
+        "Intensity White Spot 1",
+        "Intensity Red Spot 2",
+        "Intensity Green Spot 2",
+        "Intensity Blue Spot 2",
+        "Intensity White Spot 2",
+        "Intensity Red Spot 3",
+        "Intensity Green Spot 3",
+        "Intensity Blue Spot 3",
+        "Intensity White Spot 3",
+        "Intensity Red Spot 4",
+        "Intensity Green Spot 4",
+        "Intensity Blue Spot 4",
+        "Intensity White Spot 4",
+        "Strobe Effect",
+        "Dimmer"
+      ]
+    },
+    {
+      "name": "4 Channel",
+      "channels": 1,
+      "channelNames": [
+        "Intensity White"
+      ]
+    },
+    {
+      "name": "2 Channel",
+      "channels": 2,
+      "channelNames": [
+        "Colour Selection/Shows/Sound Mode",
+        "Speed/Sensitivity"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      682,
+      270,
+      60
+    ],
+    "weight": 5.4,
+    "power": 192,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "lumens": 1364
+    },
+    "lens": {
+      "degrees": [
+        40,
+        40
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

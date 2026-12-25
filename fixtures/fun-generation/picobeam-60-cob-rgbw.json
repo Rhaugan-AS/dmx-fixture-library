@@ -1,0 +1,83 @@
+{
+  "name": "PicoBeam 60 COB RGBW",
+  "brand": "Fun Generation",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "3ch",
+      "channels": 3,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Dimmer"
+      ]
+    },
+    {
+      "name": "8ch",
+      "channels": 8,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt Speed",
+        "Dimmer",
+        "Program",
+        "Program Speed / Sound Sensitivity"
+      ]
+    },
+    {
+      "name": "13ch",
+      "channels": 13,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt Speed",
+        "Dimmer",
+        "Strobe",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Program",
+        "Program Speed / Sound Sensitivity"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      147,
+      234,
+      175
+    ],
+    "weight": 3,
+    "power": 65,
+    "dmxConnector": "3-pin",
+    "powerConnectors": [
+      "IEC C13 in"
+    ],
+    "bulb": {
+      "type": "60W RGBW COB LED"
+    },
+    "lens": {
+      "degrees": [
+        4,
+        4
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://images.static-thomann.de/pics/atg/atgdata/document/manual/442853_c_442853_v2_r1_en_online.pdf"
+    ],
+    "productPage": [
+      "https://www.thomann.de/de/fun_generation_picobeam_60_cob_rgbw.htm"
+    ],
+    "video": [
+      "https://www.thomann.de/de/thomanntv_video_fun_generation_picobeam_60_cob_rgbw_7286.html"
+    ]
+  },
+  "source": "ofl"
+}

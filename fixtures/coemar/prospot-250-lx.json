@@ -1,0 +1,83 @@
+{
+  "name": "ProSpot 250 LX",
+  "brand": "Coemar",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "strd",
+      "channels": 16,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan / Tilt Speed",
+        "Dimmer",
+        "Shutter / Strobe",
+        "Focus",
+        "Gobo selection",
+        "Gobo stencil rotation angle",
+        "Gobo stencil rotation speed",
+        "Prism",
+        "Color Wheel",
+        "Gobo shake / Blackout effect",
+        "Gobo shake amplitude",
+        "Lamp on / Motor reset"
+      ]
+    },
+    {
+      "name": "emul",
+      "channels": 16,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan / Tilt Speed",
+        "Lamp on / Fan speed",
+        "Color Wheel",
+        "No function",
+        "Effect wheel",
+        "3 facet prism rotation",
+        "Gobo selection",
+        "Gobo stencil rotation",
+        "No function",
+        "Focus",
+        "Shutter / Strobe",
+        "Dimmer"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      350,
+      510,
+      377
+    ],
+    "weight": 23.5,
+    "power": 460,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "Philips MSD 250W/2",
+      "colorTemperature": 8500,
+      "lumens": 18000
+    },
+    "lens": {
+      "degrees": [
+        15,
+        15
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://www.coemar.com/wp-content/uploads/2018/02/Prospot_250_LX_E1.pdf"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=6Oa7vMm9c4Y",
+      "https://www.youtube.com/watch?v=QwHsxx6IGE8",
+      "https://www.youtube.com/watch?v=zOzbAp4v6wg"
+    ]
+  },
+  "source": "ofl"
+}

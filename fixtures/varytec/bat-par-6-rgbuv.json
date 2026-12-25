@@ -1,0 +1,77 @@
+{
+  "name": "BAT.PAR 6 RGBUV",
+  "brand": "Varytec",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "1ch",
+      "channels": 1,
+      "channelNames": [
+        "Color Macros"
+      ]
+    },
+    {
+      "name": "4ch",
+      "channels": 4,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "UV"
+      ]
+    },
+    {
+      "name": "6ch",
+      "channels": 6,
+      "channelNames": [
+        "Intensity",
+        "Red",
+        "Green",
+        "Blue",
+        "UV",
+        "Strobe"
+      ]
+    },
+    {
+      "name": "7ch",
+      "channels": 7,
+      "channelNames": [
+        "Intensity",
+        "Red",
+        "Green",
+        "Blue",
+        "UV",
+        "Programs",
+        "Strobe / Program Speed / Sound Sensitivi"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      254,
+      250,
+      129.65
+    ],
+    "weight": 1.9,
+    "power": 48,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "6x 8W RGBUV LEDs"
+    },
+    "lens": {
+      "degrees": [
+        25,
+        25
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://images.static-thomann.de/pics/atg/atgdata/document/manual/385475_c_385435_385475_r2_en_online.pdf"
+    ],
+    "productPage": [
+      "https://www.thomann.de/intl/varytec_bat.par_6_rgbuv.htm"
+    ]
+  },
+  "source": "ofl"
+}

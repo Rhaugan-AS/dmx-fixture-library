@@ -1,0 +1,57 @@
+{
+  "name": "Stage Par CZ200 3200K",
+  "brand": "LEDJ",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "2 channel",
+      "channels": 2,
+      "channelNames": [
+        "Master dimmer",
+        "Zoom"
+      ]
+    },
+    {
+      "name": "3 channel",
+      "channels": 3,
+      "channelNames": [
+        "Master dimmer",
+        "Zoom",
+        "Strobe"
+      ]
+    },
+    {
+      "name": "5 channel",
+      "channels": 5,
+      "channelNames": [
+        "Master dimmer",
+        "Zoom",
+        "Zoom speed",
+        "Strobe",
+        "Dimmer curve"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      275,
+      370,
+      390
+    ],
+    "weight": 4.3,
+    "power": 205,
+    "dmxConnector": "5-pin",
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 3200,
+      "lumens": 13800
+    },
+    "lens": {
+      "degrees": [
+        13,
+        50
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

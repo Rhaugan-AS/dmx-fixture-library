@@ -1,0 +1,43 @@
+{
+  "name": "XL35",
+  "brand": "TSSS",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "d mode",
+      "channels": 7,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "Strobe Speed",
+        "Program Speed",
+        "Program"
+      ]
+    },
+    {
+      "name": "A mode",
+      "channels": 3,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      195,
+      195,
+      195
+    ],
+    "weight": 1,
+    "power": 25,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    }
+  },
+  "source": "qlcplus"
+}

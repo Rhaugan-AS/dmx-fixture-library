@@ -1,0 +1,68 @@
+{
+  "name": "ERO 406",
+  "brand": "Ayra",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "11 Channel",
+      "channels": 11,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Shutter",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber",
+        "UV",
+        "Dimmer",
+        "Diverse Functions"
+      ]
+    },
+    {
+      "name": "15 Channel",
+      "channels": 15,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt speed",
+        "Shutter",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber",
+        "UV",
+        "Dimmer",
+        "Color macro",
+        "Diverse Functions"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      195,
+      235,
+      135
+    ],
+    "weight": 3.3,
+    "power": 52,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "lumens": 7800
+    },
+    "lens": {
+      "degrees": [
+        26,
+        26
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 270
+  },
+  "source": "qlcplus"
+}

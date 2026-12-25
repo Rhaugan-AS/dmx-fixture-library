@@ -1,0 +1,42 @@
+{
+  "name": "TS-5",
+  "brand": "Eurolite",
+  "category": "Scanner",
+  "modes": [
+    {
+      "name": "Normal",
+      "channels": 5,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Colour",
+        "Gobo",
+        "Dimmer"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      525,
+      260,
+      300
+    ],
+    "weight": 11,
+    "power": 300,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "ELC 250W",
+      "colorTemperature": 3200,
+      "lumens": 5000
+    },
+    "lens": {
+      "degrees": [
+        18,
+        18
+      ]
+    },
+    "panMax": 180,
+    "tiltMax": 90
+  },
+  "source": "qlcplus"
+}

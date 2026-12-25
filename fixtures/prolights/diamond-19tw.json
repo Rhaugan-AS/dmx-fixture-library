@@ -1,0 +1,114 @@
+{
+  "name": "Diamond 19TW",
+  "brand": "Prolights",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "STAND (13 Channel)",
+      "channels": 13,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Movement Speed",
+        "Shutter Function",
+        "Shutter",
+        "Dimmer",
+        "Virtual Color Function",
+        "Virtual Color 1",
+        "Virtual Color 2 (Only on Color Bounce)",
+        "Warm White - All",
+        "Cool White - All",
+        "Zoom",
+        "Control"
+      ]
+    },
+    {
+      "name": "EXT-1 (20 Channel)",
+      "channels": 20,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Movement Speed",
+        "Movement Function",
+        "Shutter Function",
+        "Shutter",
+        "Dimmer",
+        "Virtual Color Function",
+        "Virtual Color 1",
+        "Virtual Color 2 (Only on Color Bounce)",
+        "Warm White - All",
+        "Cool White - All",
+        "Zoom",
+        "WARM WHITE-1",
+        "COOL WHITE-1",
+        "WARM WHITE-2",
+        "COOL WHITE-2",
+        "Control"
+      ]
+    },
+    {
+      "name": "BAS-8 (12 Channel)",
+      "channels": 12,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Movement Speed",
+        "Shutter 2",
+        "Dimmer",
+        "Virtual Color Function",
+        "Virtual Color 1",
+        "Virtual Color 2 (Only on Color Bounce)",
+        "Warm White - All",
+        "Cool White - All",
+        "Zoom",
+        "Control"
+      ]
+    },
+    {
+      "name": "BAS-16 (14 Channel)",
+      "channels": 14,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Movement Speed",
+        "Shutter 2",
+        "Dimmer",
+        "Virtual Color Function",
+        "Virtual Color 1",
+        "Virtual Color 2 (Only on Color Bounce)",
+        "Warm White - All",
+        "Cool White - All",
+        "Zoom",
+        "Control"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      338,
+      449,
+      235
+    ],
+    "weight": 11,
+    "power": 6,
+    "dmxConnector": "5-pin",
+    "bulb": {
+      "type": "LED",
+      "lumens": 3811
+    },
+    "lens": {
+      "name": "PC",
+      "degrees": [
+        7,
+        41
+      ]
+    },
+    "panMax": 630,
+    "tiltMax": 265
+  },
+  "source": "qlcplus"
+}

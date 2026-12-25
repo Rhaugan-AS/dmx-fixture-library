@@ -1,0 +1,53 @@
+{
+  "name": "LED Nano PAR",
+  "brand": "lightmaXX",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "8ch",
+      "channels": 8,
+      "channelNames": [
+        "Program",
+        "Color Program",
+        "Program Speed",
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "White"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      150,
+      140,
+      115
+    ],
+    "weight": 0.4,
+    "power": 15,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "12× 1W LED"
+    },
+    "lens": {
+      "name": "15mm Edison EDOL 25",
+      "degrees": [
+        25,
+        25
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://www.musicstore.de/INTERSHOP/web/WFS/MusicStore-MusicStoreShop-Site/en_US/-/EUR/ViewProductAttachment-ResolveManualURL?File=EN_LIG0013274-000.pdf"
+    ],
+    "productPage": [
+      "https://www.musicstore.com/en_US/USD/lightmaXX-LED-NANO-PAR-black-12-1W-LED-RGBW/art-LIG0013274-000"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=UakWorWVxpE"
+    ]
+  },
+  "source": "ofl"
+}

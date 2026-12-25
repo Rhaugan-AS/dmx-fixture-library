@@ -1,0 +1,149 @@
+{
+  "name": "Multiflood Pro IP SMD RGBW",
+  "brand": "Eurolite",
+  "category": "Blinder",
+  "modes": [
+    {
+      "name": "4ch",
+      "channels": 4,
+      "channelNames": [
+        "Red Master",
+        "Green Master",
+        "Blue Master",
+        "White Master"
+      ]
+    },
+    {
+      "name": "5ch",
+      "channels": 5,
+      "channelNames": [
+        "RGBW Strobe",
+        "Red Strobe",
+        "Green Strobe",
+        "Blue Strobe",
+        "White Strobe"
+      ]
+    },
+    {
+      "name": "7ch",
+      "channels": 7,
+      "channelNames": [
+        "Dimmer",
+        "Strobe Duration",
+        "Strobe",
+        "Random Strobe",
+        "Internal Programs",
+        "Program Speed",
+        "Color Presets"
+      ]
+    },
+    {
+      "name": "13ch",
+      "channels": 13,
+      "channelNames": [
+        "Dimmer",
+        "Red Master",
+        "Green Master",
+        "Blue Master",
+        "White Master",
+        "Strobe",
+        "Internal Programs",
+        "Program Speed",
+        "Color Presets",
+        "Red Background",
+        "Green Background",
+        "Blue Background",
+        "White Background"
+      ]
+    },
+    {
+      "name": "15ch",
+      "channels": 15,
+      "channelNames": [
+        "Dimmer",
+        "Red Master",
+        "Green Master",
+        "Blue Master",
+        "White Master",
+        "Strobe Duration",
+        "Strobe",
+        "Random Strobe",
+        "Internal Programs",
+        "Program Speed",
+        "Color Presets",
+        "Red Background",
+        "Green Background",
+        "Blue Background",
+        "White Background"
+      ]
+    },
+    {
+      "name": "31ch",
+      "channels": 31,
+      "channelNames": [
+        "Dimmer",
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "White 1",
+        "Red 2",
+        "Green 2",
+        "Blue 2",
+        "White 2",
+        "Red 3",
+        "Green 3",
+        "Blue 3",
+        "White 3",
+        "Red 4",
+        "Green 4",
+        "Blue 4",
+        "White 4",
+        "Red 5",
+        "Green 5",
+        "Blue 5",
+        "White 5",
+        "Red 6",
+        "Green 6",
+        "Blue 6",
+        "White 6",
+        "Strobe Duration",
+        "Strobe",
+        "Random Strobe",
+        "Internal Programs",
+        "Program Speed",
+        "Color Presets"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      490,
+      285,
+      160
+    ],
+    "weight": 12.5,
+    "power": 315,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "1320× 0.4W SMD 5050 RGBW LEDs"
+    },
+    "lens": {
+      "degrees": [
+        120,
+        120
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://www.steinigke.de/download/52200930-Anleitung-122489-1.000-eurolite-multiflood-pro-ip-smd-rgbw-strobe-wash-de_en.pdf"
+    ],
+    "productPage": [
+      "https://www.steinigke.de/en/mpn52200930-eurolite-multiflood-pro-ip-smd-rgbw-strobe-wash.html"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=juyIUr8L76w"
+    ]
+  },
+  "source": "ofl"
+}

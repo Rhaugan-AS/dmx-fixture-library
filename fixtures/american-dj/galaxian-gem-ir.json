@@ -1,0 +1,29 @@
+{
+  "name": "Galaxian Gem IR",
+  "brand": "American DJ",
+  "category": "Laser",
+  "modes": [
+    {
+      "name": "Normal",
+      "channels": 5,
+      "channelNames": [
+        "Laser 1",
+        "Laser Rotation",
+        "Led Chase",
+        "LED Chase Speed",
+        "Strobe"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      324,
+      201,
+      808
+    ],
+    "weight": 3.5,
+    "power": 19,
+    "dmxConnector": "3-pin"
+  },
+  "source": "qlcplus"
+}

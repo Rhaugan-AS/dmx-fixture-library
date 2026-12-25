@@ -1,0 +1,85 @@
+{
+  "name": "ClubWash 500 CT",
+  "brand": "Robe",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Mode 1 (16bit)",
+      "channels": 13,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Pan fine",
+        "Tilt fine",
+        "Pan/Tilt Speed",
+        "Control",
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "CMY/dimmer speed",
+        "Colour macro",
+        "Shutter, strobe",
+        "Dimmer"
+      ]
+    },
+    {
+      "name": "Mode 2 (16bit)",
+      "channels": 13,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt Speed",
+        "Control",
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "CMY/dimmer speed",
+        "Colour macro",
+        "Shutter, strobe",
+        "Dimmer"
+      ]
+    },
+    {
+      "name": "Mode 3 (8bit)",
+      "channels": 11,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Pan/Tilt Speed",
+        "Control",
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "CMY/dimmer speed",
+        "Colour macro",
+        "Shutter, strobe",
+        "Dimmer"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      449,
+      583,
+      467
+    ],
+    "weight": 32,
+    "power": 900,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "MSD 575W"
+    },
+    "lens": {
+      "name": "Fresnel",
+      "degrees": [
+        7,
+        28
+      ]
+    },
+    "panMax": 530,
+    "tiltMax": 280
+  },
+  "source": "qlcplus"
+}

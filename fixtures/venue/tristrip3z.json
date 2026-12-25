@@ -1,0 +1,103 @@
+{
+  "name": "TriStrip3Z",
+  "brand": "Venue",
+  "category": "Pixel Bar",
+  "modes": [
+    {
+      "name": "3ch",
+      "channels": 3,
+      "channelNames": [
+        "Red All Zones",
+        "Green All Zones",
+        "Blue All Zones"
+      ]
+    },
+    {
+      "name": "6ch",
+      "channels": 6,
+      "channelNames": [
+        "Red All Zones",
+        "Green All Zones",
+        "Blue All Zones",
+        "Dimmer",
+        "Strobe",
+        "Dimmer Speed"
+      ]
+    },
+    {
+      "name": "8ch",
+      "channels": 8,
+      "channelNames": [
+        "Red All Zones",
+        "Green All Zones",
+        "Blue All Zones",
+        "Color Macros",
+        "Strobe / Speed / Sound Sensitivity",
+        "RGB / Auto Mode",
+        "Dimmer",
+        "Dimmer Speed"
+      ]
+    },
+    {
+      "name": "9ch",
+      "channels": 9,
+      "channelNames": [
+        "Red Zone 1",
+        "Green Zone 1",
+        "Blue Zone 1",
+        "Red Zone 2",
+        "Green Zone 2",
+        "Blue Zone 2",
+        "Red Zone 3",
+        "Green Zone 3",
+        "Blue Zone 3"
+      ]
+    },
+    {
+      "name": "14ch",
+      "channels": 14,
+      "channelNames": [
+        "Red Zone 1",
+        "Green Zone 1",
+        "Blue Zone 1",
+        "Red Zone 2",
+        "Green Zone 2",
+        "Blue Zone 2",
+        "Red Zone 3",
+        "Green Zone 3",
+        "Blue Zone 3",
+        "Color Macros",
+        "Strobe / Speed / Sound Sensitivity",
+        "RGB / Auto Mode",
+        "Dimmer",
+        "Dimmer Speed"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      1042,
+      60,
+      138
+    ],
+    "weight": 2.8,
+    "power": 27,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "12x 3W RGB LED",
+      "lumens": 2062
+    },
+    "lens": {
+      "degrees": [
+        27,
+        27
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://venuelightingeffects.com/wp-content/uploads/2016/03/Venue_by_Proline_TriStrip3Z_Manual.pdf"
+    ]
+  },
+  "source": "ofl"
+}

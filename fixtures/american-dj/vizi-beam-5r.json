@@ -1,0 +1,65 @@
+{
+  "name": "Vizi Beam 5R",
+  "brand": "American DJ",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "12 Channel",
+      "channels": 12,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Colour",
+        "Gobos",
+        "Prism",
+        "Shutter",
+        "Dimmer",
+        "Frost",
+        "Pan / Tilt Speed",
+        "Maintenance"
+      ]
+    },
+    {
+      "name": "10 Channel",
+      "channels": 10,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Colour",
+        "Gobos",
+        "Prism",
+        "Shutter",
+        "Dimmer",
+        "Frost",
+        "Pan / Tilt Speed",
+        "Maintenance"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      310,
+      448,
+      335
+    ],
+    "weight": 11,
+    "power": 200,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "Philips Platinum 5R",
+      "colorTemperature": 8000,
+      "lumens": 13500
+    },
+    "lens": {
+      "degrees": [
+        2,
+        2
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 270
+  },
+  "source": "qlcplus"
+}

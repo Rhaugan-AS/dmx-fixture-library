@@ -1,0 +1,93 @@
+{
+  "name": "ClubSpot 300 CT",
+  "brand": "Robe",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Mode 1",
+      "channels": 16,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Pan Fine",
+        "Tilt Fine",
+        "Pan/Tilt Speed",
+        "Lamp On/Off, Reset, Speed control of fan",
+        "Colours",
+        "No function",
+        "Effect wheel",
+        "3-facet prism rotation control",
+        "Rotating gobo selection",
+        "Gobo indexing and rotation",
+        "No function 2",
+        "Focus",
+        "Shutter, Strobe",
+        "Dimmer intensity"
+      ]
+    },
+    {
+      "name": "Mode 2",
+      "channels": 16,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Pan/Tilt Speed",
+        "Lamp On/Off, Reset, Speed control of fan",
+        "Colours",
+        "No function",
+        "Effect wheel",
+        "3-facet prism rotation control",
+        "Rotating gobo selection",
+        "Gobo indexing and rotation",
+        "No function 2",
+        "Focus",
+        "Shutter, Strobe",
+        "Dimmer intensity"
+      ]
+    },
+    {
+      "name": "8 Bit",
+      "channels": 14,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Pan/Tilt Speed",
+        "Lamp On/Off, Reset, Speed control of fan",
+        "Colours",
+        "No function",
+        "Effect wheel",
+        "3-facet prism rotation control",
+        "Rotating gobo selection",
+        "Gobo indexing and rotation",
+        "No function 2",
+        "Focus",
+        "Shutter, Strobe",
+        "Dimmer intensity"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      417,
+      478,
+      398
+    ],
+    "weight": 20.5,
+    "power": 450,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "HSD 250W"
+    },
+    "lens": {
+      "degrees": [
+        15,
+        15
+      ]
+    },
+    "panMax": 530,
+    "tiltMax": 280
+  },
+  "source": "qlcplus"
+}

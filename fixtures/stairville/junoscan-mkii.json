@@ -1,0 +1,48 @@
+{
+  "name": "JunoScan MKII",
+  "brand": "Stairville",
+  "category": "Scanner",
+  "modes": [
+    {
+      "name": "5 Channel",
+      "channels": 5,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Color-Wheel",
+        "Shutter",
+        "Gobo-Wheel"
+      ]
+    },
+    {
+      "name": "8 Channel",
+      "channels": 8,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Color-Wheel",
+        "Shutter",
+        "Dimmer",
+        "Gobo-Wheel",
+        "Settings",
+        "Included Shows"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      140,
+      396,
+      106
+    ],
+    "weight": 4.3,
+    "power": 22,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "panMax": 180,
+    "tiltMax": 90
+  },
+  "source": "qlcplus"
+}

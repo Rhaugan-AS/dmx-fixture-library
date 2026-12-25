@@ -1,0 +1,72 @@
+{
+  "name": "GM107",
+  "brand": "Renkforce",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "5ch",
+      "channels": 5,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Pan/Tilt speed",
+        "Strobe effect",
+        "Color selection"
+      ]
+    },
+    {
+      "name": "13ch",
+      "channels": 13,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt speed",
+        "Strobe effect",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Color mode",
+        "Program",
+        "Reset"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      180,
+      243,
+      180
+    ],
+    "weight": 2.65,
+    "power": 70,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 4500
+    },
+    "lens": {
+      "degrees": [
+        25,
+        25
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://asset.conrad.com/media10/add/160267/c1/-/gl/001368692ML02/bedienungsanleitung-1368692-renkforce-1368692-gm107-led-moving-head-anzahl-leds-details7-x-10-w.pdf"
+    ],
+    "productPage": [
+      "https://www.amazon.co.uk/1374784-RENKFORCE-GM107-LED-MOVING-HEAD-15/dp/B01AIBNB0Q"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=tshDiXa8DkE"
+    ],
+    "other": [
+      "https://github.com/OpenLightingProject/open-fixture-library/pull/612"
+    ]
+  },
+  "source": "ofl"
+}

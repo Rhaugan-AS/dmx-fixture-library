@@ -1,0 +1,90 @@
+{
+  "name": "LED Moving Head 150W",
+  "brand": "Flash Professional",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "17ch",
+      "channels": 17,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Pan/Tilt Speed",
+        "Show Mode",
+        "Pan/Tilt Macro",
+        "Macro Speed",
+        "Color Wheel",
+        "Static Gobo Wheel",
+        "Rotating Gobo Wheel",
+        "Gobo Rotation",
+        "Angle / Frost",
+        "Prism",
+        "Prism Rotation",
+        "Focus",
+        "Shutter",
+        "Dimmer",
+        "Special Function"
+      ]
+    },
+    {
+      "name": "20ch",
+      "channels": 20,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt Speed",
+        "Show Mode",
+        "Pan/Tilt Macro",
+        "Macro Speed",
+        "Color Wheel",
+        "Static Gobo Wheel",
+        "Rotating Gobo Wheel",
+        "Gobo Rotation",
+        "Angle / Frost",
+        "Prism",
+        "Prism Rotation",
+        "Focus",
+        "Shutter",
+        "Dimmer",
+        "Dimmer fine",
+        "Special Function"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      250,
+      452,
+      256
+    ],
+    "weight": 12,
+    "power": 189,
+    "dmxConnector": "3-pin",
+    "powerConnectors": [
+      "powerCON in/out"
+    ],
+    "bulb": {
+      "type": "1× 150W white LED"
+    },
+    "lens": {
+      "degrees": [
+        2,
+        28
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://flash-butrym.pl/en_US/p/file/e1559f5a07f45db28b9ecaea49bc8fdd/7100506-LED-MOVING-HEAD-150W-2-31-AUTO-FOCUS%2C-ROTO-PRISM.pdf"
+    ],
+    "productPage": [
+      "https://flash-butrym.pl/en_US/p/4x-LED-MOVING-HEAD-150W-2-31-ROTO-PRISM-SET/559"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=LHWkp4Wu2io"
+    ]
+  },
+  "source": "ofl"
+}

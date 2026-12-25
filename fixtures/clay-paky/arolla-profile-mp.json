@@ -1,0 +1,74 @@
+{
+  "name": "Arolla Profile MP",
+  "brand": "Clay Paky",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Standard",
+      "channels": 37,
+      "channelNames": [
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "CTO",
+        "Color Function",
+        "Color Wheel",
+        "Strobe",
+        "Dimmer",
+        "Dimmer Fine",
+        "Iris",
+        "Rotating Gobo Change",
+        "Gobo Rotation",
+        "Fine Gobo Rotation",
+        "4 Facet Prism Insertion",
+        "Prism rotation",
+        "Effect Wheel Insertion",
+        "Effect Wheel Rotation",
+        "Frost",
+        "Focus",
+        "Zoom",
+        "Blade 1",
+        "Blade 1 Swivelling",
+        "Blade 2",
+        "Blade 2 Swivelling",
+        "Blade 3",
+        "Blade 3 Swivelling",
+        "Blade 4",
+        "Blade 4 Swivelling",
+        "Framing Rotation",
+        "Framing Macro Effects",
+        "Framing Macro Effects Speed",
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Reset",
+        "Function"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      360,
+      593,
+      250
+    ],
+    "weight": 25,
+    "power": 740,
+    "dmxConnector": "5-pin",
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 6000,
+      "lumens": 22000
+    },
+    "lens": {
+      "degrees": [
+        6.2,
+        48.8
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 270
+  },
+  "source": "qlcplus"
+}

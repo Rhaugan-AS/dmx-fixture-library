@@ -1,0 +1,111 @@
+{
+  "name": "IVL Carré",
+  "brand": "Minuit Une",
+  "category": "Laser",
+  "modes": [
+    {
+      "name": "25ch",
+      "channels": 25,
+      "channelNames": [
+        "Control",
+        "Dimmer",
+        "Blade",
+        "Blade fine",
+        "Red",
+        "Green",
+        "Blue",
+        "Shutter",
+        "Tilt All",
+        "Tilt All fine",
+        "Tilt 1",
+        "Tilt 1 fine",
+        "Tilt 2",
+        "Tilt 2 fine",
+        "Tilt 3",
+        "Tilt 3 fine",
+        "Tilt 4",
+        "Tilt 4 fine",
+        "Gobo All",
+        "Index",
+        "Index fine",
+        "Rotation",
+        "Gobo Beam Angle all",
+        "Gobo Beam Angle all fine",
+        "No function"
+      ]
+    },
+    {
+      "name": "45ch",
+      "channels": 45,
+      "channelNames": [
+        "Control",
+        "Dimmer",
+        "Blade",
+        "Blade fine",
+        "Red",
+        "Green",
+        "Blue",
+        "Shutter",
+        "Tilt All",
+        "Tilt All fine",
+        "Tilt 1",
+        "Tilt 1 fine",
+        "Tilt 2",
+        "Tilt 2 fine",
+        "Tilt 3",
+        "Tilt 3 fine",
+        "Tilt 4",
+        "Tilt 4 fine",
+        "Red Gobo",
+        "Index Red",
+        "Index Red fine",
+        "Rotation Red",
+        "Rotation Red fine",
+        "Gobo Beam Angle Red",
+        "Gobo Beam Angle Red fine",
+        "Green Gobo",
+        "Index Green",
+        "Index Green fine",
+        "Rotation Green",
+        "Rotation Green fine",
+        "Gobo Beam Angle Green",
+        "Gobo Beam Angle Green fine",
+        "Blue Gobo",
+        "Index Blue",
+        "Index Blue fine",
+        "Rotation Blue",
+        "Rotation Blue fine",
+        "Gobo Beam Angle Blue",
+        "Gobo Beam Angle Blue fine",
+        "No function",
+        "No function",
+        "No function",
+        "No function",
+        "No function",
+        "No function"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      594.3,
+      200,
+      551.9
+    ],
+    "weight": 13,
+    "power": 125,
+    "dmxConnector": "5-pin",
+    "bulb": {
+      "type": "Laser"
+    }
+  },
+  "links": {
+    "manual": [
+      "https://minuitune.com/wp-content/uploads/2018/04/DMX_sheet_IVL_Carre_and_IVL_Pyramide.pdf"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=YAKrrMRgdIo"
+    ]
+  },
+  "source": "ofl"
+}

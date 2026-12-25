@@ -1,0 +1,42 @@
+{
+  "name": "LP64 LED-PROMO",
+  "brand": "Ibiza light",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "7ch",
+      "channels": 7,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Dimmer",
+        "Shutter / Strobe",
+        "Programs",
+        "Program Speed"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      220,
+      220,
+      325
+    ],
+    "weight": 2.8,
+    "power": 36,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "177× 5mm RGB LEDs"
+    }
+  },
+  "links": {
+    "manual": [
+      "https://lotronic.net/gb/index.php?controller=attachment&id_attachment=202"
+    ],
+    "productPage": [
+      "https://lotronic.net/gb/projector/411-LP64LED-PROMO-5420047121066.html"
+    ]
+  },
+  "source": "ofl"
+}

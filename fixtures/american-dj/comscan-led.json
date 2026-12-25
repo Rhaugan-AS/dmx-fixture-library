@@ -1,0 +1,40 @@
+{
+  "name": "Comscan LED",
+  "brand": "American DJ",
+  "category": "Scanner",
+  "modes": [
+    {
+      "name": "5 Channel",
+      "channels": 5,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Strobe",
+        "Gobo Wheel",
+        "Master Dimmer"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      160,
+      200,
+      344
+    ],
+    "weight": 3.6,
+    "power": 30,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        13,
+        13
+      ]
+    },
+    "panMax": 166,
+    "tiltMax": 54
+  },
+  "source": "qlcplus"
+}

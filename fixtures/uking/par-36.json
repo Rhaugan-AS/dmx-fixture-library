@@ -1,0 +1,34 @@
+{
+  "name": "Par 36",
+  "brand": "U`King",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "7 Channel",
+      "channels": 7,
+      "channelNames": [
+        "Master Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "Strobe",
+        "Mode",
+        "Color Selection"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      170,
+      130,
+      70
+    ],
+    "weight": 7.6,
+    "power": 36,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    }
+  },
+  "source": "qlcplus"
+}

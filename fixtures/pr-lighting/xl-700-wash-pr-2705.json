@@ -1,0 +1,102 @@
+{
+  "name": "XL 700 Wash (PR-2705)",
+  "brand": "PR LIGHTING",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Short",
+      "channels": 14,
+      "channelNames": [
+        "Strobe",
+        "Dimmer",
+        "CYM Macro",
+        "Cyan",
+        "Yellow",
+        "Magenta",
+        "CTO",
+        "Colour Wheel 1",
+        "Colour Wheel 2",
+        "Zoom",
+        "Narrow Angle",
+        "Pan",
+        "Tilt",
+        "Control"
+      ]
+    },
+    {
+      "name": "Standard",
+      "channels": 17,
+      "channelNames": [
+        "Strobe",
+        "Dimmer",
+        "CYM Macro",
+        "Cyan",
+        "Yellow",
+        "Magenta",
+        "CTO",
+        "Colour Wheel 1",
+        "Colour Wheel 2",
+        "Zoom",
+        "Narrow Angle",
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Pan and Tilt Speed",
+        "Control"
+      ]
+    },
+    {
+      "name": "Extended",
+      "channels": 23,
+      "channelNames": [
+        "Strobe",
+        "Dimmer",
+        "Dimmer Fine",
+        "CYM Macro",
+        "Cyan",
+        "Cyan Fine",
+        "Yellow",
+        "Yellow Fine",
+        "Magenta",
+        "Magenta Fine",
+        "CTO",
+        "CTO Fine",
+        "Colour Wheel 1",
+        "Colour Wheel 2",
+        "Zoom",
+        "Zoom Fine",
+        "Narrow Angle",
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Pan and Tilt Speed",
+        "Control"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      480,
+      708,
+      424
+    ],
+    "weight": 29,
+    "power": 820,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "MSR 700W",
+      "colorTemperature": 6000
+    },
+    "lens": {
+      "degrees": [
+        10,
+        42
+      ]
+    },
+    "panMax": 450,
+    "tiltMax": 270
+  },
+  "source": "qlcplus"
+}

@@ -1,0 +1,155 @@
+{
+  "name": "Sky bar 288 LED",
+  "brand": "BoomToneDJ",
+  "category": "Pixel Bar",
+  "modes": [
+    {
+      "name": "3 channels",
+      "channels": 3,
+      "channelNames": [
+        "Red 1",
+        "Green 1",
+        "Blue 1"
+      ]
+    },
+    {
+      "name": "4 channels",
+      "channels": 4,
+      "channelNames": [
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "Master Dimmer"
+      ]
+    },
+    {
+      "name": "7 channels",
+      "channels": 7,
+      "channelNames": [
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "Program",
+        "RGB Mix/Color Fade Speed/Program Speed",
+        "Strobe",
+        "Master Dimmer"
+      ]
+    },
+    {
+      "name": "10 channels",
+      "channels": 10,
+      "channelNames": [
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "Red 2",
+        "Green 2",
+        "Blue 2",
+        "Program",
+        "RGB Mix/Color Fade Speed/Program Speed",
+        "Strobe",
+        "Master Dimmer"
+      ]
+    },
+    {
+      "name": "16 channels",
+      "channels": 16,
+      "channelNames": [
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "Red 2",
+        "Green 2",
+        "Blue 2",
+        "Red 3",
+        "Green 3",
+        "Blue 3",
+        "Red 4",
+        "Green 4",
+        "Blue 4",
+        "Program",
+        "RGB Mix/Color Fade Speed/Program Speed",
+        "Strobe",
+        "Master Dimmer"
+      ]
+    },
+    {
+      "name": "24 channels",
+      "channels": 24,
+      "channelNames": [
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "Red 2",
+        "Green 2",
+        "Blue 2",
+        "Red 3",
+        "Green 3",
+        "Blue 3",
+        "Red 4",
+        "Green 4",
+        "Blue 4",
+        "Red 5",
+        "Green 5",
+        "Blue 5",
+        "Red 6",
+        "Green 6",
+        "Blue 6",
+        "Red 7",
+        "Green 7",
+        "Blue 7",
+        "Red 8",
+        "Green 8",
+        "Blue 8"
+      ]
+    },
+    {
+      "name": "28 channels",
+      "channels": 28,
+      "channelNames": [
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "Red 2",
+        "Green 2",
+        "Blue 2",
+        "Red 3",
+        "Green 3",
+        "Blue 3",
+        "Red 4",
+        "Green 4",
+        "Blue 4",
+        "Red 5",
+        "Green 5",
+        "Blue 5",
+        "Red 6",
+        "Green 6",
+        "Blue 6",
+        "Red 7",
+        "Green 7",
+        "Blue 7",
+        "Red 8",
+        "Green 8",
+        "Blue 8",
+        "Program",
+        "RGB Mix/Color Fade Speed/Program Speed",
+        "Strobe",
+        "Master Dimmer"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      1050,
+      140,
+      130
+    ],
+    "weight": 2.4,
+    "power": 31,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    }
+  },
+  "source": "qlcplus"
+}

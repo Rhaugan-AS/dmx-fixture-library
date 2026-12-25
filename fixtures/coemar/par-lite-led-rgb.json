@@ -1,0 +1,39 @@
+{
+  "name": "Par Lite LED RGB",
+  "brand": "Coemar",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "Default",
+      "channels": 6,
+      "channelNames": [
+        "Master Dimmer",
+        "Red/Fade Speed",
+        "Green/Pause Time",
+        "Blue",
+        "Strobe Effect",
+        "Automated Functions"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      212,
+      268,
+      184
+    ],
+    "weight": 3.6,
+    "power": 46,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        12,
+        12
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

@@ -1,0 +1,49 @@
+{
+  "name": "PRO Slim PAR-12 MK2 HCL",
+  "brand": "Futurelight",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "6 channel",
+      "channels": 6,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber",
+        "UV"
+      ]
+    },
+    {
+      "name": "10 channel",
+      "channels": 10,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber",
+        "UV",
+        "Strobe",
+        "Static colors/Color changes",
+        "Static colors (CH9 values 51-100)/Sound"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      280,
+      295,
+      125
+    ],
+    "weight": 4.5,
+    "power": 100,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    }
+  },
+  "source": "qlcplus"
+}

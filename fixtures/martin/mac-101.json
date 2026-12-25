@@ -1,0 +1,56 @@
+{
+  "name": "MAC 101",
+  "brand": "Martin",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "RAW, RGB",
+      "channels": 12,
+      "channelNames": [
+        "Shutter",
+        "Dimmer",
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Fixture Control",
+        "Color Wheel Effect",
+        "Red",
+        "Green",
+        "Blue",
+        "Colour Temp Control"
+      ]
+    },
+    {
+      "name": "Basic",
+      "channels": 8,
+      "channelNames": [
+        "Shutter",
+        "Dimmer",
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Fixture Control",
+        "Color Wheel Effect"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      241,
+      304,
+      241
+    ],
+    "weight": 3.7,
+    "power": 123,
+    "dmxConnector": "5-pin",
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 2800
+    },
+    "panMax": 540,
+    "tiltMax": 270
+  },
+  "source": "qlcplus"
+}

@@ -1,0 +1,37 @@
+{
+  "name": "LED Diamond Dome MK 2",
+  "brand": "Fun Generation",
+  "category": "Flower",
+  "modes": [
+    {
+      "name": "9 Channel",
+      "channels": 9,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber",
+        "UV/Purple",
+        "Shutter",
+        "Pan",
+        "Effect"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      181,
+      162,
+      182
+    ],
+    "weight": 0.8,
+    "power": 25,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "panMax": 270
+  },
+  "source": "qlcplus"
+}

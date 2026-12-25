@@ -1,0 +1,28 @@
+{
+  "name": "iColor 4",
+  "brand": "iSolution",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "4 Channel",
+      "channels": 4,
+      "channelNames": [
+        "Color",
+        "Chase",
+        "Speed",
+        "Master"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      450,
+      175,
+      270
+    ],
+    "weight": 7,
+    "power": 2000,
+    "dmxConnector": "3-pin"
+  },
+  "source": "qlcplus"
+}

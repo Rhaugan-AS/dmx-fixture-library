@@ -1,0 +1,51 @@
+{
+  "name": "Tour Spot ARC MKII",
+  "brand": "lightmaXX",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "4-Channel (d001)",
+      "channels": 4,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White"
+      ]
+    },
+    {
+      "name": "8-Channel (A001)",
+      "channels": 8,
+      "channelNames": [
+        "Master dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Strobe",
+        "Functions",
+        "Speed (slow to fast)"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      280,
+      285,
+      110
+    ],
+    "weight": 4.2,
+    "power": 170,
+    "dmxConnector": "3-pin IP65",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        1,
+        1
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

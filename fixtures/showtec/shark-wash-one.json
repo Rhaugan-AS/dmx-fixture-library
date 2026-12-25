@@ -1,0 +1,64 @@
+{
+  "name": "Shark Wash One",
+  "brand": "Showtec",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "7 Channel",
+      "channels": 7,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Shutter / Strobe",
+        "Pan / Tilt speed",
+        "Dimmer",
+        "Color Macros",
+        "Built-in programs"
+      ]
+    },
+    {
+      "name": "16 Channel",
+      "channels": 16,
+      "channelNames": [
+        "Pan",
+        "Pan fine 16 bit",
+        "Tilt",
+        "Tilt fine 16 bit",
+        "Pan / Tilt speed",
+        "Dimmer",
+        "Shutter / Strobe",
+        "Red Dimmer intensity",
+        "Green Dimmer intensity",
+        "Blue Dimmer intensity",
+        "White Dimmer intensity",
+        "Amber Dimmer intensity",
+        "UV Dimmer intensity",
+        "Color Temperature",
+        "Color Macros",
+        "Built-in programs"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      145,
+      300,
+      215
+    ],
+    "weight": 3.8,
+    "power": 100,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        25,
+        25
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 270
+  },
+  "source": "qlcplus"
+}

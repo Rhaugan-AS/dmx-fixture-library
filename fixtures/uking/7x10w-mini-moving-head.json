@@ -1,0 +1,58 @@
+{
+  "name": "7x10W Mini Moving Head",
+  "brand": "U`King",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "9 channel",
+      "channels": 9,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Off / Master Dimmer / Strobe / Open",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "XY Speed",
+        "Reset"
+      ]
+    },
+    {
+      "name": "14 channel",
+      "channels": 14,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "XY Speed",
+        "Off / Master Dimmer / Strobe / Open",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Color source",
+        "Color jumping speed",
+        "Fixture mode",
+        "Reset"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      173,
+      238,
+      180
+    ],
+    "weight": 0.58,
+    "power": 70,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "panMax": 540,
+    "tiltMax": 180
+  },
+  "source": "qlcplus"
+}

@@ -1,0 +1,34 @@
+{
+  "name": "ProPAR 56RGB",
+  "brand": "American DJ",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "ParPRO 56RGB",
+      "channels": 7,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Colour Macros",
+        "Strobe Speed",
+        "Slow - Fast",
+        "Dimmer"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      240,
+      240,
+      313
+    ],
+    "weight": 2.46,
+    "power": 50,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    }
+  },
+  "source": "qlcplus"
+}

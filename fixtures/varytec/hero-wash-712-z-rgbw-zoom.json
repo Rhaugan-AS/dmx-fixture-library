@@ -1,0 +1,65 @@
+{
+  "name": "Hero Wash 712 Z RGBW Zoom",
+  "brand": "Varytec",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "8-channel",
+      "channels": 8,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Pan/Tilt speed from slowest to fastest",
+        "Master dimmer",
+        "Strobe",
+        "Colour macros",
+        "Zoom",
+        "Auto programs"
+      ]
+    },
+    {
+      "name": "15-channel",
+      "channels": 15,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt speed from slowest to fastest",
+        "Master dimmer",
+        "Strobe",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Colour temperature",
+        "Colour macros",
+        "Zoom",
+        "Auto programs"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      215,
+      300,
+      145
+    ],
+    "weight": 4.2,
+    "power": 80,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "name": "PC",
+      "degrees": [
+        6,
+        36
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 190
+  },
+  "source": "qlcplus"
+}

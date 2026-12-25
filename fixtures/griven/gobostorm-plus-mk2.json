@@ -1,0 +1,47 @@
+{
+  "name": "Gobostorm Plus MK2",
+  "brand": "Griven",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "11 Channel",
+      "channels": 11,
+      "channelNames": [
+        "Lamp ON/OFF",
+        "Blackout Dimmer Strobo",
+        "Color Wheel",
+        "Gobo Wheel",
+        "Gobo Rotation",
+        "Gobo Indexing",
+        "Effects Selection",
+        "Effects Rotation",
+        "Effects indexing",
+        "Zap effects",
+        "Shake effects"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      473,
+      598,
+      660
+    ],
+    "weight": 35,
+    "power": 635,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "MSR 575W",
+      "colorTemperature": 6000,
+      "lumens": 46000
+    },
+    "lens": {
+      "name": "PC",
+      "degrees": [
+        10,
+        16
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

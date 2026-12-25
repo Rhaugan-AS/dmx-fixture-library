@@ -1,0 +1,191 @@
+{
+  "name": "PRO BEAMER ZOOM INDOOR",
+  "brand": "Briteq",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "TOUR",
+      "channels": 12,
+      "channelNames": [
+        "Master Dimmer",
+        "Red Master / Step Time",
+        "Green Master / Fade Time",
+        "Blue Master",
+        "White Master",
+        "Color Macro",
+        "Strobe",
+        "Auto Programs",
+        "Auto Program Speed",
+        "Dimmer Speed",
+        "Zoom",
+        "Reset"
+      ]
+    },
+    {
+      "name": "TR16",
+      "channels": 17,
+      "channelNames": [
+        "Master Dimmer",
+        "Master Dimmer fine",
+        "Red Master",
+        "Red Master fine",
+        "Green Master",
+        "Green Master fine",
+        "Blue Master",
+        "Blue Master fine",
+        "White Master",
+        "White Master fine",
+        "Color Macro",
+        "Strobe",
+        "Auto Programs",
+        "Auto Program Speed",
+        "Dimmer Speed",
+        "Zoom",
+        "Reset"
+      ]
+    },
+    {
+      "name": "ARC.1",
+      "channels": 3,
+      "channelNames": [
+        "Red Master",
+        "Green Master",
+        "Blue Master"
+      ]
+    },
+    {
+      "name": "AR1.D",
+      "channels": 4,
+      "channelNames": [
+        "Master Dimmer",
+        "Red Master",
+        "Green Master",
+        "Blue Master"
+      ]
+    },
+    {
+      "name": "ARC.2",
+      "channels": 4,
+      "channelNames": [
+        "Red Master",
+        "Green Master",
+        "Blue Master",
+        "White Master"
+      ]
+    },
+    {
+      "name": "AR2.D",
+      "channels": 5,
+      "channelNames": [
+        "Master Dimmer",
+        "Red Master",
+        "Green Master",
+        "Blue Master",
+        "White Master"
+      ]
+    },
+    {
+      "name": "AR2.S",
+      "channels": 6,
+      "channelNames": [
+        "Master Dimmer",
+        "Red Master",
+        "Green Master",
+        "Blue Master",
+        "White Master",
+        "Strobe"
+      ]
+    },
+    {
+      "name": "HSV",
+      "channels": 3,
+      "channelNames": [
+        "Hue",
+        "Saturation",
+        "Value"
+      ]
+    },
+    {
+      "name": "AR2.Z",
+      "channels": 7,
+      "channelNames": [
+        "Master Dimmer",
+        "Red Master",
+        "Green Master",
+        "Blue Master",
+        "White Master",
+        "Zoom",
+        "Reset"
+      ]
+    },
+    {
+      "name": "FULL",
+      "channels": 25,
+      "channelNames": [
+        "Master Dimmer",
+        "Master Dimmer fine",
+        "Red Center",
+        "Red Center fine",
+        "Green Center",
+        "Green Center fine",
+        "Blue Center",
+        "Blue Center fine",
+        "White Center",
+        "White Center fine",
+        "Red Outer",
+        "Red Outer fine",
+        "Green Outer",
+        "Green Outer fine",
+        "Blue Outer",
+        "Blue Outer fine",
+        "White Outer",
+        "White Outer fine",
+        "Color Macro",
+        "Strobe",
+        "Auto Programs",
+        "Auto Program Speed",
+        "Dimmer Speed",
+        "Zoom",
+        "Reset"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      236,
+      191,
+      290
+    ],
+    "weight": 6.6,
+    "power": 128,
+    "dmxConnector": "3-pin and 5-pin",
+    "powerConnectors": [
+      "powerCON in/out"
+    ],
+    "bulb": {
+      "type": "7x 12W RGBW LEDs"
+    },
+    "lens": {
+      "degrees": [
+        8,
+        40
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://briteq-lighting.com/fileuploader/download/download/?d=0&file=custom%2Fupload%2FFile-1435914288.pdf",
+      "https://briteq-lighting.com/fileuploader/download/download/?d=0&file=custom%2Fupload%2FFile-1462951425.pdf",
+      "https://briteq-lighting.com/fileuploader/download/download/?d=0&file=custom%2Fupload%2FFile-1497009663.pdf"
+    ],
+    "productPage": [
+      "https://briteq-lighting.com/pro-beamer-zoom-indoor",
+      "https://briteq-lighting.com/pro-beamer-zoom-mk2-indoor",
+      "https://briteq-lighting.com/pro-beamer-zoom-mk3-indoor"
+    ]
+  },
+  "images": [
+    "https://briteq-lighting.com/media/catalog/product/4/3/4374-2.jpg"
+  ],
+  "source": "ofl"
+}

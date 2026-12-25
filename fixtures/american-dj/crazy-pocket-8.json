@@ -1,0 +1,111 @@
+{
+  "name": "Crazy Pocket 8",
+  "brand": "American DJ",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "1ch",
+      "channels": 1,
+      "channelNames": [
+        "Shows"
+      ]
+    },
+    {
+      "name": "9ch",
+      "channels": 9,
+      "channelNames": [
+        "Pan",
+        "Tilt Top",
+        "Tilt Bottom",
+        "Shutter / Strobe",
+        "Dimmer",
+        "Chases",
+        "Chase Speed",
+        "Pan/Tilt Speed",
+        "Reset / Blackout"
+      ]
+    },
+    {
+      "name": "17ch",
+      "channels": 17,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt Top",
+        "Tilt Top fine",
+        "Tilt Bottom",
+        "Tilt Bottom fine",
+        "Red Master",
+        "Green Master",
+        "Blue Master",
+        "Amber Master",
+        "Shutter / Strobe",
+        "Dimmer",
+        "Chases",
+        "Chase Speed",
+        "Pan/Tilt Speed",
+        "Reset / Blackout",
+        "Dimmer Mode"
+      ]
+    },
+    {
+      "name": "21ch",
+      "channels": 21,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt Top",
+        "Tilt Top fine",
+        "Tilt Bottom",
+        "Tilt Bottom fine",
+        "Red Top",
+        "Green Top",
+        "Blue Top",
+        "Amber Top",
+        "Red Bottom",
+        "Green Bottom",
+        "Blue Bottom",
+        "Amber Bottom",
+        "Shutter / Strobe",
+        "Dimmer",
+        "Chases",
+        "Chase Speed",
+        "Pan/Tilt Speed",
+        "Reset / Blackout",
+        "Dimmer Mode"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      297.5,
+      262,
+      149
+    ],
+    "weight": 3.5,
+    "power": 59,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "8× 3W LEDs (2× red, 2× green, 2× blue, 2"
+    },
+    "lens": {
+      "degrees": [
+        4,
+        4
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://cdb.s3-us-west-1.amazonaws.com/ItemRelatedFiles/8887/crazy_pocket_8.pdf"
+    ],
+    "productPage": [
+      "https://www.adj.com/products/crazy-pocket-8"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=6P0B1ANc_I4",
+      "https://www.youtube.com/watch?v=mNvEVIV2qvE"
+    ]
+  },
+  "source": "ofl"
+}

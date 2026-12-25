@@ -1,0 +1,83 @@
+{
+  "name": "Robin ParFect 150",
+  "brand": "Robe",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "16bit",
+      "channels": 17,
+      "channelNames": [
+        "Control",
+        "Virtual Color wheel",
+        "Red",
+        "Red fine",
+        "Green",
+        "Green fine",
+        "Blue",
+        "Blue fine",
+        "White",
+        "White fine",
+        "CTC",
+        "Color Mix Mode",
+        "Zoom",
+        "Zoom fine",
+        "Shutter / Strobe",
+        "Dimmer",
+        "Dimmer fine"
+      ]
+    },
+    {
+      "name": "8bit",
+      "channels": 11,
+      "channelNames": [
+        "Control",
+        "Virtual Color wheel",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "CTC",
+        "Color Mix Mode",
+        "Zoom",
+        "Shutter / Strobe",
+        "Dimmer"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      240,
+      192,
+      498
+    ],
+    "weight": 5,
+    "power": 220,
+    "dmxConnector": "5-pin",
+    "powerConnectors": [
+      "powerCON TRUE1 in/out"
+    ],
+    "bulb": {
+      "type": "7x 30W RGBW multichip LEDs"
+    },
+    "lens": {
+      "degrees": [
+        3.8,
+        60
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://www.robe.cz/res/downloads/user_manuals/User_manual_Robin_Parfect_150_150Q_150_FW_150_FWQ.pdf"
+    ],
+    "productPage": [
+      "https://www.robe.cz/parfect-150-rgbw",
+      "https://www.robe.cz/parfect-150-fw-rgbw"
+    ]
+  },
+  "rdm": {
+    "manufacturerId": 21075,
+    "modelId": 227
+  },
+  "source": "ofl"
+}

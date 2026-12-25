@@ -1,0 +1,42 @@
+{
+  "name": "Octopod DP-80",
+  "brand": "Alkalite",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "6 Channel Mode",
+      "channels": 6,
+      "channelNames": [
+        "Rainbow",
+        "Red",
+        "Green",
+        "Blue",
+        "Strobe",
+        "Programs"
+      ]
+    },
+    {
+      "name": "3 Channel Mode",
+      "channels": 3,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      175,
+      139,
+      163
+    ],
+    "weight": 11.5,
+    "power": 12,
+    "dmxConnector": "5-pin",
+    "bulb": {
+      "type": "LED"
+    }
+  },
+  "source": "qlcplus"
+}

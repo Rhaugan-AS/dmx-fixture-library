@@ -1,0 +1,63 @@
+{
+  "name": "ZQ-B20 Mini Spider",
+  "brand": "U`King",
+  "category": "Flower",
+  "modes": [
+    {
+      "name": "7 Channel",
+      "channels": 7,
+      "channelNames": [
+        "Tilt 1",
+        "Tilt 2",
+        "Dimmer",
+        "Strobe",
+        "Effect",
+        "Effect Speed",
+        "Reset"
+      ]
+    },
+    {
+      "name": "15 Channel",
+      "channels": 15,
+      "channelNames": [
+        "Tilt 1",
+        "Tilt 2",
+        "Dimmer",
+        "Strobe",
+        "LED1",
+        "LED2",
+        "LED3",
+        "LED4",
+        "LED5",
+        "LED6",
+        "LED7",
+        "LED8",
+        "Effect",
+        "Effect Speed",
+        "Reset"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      278,
+      129,
+      145
+    ],
+    "weight": 1.5,
+    "power": 48,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "name": "PC",
+      "degrees": [
+        1,
+        2
+      ]
+    },
+    "tiltMax": 120
+  },
+  "source": "qlcplus"
+}

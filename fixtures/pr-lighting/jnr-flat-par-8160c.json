@@ -1,0 +1,42 @@
+{
+  "name": "JNR Flat PAR 8160C",
+  "brand": "PR LIGHTING",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "8 Channel",
+      "channels": 8,
+      "channelNames": [
+        "Dimmer",
+        "Strobe",
+        "Control Mode",
+        "Speed",
+        "Red",
+        "Green",
+        "Blue",
+        "White"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      250,
+      360,
+      250
+    ],
+    "weight": 4,
+    "power": 200,
+    "dmxConnector": "3-pin and 5-pin",
+    "bulb": {
+      "type": "LED",
+      "lumens": 4830
+    },
+    "lens": {
+      "degrees": [
+        25,
+        25
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

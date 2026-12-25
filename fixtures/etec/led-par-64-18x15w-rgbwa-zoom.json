@@ -1,0 +1,124 @@
+{
+  "name": "LED PAR 64 18x15W RGBWA Zoom",
+  "brand": "ETEC",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "STAGE",
+      "channels": 13,
+      "channelNames": [
+        "Master Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber",
+        "Zoom",
+        "Colour",
+        "Strobe Speed",
+        "HSV",
+        "Auto Speed",
+        "Dimmer Speed",
+        "ID"
+      ]
+    },
+    {
+      "name": "ARC.1",
+      "channels": 6,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber",
+        "Zoom"
+      ]
+    },
+    {
+      "name": "ARC1.D",
+      "channels": 7,
+      "channelNames": [
+        "Master Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber",
+        "Zoom"
+      ]
+    },
+    {
+      "name": "ARC.2",
+      "channels": 7,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber",
+        "Dimmer Speed",
+        "Zoom"
+      ]
+    },
+    {
+      "name": "ARC2.D",
+      "channels": 8,
+      "channelNames": [
+        "Master Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber",
+        "Dimmer Speed",
+        "Zoom"
+      ]
+    },
+    {
+      "name": "ARC2.S",
+      "channels": 8,
+      "channelNames": [
+        "Master Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber",
+        "Strobe Speed",
+        "Zoom"
+      ]
+    },
+    {
+      "name": "HSV",
+      "channels": 5,
+      "channelNames": [
+        "Hue",
+        "Saturation",
+        "Brightness",
+        "Dimmer Speed",
+        "Zoom"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      270,
+      270,
+      300
+    ],
+    "weight": 2.3,
+    "power": 280,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        10,
+        60
+      ]
+    },
+    "panMax": 10
+  },
+  "source": "qlcplus"
+}

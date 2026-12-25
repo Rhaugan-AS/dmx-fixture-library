@@ -1,0 +1,73 @@
+{
+  "name": "Vega BAT-1",
+  "brand": "lightmaXX",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "3ch",
+      "channels": 3,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue"
+      ]
+    },
+    {
+      "name": "4ch",
+      "channels": 4,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White"
+      ]
+    },
+    {
+      "name": "6ch",
+      "channels": 6,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber",
+        "UV"
+      ]
+    },
+    {
+      "name": "10ch",
+      "channels": 10,
+      "channelNames": [
+        "Dimmer",
+        "Strobe",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber",
+        "UV",
+        "Program Mode",
+        "Program Speed"
+      ]
+    }
+  ],
+  "physical": {
+    "power": 60,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    }
+  },
+  "links": {
+    "manual": [
+      "https://www.manualslib.com/manual/2405631/Lightmaxx-Vega-Bat-1.html?page=17"
+    ],
+    "productPage": [
+      "https://www.musicstore.com/en_OT/EUR/lightmaXX-Vega-BAT-1-6x-10W-RGBWA-UV-Battery/art-LIG0016452-000"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=Th-FB_z6dj0"
+    ]
+  },
+  "source": "ofl"
+}

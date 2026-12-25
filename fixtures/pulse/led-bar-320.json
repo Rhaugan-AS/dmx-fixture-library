@@ -1,0 +1,119 @@
+{
+  "name": "LED BAR 320",
+  "brand": "Pulse",
+  "category": "Pixel Bar",
+  "modes": [
+    {
+      "name": "Mode 1 (d-P1)",
+      "channels": 3,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue"
+      ]
+    },
+    {
+      "name": "Mode 2 (d-P2)",
+      "channels": 4,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Master Dimmer"
+      ]
+    },
+    {
+      "name": "Mode 3 (d-P3)",
+      "channels": 14,
+      "channelNames": [
+        "Red, Heads 1-2",
+        "Green, Heads 1-2",
+        "Blue, Heads 1-2",
+        "Red, Heads 3-4",
+        "Green, Heads 3-4",
+        "Blue, Heads 3-4",
+        "Red, Heads 5-6",
+        "Green, Heads 5-6",
+        "Blue, Heads 5-6",
+        "Red, Heads 7-8",
+        "Green, Heads 7-8",
+        "Blue, Heads 7-8",
+        "Flash Frequency",
+        "Master Dimmer"
+      ]
+    },
+    {
+      "name": "Mode 4 (d-P4)",
+      "channels": 26,
+      "channelNames": [
+        "Red, Head 1",
+        "Green, Head 1",
+        "Blue, Head 1",
+        "Red, Head 2",
+        "Green, Head 2",
+        "Blue, Head 2",
+        "Red, Head 3",
+        "Green, Head 3",
+        "Blue, Head 3",
+        "Red, Head 4",
+        "Green, Head 4",
+        "Blue, Head 4",
+        "Red, Head 5",
+        "Green, Head 5",
+        "Blue, Head 5",
+        "Red, Head 6",
+        "Green, Head 6",
+        "Blue, Head 6",
+        "Red, Head 7",
+        "Green, Head 7",
+        "Blue, Head 7",
+        "Red, Head 8",
+        "Green, Head 8",
+        "Blue, Head 8",
+        "Flash Frequency",
+        "Master Dimmer"
+      ]
+    },
+    {
+      "name": "Mode 5 (d-P5)",
+      "channels": 2,
+      "channelNames": [
+        "Colour Presets",
+        "Speed"
+      ]
+    },
+    {
+      "name": "Mode 6 (d-P6)",
+      "channels": 7,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Colour Presets",
+        "Speed",
+        "Flash Frequency",
+        "Master Dimmer"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      1025,
+      65,
+      65
+    ],
+    "weight": 1.9,
+    "power": 36,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        40,
+        40
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

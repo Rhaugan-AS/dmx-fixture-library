@@ -1,0 +1,102 @@
+{
+  "name": "Mega Par Profile Plus",
+  "brand": "American DJ",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "4ch",
+      "channels": 4,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "UV"
+      ]
+    },
+    {
+      "name": "5ch",
+      "channels": 5,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "UV",
+        "Dimmer"
+      ]
+    },
+    {
+      "name": "6ch",
+      "channels": 6,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "UV",
+        "Strobe",
+        "Dimmer"
+      ]
+    },
+    {
+      "name": "9ch",
+      "channels": 9,
+      "channelNames": [
+        "Red",
+        "Blue",
+        "Green",
+        "UV",
+        "Strobe",
+        "Dimmer",
+        "Program Selection Mode",
+        "Program Selection",
+        "Program Speed / Sound Sensitivity"
+      ]
+    },
+    {
+      "name": "10ch",
+      "channels": 10,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "UV",
+        "Strobe",
+        "Dimmer",
+        "Program Selection Mode",
+        "Program Selection",
+        "Program Speed / Sound Sensitivity",
+        "Dimmer Curves"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      225,
+      220,
+      85
+    ],
+    "weight": 1.1,
+    "power": 16,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        30,
+        30
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://d295jznhem2tn9.cloudfront.net/ItemRelatedFiles/8761/ADJ%20Mega%20Par%20Profile%20Plus%20User%20Manual.pdf"
+    ],
+    "productPage": [
+      "https://www.adj.com/products/mega-par-profile-plus"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=g0ON1EzrZzQ"
+    ]
+  },
+  "source": "ofl"
+}

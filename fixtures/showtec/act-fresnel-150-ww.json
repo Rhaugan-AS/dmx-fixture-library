@@ -1,0 +1,45 @@
+{
+  "name": "ACT Fresnel 150 WW",
+  "brand": "Showtec",
+  "category": "Dimmer",
+  "modes": [
+    {
+      "name": "1 channel",
+      "channels": 1,
+      "channelNames": [
+        "Master dimmer"
+      ]
+    },
+    {
+      "name": "2 channels",
+      "channels": 2,
+      "channelNames": [
+        "Master dimmer",
+        "Strobe"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      225,
+      345,
+      366
+    ],
+    "weight": 4.1,
+    "power": 170,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 3000,
+      "lumens": 8780
+    },
+    "lens": {
+      "name": "Fresnel",
+      "degrees": [
+        14,
+        44
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

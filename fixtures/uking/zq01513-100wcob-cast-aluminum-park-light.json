@@ -1,0 +1,44 @@
+{
+  "name": "ZQ01513 100WCOB Cast Aluminum Park Light",
+  "brand": "U`King",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "2 Channel",
+      "channels": 2,
+      "channelNames": [
+        "Warm White",
+        "White"
+      ]
+    },
+    {
+      "name": "3 Channel",
+      "channels": 3,
+      "channelNames": [
+        "Warm White",
+        "White",
+        "Strobe"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      220,
+      220,
+      2600
+    ],
+    "weight": 2.2,
+    "power": 100,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        50,
+        50
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

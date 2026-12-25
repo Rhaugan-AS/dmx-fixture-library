@@ -1,0 +1,72 @@
+{
+  "name": "Venum 12W RGBW",
+  "brand": "Ghost",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "11 Channel",
+      "channels": 11,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Pan fine",
+        "Tilt fine",
+        "Pan/Tilt speed",
+        "Color wheel",
+        "Gobo wheel",
+        "Dimmer",
+        "Shutter",
+        "Macro",
+        "Macro speed"
+      ]
+    },
+    {
+      "name": "9 Channel",
+      "channels": 9,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Pan fine",
+        "Tilt fine",
+        "Pan/Tilt speed",
+        "Color wheel",
+        "Gobo wheel",
+        "Dimmer",
+        "Shutter"
+      ]
+    },
+    {
+      "name": "5 Channel",
+      "channels": 5,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Pan/Tilt speed",
+        "Color wheel",
+        "Gobo wheel"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      174,
+      242,
+      162
+    ],
+    "weight": 4,
+    "power": 35,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED 12W"
+    },
+    "lens": {
+      "degrees": [
+        13,
+        13
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 230
+  },
+  "source": "qlcplus"
+}

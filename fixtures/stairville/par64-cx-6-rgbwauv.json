@@ -1,0 +1,63 @@
+{
+  "name": "PAR64 CX-6 RGBWAUV",
+  "brand": "Stairville",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "6 Channel",
+      "channels": 6,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber",
+        "UV"
+      ]
+    },
+    {
+      "name": "8 Channel",
+      "channels": 8,
+      "channelNames": [
+        "Operating Mode Selection",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber",
+        "UV",
+        "Effects Speed and Sound Control Sensitiv"
+      ]
+    },
+    {
+      "name": "10 Channel",
+      "channels": 10,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber",
+        "UV",
+        "Fixed Colour Pattern",
+        "Strobe",
+        "Operating Mode Selection 2",
+        "Master dimmer"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      275,
+      410,
+      270
+    ],
+    "weight": 3.1,
+    "power": 170,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    }
+  },
+  "source": "qlcplus"
+}

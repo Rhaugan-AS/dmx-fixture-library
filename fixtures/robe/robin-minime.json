@@ -1,0 +1,59 @@
+{
+  "name": "Robin MiniMe",
+  "brand": "Robe",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "24-channel",
+      "channels": 24,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Pan/Tilt Speed, Pan/Tilt Time",
+        "Special Functions",
+        "Digital Zoom",
+        "Focus",
+        "Keystoning Vertical",
+        "Keystoning Horizontal",
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "Virtual Colour Wheel",
+        "Colour Effect Wheel",
+        "Digital Gobo Wheel Selection",
+        "Digital Gobo Wheel - Gobos/Videos (By On",
+        "Video Speed Control",
+        "Digital Gobo Indexing and Rotation",
+        "Digital Gobo Indexing and Rotation Fine",
+        "Effect wheel",
+        "Effect Speed/Time",
+        "Shutter/Strobe",
+        "Dimmer"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      250,
+      345,
+      190
+    ],
+    "weight": 5.7,
+    "power": 100,
+    "dmxConnector": "5-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        16,
+        16
+      ]
+    },
+    "panMax": 450,
+    "tiltMax": 270
+  },
+  "source": "qlcplus"
+}

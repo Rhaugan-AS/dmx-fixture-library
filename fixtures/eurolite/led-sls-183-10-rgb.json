@@ -1,0 +1,38 @@
+{
+  "name": "LED SLS-183/10 RGB",
+  "brand": "Eurolite",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "5 channel",
+      "channels": 5,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Master dimmer",
+        "Functions"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      90,
+      280,
+      285
+    ],
+    "weight": 2,
+    "power": 20,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        30,
+        30
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

@@ -1,0 +1,29 @@
+{
+  "name": "SP-1500 MKII",
+  "brand": "American DJ",
+  "category": "Strobe",
+  "modes": [
+    {
+      "name": "Default",
+      "channels": 2,
+      "channelNames": [
+        "Strobe Speed",
+        "Dimmer"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      452,
+      147,
+      116
+    ],
+    "weight": 3.2,
+    "power": 1500,
+    "dmxConnector": "3-pin and 5-pin",
+    "bulb": {
+      "type": "XENON Flashtube 1500W"
+    }
+  },
+  "source": "qlcplus"
+}

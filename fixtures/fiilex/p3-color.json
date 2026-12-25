@@ -1,0 +1,377 @@
+{
+  "name": "P3 Color",
+  "brand": "Fiilex",
+  "category": "Dimmer",
+  "modes": [
+    {
+      "name": "M01",
+      "channels": 6,
+      "channelNames": [
+        "Master Intensity",
+        "Color Temperature",
+        "Green-Magenta Point",
+        "Fan",
+        "Dimming",
+        "Strobe"
+      ]
+    },
+    {
+      "name": "M02",
+      "channels": 6,
+      "channelNames": [
+        "Master Intensity",
+        "Hue",
+        "Saturation",
+        "Fan",
+        "Dimming",
+        "Strobe"
+      ]
+    },
+    {
+      "name": "M03",
+      "channels": 8,
+      "channelNames": [
+        "Master Intensity",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Fan",
+        "Dimming",
+        "Strobe"
+      ]
+    },
+    {
+      "name": "M04",
+      "channels": 9,
+      "channelNames": [
+        "Master Intensity",
+        "Color Temperature",
+        "Green-Magenta Point",
+        "Crossfade",
+        "Hue",
+        "Saturation",
+        "Fan",
+        "Dimming",
+        "Strobe"
+      ]
+    },
+    {
+      "name": "M05",
+      "channels": 11,
+      "channelNames": [
+        "Master Intensity",
+        "Color Temperature",
+        "Green-Magenta Point",
+        "Crossfade",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Fan",
+        "Dimming",
+        "Strobe"
+      ]
+    },
+    {
+      "name": "M07",
+      "channels": 6,
+      "channelNames": [
+        "Master Intensity",
+        "Gel Filter",
+        "Color Temperature Base",
+        "Fan",
+        "Dimming",
+        "Strobe"
+      ]
+    },
+    {
+      "name": "M09",
+      "channels": 10,
+      "channelNames": [
+        "Master Intensity",
+        "Master Intensity fine",
+        "Color Temperature",
+        "Color Temperature fine",
+        "Green-Magenta Point",
+        "Green-Magenta Point 16bit fine",
+        "Fan",
+        "Dimming",
+        "Strobe",
+        "Reserved for future use"
+      ]
+    },
+    {
+      "name": "M10",
+      "channels": 10,
+      "channelNames": [
+        "Master Intensity",
+        "Master Intensity fine",
+        "Hue",
+        "Hue fine",
+        "Saturation",
+        "Saturation fine",
+        "Fan",
+        "Dimming",
+        "Strobe",
+        "Reserved for future use"
+      ]
+    },
+    {
+      "name": "M11",
+      "channels": 14,
+      "channelNames": [
+        "Master Intensity",
+        "Master Intensity fine",
+        "Red",
+        "Red fine",
+        "Green",
+        "Green fine",
+        "Blue",
+        "Blue fine",
+        "White",
+        "White fine",
+        "Fan",
+        "Dimming",
+        "Strobe",
+        "Reserved for future use"
+      ]
+    },
+    {
+      "name": "M12",
+      "channels": 16,
+      "channelNames": [
+        "Master Intensity",
+        "Master Intensity fine",
+        "Color Temperature",
+        "Color Temperature fine",
+        "Green-Magenta Point",
+        "Green-Magenta Point 16bit fine",
+        "Crossfade",
+        "Crossfade fine",
+        "Hue",
+        "Hue fine",
+        "Saturation",
+        "Saturation fine",
+        "Fan",
+        "Dimming",
+        "Strobe",
+        "Reserved for future use"
+      ]
+    },
+    {
+      "name": "M13",
+      "channels": 20,
+      "channelNames": [
+        "Master Intensity",
+        "Master Intensity fine",
+        "Color Temperature",
+        "Color Temperature fine",
+        "Green-Magenta Point",
+        "Green-Magenta Point 16bit fine",
+        "Crossfade",
+        "Crossfade fine",
+        "Red",
+        "Red fine",
+        "Green",
+        "Green fine",
+        "Blue",
+        "Blue fine",
+        "White",
+        "White fine",
+        "Fan",
+        "Dimming",
+        "Strobe",
+        "Reserved for future use"
+      ]
+    },
+    {
+      "name": "M15",
+      "channels": 8,
+      "channelNames": [
+        "Master Intensity",
+        "Master Intensity fine",
+        "Gel Filter",
+        "Color Temperature Base",
+        "Fan",
+        "Dimming",
+        "Strobe",
+        "Reserved for future use"
+      ]
+    },
+    {
+      "name": "M50",
+      "channels": 3,
+      "channelNames": [
+        "Master Intensity",
+        "Color Temperature",
+        "Green-Magenta Point"
+      ]
+    },
+    {
+      "name": "M51",
+      "channels": 3,
+      "channelNames": [
+        "Master Intensity",
+        "Hue",
+        "Saturation"
+      ]
+    },
+    {
+      "name": "M42",
+      "channels": 5,
+      "channelNames": [
+        "Master Intensity",
+        "Red",
+        "Green",
+        "Blue",
+        "White"
+      ]
+    },
+    {
+      "name": "M53",
+      "channels": 6,
+      "channelNames": [
+        "Master Intensity",
+        "Color Temperature",
+        "Green-Magenta Point",
+        "Crossfade",
+        "Hue",
+        "Saturation"
+      ]
+    },
+    {
+      "name": "M54",
+      "channels": 8,
+      "channelNames": [
+        "Master Intensity",
+        "Color Temperature",
+        "Green-Magenta Point",
+        "Crossfade",
+        "Red",
+        "Green",
+        "Blue",
+        "White"
+      ]
+    },
+    {
+      "name": "M63",
+      "channels": 6,
+      "channelNames": [
+        "Master Intensity",
+        "Master Intensity fine",
+        "Color Temperature",
+        "Color Temperature fine",
+        "Green-Magenta Point",
+        "Green-Magenta Point 16bit fine"
+      ]
+    },
+    {
+      "name": "M64",
+      "channels": 6,
+      "channelNames": [
+        "Master Intensity",
+        "Master Intensity fine",
+        "Hue",
+        "Hue fine",
+        "Saturation",
+        "Saturation fine"
+      ]
+    },
+    {
+      "name": "M65",
+      "channels": 10,
+      "channelNames": [
+        "Master Intensity",
+        "Master Intensity fine",
+        "Red",
+        "Red fine",
+        "Green",
+        "Green fine",
+        "Blue",
+        "Blue fine",
+        "White",
+        "White fine"
+      ]
+    },
+    {
+      "name": "M66",
+      "channels": 12,
+      "channelNames": [
+        "Master Intensity",
+        "Master Intensity fine",
+        "Color Temperature",
+        "Color Temperature fine",
+        "Green-Magenta Point",
+        "Green-Magenta Point 16bit fine",
+        "Crossfade",
+        "Crossfade fine",
+        "Hue",
+        "Hue fine",
+        "Saturation",
+        "Saturation fine"
+      ]
+    },
+    {
+      "name": "M67",
+      "channels": 16,
+      "channelNames": [
+        "Master Intensity",
+        "Master Intensity fine",
+        "Color Temperature",
+        "Color Temperature fine",
+        "Green-Magenta Point",
+        "Green-Magenta Point 16bit fine",
+        "Crossfade",
+        "Crossfade fine",
+        "Red",
+        "Red fine",
+        "Green",
+        "Green fine",
+        "Blue",
+        "Blue fine",
+        "White",
+        "White fine"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      119,
+      142,
+      206
+    ],
+    "weight": 0.84,
+    "power": 90,
+    "dmxConnector": "5-pin",
+    "powerConnectors": [
+      "Proprietary in"
+    ],
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        20,
+        65
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://fiilex.com/downloads/P3/5870148-005_A2_USER%20GUIDE%20for%20P3%20COLOR.pdf",
+      "https://fiilex.com/downloads/DMX/DMX_Mapping_Color_Series_210903A.pdf"
+    ],
+    "productPage": [
+      "https://fiilex.com/products/P3_Color.php"
+    ]
+  },
+  "images": [
+    "https://www.fiilex.com/images/product/P3_Color/P3_Color.jpg"
+  ],
+  "rdm": {
+    "manufacturerId": 24868,
+    "modelId": 48
+  },
+  "source": "ofl"
+}

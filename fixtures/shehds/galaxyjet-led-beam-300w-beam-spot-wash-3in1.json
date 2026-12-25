@@ -1,0 +1,55 @@
+{
+  "name": "GalaxyJet LED Beam 300W Beam&Spot&Wash 3in1",
+  "brand": "Shehds",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "16 channel",
+      "channels": 19,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan tilt speed",
+        "Strobe",
+        "Master dimmer",
+        "Color",
+        "Gobo1",
+        "Gobo2",
+        "Gobo 2 rotate",
+        "Focus",
+        "Zoom",
+        "Prism",
+        "Prism Rotate",
+        "Frost",
+        "Auto zoom",
+        "Auto Move",
+        "Reset"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      300,
+      210,
+      560
+    ],
+    "weight": 12.52,
+    "power": 300,
+    "dmxConnector": "3-pin and 5-pin",
+    "bulb": {
+      "type": "LED",
+      "lumens": 74350
+    },
+    "lens": {
+      "degrees": [
+        3.5,
+        38
+      ]
+    },
+    "panMax": 450,
+    "tiltMax": 270
+  },
+  "source": "qlcplus"
+}

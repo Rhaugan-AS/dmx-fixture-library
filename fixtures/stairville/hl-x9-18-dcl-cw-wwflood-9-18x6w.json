@@ -1,0 +1,39 @@
+{
+  "name": "HL-x9-18 DCL CW-WWFlood 9-18x6W",
+  "brand": "Stairville",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "5 Channel",
+      "channels": 5,
+      "channelNames": [
+        "ColdWhite",
+        "WarmWhite",
+        "Strobe",
+        "Macro",
+        "Dimmer"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      300,
+      125,
+      165
+    ],
+    "weight": 4,
+    "power": 56,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "lumens": 1032
+    },
+    "lens": {
+      "degrees": [
+        35,
+        35
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

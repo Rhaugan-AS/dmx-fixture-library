@@ -1,0 +1,144 @@
+{
+  "name": "SupraKolor",
+  "brand": "Starway",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "AR2Z",
+      "channels": 7,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Zoom",
+        "Reset Zoom"
+      ]
+    },
+    {
+      "name": "HSV",
+      "channels": 3,
+      "channelNames": [
+        "Hue",
+        "Saturation",
+        "Value"
+      ]
+    },
+    {
+      "name": "AR2.S",
+      "channels": 6,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Strobe"
+      ]
+    },
+    {
+      "name": "AR2.D",
+      "channels": 5,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "White"
+      ]
+    },
+    {
+      "name": "ARC.2",
+      "channels": 4,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White"
+      ]
+    },
+    {
+      "name": "AR1.D",
+      "channels": 4,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue"
+      ]
+    },
+    {
+      "name": "ARC.1",
+      "channels": 3,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue"
+      ]
+    },
+    {
+      "name": "Tour",
+      "channels": 12,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Color macro",
+        "Strobe-tr",
+        "Auto",
+        "Auto Speed",
+        "Dimmer Speed",
+        "Zoom",
+        "Reset Zoom"
+      ]
+    },
+    {
+      "name": "TR16",
+      "channels": 17,
+      "channelNames": [
+        "Dimmer",
+        "Master dimmer fine",
+        "Red",
+        "Red fine",
+        "Green",
+        "Green fine",
+        "Blue",
+        "Blue fine",
+        "White",
+        "White fine",
+        "Color macro",
+        "Strobe-tr",
+        "Auto",
+        "Auto Speed",
+        "Dimmer Speed",
+        "Zoom",
+        "Reset Zoom"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      283,
+      236,
+      324
+    ],
+    "weight": 8.6,
+    "power": 235,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 9300,
+      "lumens": 3100
+    },
+    "lens": {
+      "degrees": [
+        8,
+        40
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

@@ -1,0 +1,59 @@
+{
+  "name": "Fireball P64s Slimline LED Parcan",
+  "brand": "Lanta",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "DMX Mode 1 [1C] Preset Colours",
+      "channels": 1,
+      "channelNames": [
+        "Preset Colours [1C]"
+      ]
+    },
+    {
+      "name": "DMX Mode 2 [3C] RGB Only",
+      "channels": 3,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue"
+      ]
+    },
+    {
+      "name": "DMX Mode 3 [4C] RGB + Dimmer",
+      "channels": 4,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue"
+      ]
+    },
+    {
+      "name": "DMX Mode 4 [6C] Preset Colours",
+      "channels": 6,
+      "channelNames": [
+        "Dimmer",
+        "Preset Colours [6C]",
+        "Green",
+        "Blue",
+        "Strobe",
+        "Effects"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      290,
+      10,
+      295
+    ],
+    "weight": 1.6,
+    "power": 30,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    }
+  },
+  "source": "qlcplus"
+}

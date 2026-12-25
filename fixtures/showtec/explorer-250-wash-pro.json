@@ -1,0 +1,59 @@
+{
+  "name": "Explorer 250 Wash",
+  "brand": "Showtec",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "16ch",
+      "channels": 16,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Pan Fine",
+        "Tilt Fine",
+        "Pan/Tilt Speed",
+        "Lamp On, Off & Reset",
+        "Color Wheel",
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "CMY speed adjust",
+        "CMY Color effect-wheel",
+        "Effect Wheel",
+        "Keep",
+        "Shutter / Strobe",
+        "Dimmer"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      379,
+      476,
+      428
+    ],
+    "weight": 33.5,
+    "power": 350,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "MSD 250",
+      "lumens": 6700
+    },
+    "lens": {
+      "name": "Fresnel",
+      "degrees": [
+        8,
+        22
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://www.manualslib.com/manual/837961/Showtec-Explorer-250-Wash.html"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=_E7AQH2ugoM"
+    ]
+  },
+  "source": "ofl"
+}

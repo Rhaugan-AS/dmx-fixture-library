@@ -1,0 +1,41 @@
+{
+  "name": "ECO LED PAR56",
+  "brand": "Stellar Labs",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "5 Channel",
+      "channels": 5,
+      "channelNames": [
+        "Mode",
+        "Red Colour",
+        "Green Colour",
+        "Blue Colour",
+        "Speed"
+      ]
+    },
+    {
+      "name": "3 Channel",
+      "channels": 3,
+      "channelNames": [
+        "Red Colour",
+        "Green Colour",
+        "Blue Colour"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      201,
+      201,
+      266
+    ],
+    "weight": 1.6,
+    "power": 20,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    }
+  },
+  "source": "qlcplus"
+}

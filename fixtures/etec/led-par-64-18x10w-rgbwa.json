@@ -1,0 +1,54 @@
+{
+  "name": "LED PAR 64 18x10W RGBWA",
+  "brand": "ETEC",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "9 Channel",
+      "channels": 9,
+      "channelNames": [
+        "Master",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber",
+        "Colour",
+        "Static Colour / Speed",
+        "Strobe"
+      ]
+    },
+    {
+      "name": "6 Channel",
+      "channels": 6,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber",
+        "Static Colour / Speed"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      270,
+      270,
+      300
+    ],
+    "weight": 2.5,
+    "power": 190,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        25,
+        25
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

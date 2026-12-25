@@ -1,0 +1,79 @@
+{
+  "name": "Servo Beam 5R",
+  "brand": "Starway",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Mode 1 - 16 Ch",
+      "channels": 16,
+      "channelNames": [
+        "Colour Wheel",
+        "Stop / Strobe",
+        "Dimmer",
+        "Static Gobo Change",
+        "Prism Insertion",
+        "Prism Rotation",
+        "Reserved",
+        "Frost",
+        "Focus",
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Reserved 2",
+        "Reset",
+        "Lamp Control"
+      ]
+    },
+    {
+      "name": "Mode 2 - 20 Ch",
+      "channels": 20,
+      "channelNames": [
+        "Colour Wheel",
+        "Stop / Strobe",
+        "Dimmer",
+        "Static Gobo Change",
+        "Prism Insertion",
+        "Prism Rotation",
+        "Reserved",
+        "Frost",
+        "Focus",
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Reserved 2",
+        "Reset",
+        "Lamp Control",
+        "Pan - Tilt Time",
+        "Colour Time",
+        "Focus Time",
+        "Gobo Time"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      523,
+      337,
+      511
+    ],
+    "weight": 18.5,
+    "power": 350,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "JENBO NSK TITANIUM 5R",
+      "colorTemperature": 8000,
+      "lumens": 7950
+    },
+    "lens": {
+      "degrees": [
+        4,
+        4
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 270
+  },
+  "source": "qlcplus"
+}

@@ -1,0 +1,100 @@
+{
+  "name": "Spotbot LED CMY 300",
+  "brand": "MegaLite",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "21ch",
+      "channels": 21,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "P/T Speed",
+        "Dimmer",
+        "Shutter",
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "Color Selection 1",
+        "Color Selection 2",
+        "Color Selection 3",
+        "Static Gobo Wheel",
+        "Rotating Gobo Wheel",
+        "Gobo Rotation",
+        "Iris",
+        "Prism",
+        "Prism Rotation",
+        "Frost",
+        "Focus",
+        "Zoom",
+        "Control"
+      ]
+    },
+    {
+      "name": "26ch",
+      "channels": 26,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "P/T Speed",
+        "Dimmer",
+        "Shutter",
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "Color Selection 1",
+        "Color Selection 2",
+        "Color Selection 3",
+        "Static Gobo Wheel",
+        "Rotating Gobo Wheel",
+        "Gobo Rotation",
+        "Iris",
+        "Prism",
+        "Prism Rotation",
+        "Frost",
+        "Focus",
+        "Focus fine",
+        "Zoom",
+        "Zoom fine",
+        "Auto Focus",
+        "Control"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      431.8,
+      685.8,
+      260.35
+    ],
+    "weight": 23.2,
+    "power": 382,
+    "dmxConnector": "3-pin and 5-pin",
+    "powerConnectors": [
+      "powerCON in/out"
+    ],
+    "bulb": {
+      "type": "LumiEngin 300W LED"
+    },
+    "lens": {
+      "degrees": [
+        7,
+        31
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://www.mega.lighting/_files/ugd/21ff82_85b85cc41e164e9b8eff2b2ee778e48a.pdf"
+    ],
+    "productPage": [
+      "https://www.mega.lighting/spotbotledcmy300"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=S9lRFpqDkUM"
+    ]
+  },
+  "source": "ofl"
+}

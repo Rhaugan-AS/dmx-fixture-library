@@ -1,0 +1,63 @@
+{
+  "name": "HL-x9 Quad Color Flood 9x8W",
+  "brand": "Stairville",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "4 Channels",
+      "channels": 4,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White"
+      ]
+    },
+    {
+      "name": "6 channels",
+      "channels": 6,
+      "channelNames": [
+        "Mode",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Effect Speed"
+      ]
+    },
+    {
+      "name": "8 channels",
+      "channels": 8,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Color Pattern",
+        "Strobe",
+        "Extended Mode",
+        "Dimmer"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      300,
+      165,
+      125
+    ],
+    "weight": 4,
+    "power": 76,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        35,
+        35
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

@@ -1,0 +1,42 @@
+{
+  "name": "LPC-007",
+  "brand": "Betopper",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "3 Channel",
+      "channels": 3,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue"
+      ]
+    },
+    {
+      "name": "7 Channel",
+      "channels": 7,
+      "channelNames": [
+        "Master Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "Strobe",
+        "Color Macro",
+        "Selector for Channel 6"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      235,
+      235,
+      295
+    ],
+    "weight": 2.1,
+    "power": 180,
+    "bulb": {
+      "type": "LED"
+    }
+  },
+  "source": "qlcplus"
+}

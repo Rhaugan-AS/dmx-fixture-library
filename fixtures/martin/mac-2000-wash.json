@@ -1,0 +1,136 @@
+{
+  "name": "MAC 2000 Wash",
+  "brand": "Martin",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "8-bit with Color Wheel 2",
+      "channels": 19,
+      "channelNames": [
+        "Shutter and function",
+        "Dimmer blades",
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "CTC",
+        "Color wheel 1",
+        "Color wheel 2",
+        "Zoom",
+        "Barndoor 1 (Upper)",
+        "Barndoor 2 (Lower)",
+        "Barndoor 3 (Left)",
+        "Barndoor 4 (Right)",
+        "Rotate barndoors",
+        "MACRO functions (Barndoors)",
+        "Pan",
+        "Tilt",
+        "Speed pan/tilt movement",
+        "Speed effect"
+      ]
+    },
+    {
+      "name": "8-bit with Dimmer Wheel",
+      "channels": 19,
+      "channelNames": [
+        "Shutter and function",
+        "Dimmer blades",
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "CTC",
+        "Color wheel 1",
+        "Dimmer wheel",
+        "Zoom",
+        "Barndoor 1 (Upper)",
+        "Barndoor 2 (Lower)",
+        "Barndoor 3 (Left)",
+        "Barndoor 4 (Right)",
+        "Rotate barndoors",
+        "MACRO functions (Barndoors)",
+        "Pan",
+        "Tilt",
+        "Speed pan/tilt movement",
+        "Speed effect"
+      ]
+    },
+    {
+      "name": "16-bit with Color Wheel 2",
+      "channels": 21,
+      "channelNames": [
+        "Shutter and function",
+        "Dimmer blades",
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "CTC",
+        "Color wheel 1",
+        "Color wheel 2",
+        "Zoom",
+        "Barndoor 1 (Upper)",
+        "Barndoor 2 (Lower)",
+        "Barndoor 3 (Left)",
+        "Barndoor 4 (Right)",
+        "Rotate barndoors",
+        "MACRO functions (Barndoors)",
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Speed pan/tilt movement",
+        "Speed effect"
+      ]
+    },
+    {
+      "name": "16-bit with Dimmer Wheel",
+      "channels": 21,
+      "channelNames": [
+        "Shutter and function",
+        "Dimmer blades",
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "CTC",
+        "Color wheel 1",
+        "Dimmer wheel",
+        "Zoom",
+        "Barndoor 1 (Upper)",
+        "Barndoor 2 (Lower)",
+        "Barndoor 3 (Left)",
+        "Barndoor 4 (Right)",
+        "Rotate barndoors",
+        "MACRO functions (Barndoors)",
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Speed pan/tilt movement",
+        "Speed effect"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      490,
+      765,
+      408
+    ],
+    "weight": 34,
+    "power": 1411,
+    "dmxConnector": "3-pin and 5-pin",
+    "bulb": {
+      "type": "MSR 1200W",
+      "colorTemperature": 6000,
+      "lumens": 35300
+    },
+    "lens": {
+      "name": "Fresnel",
+      "degrees": [
+        13,
+        40
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 267
+  },
+  "source": "qlcplus"
+}

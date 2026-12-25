@@ -1,0 +1,89 @@
+{
+  "name": "SlimPAR Pro H USB",
+  "brand": "Chauvet DJ",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "6ch",
+      "channels": 6,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "White",
+        "UV"
+      ]
+    },
+    {
+      "name": "7ch",
+      "channels": 7,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "White",
+        "UV"
+      ]
+    },
+    {
+      "name": "12ch",
+      "channels": 12,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "White",
+        "UV",
+        "Strobe",
+        "Color Macros",
+        "Mode",
+        "Program Speed / Sound Sensitivity",
+        "Dimmer Speed"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      235,
+      290,
+      98
+    ],
+    "weight": 3.3,
+    "power": 97.5,
+    "dmxConnector": "3-pin",
+    "powerConnectors": [
+      "powerCON in/out"
+    ],
+    "bulb": {
+      "type": "LED",
+      "lumens": 1827
+    },
+    "lens": {
+      "degrees": [
+        24,
+        24
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://www.chauvetdj.com/wp-content/uploads/2016/01/SlimPAR_Pro_H_USB_UM_Rev2_WO-1.pdf"
+    ],
+    "productPage": [
+      "https://www.chauvetdj.com/products/slimpar-pro-h-usb/"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=_tN3k7mMEn0",
+      "https://www.youtube.com/watch?v=GP-Vg-KH8lE"
+    ]
+  },
+  "images": [
+    "https://www.chauvetdj.com/wp-content/uploads/2016/01/slimpar-pro-h-usb-cat-BW.jpg"
+  ],
+  "source": "ofl"
+}

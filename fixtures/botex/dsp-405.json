@@ -1,0 +1,43 @@
+{
+  "name": "DSP-405",
+  "brand": "Botex",
+  "category": "Dimmer",
+  "modes": [
+    {
+      "name": "4 Channels",
+      "channels": 4,
+      "channelNames": [
+        "Ch1",
+        "Ch2",
+        "Ch3",
+        "Ch4"
+      ]
+    },
+    {
+      "name": "2 Channels",
+      "channels": 2,
+      "channelNames": [
+        "Ch1",
+        "Ch2"
+      ]
+    },
+    {
+      "name": "1 Channel",
+      "channels": 1,
+      "channelNames": [
+        "Ch1"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      260,
+      210,
+      53
+    ],
+    "weight": 2.6,
+    "power": 1000,
+    "dmxConnector": "3-pin"
+  },
+  "source": "qlcplus"
+}

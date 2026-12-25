@@ -1,0 +1,59 @@
+{
+  "name": "LED MEGA PAR 64 RGBW 18x8 W",
+  "brand": "lightmaXX",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "3 channel",
+      "channels": 3,
+      "channelNames": [
+        "red",
+        "green",
+        "blue"
+      ]
+    },
+    {
+      "name": "4 channel",
+      "channels": 4,
+      "channelNames": [
+        "red",
+        "green",
+        "blue",
+        "white"
+      ]
+    },
+    {
+      "name": "7 channel full",
+      "channels": 7,
+      "channelNames": [
+        "Dimmer",
+        "Strobe",
+        "red",
+        "green",
+        "blue",
+        "white",
+        "effect"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      300,
+      310,
+      270
+    ],
+    "weight": 2.5,
+    "power": 170,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        25,
+        25
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

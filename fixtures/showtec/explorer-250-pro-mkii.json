@@ -1,0 +1,52 @@
+{
+  "name": "Explorer 250 Pro MKII",
+  "brand": "Showtec",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "16 Channels",
+      "channels": 16,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Pan Fine",
+        "Tilt Fine",
+        "Pan/Tilt Speed",
+        "Lamp On, Off & Reset",
+        "Colourwheel",
+        "Prism + Lambency",
+        "Prism Rotating Control",
+        "Gobowheel 1 + Gobo Shake",
+        "Gobowheel 2 + Gobo Shake",
+        "Gobowheel 2 Rotation",
+        "Zoom, Frost, UV Filter",
+        "From Far Distance to Close Distance",
+        "Shutter / Strobe",
+        "Dimmer"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      350,
+      470,
+      380
+    ],
+    "weight": 28.2,
+    "power": 350,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "MSD 250W",
+      "lumens": 6700
+    },
+    "lens": {
+      "degrees": [
+        15,
+        26
+      ]
+    },
+    "panMax": 530,
+    "tiltMax": 280
+  },
+  "source": "qlcplus"
+}

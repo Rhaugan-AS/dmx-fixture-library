@@ -1,0 +1,92 @@
+{
+  "name": "FXpar 9",
+  "brand": "Chauvet DJ",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "22 Channel",
+      "channels": 23,
+      "channelNames": [
+        "Red zone 1",
+        "Green zone 1",
+        "Blue zone 1",
+        "UV zone 1",
+        "Strobe zone 1",
+        "Red zone 2",
+        "Green zone 2",
+        "Blue zone 2",
+        "UV zone 2",
+        "Strobe zone 2",
+        "Red zone 3",
+        "Green zone 3",
+        "Blue zone 3",
+        "UV zone 3",
+        "Strobe zone 3",
+        "Red zone 4",
+        "Green zone 4",
+        "Blue zone 4",
+        "Strobe zone 4",
+        "SMD strobes",
+        "Auto programs",
+        "Program speed",
+        "Quad-LED Dimmer"
+      ]
+    },
+    {
+      "name": "9 Channel",
+      "channels": 9,
+      "channelNames": [
+        "Red zone 1",
+        "Green zone 1",
+        "Blue zone 1",
+        "UV zone 1",
+        "Red zone 4",
+        "Green zone 4",
+        "Blue zone 4",
+        "Strobe",
+        "SMD strobes"
+      ]
+    },
+    {
+      "name": "6 Channel",
+      "channels": 6,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "UV",
+        "Strobe",
+        "SMD strobes"
+      ]
+    },
+    {
+      "name": "2 Channel",
+      "channels": 3,
+      "channelNames": [
+        "Auto programs",
+        "Program speed",
+        "Quad-LED Dimmer"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      275,
+      279,
+      74
+    ],
+    "weight": 1.6,
+    "power": 77,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        25,
+        25
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

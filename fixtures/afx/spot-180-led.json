@@ -1,0 +1,52 @@
+{
+  "name": "Spot 180 LED",
+  "brand": "AFX",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "16 channels",
+      "channels": 16,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt speed",
+        "Dimmer",
+        "Strobe",
+        "Colour Wheel",
+        "Static Gobos",
+        "Rotation Gobos",
+        "Gobo Rotation",
+        "Focus",
+        "Prism",
+        "Prism Rotation",
+        "Self-setting Program",
+        "Reset"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      470,
+      270,
+      270
+    ],
+    "weight": 11.5,
+    "power": 250,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED 180W",
+      "lumens": 60000
+    },
+    "lens": {
+      "degrees": [
+        15,
+        15
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 270
+  },
+  "source": "qlcplus"
+}

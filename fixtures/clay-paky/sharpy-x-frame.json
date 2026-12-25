@@ -1,0 +1,81 @@
+{
+  "name": "Sharpy X Frame",
+  "brand": "Clay Paky",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Standard",
+      "channels": 43,
+      "channelNames": [
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "CTO",
+        "Color Function",
+        "Full Color",
+        "Strobe",
+        "Dimmer",
+        "Dimmer fine",
+        "Iris",
+        "Static Gobo Wheel",
+        "Animation wheel insertion",
+        "Animation wheel rotation",
+        "Rotating Gobo change",
+        "Gobo Rotation",
+        "Gobo Rotation fine",
+        "4 Facet Prism insertion",
+        "4 Facet Prism Rotation",
+        "8 Fact Prism insertion",
+        "8 Facet Prism Rotation",
+        "Frost",
+        "Zoom",
+        "Focus",
+        "Focus fine",
+        "Beam mode",
+        "Blade 1 Movement",
+        "Blade 1 Swivelling",
+        "Blade 2 Movement",
+        "Blade 2 Swivelling",
+        "Blade 3 Movement",
+        "Blade 3 Swivelling",
+        "Blade 4 Movement",
+        "Blade 4 Swivelling",
+        "Framing Rotation",
+        "Framing Macro effects",
+        "Framing Macro effects speed",
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Function",
+        "Reset",
+        "Lamp Control"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      350,
+      668,
+      306
+    ],
+    "weight": 28,
+    "power": 550,
+    "dmxConnector": "5-pin",
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 8000,
+      "lumens": 18800
+    },
+    "lens": {
+      "name": "PC",
+      "degrees": [
+        3,
+        52
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 270
+  },
+  "source": "qlcplus"
+}

@@ -1,0 +1,51 @@
+{
+  "name": "Vega Zoom Wash Beam",
+  "brand": "lightmaXX",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "16 Channel",
+      "channels": 16,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Pan/Tilt Speed",
+        "Dimmer",
+        "Shutter",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Color Temp",
+        "Colour",
+        "Macro Color Line",
+        "Programs",
+        "Zoom"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      260,
+      340,
+      280
+    ],
+    "weight": 4.5,
+    "power": 95,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        6,
+        45
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 190
+  },
+  "source": "qlcplus"
+}

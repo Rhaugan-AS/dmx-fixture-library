@@ -1,0 +1,41 @@
+{
+  "name": "ZQ-B93 Pinspot RGBW",
+  "brand": "U`King",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "6-channel",
+      "channels": 6,
+      "channelNames": [
+        "Total function control",
+        "Red LED Dimming",
+        "Green LED Dimming",
+        "Blue LED Dimming",
+        "White LED Dimming",
+        "Auto FX"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      106,
+      187,
+      215
+    ],
+    "weight": 0.61,
+    "power": 17,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "lumens": 48
+    },
+    "lens": {
+      "name": "Fresnel",
+      "degrees": [
+        11,
+        11
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

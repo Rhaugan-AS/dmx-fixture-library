@@ -1,0 +1,72 @@
+{
+  "name": "Freedom Par Hex 4",
+  "brand": "Chauvet DJ",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "6 Channel",
+      "channels": 6,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "White",
+        "UV"
+      ]
+    },
+    {
+      "name": "8 Channel",
+      "channels": 8,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "White",
+        "UV",
+        "Strobe"
+      ]
+    },
+    {
+      "name": "12 Channel",
+      "channels": 12,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "White",
+        "UV",
+        "Strobe",
+        "Color Macro",
+        "Auto/Sound-Active Programs",
+        "Auto Speed",
+        "Dimmer Speed Mode"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      138,
+      145,
+      184
+    ],
+    "weight": 2.9,
+    "power": 35,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "lumens": 689
+    },
+    "lens": {
+      "degrees": [
+        23,
+        23
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

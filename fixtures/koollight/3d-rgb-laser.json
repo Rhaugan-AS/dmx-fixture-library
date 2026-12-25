@@ -1,0 +1,45 @@
+{
+  "name": "3D RGB Laser",
+  "brand": "KOOLlight",
+  "category": "Laser",
+  "modes": [
+    {
+      "name": "13 Channel",
+      "channels": 13,
+      "channelNames": [
+        "Mode",
+        "Graphic/Folder",
+        "Strobe/Folder",
+        "X Axis",
+        "Y Axis",
+        "Zoom",
+        "X Rotation",
+        "Y Rotation",
+        "Center Rotation",
+        "Drawing",
+        "Waving",
+        "RGB",
+        "Display Mode"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      230,
+      100,
+      220
+    ],
+    "weight": 3,
+    "power": 30,
+    "dmxConnector": "3-pin",
+    "lens": {
+      "degrees": [
+        30,
+        30
+      ]
+    },
+    "panMax": 90,
+    "tiltMax": 90
+  },
+  "source": "qlcplus"
+}

@@ -1,0 +1,40 @@
+{
+  "name": "LS-3DRG",
+  "brand": "BeamZ",
+  "category": "Laser",
+  "modes": [
+    {
+      "name": "Mode 1",
+      "channels": 14,
+      "channelNames": [
+        "Mode Select",
+        "Color Select",
+        "Pattern select",
+        "Y axis moving",
+        "X axis moving",
+        "X axis rolling",
+        "Y axis rolling",
+        "Rotation",
+        "Zooming",
+        "Pattern Size",
+        "Display dot",
+        "Drawing",
+        "Stretch",
+        "Shake Effect"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      290,
+      200,
+      370
+    ],
+    "weight": 4,
+    "power": 40,
+    "dmxConnector": "3-pin",
+    "panMax": 90,
+    "tiltMax": 90
+  },
+  "source": "qlcplus"
+}

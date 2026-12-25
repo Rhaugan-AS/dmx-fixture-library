@@ -1,0 +1,40 @@
+{
+  "name": "DJScan200",
+  "brand": "Futurelight",
+  "category": "Scanner",
+  "modes": [
+    {
+      "name": "Mode 1",
+      "channels": 4,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Color",
+        "Gobo"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      260,
+      665,
+      290
+    ],
+    "weight": 10,
+    "power": 500,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "MSD 250W",
+      "colorTemperature": 8500
+    },
+    "lens": {
+      "degrees": [
+        16,
+        16
+      ]
+    },
+    "panMax": 180,
+    "tiltMax": 75
+  },
+  "source": "qlcplus"
+}

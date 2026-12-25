@@ -1,0 +1,36 @@
+{
+  "name": "VF-1200 DMX VertiFog CO2 FX",
+  "brand": "Stairville",
+  "category": "Smoke",
+  "modes": [
+    {
+      "name": "1ch",
+      "channels": 1,
+      "channelNames": [
+        "Fog"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      305,
+      170,
+      390
+    ],
+    "weight": 6.6,
+    "power": 1250,
+    "dmxConnector": "3-pin"
+  },
+  "links": {
+    "manual": [
+      "https://images.static-thomann.de/pics/atg/atgdata/document/manual/362289_c_362289_v6_en_online.pdf"
+    ],
+    "productPage": [
+      "https://www.thomann.de/intl/stairville_vf_1200_dmx_vertifog_co2_fx.htm"
+    ],
+    "video": [
+      "https://video2.thomann.de/vidiot/02591c1c/video_i4452p10_yd59vqpa.mp4"
+    ]
+  },
+  "source": "ofl"
+}

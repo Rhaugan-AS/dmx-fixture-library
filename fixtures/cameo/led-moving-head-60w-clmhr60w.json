@@ -1,0 +1,63 @@
+{
+  "name": "LED Moving Head 60W CLMHR60W",
+  "brand": "cameo",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "8-Ch",
+      "channels": 8,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Colour Wheel",
+        "Gobo Wheel",
+        "Gobo Rotation",
+        "Shutter",
+        "Focus",
+        "Prism"
+      ]
+    },
+    {
+      "name": "13-Ch",
+      "channels": 13,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Pan/Tilt Motion",
+        "Colour Wheel",
+        "Gobo Wheel",
+        "Gobo Rotation",
+        "Shutter",
+        "Dimmer",
+        "Focus",
+        "Prism",
+        "Function/ program",
+        "Pan Fine Control",
+        "Tilt Fine Control"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      230,
+      275,
+      320
+    ],
+    "weight": 7,
+    "power": 100,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "lumens": 1456
+    },
+    "lens": {
+      "degrees": [
+        11,
+        11
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 270
+  },
+  "source": "qlcplus"
+}

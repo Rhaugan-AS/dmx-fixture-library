@@ -1,0 +1,158 @@
+{
+  "name": "A12 Tunable White",
+  "brand": "JB-Lighting",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "Standard 8 Bit (S8)",
+      "channels": 16,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Control - Fade Out With Fader (Slow - Fa",
+        "Shutter",
+        "Dimmer",
+        "Zoom",
+        "Pattern",
+        "CTC",
+        "Preprogrammed Color Temperatures/White T",
+        "Pan/Tilt Speed",
+        "Effect Speed",
+        "Blackout Move",
+        "Cold White",
+        "Warm White"
+      ]
+    },
+    {
+      "name": "Standard 16 Bit (S16)",
+      "channels": 18,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Control - Fade Out With Fader (Slow - Fa",
+        "Shutter",
+        "Dimmer",
+        "Zoom",
+        "Pattern",
+        "CTC",
+        "Preprogrammed Color Temperatures/White T",
+        "Pan/Tilt Speed",
+        "Effect Speed",
+        "Blackout Move",
+        "Cold White",
+        "Cold White Fine",
+        "Warm White",
+        "Warm White Fine"
+      ]
+    },
+    {
+      "name": "Compressed 8 Bit (C8)",
+      "channels": 13,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Control - Fade Out With Fader (Slow - Fa",
+        "Shutter",
+        "Dimmer",
+        "Zoom",
+        "Pattern",
+        "CTC",
+        "Preprogrammed Color Temperatures/White T",
+        "Cold White",
+        "Warm White"
+      ]
+    },
+    {
+      "name": "Compressed 16 Bit (C16)",
+      "channels": 15,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Control - Fade Out With Fader (Slow - Fa",
+        "Shutter",
+        "Dimmer",
+        "Zoom",
+        "Pattern",
+        "CTC",
+        "Preprogrammed Color Temperatures/White T",
+        "Cold White",
+        "Cold White Fine",
+        "Warm White",
+        "Warm White Fine"
+      ]
+    },
+    {
+      "name": "Extended 8 Bit (E8)",
+      "channels": 36,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Control - Fade Out With Fader (Slow - Fa",
+        "Shutter",
+        "Dimmer",
+        "Zoom",
+        "Pattern",
+        "Preprogrammed Color Temperatures/White T",
+        "Pan/Tilt Speed",
+        "Effect Speed",
+        "Blackout Move",
+        "CTC",
+        "Cold White - 1. Ring (LED Middle - A)",
+        "Warm White - 1. Ring (LED Middle - A)",
+        "Free 1",
+        "Free 2",
+        "Cold White - 2. Ring (B)",
+        "Warm White - 2. Ring (B)",
+        "Free 3",
+        "Free 4",
+        "Cold White - 3. Ring (Upper Half Ring -",
+        "Warm White - 3. Ring (Upper Half Ring -",
+        "Free 5",
+        "Free 6",
+        "Cold White - 3. Ring (Lower Half Ring -",
+        "Warm White - 3. Ring (Lower Half Ring -",
+        "Free 7",
+        "Free 8",
+        "Cold White - 4. Ring (Left Half Ring - E",
+        "Warm White - 4. Ring (Left Half Ring - E",
+        "Free 9",
+        "Free 10",
+        "Cold White - 4. Ring (Right Half Ring -",
+        "Warm White - 4. Ring (Right Half Ring -"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      437,
+      536,
+      308
+    ],
+    "weight": 15.7,
+    "power": 830,
+    "dmxConnector": "5-pin",
+    "bulb": {
+      "type": "LED",
+      "lumens": 13884
+    },
+    "lens": {
+      "degrees": [
+        8,
+        48
+      ]
+    },
+    "panMax": 433,
+    "tiltMax": 333
+  },
+  "source": "qlcplus"
+}

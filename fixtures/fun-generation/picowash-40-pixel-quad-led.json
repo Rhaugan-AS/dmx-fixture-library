@@ -1,0 +1,108 @@
+{
+  "name": "PicoWash 40 Pixel Quad LED",
+  "brand": "Fun Generation",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "3ch",
+      "channels": 3,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Master Dimmer"
+      ]
+    },
+    {
+      "name": "8ch",
+      "channels": 8,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Motor Speed",
+        "Master Dimmer",
+        "Function",
+        "Program Speed / Sound Sensitivity"
+      ]
+    },
+    {
+      "name": "13ch",
+      "channels": 13,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Motor Speed",
+        "Master Dimmer",
+        "Strobe",
+        "Red Master",
+        "Green Master",
+        "Blue Master",
+        "White Master",
+        "Function",
+        "Program Speed / Sound Sensitivity"
+      ]
+    },
+    {
+      "name": "25ch",
+      "channels": 25,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Motor Speed",
+        "Master Dimmer",
+        "Strobe",
+        "Red LED 1",
+        "Green LED 1",
+        "Blue LED 1",
+        "White LED 1",
+        "Red LED 2",
+        "Green LED 2",
+        "Blue LED 2",
+        "White LED 2",
+        "Red LED 3",
+        "Green LED 3",
+        "Blue LED 3",
+        "White LED 3",
+        "Red LED 4",
+        "Green LED 4",
+        "Blue LED 4",
+        "White LED 4",
+        "Function",
+        "Program Speed / Sound Sensitivity"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      162,
+      228,
+      174
+    ],
+    "weight": 2.8,
+    "power": 55,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "4x 10W RGBW LEDs"
+    },
+    "lens": {
+      "degrees": [
+        28,
+        28
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://images.static-thomann.de/pics/atg/atgdata/document/manual/372705_c_372705_v2_r1_en_online.pdf"
+    ],
+    "productPage": [
+      "https://www.thomann.de/intl/fun_generation_picowash_40_pixel_quad_led.htm"
+    ]
+  },
+  "source": "ofl"
+}

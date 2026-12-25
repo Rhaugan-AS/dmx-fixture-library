@@ -1,0 +1,98 @@
+{
+  "name": "LED CBB-3 COB RBG 3x15W Bar",
+  "brand": "Eurolite",
+  "category": "Pixel Bar",
+  "modes": [
+    {
+      "name": "3-Channel",
+      "channels": 3,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue"
+      ]
+    },
+    {
+      "name": "9-Channel",
+      "channels": 9,
+      "channelNames": [
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "Red 2",
+        "Green 2",
+        "Blue 2",
+        "Red 3",
+        "Green 3",
+        "Blue 3"
+      ]
+    },
+    {
+      "name": "5-Channel",
+      "channels": 5,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Dimmer",
+        "STL / Strobe"
+      ]
+    },
+    {
+      "name": "10-Channel",
+      "channels": 10,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "Strobe",
+        "Color Presets",
+        "Internal Programs / STL",
+        "Program Speed",
+        "Dimmer Speed",
+        "No function"
+      ]
+    },
+    {
+      "name": "14-Channel",
+      "channels": 14,
+      "channelNames": [
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "Red 2",
+        "Green 2",
+        "Blue 2",
+        "Red 3",
+        "Green 3",
+        "Blue 3",
+        "Internal Programs / STL",
+        "Program Speed",
+        "Dimmer",
+        "Strobe",
+        "Dimmer Speed"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      204,
+      344,
+      144
+    ],
+    "weight": 3,
+    "power": 50,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        71,
+        71
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

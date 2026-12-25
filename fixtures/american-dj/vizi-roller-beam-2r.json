@@ -1,0 +1,89 @@
+{
+  "name": "Vizi Roller Beam 2R",
+  "brand": "American DJ",
+  "category": "Scanner",
+  "modes": [
+    {
+      "name": "Advanced",
+      "channels": 18,
+      "channelNames": [
+        "Pan Coarse",
+        "Pan Fine",
+        "Tilt Coarse",
+        "Tilt Fine",
+        "Colour Wheel",
+        "Color wheel fine",
+        "Gobos",
+        "Gobo Indexing",
+        "Rotating Barrel",
+        "Rotating Barrel Indexing",
+        "Prism/Gobo Macros",
+        "Prism Rotating 1",
+        "Prism Rotation Indexing",
+        "Shutter",
+        "Master Dimmer",
+        "Master Dimmer Fine",
+        "Pan/Tilt Speed",
+        "Lamp On/Off Program"
+      ]
+    },
+    {
+      "name": "Standard",
+      "channels": 13,
+      "channelNames": [
+        "Pan Coarse",
+        "Pan Fine",
+        "Tilt Coarse",
+        "Tilt Fine",
+        "Colour Wheel",
+        "Gobos",
+        "Rotating Barrel",
+        "Prism/Gobo Macros",
+        "Prism Rotating 1",
+        "Shutter",
+        "Master Dimmer",
+        "Pan/Tilt Speed",
+        "Lamp On/Off Program"
+      ]
+    },
+    {
+      "name": "Basic",
+      "channels": 11,
+      "channelNames": [
+        "Pan Coarse",
+        "Pan Fine",
+        "Colour Wheel",
+        "Gobos",
+        "Rotating Barrel",
+        "Prism/Gobo Macros",
+        "Prism Rotating 1",
+        "Shutter",
+        "Master Dimmer",
+        "Pan/Tilt Speed",
+        "Lamp On/Off Program"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      300,
+      233,
+      440
+    ],
+    "weight": 16.75,
+    "power": 210,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "MSD 200W"
+    },
+    "lens": {
+      "degrees": [
+        4,
+        4
+      ]
+    },
+    "panMax": 315,
+    "tiltMax": 90
+  },
+  "source": "qlcplus"
+}

@@ -1,0 +1,46 @@
+{
+  "name": "LPC-120",
+  "brand": "Betopper",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "4 Channel",
+      "channels": 4,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White"
+      ]
+    },
+    {
+      "name": "8 Channel",
+      "channels": 8,
+      "channelNames": [
+        "Master dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Strobe",
+        "Color macro",
+        "Selector for channel 7"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      233,
+      233,
+      65
+    ],
+    "weight": 1.05,
+    "power": 120,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "lumens": 3500
+    }
+  },
+  "source": "qlcplus"
+}

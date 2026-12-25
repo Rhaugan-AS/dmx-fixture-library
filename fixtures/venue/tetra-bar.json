@@ -1,0 +1,216 @@
+{
+  "name": "Tetra Bar",
+  "brand": "Venue",
+  "category": "Pixel Bar",
+  "modes": [
+    {
+      "name": "3ch",
+      "channels": 3,
+      "channelNames": [
+        "Red Master",
+        "Green Master",
+        "Blue Master"
+      ]
+    },
+    {
+      "name": "4ch",
+      "channels": 4,
+      "channelNames": [
+        "Red Master",
+        "Green Master",
+        "Blue Master",
+        "Amber Master"
+      ]
+    },
+    {
+      "name": "5ch",
+      "channels": 5,
+      "channelNames": [
+        "Red Master",
+        "Green Master",
+        "Blue Master",
+        "Amber Master",
+        "Dimmer / Strobe Master"
+      ]
+    },
+    {
+      "name": "6ch",
+      "channels": 6,
+      "channelNames": [
+        "Red Master",
+        "Green Master",
+        "Blue Master",
+        "Amber Master",
+        "Dimmer Master",
+        "Strobe Master"
+      ]
+    },
+    {
+      "name": "12ch",
+      "channels": 12,
+      "channelNames": [
+        "Red 1/4",
+        "Green 1/4",
+        "Blue 1/4",
+        "Red 2/4",
+        "Green 2/4",
+        "Blue 2/4",
+        "Red 3/4",
+        "Green 3/4",
+        "Blue 3/4",
+        "Red 4/4",
+        "Green 4/4",
+        "Blue 4/4"
+      ]
+    },
+    {
+      "name": "16ch",
+      "channels": 16,
+      "channelNames": [
+        "Red 1/4",
+        "Green 1/4",
+        "Blue 1/4",
+        "Amber 1/4",
+        "Red 2/4",
+        "Green 2/4",
+        "Blue 2/4",
+        "Amber 2/4",
+        "Red 3/4",
+        "Green 3/4",
+        "Blue 3/4",
+        "Amber 3/4",
+        "Red 4/4",
+        "Green 4/4",
+        "Blue 4/4",
+        "Amber 4/4"
+      ]
+    },
+    {
+      "name": "20ch",
+      "channels": 20,
+      "channelNames": [
+        "Red 1/4",
+        "Green 1/4",
+        "Blue 1/4",
+        "Amber 1/4",
+        "Dimmer / Strobe 1/4",
+        "Red 2/4",
+        "Green 2/4",
+        "Blue 2/4",
+        "Amber 2/4",
+        "Dimmer / Strobe 2/4",
+        "Red 3/4",
+        "Green 3/4",
+        "Blue 3/4",
+        "Amber 3/4",
+        "Dimmer / Strobe 3/4",
+        "Red 4/4",
+        "Green 4/4",
+        "Blue 4/4",
+        "Amber 4/4",
+        "Dimmer / Strobe 4/4"
+      ]
+    },
+    {
+      "name": "24ch",
+      "channels": 24,
+      "channelNames": [
+        "Red 1/4",
+        "Green 1/4",
+        "Blue 1/4",
+        "Amber 1/4",
+        "Dimmer 1/4",
+        "Strobe 1/4",
+        "Red 2/4",
+        "Green 2/4",
+        "Blue 2/4",
+        "Amber 2/4",
+        "Dimmer 2/4",
+        "Strobe 2/4",
+        "Red 3/4",
+        "Green 3/4",
+        "Blue 3/4",
+        "Amber 3/4",
+        "Dimmer 3/4",
+        "Strobe 3/4",
+        "Red 4/4",
+        "Green 4/4",
+        "Blue 4/4",
+        "Amber 4/4",
+        "Dimmer 4/4",
+        "Strobe 4/4"
+      ]
+    },
+    {
+      "name": "tetra-control-28ch",
+      "channels": 28,
+      "channelNames": [
+        "Red 1/4",
+        "Green 1/4",
+        "Blue 1/4",
+        "Amber 1/4",
+        "No function",
+        "No function",
+        "No function",
+        "Red 2/4",
+        "Green 2/4",
+        "Blue 2/4",
+        "Amber 2/4",
+        "No function",
+        "No function",
+        "No function",
+        "Red 3/4",
+        "Green 3/4",
+        "Blue 3/4",
+        "Amber 3/4",
+        "No function",
+        "No function",
+        "No function",
+        "Red 4/4",
+        "Green 4/4",
+        "Blue 4/4",
+        "Amber 4/4",
+        "No function",
+        "No function",
+        "No function"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      1004,
+      170,
+      61
+    ],
+    "weight": 3.6,
+    "power": 46,
+    "dmxConnector": "3-pin",
+    "powerConnectors": [
+      "IEC C13 in/out"
+    ],
+    "bulb": {
+      "type": "12×4W RGBW LED"
+    },
+    "lens": {
+      "degrees": [
+        15,
+        15
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://venuelightingeffects.com/wp-content/uploads/2024/06/Venue-Tetra-Bar-Manual.pdf"
+    ],
+    "productPage": [
+      "https://venuelightingeffects.com/dp/tetra-bar/"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=nizBT-vksjs"
+    ]
+  },
+  "images": [
+    "https://venuelightingeffects.com/wp-content/uploads/2024/04/venue-tetra-bar-hero-share.jpg"
+  ],
+  "source": "ofl"
+}

@@ -1,0 +1,118 @@
+{
+  "name": "irLED64 18x12SIX",
+  "brand": "Contest",
+  "category": "Dimmer",
+  "modes": [
+    {
+      "name": "2ch",
+      "channels": 2,
+      "channelNames": [
+        "Program",
+        "Dimmer / Macro Speed / Mic Sensitivity"
+      ]
+    },
+    {
+      "name": "4ch",
+      "channels": 4,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Dimmer / Strobe"
+      ]
+    },
+    {
+      "name": "5ch",
+      "channels": 5,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Dimmer / Strobe",
+        "White"
+      ]
+    },
+    {
+      "name": "6ch",
+      "channels": 6,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber",
+        "UV"
+      ]
+    },
+    {
+      "name": "7ch",
+      "channels": 7,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber",
+        "UV",
+        "Dimmer / Strobe"
+      ]
+    },
+    {
+      "name": "8ch",
+      "channels": 8,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber",
+        "UV",
+        "Dimmer",
+        "Strobe"
+      ]
+    },
+    {
+      "name": "9ch",
+      "channels": 9,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber",
+        "UV",
+        "Dimmer / Macro Speed / Mic Sensitivity",
+        "Strobe",
+        "Program"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      340,
+      270,
+      220
+    ],
+    "weight": 5.4,
+    "power": 240,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        40,
+        40
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://www.contest-lighting.com/downloads/IrLED64-18x12SIX_manuel-V1-en.pdf"
+    ],
+    "productPage": [
+      "https://www.contest-lighting.com/en/index.php?code=H10138&cat1=l10000&cat2=l24000&cat3=l12007&lang=en"
+    ]
+  },
+  "source": "ofl"
+}

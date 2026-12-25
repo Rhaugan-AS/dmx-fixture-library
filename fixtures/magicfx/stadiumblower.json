@@ -1,0 +1,37 @@
+{
+  "name": "StadiumBlower",
+  "brand": "MagicFX",
+  "category": "Effect",
+  "modes": [
+    {
+      "name": "Standard",
+      "channels": 3,
+      "channelNames": [
+        "Enable",
+        "Hopper 1",
+        "Hopper 2"
+      ]
+    },
+    {
+      "name": "Extended",
+      "channels": 4,
+      "channelNames": [
+        "Enable",
+        "Hopper 1",
+        "Hopper 2",
+        "Fan"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      600,
+      1315,
+      800
+    ],
+    "weight": 104,
+    "power": 1400,
+    "dmxConnector": "5-pin"
+  },
+  "source": "qlcplus"
+}

@@ -1,0 +1,54 @@
+{
+  "name": "City Color 1800",
+  "brand": "Studio Due",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "7 Channels",
+      "channels": 7,
+      "channelNames": [
+        "Motor Speed",
+        "Cyan",
+        "Yellow",
+        "Magenta",
+        "Dimmer",
+        "Macro Color",
+        "Reset / Lamp Off"
+      ]
+    },
+    {
+      "name": "6 Channels",
+      "channels": 6,
+      "channelNames": [
+        "Motor Speed",
+        "Cyan",
+        "Yellow",
+        "Magenta",
+        "Dimmer",
+        "Macro Color"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      780,
+      720,
+      560
+    ],
+    "weight": 56,
+    "power": 2000,
+    "dmxConnector": "5-pin",
+    "bulb": {
+      "type": "MHN/SA 1800W Philips",
+      "colorTemperature": 5600,
+      "lumens": 180000
+    },
+    "lens": {
+      "degrees": [
+        50,
+        52
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

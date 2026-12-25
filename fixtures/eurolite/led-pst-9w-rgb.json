@@ -1,0 +1,38 @@
+{
+  "name": "LED PST-9W RGB",
+  "brand": "Eurolite",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "5 ch",
+      "channels": 5,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Intensity",
+        "Shutter"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      135,
+      165,
+      170
+    ],
+    "weight": 0.5,
+    "power": 26,
+    "dmxConnector": "3.5 mm stereo jack",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        6,
+        6
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

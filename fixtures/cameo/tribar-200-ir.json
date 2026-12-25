@@ -1,0 +1,61 @@
+{
+  "name": "Tribar 200 IR",
+  "brand": "cameo",
+  "category": "Pixel Bar",
+  "modes": [
+    {
+      "name": "9-Channel",
+      "channels": 9,
+      "channelNames": [
+        "Red 1",
+        "Red 2",
+        "Red 3",
+        "Green 1",
+        "Green 2",
+        "Green 3",
+        "Blue 1",
+        "Blue 2",
+        "Blue 3"
+      ]
+    },
+    {
+      "name": "2-Channel",
+      "channels": 2,
+      "channelNames": [
+        "Master Dimmer",
+        "Colour Macro"
+      ]
+    },
+    {
+      "name": "3-Channel 2",
+      "channels": 3,
+      "channelNames": [
+        "Red",
+        "Blue",
+        "Green"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      1022,
+      66,
+      65
+    ],
+    "weight": 2.8,
+    "power": 50,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "lumens": 2340
+    },
+    "lens": {
+      "name": "PC",
+      "degrees": [
+        20,
+        20
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

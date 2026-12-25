@@ -1,0 +1,59 @@
+{
+  "name": "Laserscan 1000 3D",
+  "brand": "KAM",
+  "category": "Laser",
+  "modes": [
+    {
+      "name": "DMX channels with ILDA NOT connected",
+      "channels": 19,
+      "channelNames": [
+        "Mode",
+        "Group",
+        "Pattern group",
+        "Colour",
+        "Clipping",
+        "Zooming",
+        "Zoom speed",
+        "Y-axis rolling",
+        "Y-axis roll speed",
+        "X-axis rolling",
+        "X-axis roll speed",
+        "Z-axis rolling",
+        "Z axis roll speed",
+        "Y-axis moving",
+        "Y-axis move speed",
+        "X axis moving",
+        "X-axis move speed",
+        "Grating rotation",
+        "Grating effect"
+      ]
+    },
+    {
+      "name": "DMX channels with ILDA connected",
+      "channels": 2,
+      "channelNames": [
+        "Grating rotation",
+        "Grating effect"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      290,
+      190,
+      245
+    ],
+    "weight": 4.2,
+    "power": 40,
+    "dmxConnector": "3-pin",
+    "lens": {
+      "degrees": [
+        20,
+        20
+      ]
+    },
+    "panMax": 20,
+    "tiltMax": 20
+  },
+  "source": "qlcplus"
+}

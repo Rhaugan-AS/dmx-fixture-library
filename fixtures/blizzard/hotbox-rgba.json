@@ -1,0 +1,129 @@
+{
+  "name": "HotBox RGBA",
+  "brand": "Blizzard",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "3ch",
+      "channels": 3,
+      "channelNames": [
+        "Hue",
+        "Saturation",
+        "Value"
+      ]
+    },
+    {
+      "name": "4ch",
+      "channels": 4,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Amber"
+      ]
+    },
+    {
+      "name": "5ch",
+      "channels": 5,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "Amber"
+      ]
+    },
+    {
+      "name": "8ACh",
+      "channels": 8,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "12Hz Strobe",
+        "Fade, Color Change, Sound Active",
+        "Fade Speed"
+      ]
+    },
+    {
+      "name": "8bCh",
+      "channels": 8,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "20Hz Strobe",
+        "Fade, Color Change, Sound Active",
+        "Fade Speed"
+      ]
+    },
+    {
+      "name": "9ACh",
+      "channels": 9,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "12Hz Strobe",
+        "Fade, Color Change, Sound Active",
+        "Fade Speed",
+        "Dimmer Control"
+      ]
+    },
+    {
+      "name": "9bCh",
+      "channels": 9,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "20Hz Strobe",
+        "Fade, Color Change, Sound Active",
+        "Fade Speed",
+        "Dimmer Control"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      127,
+      102,
+      127
+    ],
+    "weight": 1.6,
+    "power": 46,
+    "dmxConnector": "3-pin",
+    "powerConnectors": [
+      "powerCON in/out"
+    ],
+    "bulb": {
+      "type": "7× 10W RGBA LEDs"
+    },
+    "lens": {
+      "degrees": [
+        25,
+        25
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://api.blizzard.lighting/public/Products/hotbox%20rgbw/downloads/hotbox-manual-rev-b.pdf"
+    ],
+    "productPage": [
+      "https://www.blizzardpro.com/products/hotbox-rgba"
+    ]
+  },
+  "images": [
+    "https://cdn.prod.website-files.com/63c80568891bfe007679d3f3/64b164a53e720cdf66a5dd6c__0002_HotBox_RGBA_R0010_1440x1440.webp"
+  ],
+  "source": "ofl"
+}

@@ -1,0 +1,162 @@
+{
+  "name": "Ultra Bar 12",
+  "brand": "American DJ",
+  "category": "Pixel Bar",
+  "modes": [
+    {
+      "name": "3 Channels mode",
+      "channels": 3,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue"
+      ]
+    },
+    {
+      "name": "5 Channels mode",
+      "channels": 5,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Strobing",
+        "Master dimmer"
+      ]
+    },
+    {
+      "name": "6 Channels mode",
+      "channels": 6,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Color macros",
+        "Strobing",
+        "Master dimmer"
+      ]
+    },
+    {
+      "name": "7 Channels mode",
+      "channels": 7,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Master dimmer",
+        "Strobing/Program speed/Sound sensitivity",
+        "Dimming/Color macro/Program mode/Sound a",
+        "Programs"
+      ]
+    },
+    {
+      "name": "8 Channels mode",
+      "channels": 8,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Color macros",
+        "Programs 2",
+        "Program speed / Sound sensitive",
+        "Strobing",
+        "Master dimmer"
+      ]
+    },
+    {
+      "name": "9 Channels mode",
+      "channels": 9,
+      "channelNames": [
+        "Red 1-4",
+        "Green 1-4",
+        "Blue 1-4",
+        "Red 5-8",
+        "Green 5-8",
+        "Blue 5-8",
+        "Red 9-12",
+        "Green 9-12",
+        "Blue 9-12"
+      ]
+    },
+    {
+      "name": "11 Channels mode",
+      "channels": 11,
+      "channelNames": [
+        "Red 1-4",
+        "Green 1-4",
+        "Blue 1-4",
+        "Red 5-8",
+        "Green 5-8",
+        "Blue 5-8",
+        "Red 9-12",
+        "Green 9-12",
+        "Blue 9-12",
+        "Strobing",
+        "Master dimmer"
+      ]
+    },
+    {
+      "name": "18 Channels mode",
+      "channels": 18,
+      "channelNames": [
+        "Red 1-2",
+        "Green 1-2",
+        "Blue 1-2",
+        "Red 3-4",
+        "Green 3-4",
+        "Blue 3-4",
+        "Red 5-6",
+        "Green 5-6",
+        "Blue 5-6",
+        "Red 7-8",
+        "Green 7-8",
+        "Blue 7-8",
+        "Red 9-10",
+        "Green 9-10",
+        "Blue 9-10",
+        "Red 11-12",
+        "Green 11-12",
+        "Blue 11-12"
+      ]
+    },
+    {
+      "name": "20 Channels mode",
+      "channels": 20,
+      "channelNames": [
+        "Red 1-2",
+        "Green 1-2",
+        "Blue 1-2",
+        "Red 3-4",
+        "Green 3-4",
+        "Blue 3-4",
+        "Red 5-6",
+        "Green 5-6",
+        "Blue 5-6",
+        "Red 7-8",
+        "Green 7-8",
+        "Blue 7-8",
+        "Red 9-10",
+        "Green 9-10",
+        "Blue 9-10",
+        "Red 11-12",
+        "Green 11-12",
+        "Blue 11-12",
+        "Strobing",
+        "Master dimmer"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      1060,
+      90,
+      63
+    ],
+    "weight": 2.7,
+    "power": 43,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    }
+  },
+  "source": "qlcplus"
+}

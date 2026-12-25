@@ -1,0 +1,245 @@
+{
+  "name": "BB4",
+  "brand": "i-Pix",
+  "category": "Pixel Bar",
+  "modes": [
+    {
+      "name": "Mode 1",
+      "channels": 3,
+      "channelNames": [
+        "Red all cells",
+        "Green all cells",
+        "Blue all cells"
+      ]
+    },
+    {
+      "name": "Mode 2",
+      "channels": 6,
+      "channelNames": [
+        "Red high byte all cells",
+        "Red low byte all cells",
+        "Green high byte all cells",
+        "Green low byte all cells",
+        "Blue high byte all cells",
+        "Blue low byte all cells"
+      ]
+    },
+    {
+      "name": "Mode 3",
+      "channels": 5,
+      "channelNames": [
+        "Master intensity all cells",
+        "Strobe all cells",
+        "Red all cells",
+        "Green all cells",
+        "Blue all cells"
+      ]
+    },
+    {
+      "name": "Mode 4",
+      "channels": 9,
+      "channelNames": [
+        "Master intensity high byte all cells",
+        "Master intensity low byte all cells",
+        "Strobe all cells",
+        "Red high byte all cells",
+        "Red low byte all cells",
+        "Green high byte all cells",
+        "Green low byte all cells",
+        "Blue high byte all cells",
+        "Blue low byte all cells"
+      ]
+    },
+    {
+      "name": "Mode 5",
+      "channels": 12,
+      "channelNames": [
+        "Red cell 1",
+        "Green cell 1",
+        "Blue cell 1",
+        "Red cell 2",
+        "Green cell 2",
+        "Blue cell 2",
+        "Red cell 3",
+        "Green cell 3",
+        "Blue cell 3",
+        "Red cell 4",
+        "Green cell 4",
+        "Blue cell 4"
+      ]
+    },
+    {
+      "name": "Mode 6",
+      "channels": 24,
+      "channelNames": [
+        "Red high byte cell 1",
+        "Red low byte cell 1",
+        "Green high byte cell 1",
+        "Green low byte cell 1",
+        "Blue high byte cell 1",
+        "Blue low byte cell 1",
+        "Red high byte cell 2",
+        "Red low byte cell 2",
+        "Green high byte cell 2",
+        "Green low byte cell 2",
+        "Blue high byte cell 2",
+        "Blue low byte cell 2",
+        "Red high byte cell 3",
+        "Red low byte cell 3",
+        "Green high byte cell 3",
+        "Green low byte cell 3",
+        "Blue high byte cell 3",
+        "Blue low byte cell 3",
+        "Red high byte cell 4",
+        "Red low byte cell 4",
+        "Green high byte cell 4",
+        "Green low byte cell 4",
+        "Blue high byte cell 4",
+        "Blue low byte cell 4"
+      ]
+    },
+    {
+      "name": "Mode 7",
+      "channels": 14,
+      "channelNames": [
+        "Master intensity all cells",
+        "Strobe all cells",
+        "Red cell 1",
+        "Green cell 1",
+        "Blue cell 1",
+        "Red cell 2",
+        "Green cell 2",
+        "Blue cell 2",
+        "Red cell 3",
+        "Green cell 3",
+        "Blue cell 3",
+        "Red cell 4",
+        "Green cell 4",
+        "Blue cell 4"
+      ]
+    },
+    {
+      "name": "Mode 8",
+      "channels": 27,
+      "channelNames": [
+        "Master intensity high byte all cells",
+        "Master intensity low byte all cells",
+        "Strobe all cells",
+        "Red high byte cell 1",
+        "Red low byte cell 1",
+        "Green high byte cell 1",
+        "Green low byte cell 1",
+        "Blue high byte cell 1",
+        "Blue low byte cell 1",
+        "Red high byte cell 2",
+        "Red low byte cell 2",
+        "Green high byte cell 2",
+        "Green low byte cell 2",
+        "Blue high byte cell 2",
+        "Blue low byte cell 2",
+        "Red high byte cell 3",
+        "Red low byte cell 3",
+        "Green high byte cell 3",
+        "Green low byte cell 3",
+        "Blue high byte cell 3",
+        "Blue low byte cell 3",
+        "Red high byte cell 4",
+        "Red low byte cell 4",
+        "Green high byte cell 4",
+        "Green low byte cell 4",
+        "Blue high byte cell 4",
+        "Blue low byte cell 4"
+      ]
+    },
+    {
+      "name": "Mode 9",
+      "channels": 20,
+      "channelNames": [
+        "Master intensity cell 1",
+        "Strobe cell 1",
+        "Red cell 1",
+        "Green cell 1",
+        "Blue cell 1",
+        "Master intensity cell 2",
+        "Strobe cell 2",
+        "Red cell 2",
+        "Green cell 2",
+        "Blue cell 2",
+        "Master intensity cell 3",
+        "Strobe cell 3",
+        "Red cell 3",
+        "Green cell 3",
+        "Blue cell 3",
+        "Master intensity cell 4",
+        "Strobe cell 4",
+        "Red cell 4",
+        "Green cell 4",
+        "Blue cell 4"
+      ]
+    },
+    {
+      "name": "Mode 10",
+      "channels": 36,
+      "channelNames": [
+        "Master intensity high byte cell 1",
+        "Master intensity low byte cell 1",
+        "Strobe cell 1",
+        "Red high byte cell 1",
+        "Red low byte cell 1",
+        "Green high byte cell 1",
+        "Green low byte cell 1",
+        "Blue high byte cell 1",
+        "Blue low byte cell 1",
+        "Master intensity high byte cell 2",
+        "Master intensity low byte cell 2",
+        "Strobe cell 2",
+        "Red high byte cell 2",
+        "Red low byte cell 2",
+        "Green high byte cell 2",
+        "Green low byte cell 2",
+        "Blue high byte cell 2",
+        "Blue low byte cell 2",
+        "Master intensity high byte cell 3",
+        "Master intensity low byte cell 3",
+        "Strobe cell 3",
+        "Red high byte cell 3",
+        "Red low byte cell 3",
+        "Green high byte cell 3",
+        "Green low byte cell 3",
+        "Blue high byte cell 3",
+        "Blue low byte cell 3",
+        "Master intensity high byte cell 4",
+        "Master intensity low byte cell 4",
+        "Strobe cell 4",
+        "Red high byte cell 4",
+        "Red low byte cell 4",
+        "Green high byte cell 4",
+        "Green low byte cell 4",
+        "Blue high byte cell 4",
+        "Blue low byte cell 4"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      600,
+      147,
+      301
+    ],
+    "weight": 14,
+    "power": 120,
+    "dmxConnector": "5-pin",
+    "bulb": {
+      "type": "LED",
+      "lumens": 1000
+    },
+    "lens": {
+      "name": "Fresnel",
+      "degrees": [
+        20,
+        20
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

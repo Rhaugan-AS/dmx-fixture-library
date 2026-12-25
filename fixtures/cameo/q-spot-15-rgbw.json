@@ -1,0 +1,80 @@
+{
+  "name": "Q-Spot 15 RGBW",
+  "brand": "cameo",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "2 Channel",
+      "channels": 2,
+      "channelNames": [
+        "Dimmer",
+        "Colour Macro"
+      ]
+    },
+    {
+      "name": "3 Channel 1",
+      "channels": 3,
+      "channelNames": [
+        "Dimmer",
+        "Strobe",
+        "Colour Macro"
+      ]
+    },
+    {
+      "name": "3 Channel 2",
+      "channels": 3,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue"
+      ]
+    },
+    {
+      "name": "4 Channel",
+      "channels": 4,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White"
+      ]
+    },
+    {
+      "name": "9 Channel",
+      "channels": 9,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer Fine",
+        "Strobe functions",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Colour Macro",
+        "Colour Temperature (affects RGB)"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      89,
+      89,
+      172
+    ],
+    "weight": 1.2,
+    "power": 18,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 6500,
+      "lumens": 365
+    },
+    "lens": {
+      "degrees": [
+        4.5,
+        25
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

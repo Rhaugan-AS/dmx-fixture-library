@@ -1,0 +1,88 @@
+{
+  "name": "MiniMAC Maestro",
+  "brand": "Martin",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Mode 1",
+      "channels": 6,
+      "channelNames": [
+        "Shutter, strobe, reset, lamp",
+        "Image selection",
+        "Image rotation",
+        "Focus",
+        "Pan",
+        "Tilt"
+      ]
+    },
+    {
+      "name": "Mode 2",
+      "channels": 9,
+      "channelNames": [
+        "Shutter, strobe, reset, lamp",
+        "Image selection",
+        "Image rotation",
+        "Image rotation fine",
+        "Focus",
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine"
+      ]
+    },
+    {
+      "name": "Mode 3",
+      "channels": 8,
+      "channelNames": [
+        "Shutter, strobe, reset, lamp",
+        "Image selection",
+        "Image rotation",
+        "Focus",
+        "Pan",
+        "Tilt",
+        "Pan/tilt speed",
+        "Image and focus speed"
+      ]
+    },
+    {
+      "name": "Mode 4",
+      "channels": 11,
+      "channelNames": [
+        "Shutter, strobe, reset, lamp",
+        "Image selection",
+        "Image rotation",
+        "Image rotation fine",
+        "Focus",
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/tilt speed",
+        "Image and focus speed"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      316,
+      390,
+      415
+    ],
+    "weight": 14,
+    "power": 250,
+    "dmxConnector": "5-pin",
+    "bulb": {
+      "type": "CDM 150W",
+      "lumens": 1000
+    },
+    "lens": {
+      "degrees": [
+        18,
+        18
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 270
+  },
+  "source": "qlcplus"
+}

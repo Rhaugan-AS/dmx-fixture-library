@@ -1,0 +1,121 @@
+{
+  "name": "TourStick 72 RGBWA",
+  "brand": "Expolite",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "ARC2+S",
+      "channels": 7,
+      "channelNames": [
+        "Master Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber",
+        "Strobe"
+      ]
+    },
+    {
+      "name": "ARC1+D",
+      "channels": 4,
+      "channelNames": [
+        "Master Dimmer",
+        "Red",
+        "Green",
+        "Blue"
+      ]
+    },
+    {
+      "name": "ARC2",
+      "channels": 5,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber"
+      ]
+    },
+    {
+      "name": "ARC2+D",
+      "channels": 6,
+      "channelNames": [
+        "Master Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber"
+      ]
+    },
+    {
+      "name": "HSV",
+      "channels": 3,
+      "channelNames": [
+        "Hue",
+        "Saturation",
+        "Value"
+      ]
+    },
+    {
+      "name": "ARC1",
+      "channels": 3,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue"
+      ]
+    },
+    {
+      "name": "Block1",
+      "channels": 9,
+      "channelNames": [
+        "Block 1 Red",
+        "Block 1 Green",
+        "Block 1 Blue",
+        "Block 2 Red",
+        "Block 2 Green",
+        "Block 2 Blue",
+        "Block 3 Red",
+        "Block 3 Green",
+        "Block 3 Blue"
+      ]
+    },
+    {
+      "name": "Block2",
+      "channels": 15,
+      "channelNames": [
+        "Block 1 Red",
+        "Block 1 Green",
+        "Block 1 Blue",
+        "Block 1 White",
+        "Block 1 Amber",
+        "Block 2 Red",
+        "Block 2 Green",
+        "Block 2 Blue",
+        "Block 2 White",
+        "Block 2 Amber",
+        "Block 3 Red",
+        "Block 3 Green",
+        "Block 3 Blue",
+        "Block 3 White",
+        "Block 3 Amber"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      990,
+      175,
+      75
+    ],
+    "weight": 6,
+    "power": 87,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    }
+  },
+  "source": "qlcplus"
+}

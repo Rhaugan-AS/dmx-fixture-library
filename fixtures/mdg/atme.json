@@ -1,0 +1,41 @@
+{
+  "name": "ATMe",
+  "brand": "MDG",
+  "category": "Hazer",
+  "modes": [
+    {
+      "name": "3ch",
+      "channels": 3,
+      "channelNames": [
+        "Unit control",
+        "Haze output",
+        "Haze control"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      180,
+      300,
+      685
+    ],
+    "weight": 16.8,
+    "power": 1400,
+    "dmxConnector": "5-pin",
+    "powerConnectors": [
+      "powerCON in"
+    ]
+  },
+  "links": {
+    "manual": [
+      "https://mdgfog.s3.ca-central-1.amazonaws.com/uploads/docs/ATMe%2C%20User%20Guide%2C%20Rev%20Ce.pdf"
+    ],
+    "productPage": [
+      "https://www.mdgfog.com/en/atme"
+    ],
+    "video": [
+      "https://vimeo.com/141104074"
+    ]
+  },
+  "source": "ofl"
+}

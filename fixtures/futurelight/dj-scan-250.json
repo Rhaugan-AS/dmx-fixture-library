@@ -1,0 +1,38 @@
+{
+  "name": "DJ-Scan 250",
+  "brand": "Futurelight",
+  "category": "Scanner",
+  "modes": [
+    {
+      "name": "Standard",
+      "channels": 6,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Color Wheel",
+        "Gobo Wheel",
+        "Gobo Rotation",
+        "Shutter / Strobe"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      525,
+      300,
+      150
+    ],
+    "weight": 15,
+    "power": 500,
+    "dmxConnector": "3-pin"
+  },
+  "links": {
+    "manual": [
+      "https://www.manualslib.com/manual/55802/Future-Light-Dj-Scan-250.html"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=8GOpwwclPAc"
+    ]
+  },
+  "source": "ofl"
+}

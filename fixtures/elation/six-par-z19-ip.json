@@ -1,0 +1,92 @@
+{
+  "name": "SIX PAR Z19 IP",
+  "brand": "Elation",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "7 Channel",
+      "channels": 7,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber",
+        "UV",
+        "Zoom"
+      ]
+    },
+    {
+      "name": "9 Channel",
+      "channels": 9,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber",
+        "UV",
+        "Zoom",
+        "Master Dimmer",
+        "Master Dimmer fine"
+      ]
+    },
+    {
+      "name": "10 Channel",
+      "channels": 10,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber",
+        "UV",
+        "Zoom",
+        "Master Dimmer",
+        "Master Dimmer fine",
+        "Shutter Strobe"
+      ]
+    },
+    {
+      "name": "14 Channel",
+      "channels": 14,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber",
+        "UV",
+        "Zoom",
+        "Master Dimmer",
+        "Master Dimmer fine",
+        "Shutter Strobe",
+        "Color Macros",
+        "Program Macros",
+        "Program Speed",
+        "Dimming Curve Modes"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      305,
+      396,
+      363
+    ],
+    "weight": 12.2,
+    "power": 288,
+    "dmxConnector": "5-pin",
+    "bulb": {
+      "type": "LED",
+      "lumens": 13240
+    },
+    "lens": {
+      "degrees": [
+        5,
+        45
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

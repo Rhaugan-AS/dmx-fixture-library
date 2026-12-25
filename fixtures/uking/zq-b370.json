@@ -1,0 +1,42 @@
+{
+  "name": "ZQ-B370",
+  "brand": "U`King",
+  "category": "Laser",
+  "modes": [
+    {
+      "name": "Standard",
+      "channels": 7,
+      "channelNames": [
+        "Mode",
+        "Pattern Selection",
+        "Pan",
+        "Tilt",
+        "Scanning Speed",
+        "Dynamic Pattern Play Speed",
+        "Static Pattern Size"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      600,
+      180,
+      150
+    ],
+    "weight": 6.8,
+    "power": 30,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        30,
+        50
+      ]
+    },
+    "panMax": 30,
+    "tiltMax": 30
+  },
+  "source": "qlcplus"
+}

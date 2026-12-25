@@ -1,0 +1,62 @@
+{
+  "name": "LED SLS-* QCL",
+  "brand": "Eurolite",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "4-channel mode",
+      "channels": 4,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White"
+      ]
+    },
+    {
+      "name": "6-channel mode",
+      "channels": 6,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Dimmer",
+        "Function / Shutter"
+      ]
+    },
+    {
+      "name": "7-channel mode",
+      "channels": 7,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Dimmer",
+        "Shutter / Speed / Sensitivity",
+        "Mode select"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      270,
+      310,
+      110
+    ],
+    "weight": 3.5,
+    "power": 75,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        20,
+        20
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

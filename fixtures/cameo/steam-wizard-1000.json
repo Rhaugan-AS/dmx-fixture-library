@@ -1,0 +1,39 @@
+{
+  "name": "Steam Wizard 1000",
+  "brand": "cameo",
+  "category": "Smoke",
+  "modes": [
+    {
+      "name": "4ch",
+      "channels": 4,
+      "channelNames": [
+        "Fog",
+        "Dimmer",
+        "Strobe",
+        "Color"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      405,
+      200,
+      310
+    ],
+    "weight": 7.5,
+    "power": 800,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "9x 3W LEDs (3x red, 3x green, 3x blue)"
+    }
+  },
+  "links": {
+    "manual": [
+      "https://adamhall.s3.amazonaws.com/media/MARKEN/CAMEO/CLSW1000/CLSW1000_Cameo_Bedienungsanleitung_EN_DE_FR_ES_PL_IT.pdf"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=7itkJUl1CnM"
+    ]
+  },
+  "source": "ofl"
+}

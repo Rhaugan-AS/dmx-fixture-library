@@ -1,0 +1,39 @@
+{
+  "name": "ES-600B",
+  "brand": "Laserworld",
+  "category": "Laser",
+  "modes": [
+    {
+      "name": "std",
+      "channels": 12,
+      "channelNames": [
+        "Mode",
+        "Patterns/Animations",
+        "Strobe",
+        "Point Speed",
+        "Movement X",
+        "Movement Y",
+        "Zoom",
+        "No function",
+        "Reset",
+        "Rotation X (Width)",
+        "Rotation Y (Height)",
+        "Rotation Z"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      270,
+      160,
+      230
+    ],
+    "weight": 4.5,
+    "power": 40,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "Laser"
+    }
+  },
+  "source": "qlcplus"
+}

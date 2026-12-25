@@ -1,0 +1,122 @@
+{
+  "name": "Colormax Bat",
+  "brand": "MARQ",
+  "category": "Pixel Bar",
+  "modes": [
+    {
+      "name": "29 Channel",
+      "channels": 29,
+      "channelNames": [
+        "Red Dimmer, Section 1",
+        "Green Dimmer, Section 1",
+        "Blue Dimmer, Section 1",
+        "Red Dimmer, Section 2",
+        "Green Dimmer, Section 2",
+        "Blue Dimmer, Section 2",
+        "Red Dimmer, Section 3",
+        "Green Dimmer, Section 3",
+        "Blue Dimmer, Section 3",
+        "Red Dimmer, Section 4",
+        "Green Dimmer, Section 4",
+        "Blue Dimmer, Section 4",
+        "Red Dimmer, Section 5",
+        "Green Dimmer, Section 5",
+        "Blue Dimmer, Section 5",
+        "Red Dimmer, Section 6",
+        "Green Dimmer, Section 6",
+        "Blue Dimmer, Section 6",
+        "Red Dimmer, Section 7",
+        "Green Dimmer, Section 7",
+        "Blue Dimmer, Section 7",
+        "Red Dimmer, Section 8",
+        "Green Dimmer, Section 8",
+        "Blue Dimmer, Section 8",
+        "Strobe",
+        "Color Preset",
+        "Color Programs",
+        "Program Speed (when Ch. 27 is set to 016",
+        "Chase Programs (overrides Ch. 1–24 & 26–"
+      ]
+    },
+    {
+      "name": "17 Channel",
+      "channels": 17,
+      "channelNames": [
+        "Red Dimmer, Section 1&2",
+        "Green Dimmer, Section 1&2",
+        "Blue Dimmer, Section 1&2",
+        "Red Dimmer, Section 3&4",
+        "Green Dimmer, Section 3&4",
+        "Blue Dimmer, Section 3&4",
+        "Red Dimmer, Section 5&6",
+        "Green Dimmer, Section 5&6",
+        "Blue Dimmer, Section 5&6",
+        "Red Dimmer, Section 7&8",
+        "Green Dimmer, Section 7&8",
+        "Blue Dimmer, Section 7&8",
+        "Strobe",
+        "Color Preset",
+        "Color Programs",
+        "Program Speed (when Ch. 27 is set to 016",
+        "Chase Programs (overrides Ch. 1–24 & 26–"
+      ]
+    },
+    {
+      "name": "9 Channel",
+      "channels": 9,
+      "channelNames": [
+        "Master Dimmer",
+        "Red Dimmer",
+        "Green Dimmer",
+        "Blue Dimmer",
+        "Strobe",
+        "Color Preset",
+        "Color Programs",
+        "Program Speed (when Ch. 27 is set to 016",
+        "Chase Programs (overrides Ch. 1–24 & 26–"
+      ]
+    },
+    {
+      "name": "5 Channel",
+      "channels": 5,
+      "channelNames": [
+        "Master Dimmer",
+        "Red Dimmer",
+        "Green Dimmer",
+        "Blue Dimmer",
+        "Strobe"
+      ]
+    },
+    {
+      "name": "3 Channel",
+      "channels": 3,
+      "channelNames": [
+        "Red Dimmer",
+        "Green Dimmer",
+        "Blue Dimmer"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      1064,
+      65,
+      89
+    ],
+    "weight": 2.6,
+    "power": 30,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 7000,
+      "lumens": 3060
+    },
+    "lens": {
+      "degrees": [
+        30,
+        30
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

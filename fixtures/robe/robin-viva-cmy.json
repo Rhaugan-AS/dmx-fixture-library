@@ -1,0 +1,116 @@
+{
+  "name": "ROBIN Viva CMY",
+  "brand": "Robe",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "std",
+      "channels": 32,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt Speed",
+        "Control",
+        "Color Wheel",
+        "Color Wheel fine",
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "Color Macros",
+        "Effect Speed",
+        "Color Wheel + CMY Time",
+        "Effect Time",
+        "Static Gobo Wheel",
+        "Rotating Gobo Wheel",
+        "Gobo Stencil Rotation",
+        "Gobo Stencil Rotation fine",
+        "Prism",
+        "Prism Rotation",
+        "Frost",
+        "Iris",
+        "Iris fine",
+        "Zoom",
+        "Zoom fine",
+        "Focus",
+        "Focus fine",
+        "Reserved",
+        "Shutter",
+        "Dimmer",
+        "Dimmer fine"
+      ]
+    },
+    {
+      "name": "Reduced 8 bit",
+      "channels": 26,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt Speed",
+        "Control",
+        "Color Wheel",
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "Color Macros",
+        "Effect Speed",
+        "Color Wheel + CMY Time",
+        "Effect Time",
+        "Static Gobo Wheel",
+        "Rotating Gobo Wheel",
+        "Gobo Stencil Rotation",
+        "Prism",
+        "Prism Rotation",
+        "Frost",
+        "Iris",
+        "Zoom",
+        "Focus",
+        "Reserved",
+        "Shutter",
+        "Dimmer"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      380,
+      675,
+      250
+    ],
+    "weight": 19,
+    "power": 500,
+    "dmxConnector": "3-pin and 5-pin",
+    "powerConnectors": [
+      "powerCON in"
+    ],
+    "bulb": {
+      "type": "350W white",
+      "colorTemperature": 6500
+    },
+    "lens": {
+      "degrees": [
+        9,
+        40
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://www.robe.cz/res/downloads/user_manuals/User_manual_Robin_Viva_CMY.pdf"
+    ],
+    "productPage": [
+      "https://www.robe.cz/viva-cmy"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=2K1CvARI_Wc"
+    ]
+  },
+  "rdm": {
+    "manufacturerId": 21075,
+    "modelId": 203
+  },
+  "source": "ofl"
+}

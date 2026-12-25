@@ -1,0 +1,109 @@
+{
+  "name": "HotBox EXA",
+  "brand": "Blizzard",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "11ch",
+      "channels": 11,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "White",
+        "UV",
+        "Strobe",
+        "Fade, Color Change, Sound Active",
+        "Fade Speed",
+        "Dimmer Control"
+      ]
+    },
+    {
+      "name": "10ch",
+      "channels": 10,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "White",
+        "UV",
+        "Strobe",
+        "Fade, Color Change, Sound Active",
+        "Fade Speed"
+      ]
+    },
+    {
+      "name": "8ch",
+      "channels": 8,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "White",
+        "UV",
+        "Strobe"
+      ]
+    },
+    {
+      "name": "6ch",
+      "channels": 6,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "White",
+        "UV"
+      ]
+    },
+    {
+      "name": "3ch",
+      "channels": 3,
+      "channelNames": [
+        "Hue",
+        "White",
+        "Dimmer"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      127,
+      102,
+      127
+    ],
+    "weight": 2.7,
+    "power": 58,
+    "dmxConnector": "3-pin",
+    "powerConnectors": [
+      "powerCON in/out"
+    ],
+    "bulb": {
+      "type": "7× 15W RGBAW+UV LEDs"
+    },
+    "lens": {
+      "degrees": [
+        26,
+        26
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://api.blizzard.lighting/public/Products/hotbox%20exa/downloads/HotBox%20EXA%20Manual%20Rev%20A%20(Web).pdf"
+    ],
+    "productPage": [
+      "https://www.blizzardpro.com/products/hotbox-exa"
+    ]
+  },
+  "images": [
+    "https://cdn.prod.website-files.com/63c80568891bfe007679d3f3/64b163b3be3e8f02df21b443__0004_HotBox_EXA_R0010_1440x1440.webp"
+  ],
+  "source": "ofl"
+}

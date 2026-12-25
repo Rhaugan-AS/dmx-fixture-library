@@ -1,0 +1,34 @@
+{
+  "name": "ARS1500FC",
+  "brand": "Sagitter",
+  "category": "Smoke",
+  "modes": [
+    {
+      "name": "7 Channel",
+      "channels": 7,
+      "channelNames": [
+        "Smoke",
+        "Dimmer",
+        "Color macro",
+        "Strobe",
+        "Red",
+        "Green",
+        "Blue"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      415,
+      225,
+      358
+    ],
+    "weight": 8.5,
+    "power": 1600,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    }
+  },
+  "source": "qlcplus"
+}

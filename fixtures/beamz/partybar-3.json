@@ -1,0 +1,35 @@
+{
+  "name": "PartyBar 3",
+  "brand": "BeamZ",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "8 Channel",
+      "channels": 8,
+      "channelNames": [
+        "Macro Select",
+        "Colour Macro",
+        "Speed",
+        "Master Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "White (Magic ball)"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      735,
+      210,
+      90
+    ],
+    "weight": 7.3,
+    "power": 85,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    }
+  },
+  "source": "qlcplus"
+}

@@ -1,0 +1,71 @@
+{
+  "name": "CLUB-MIX3 19x10W RGBW",
+  "brand": "AFX",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "10 Channel",
+      "channels": 10,
+      "channelNames": [
+        "Master dimmer",
+        "Strobe",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Macro Color",
+        "Color Temp",
+        "Macro Run",
+        "Macro Speed"
+      ]
+    },
+    {
+      "name": "22 Channel",
+      "channels": 22,
+      "channelNames": [
+        "Master dimmer",
+        "Strobe",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "White 1",
+        "Red 2",
+        "Green 2",
+        "Blue 2",
+        "White 2",
+        "Red 3",
+        "Green 3",
+        "Blue 3",
+        "White 3",
+        "Macro Color",
+        "Color Temp",
+        "Macro Run",
+        "Macro Speed"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      265,
+      214,
+      113
+    ],
+    "weight": 2.18,
+    "power": 200,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        26,
+        26
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

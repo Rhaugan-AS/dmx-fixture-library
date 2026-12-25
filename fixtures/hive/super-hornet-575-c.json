@@ -1,0 +1,73 @@
+{
+  "name": "Super Hornet 575-C",
+  "brand": "Hive Lighting",
+  "category": "Dimmer",
+  "modes": [
+    {
+      "name": "HSI",
+      "channels": 4,
+      "channelNames": [
+        "Intensity",
+        "CCT",
+        "Saturation",
+        "Hue"
+      ]
+    },
+    {
+      "name": "RGB+CCT",
+      "channels": 5,
+      "channelNames": [
+        "Intensity",
+        "CCT",
+        "Red",
+        "Green",
+        "Blue"
+      ]
+    },
+    {
+      "name": "FX+",
+      "channels": 8,
+      "channelNames": [
+        "Intensity",
+        "CCT",
+        "Saturation",
+        "Hue",
+        "Pre-Mixed Color",
+        "Gel Color",
+        "Effect",
+        "Effect Speed"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      100,
+      100,
+      305
+    ],
+    "weight": 6.9,
+    "power": 600,
+    "dmxConnector": "5-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        19,
+        180
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://drive.google.com/file/d/1pJK6BaAhvOGTwMP1VhfO8GH25YicCDwS/view"
+    ],
+    "productPage": [
+      "https://hivelighting.com/c-series/575-C/"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=gzvpdeNpK3o"
+    ]
+  },
+  "source": "ofl"
+}

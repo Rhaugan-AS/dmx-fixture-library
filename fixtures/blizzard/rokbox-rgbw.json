@@ -1,0 +1,100 @@
+{
+  "name": "RokBox RGBW",
+  "brand": "Blizzard",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "9ch",
+      "channels": 9,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Strobe",
+        "Programs",
+        "Program Speed",
+        "Dimmer Mode"
+      ]
+    },
+    {
+      "name": "8ch",
+      "channels": 8,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Strobe",
+        "Programs",
+        "Program Speed"
+      ]
+    },
+    {
+      "name": "HSV",
+      "channels": 3,
+      "channelNames": [
+        "Hue",
+        "Saturation",
+        "Value"
+      ]
+    },
+    {
+      "name": "5ch",
+      "channels": 5,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "White"
+      ]
+    },
+    {
+      "name": "4ch",
+      "channels": 4,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      229,
+      228,
+      165
+    ],
+    "weight": 3.3,
+    "power": 126,
+    "dmxConnector": "3-pin",
+    "powerConnectors": [
+      "powerCON in/out"
+    ],
+    "bulb": {
+      "type": "18× 10W 4-in-1 LEDs"
+    },
+    "lens": {
+      "degrees": [
+        25,
+        30
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://cdn.shopify.com/s/files/1/1741/5055/files/rokbox_manual_rev_a.pdf?6943537019800087189"
+    ],
+    "productPage": [
+      "https://web.archive.org/web/20221208100256/https://www.blizzardpro.com/products/rokbox"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=jMTYqICI3Ng"
+    ]
+  },
+  "source": "ofl"
+}

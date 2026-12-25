@@ -1,0 +1,90 @@
+{
+  "name": "Performer 2500",
+  "brand": "Showtec",
+  "category": "Dimmer",
+  "modes": [
+    {
+      "name": "UNO",
+      "channels": 1,
+      "channelNames": [
+        "Master Dimmer"
+      ]
+    },
+    {
+      "name": "DOS",
+      "channels": 2,
+      "channelNames": [
+        "Master Dimmer",
+        "Master Dimmer fine"
+      ]
+    },
+    {
+      "name": "VW.D",
+      "channels": 3,
+      "channelNames": [
+        "Master Dimmer",
+        "Warm White",
+        "Natural White"
+      ]
+    },
+    {
+      "name": "VW.F",
+      "channels": 6,
+      "channelNames": [
+        "Master Dimmer",
+        "Master Dimmer fine",
+        "Warm White",
+        "Warm White fine",
+        "Natural White",
+        "Natural White fine"
+      ]
+    },
+    {
+      "name": "STD.P",
+      "channels": 8,
+      "channelNames": [
+        "Master Dimmer",
+        "Master Dimmer fine",
+        "Warm White",
+        "Warm White fine",
+        "Natural White",
+        "Natural White fine",
+        "CCT",
+        "Strobe"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      450,
+      380,
+      470
+    ],
+    "weight": 10,
+    "power": 265,
+    "dmxConnector": "5-pin",
+    "bulb": {
+      "type": "LED",
+      "lumens": 6959
+    },
+    "lens": {
+      "name": "Fresnel",
+      "degrees": [
+        10,
+        60
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://www.highlite.com/en/mwdownloads/download/link/id/17429015/"
+    ],
+    "productPage": [
+      "https://www.highlite.com/en/33141-performer-2500-fresnel.html"
+    ],
+    "video": [
+      "https://vimeo.com/439925462"
+    ]
+  },
+  "source": "ofl"
+}

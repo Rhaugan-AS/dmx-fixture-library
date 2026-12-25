@@ -1,0 +1,55 @@
+{
+  "name": "BBP96 Uplight PAR",
+  "brand": "BeamZ",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "10 Channel",
+      "channels": 10,
+      "channelNames": [
+        "Master dimmer",
+        "Strobe",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber",
+        "UV",
+        "Program",
+        "Program Speed"
+      ]
+    },
+    {
+      "name": "6 Channel",
+      "channels": 6,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber",
+        "UV"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      135,
+      135,
+      200
+    ],
+    "weight": 2.87,
+    "power": 72,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        22,
+        22
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

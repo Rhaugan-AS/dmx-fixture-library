@@ -1,0 +1,76 @@
+{
+  "name": "Stryker Spot",
+  "brand": "Eliminator Lighting",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "18 Channel",
+      "channels": 18,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Color",
+        "Gobo Wheel 1",
+        "Gobo Wheel 2",
+        "Gobo 2 Rotation",
+        "Prism",
+        "Prism Rotation",
+        "Focus",
+        "Zoom",
+        "Shutter",
+        "Dimmer",
+        "Auto Play",
+        "Internal Programs (See Manual: Target Mo",
+        "Pan/Tilt Speed",
+        "Reset"
+      ]
+    },
+    {
+      "name": "16 Channel",
+      "channels": 16,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Color",
+        "Gobo Wheel 1",
+        "Gobo Wheel 2",
+        "Gobo 2 Rotation",
+        "Prism",
+        "Prism Rotation",
+        "Focus",
+        "Zoom",
+        "Shutter",
+        "Dimmer",
+        "Auto Play",
+        "Internal Programs (See Manual: Target Mo",
+        "Pan/Tilt Speed",
+        "Reset"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      292,
+      180,
+      426
+    ],
+    "weight": 8.5,
+    "power": 180,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "name": "Fresnel",
+      "degrees": [
+        9,
+        14
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 215
+  },
+  "source": "qlcplus"
+}

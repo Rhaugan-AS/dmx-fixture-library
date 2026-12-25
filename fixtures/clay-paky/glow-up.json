@@ -1,0 +1,59 @@
+{
+  "name": "Glow Up",
+  "brand": "Clay Paky",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "Glow Up C",
+      "channels": 7,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Dimmer",
+        "Stop / Strobe",
+        "Macro Color"
+      ]
+    },
+    {
+      "name": "Glow Up TW",
+      "channels": 3,
+      "channelNames": [
+        "Cool White 6200K",
+        "Warm White 2700K",
+        "Stop / Strobe"
+      ]
+    },
+    {
+      "name": "Glow Up W",
+      "channels": 2,
+      "channelNames": [
+        "Dimmer",
+        "Stop / Strobe"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      226,
+      365,
+      226
+    ],
+    "weight": 7.5,
+    "power": 50,
+    "dmxConnector": "5-pin",
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 5500,
+      "lumens": 1200
+    },
+    "lens": {
+      "degrees": [
+        15,
+        30
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

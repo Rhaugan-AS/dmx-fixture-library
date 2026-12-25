@@ -1,0 +1,49 @@
+{
+  "name": "Platinum Line Flat PAR COB",
+  "brand": "lightmaXX",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "3 Channel",
+      "channels": 3,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue"
+      ]
+    },
+    {
+      "name": "5 Channel",
+      "channels": 5,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Dimmer",
+        "Macro"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      220,
+      99,
+      224
+    ],
+    "weight": 1.8,
+    "power": 40,
+    "dmxConnector": "3-pin and 5-pin",
+    "bulb": {
+      "type": "LED",
+      "lumens": 2520
+    },
+    "lens": {
+      "name": "Fresnel",
+      "degrees": [
+        15,
+        100
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

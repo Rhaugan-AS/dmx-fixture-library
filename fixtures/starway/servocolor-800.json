@@ -1,0 +1,136 @@
+{
+  "name": "ServoColor 800",
+  "brand": "Starway",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Person1 8 Bits",
+      "channels": 10,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Red (Z1)",
+        "Green (Z1)",
+        "Blue (Z1)",
+        "White (Z1)",
+        "Dimmer",
+        "Shutter Strobe",
+        "Zoom",
+        "Control"
+      ]
+    },
+    {
+      "name": "Person2 16 Bits",
+      "channels": 16,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Pan/Tilt Speed",
+        "Red (Z1)",
+        "Green (Z1)",
+        "Blue (Z1)",
+        "White (Z1)",
+        "Macro Color",
+        "Macro Ring",
+        "Macro Ring Speed",
+        "Dimmer",
+        "Shutter Strobe",
+        "Zoom",
+        "Control"
+      ]
+    },
+    {
+      "name": "Person3 16 Bits",
+      "channels": 21,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Pan/Tilt Speed",
+        "Red (Z1)",
+        "Green (Z1)",
+        "Blue (Z1)",
+        "White (Z1)",
+        "Red (Z2)",
+        "Green (Z2)",
+        "Blue (Z2)",
+        "White (Z2)",
+        "Red (Z3)",
+        "Green (Z3)",
+        "Blue (Z3)",
+        "White (Z3)",
+        "Dimmer",
+        "Shutter Strobe",
+        "Zoom",
+        "Control"
+      ]
+    },
+    {
+      "name": "Person4 8 Bits - HSV",
+      "channels": 8,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Hue",
+        "Saturation",
+        "Value",
+        "Shutter Strobe",
+        "Zoom",
+        "Control"
+      ]
+    },
+    {
+      "name": "Person5 16 Bits",
+      "channels": 21,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Pan/Tilt Speed",
+        "Dimmer",
+        "Shutter Strobe",
+        "Zoom",
+        "Control",
+        "Red (Z1)",
+        "Green (Z1)",
+        "Blue (Z1)",
+        "White (Z1)",
+        "Red (Z2)",
+        "Green (Z2)",
+        "Blue (Z2)",
+        "White (Z2)",
+        "Red (Z3)",
+        "Green (Z3)",
+        "Blue (Z3)",
+        "White (Z3)"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      400,
+      270,
+      463
+    ],
+    "weight": 13,
+    "power": 465,
+    "dmxConnector": "3-pin and 5-pin",
+    "bulb": {
+      "type": "LED",
+      "lumens": 6860
+    },
+    "lens": {
+      "degrees": [
+        15,
+        60
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 270
+  },
+  "source": "qlcplus"
+}

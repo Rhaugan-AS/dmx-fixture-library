@@ -1,0 +1,76 @@
+{
+  "name": "LED Bar 240/8 RGB",
+  "brand": "Stairville",
+  "category": "Pixel Bar",
+  "modes": [
+    {
+      "name": "24-channel",
+      "channels": 24,
+      "channelNames": [
+        "Red 1. seg.",
+        "Green 1. seg.",
+        "Blue 1. seg.",
+        "Red2",
+        "Green2",
+        "Blue2",
+        "Red3",
+        "Green3",
+        "Blue3",
+        "Red4",
+        "Green4",
+        "Blue4",
+        "Red5",
+        "Green5",
+        "Blue5",
+        "Red6",
+        "Green6",
+        "Blue6",
+        "Red7",
+        "Green7",
+        "Blue7",
+        "Red8",
+        "Green8",
+        "Blue8"
+      ]
+    },
+    {
+      "name": "2-channel",
+      "channels": 2,
+      "channelNames": [
+        "2-channel DMX mode - 1. Channel",
+        "2-channel DMX mode - 2. Channel"
+      ]
+    },
+    {
+      "name": "5-channel",
+      "channels": 5,
+      "channelNames": [
+        "Red 1. seg.",
+        "Green 1. seg.",
+        "Blue 1. seg.",
+        "Dimmer (0 % to 100 %) for all LEDs",
+        "Strobe effect, increasing speed"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      1064,
+      88,
+      65
+    ],
+    "weight": 2.6,
+    "power": 36,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        30,
+        30
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

@@ -1,0 +1,43 @@
+{
+  "name": "Sereniled Plus",
+  "brand": "RVE",
+  "category": "Dimmer",
+  "modes": [
+    {
+      "name": "8 Bit",
+      "channels": 1,
+      "channelNames": [
+        "Dimmer"
+      ]
+    },
+    {
+      "name": "16 Bit",
+      "channels": 2,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer Fine"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      200,
+      254,
+      889
+    ],
+    "weight": 17.4,
+    "power": 250,
+    "dmxConnector": "5-pin",
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 6500
+    },
+    "lens": {
+      "degrees": [
+        10,
+        29
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

@@ -1,0 +1,120 @@
+{
+  "name": "LED Beam+Wash 7x40W RGBW Zoom",
+  "brand": "Shehds",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "54 Channel",
+      "channels": 54,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Pan Tilt Speed",
+        "Total Dimmer",
+        "Strobe",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Zoom",
+        "CTO",
+        "Built-in Color",
+        "Dynamic Effect",
+        "Effect Speed",
+        "Shape Fade",
+        "Back Macro",
+        "Function",
+        "Ring Dimmer",
+        "Ring Strobe",
+        "Ring Red",
+        "Ring Green",
+        "Ring Blue",
+        "Ring Effect",
+        "Ring Speed",
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "White 1",
+        "Red 2",
+        "Green 2",
+        "Blue 2",
+        "White 2",
+        "Red 3",
+        "Green 3",
+        "Blue 3",
+        "White 3",
+        "Red 4",
+        "Green 4",
+        "Blue 4",
+        "White 4",
+        "Red 5",
+        "Green 5",
+        "Blue 5",
+        "White 5",
+        "Red 6",
+        "Green 6",
+        "Blue 6",
+        "White 6",
+        "Red 7",
+        "Green 7",
+        "Blue 7",
+        "White 7"
+      ]
+    },
+    {
+      "name": "24 Channel",
+      "channels": 24,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Pan Tilt Speed",
+        "Total Dimmer",
+        "Strobe",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Zoom",
+        "CTO",
+        "Built-in Color",
+        "Dynamic Effect",
+        "Effect Speed",
+        "Shape Fade",
+        "Back Macro",
+        "Function",
+        "Ring Dimmer",
+        "Ring Strobe",
+        "Ring Red",
+        "Ring Green",
+        "Ring Blue",
+        "Ring Effect",
+        "Ring Speed"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      260,
+      375,
+      185
+    ],
+    "weight": 7,
+    "power": 272,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "lumens": 10000
+    },
+    "lens": {
+      "degrees": [
+        5.8,
+        27.4
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 195
+  },
+  "source": "qlcplus"
+}

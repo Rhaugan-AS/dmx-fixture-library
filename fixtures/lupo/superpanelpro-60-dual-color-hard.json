@@ -1,0 +1,68 @@
+{
+  "name": "SuperpanelPRO Dual Color 60 Hard",
+  "brand": "Lupo",
+  "category": "Dimmer",
+  "modes": [
+    {
+      "name": "CCT 8bit",
+      "channels": 2,
+      "channelNames": [
+        "Dimmer",
+        "CCT"
+      ]
+    },
+    {
+      "name": "CCT + Strobe 8bit",
+      "channels": 3,
+      "channelNames": [
+        "Dimmer",
+        "CCT",
+        "Strobe"
+      ]
+    },
+    {
+      "name": "CCT 16bit",
+      "channels": 4,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer fine",
+        "CCT",
+        "CCT fine"
+      ]
+    },
+    {
+      "name": "CCT + Strobe 16bit",
+      "channels": 6,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer fine",
+        "CCT",
+        "CCT fine",
+        "Strobe",
+        "Strobe 16bit fine"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      650,
+      340,
+      110
+    ],
+    "weight": 9,
+    "power": 400,
+    "dmxConnector": "5-pin",
+    "bulb": {
+      "type": "LED"
+    }
+  },
+  "links": {
+    "manual": [
+      "https://www.lupo.it/download-file?id=1UphgNNR7MiMnJ9WUS9wugAt1K3Ve_F-J"
+    ],
+    "productPage": [
+      "https://www.lupo.it/en/video/superpanelpro-60-dual-color-hard"
+    ]
+  },
+  "source": "ofl"
+}

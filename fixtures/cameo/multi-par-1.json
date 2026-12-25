@@ -1,0 +1,75 @@
+{
+  "name": "Multi Par 1",
+  "brand": "cameo",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "6 CH - Mode",
+      "channels": 6,
+      "channelNames": [
+        "Blackout/Dimmer/Programs",
+        "Master",
+        "Flash",
+        "R1",
+        "G1",
+        "B1"
+      ]
+    },
+    {
+      "name": "9 CH - Mode",
+      "channels": 9,
+      "channelNames": [
+        "Blackout/Dimmer/Programs",
+        "Master",
+        "Flash",
+        "R1",
+        "G1",
+        "B1",
+        "R2",
+        "G2",
+        "B2"
+      ]
+    },
+    {
+      "name": "15 CH - Mode",
+      "channels": 15,
+      "channelNames": [
+        "Blackout/Dimmer/Programs",
+        "Master",
+        "Flash",
+        "R1",
+        "G1",
+        "B1",
+        "R2",
+        "G2",
+        "B2",
+        "R3",
+        "G3",
+        "B3",
+        "R4",
+        "G4",
+        "B4"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      1030,
+      290,
+      100
+    ],
+    "weight": 5,
+    "power": 50,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        25,
+        25
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

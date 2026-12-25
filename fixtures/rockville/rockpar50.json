@@ -1,0 +1,52 @@
+{
+  "name": "RockPAR50",
+  "brand": "Rockville",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "6ch",
+      "channels": 6,
+      "channelNames": [
+        "Master Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "Effects",
+        "Speed"
+      ]
+    },
+    {
+      "name": "3ch",
+      "channels": 3,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      185,
+      178,
+      110
+    ],
+    "power": 24,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "18x 1W LEDs (6x red, 6x green, 6x blue)"
+    }
+  },
+  "links": {
+    "manual": [
+      "https://rockvilleaudio.com/cdn/shop/files/RockPAR50_Manual_OLR.pdf?v=17546616375341130832"
+    ],
+    "productPage": [
+      "https://rockvilleaudio.com/products/rockpar50-black"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=E4kI6QuNiMg"
+    ]
+  },
+  "source": "ofl"
+}

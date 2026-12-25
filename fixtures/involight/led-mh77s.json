@@ -1,0 +1,69 @@
+{
+  "name": "LED MH77S",
+  "brand": "Involight",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "15 Channel",
+      "channels": 15,
+      "channelNames": [
+        "Pan Coarse",
+        "Pan Fine",
+        "Tilt Coarse",
+        "Tilt Fine",
+        "Pan/Tilt Speed",
+        "Strobe Effect",
+        "Master dimmer",
+        "Color Wheel",
+        "Gobo Wheel",
+        "Gobo Rotation",
+        "Focus",
+        "Prism",
+        "Prism Rotation",
+        "Macro program",
+        "Function"
+      ]
+    },
+    {
+      "name": "19 Channel",
+      "channels": 19,
+      "channelNames": [
+        "Pan Coarse",
+        "Pan Fine",
+        "Tilt Coarse",
+        "Tilt Fine",
+        "Pan/Tilt Speed",
+        "Strobe Effect",
+        "Master dimmer",
+        "Color Wheel",
+        "Gobo Wheel",
+        "Gobo Rotation",
+        "Focus",
+        "Prism",
+        "Prism Rotation",
+        "Macro program",
+        "Function",
+        "Color Wheel effect",
+        "Color Wheel Rotating Speed",
+        "Prism on-off speed",
+        "Gobo Wheel Rotation Speed"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      330,
+      320,
+      455
+    ],
+    "weight": 10.5,
+    "power": 120,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "panMax": 540,
+    "tiltMax": 280
+  },
+  "source": "qlcplus"
+}

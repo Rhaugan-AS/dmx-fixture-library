@@ -1,0 +1,64 @@
+{
+  "name": "BT430 PAR",
+  "brand": "BeamZ",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "7 Channel",
+      "channels": 7,
+      "channelNames": [
+        "Master Dimmer",
+        "Strobe",
+        "Warm white",
+        "Cold white",
+        "Color Temperature",
+        "Macro Run",
+        "Macro Run Speed"
+      ]
+    },
+    {
+      "name": "16 Channel",
+      "channels": 16,
+      "channelNames": [
+        "Master Dimmer",
+        "Strobe",
+        "Warm white",
+        "Cold white",
+        "Color Temperature",
+        "Macro Run",
+        "Macro Run Speed",
+        "Dimmer Warm White - Ring 1",
+        "Dimmer Warm White - Ring 2",
+        "Dimmer Warm White - Ring 3",
+        "Dimmer Warm White - Ring 4",
+        "Dimmer Warm White - Ring 5",
+        "Dimmer Warm White - Ring 6",
+        "Dimmer Warm White - Ring 7",
+        "Dimmer Warm White - Ring 8",
+        "Dimmer Warm White - Ring 9"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      285,
+      214,
+      118
+    ],
+    "weight": 1.85,
+    "power": 72,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 5000,
+      "lumens": 2617
+    },
+    "lens": {
+      "degrees": [
+        64,
+        64
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

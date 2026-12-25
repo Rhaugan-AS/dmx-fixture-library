@@ -1,0 +1,61 @@
+{
+  "name": "Gesture Spot 100",
+  "brand": "MARQ",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "11 Channel",
+      "channels": 11,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Pan/Tilt Speed",
+        "Dimmer",
+        "Shutter",
+        "Color Wheel",
+        "Gobo Wheel",
+        "Macro Functions",
+        "Control Functions All functions are exec"
+      ]
+    },
+    {
+      "name": "7 Channel",
+      "channels": 7,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Dimmer",
+        "Shutter",
+        "Color Wheel",
+        "Gobo Wheel",
+        "Macro Functions"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      190,
+      275,
+      145
+    ],
+    "weight": 2.5,
+    "power": 40,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 7200,
+      "lumens": 980
+    },
+    "lens": {
+      "degrees": [
+        12,
+        12
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 180
+  },
+  "source": "qlcplus"
+}

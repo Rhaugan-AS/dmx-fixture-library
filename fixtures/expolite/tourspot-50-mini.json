@@ -1,0 +1,65 @@
+{
+  "name": "TourSpot 50 Mini",
+  "brand": "Expolite",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "13 Channel 16bit",
+      "channels": 13,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Speed pan/tilt",
+        "Color Wheel",
+        "Gobo wheel",
+        "Gobo rotation",
+        "Shutter",
+        "Dimmer",
+        "Focus",
+        "Prism & Rotating",
+        "Special Function"
+      ]
+    },
+    {
+      "name": "11 Channel 8bit",
+      "channels": 11,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Speed pan/tilt",
+        "Color Wheel",
+        "Gobo wheel",
+        "Gobo rotation",
+        "Shutter",
+        "Dimmer",
+        "Focus",
+        "Prism & Rotating",
+        "Special Function"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      270,
+      366,
+      155
+    ],
+    "weight": 7.6,
+    "power": 50,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        11.9,
+        11.9
+      ]
+    },
+    "panMax": 630,
+    "tiltMax": 270
+  },
+  "source": "qlcplus"
+}

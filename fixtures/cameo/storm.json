@@ -1,0 +1,51 @@
+{
+  "name": "STORM",
+  "brand": "cameo",
+  "category": "Flower",
+  "modes": [
+    {
+      "name": "10ch",
+      "channels": 10,
+      "channelNames": [
+        "Derby Dimmer",
+        "Derby Colors",
+        "Color Change Speed",
+        "Derby Strobe",
+        "Derby Rotation",
+        "White LEDs",
+        "Laser Color",
+        "Laser Strobe",
+        "Laser Rotation",
+        "Auto Mode"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      250,
+      250,
+      170
+    ],
+    "weight": 4,
+    "power": 50,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "5x 3W RGBWA Derby LEDs, 8x 1W white LEDs"
+    },
+    "lens": {
+      "degrees": [
+        74,
+        74
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://adamhall.s3.amazonaws.com/media/MARKEN/CAMEO/CLSTORM/CLSTORM_Cameo_Bedienungsanleitung_EN_DE_FR_ES_PL_IT.pdf"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=TsLDtXgVHX0"
+    ]
+  },
+  "source": "ofl"
+}

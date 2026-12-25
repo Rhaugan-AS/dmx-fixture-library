@@ -1,0 +1,124 @@
+{
+  "name": "MiniPanel FX",
+  "brand": "Ayrton",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Standard 22 Channel",
+      "channels": 22,
+      "channelNames": [
+        "Pan Movement",
+        "Pan Fine",
+        "Tilt Movement",
+        "Tilt Fine",
+        "Speed Pan/Tilt",
+        "Pan Motor continuous rotation",
+        "Tilt Motor continuous rotation",
+        "Red LED - all arrays",
+        "Green LED - all arrays",
+        "Blue LED - all arrays",
+        "White LED - all arrays",
+        "Shutter, strobe",
+        "Dimmer Intensity",
+        "Color Macro",
+        "Color Presets",
+        "Color Preset Dimmer",
+        "Chase Patterns",
+        "Chase Speed",
+        "Chase Fade",
+        "Zoom",
+        "Zoom fine",
+        "Reset, Internal programs"
+      ]
+    },
+    {
+      "name": "Basic 19 Channel",
+      "channels": 19,
+      "channelNames": [
+        "Pan Movement",
+        "Tilt Movement",
+        "Speed Pan/Tilt",
+        "Pan Motor continuous rotation",
+        "Tilt Motor continuous rotation",
+        "Red LED - all arrays",
+        "Green LED - all arrays",
+        "Blue LED - all arrays",
+        "White LED - all arrays",
+        "Shutter, strobe",
+        "Dimmer Intensity",
+        "Color Macro",
+        "Color Presets",
+        "Color Preset Dimmer",
+        "Chase Patterns",
+        "Chase Speed",
+        "Chase Fade",
+        "Zoom",
+        "Reset, Internal programs"
+      ]
+    },
+    {
+      "name": "Extended 34 Channel",
+      "channels": 34,
+      "channelNames": [
+        "Pan Movement",
+        "Pan Fine",
+        "Tilt Movement",
+        "Tilt Fine",
+        "Speed Pan/Tilt",
+        "Pan Motor continuous rotation",
+        "Tilt Motor continuous rotation",
+        "Shutter, strobe",
+        "Dimmer Intensity",
+        "Color Macro",
+        "Color Presets",
+        "Color Preset Dimmer",
+        "Chase Patterns",
+        "Chase Speed",
+        "Chase Fade",
+        "Zoom",
+        "Zoom fine",
+        "Reset, Internal programs",
+        "Red LED-array 1",
+        "Green LED-array 1",
+        "Blue LED-array 1",
+        "White LED-array 1",
+        "Red LED-array 2",
+        "Green LED-array 2",
+        "Blue LED-array 2",
+        "White LED-array 2",
+        "Red LED-array 3",
+        "Green LED-array 3",
+        "Blue LED-array 3",
+        "White LED-array 3",
+        "Red LED-array 4",
+        "Green LED-array 4",
+        "Blue LED-array 4",
+        "White LED-array 4"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      285,
+      397,
+      220
+    ],
+    "weight": 8.9,
+    "power": 220,
+    "dmxConnector": "5-pin",
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 8000,
+      "lumens": 2400
+    },
+    "lens": {
+      "degrees": [
+        3.6,
+        53
+      ]
+    },
+    "panMax": 720,
+    "tiltMax": 360
+  },
+  "source": "qlcplus"
+}

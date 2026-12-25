@@ -1,0 +1,33 @@
+{
+  "name": "Radical II",
+  "brand": "BeamZ",
+  "category": "Scanner",
+  "modes": [
+    {
+      "name": "Default",
+      "channels": 4,
+      "channelNames": [
+        "Laser",
+        "Motor rotation",
+        "Colours macro",
+        "Auto/Sound"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      260,
+      235,
+      180
+    ],
+    "weight": 2.18,
+    "power": 20,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "panMax": 180,
+    "tiltMax": 180
+  },
+  "source": "qlcplus"
+}

@@ -1,0 +1,133 @@
+{
+  "name": "impression Spot One",
+  "brand": "GLP",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "normal-24ch",
+      "channels": 24,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Color Macros",
+        "Red",
+        "Green",
+        "Blue",
+        "Shutter",
+        "Dimmer",
+        "Color Temperature",
+        "Gobo Shake & Reset",
+        "Movement",
+        "Pan/Tilt Speed",
+        "Zoom",
+        "Focus",
+        "Gobo Wheel 1",
+        "Gobo 1 Position",
+        "Gobo Wheel 2",
+        "Gobo 2 Position",
+        "Effect Wheel Swing",
+        "Effect Wheel Position",
+        "Prism",
+        "Iris"
+      ]
+    },
+    {
+      "name": "compress-20ch",
+      "channels": 20,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Color Macros",
+        "Red",
+        "Green",
+        "Blue",
+        "Shutter",
+        "Dimmer",
+        "Zoom",
+        "Focus",
+        "Gobo Wheel 1",
+        "Gobo 1 Position",
+        "Gobo Wheel 2",
+        "Gobo 2 Position",
+        "Effect Wheel Swing",
+        "Effect Wheel Position",
+        "Prism",
+        "Iris"
+      ]
+    },
+    {
+      "name": "extended-31ch",
+      "channels": 31,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Color Macros",
+        "Red",
+        "Red fine",
+        "Green",
+        "Green fine",
+        "Blue",
+        "Blue fine",
+        "Shutter",
+        "Dimmer",
+        "Dimmer fine",
+        "Color Temperature",
+        "Gobo Shake & Reset",
+        "Zoom",
+        "Zoom fine",
+        "Focus",
+        "Focus fine",
+        "Gobo Wheel 1",
+        "Gobo 1 Position",
+        "Gobo 1 Position fine",
+        "Gobo Wheel 2",
+        "Gobo 2 Position",
+        "Gobo 2 Position fine",
+        "Effect Wheel Swing",
+        "Effect Wheel Position",
+        "Prism",
+        "Iris",
+        "Iris fine"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      472,
+      618,
+      230
+    ],
+    "weight": 23,
+    "power": 700,
+    "dmxConnector": "3-pin and 5-pin",
+    "powerConnectors": [
+      "powerCON in"
+    ],
+    "bulb": {
+      "type": "400W RGB LED Chipset"
+    }
+  },
+  "links": {
+    "manual": [
+      "https://glp.de/files/products/impression-spot-one-product-data/Impression_SpotOne_Manual_V1.97_EN.PDF"
+    ],
+    "productPage": [
+      "https://glp.de/en/products/discontinued/impression-spot-one-en"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=5b4GN_JgW2c",
+      "https://www.youtube.com/watch?v=PXzqRswF7js"
+    ]
+  },
+  "rdm": {
+    "manufacturerId": 26476,
+    "modelId": 0
+  },
+  "source": "ofl"
+}

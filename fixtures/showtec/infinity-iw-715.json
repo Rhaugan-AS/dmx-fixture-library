@@ -1,0 +1,62 @@
+{
+  "name": "Infinity iW-715",
+  "brand": "Showtec",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "14 Channel",
+      "channels": 14,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Pan fine",
+        "Tilt fine",
+        "Pan/Tilt Speed",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Built-in Colors",
+        "Dimmer",
+        "Shutter/Strobe",
+        "Channel Functions",
+        "Built-in Programs"
+      ]
+    },
+    {
+      "name": "7 Channel",
+      "channels": 7,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Pan/Tilt Speed",
+        "Built-in Colors",
+        "Dimmer",
+        "Shutter/Strobe",
+        "Built-in Programs"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      219,
+      342,
+      204
+    ],
+    "weight": 6.1,
+    "power": 173,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        7,
+        50
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 270
+  },
+  "source": "qlcplus"
+}

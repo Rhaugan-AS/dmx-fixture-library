@@ -1,0 +1,52 @@
+{
+  "name": "LumiPAR12Q",
+  "brand": "Prolights",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "8 Ch Mode",
+      "channels": 8,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Color Macros",
+        "Strobe",
+        "Mode",
+        "Dimmer"
+      ]
+    },
+    {
+      "name": "4 Ch Mode",
+      "channels": 4,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      270,
+      205,
+      210
+    ],
+    "weight": 2.4,
+    "power": 132,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "lumens": 3000
+    },
+    "lens": {
+      "degrees": [
+        34,
+        34
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

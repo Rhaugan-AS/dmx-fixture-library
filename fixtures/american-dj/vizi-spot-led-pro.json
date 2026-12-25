@@ -1,0 +1,75 @@
+{
+  "name": "Vizi Spot LED Pro",
+  "brand": "American DJ",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "12ch",
+      "channels": 12,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Color Wheel",
+        "Gobo Wheel",
+        "Gobo Rotation",
+        "Prism/Gobo Macro",
+        "Prism Rotation",
+        "Focus",
+        "Shutter/Strobe",
+        "Dimmer",
+        "Pan/Tilt Speed",
+        "Reset & Internal Programs"
+      ]
+    },
+    {
+      "name": "14ch",
+      "channels": 14,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Color Wheel",
+        "Gobo Wheel",
+        "Gobo Rotation",
+        "Prism/Gobo Macro",
+        "Prism Rotation",
+        "Focus",
+        "Shutter/Strobe",
+        "Dimmer",
+        "Pan/Tilt Speed",
+        "Reset & Internal Programs"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      303,
+      442,
+      253
+    ],
+    "weight": 10.5,
+    "power": 130,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "lumens": 1480
+    },
+    "lens": {
+      "degrees": [
+        13,
+        13
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://cdb.s3-us-west-1.amazonaws.com/ItemRelatedFiles/7080/vizi_spot_led_pro.pdf"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=gxV-Hpqi2kc",
+      "https://www.youtube.com/watch?v=XQBC1wotMAQ"
+    ]
+  },
+  "source": "ofl"
+}

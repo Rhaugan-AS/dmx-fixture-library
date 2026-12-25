@@ -1,0 +1,78 @@
+{
+  "name": "Intimidator Spot 260",
+  "brand": "Chauvet DJ",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "14ch",
+      "channels": 14,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt Speed",
+        "Color Wheel",
+        "Gobo Wheel",
+        "Gobo Rotation",
+        "Prism",
+        "Zoom",
+        "Dimmer",
+        "Strobe",
+        "Function",
+        "Movement Macro"
+      ]
+    },
+    {
+      "name": "8ch",
+      "channels": 8,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Color Wheel",
+        "Gobo Wheel",
+        "Gobo Rotation",
+        "Prism",
+        "Zoom",
+        "Strobe"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      232,
+      351,
+      163
+    ],
+    "weight": 5.6,
+    "power": 107,
+    "dmxConnector": "3-pin",
+    "powerConnectors": [
+      "powerCON in/out"
+    ],
+    "bulb": {
+      "type": "White 75W LED"
+    },
+    "lens": {
+      "degrees": [
+        12,
+        17
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://www.chauvetdj.com/wp-content/uploads/2018/08/Intimidator_Spot_260_UM_Rev3.pdf"
+    ],
+    "productPage": [
+      "https://www.chauvetdj.com/products/intimidator-spot-260/"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=PW1Yz53xUyk"
+    ]
+  },
+  "images": [
+    "https://www.chauvetdj.com/wp-content/uploads/2018/07/cat-Intimidator-Spot-260.jpg"
+  ],
+  "source": "ofl"
+}

@@ -1,0 +1,37 @@
+{
+  "name": "PAR LED 64 (DUN-70655)",
+  "brand": "Dune Lighting",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "4 Channel",
+      "channels": 4,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Dimmer / Strobe"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      300,
+      220,
+      230
+    ],
+    "weight": 2.3,
+    "power": 30,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        30,
+        30
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

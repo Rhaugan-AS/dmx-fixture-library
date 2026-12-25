@@ -1,0 +1,87 @@
+{
+  "name": "Evora B2R",
+  "brand": "Contest",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Standard",
+      "channels": 12,
+      "channelNames": [
+        "Color",
+        "Gobo",
+        "Prism Frost macro",
+        "Prism rotation",
+        "Pan",
+        "Tilt",
+        "Pan / Tilt speed",
+        "Shutter Strobe",
+        "Dimmer",
+        "Lamp control / resets / programs",
+        "Pan fine",
+        "Tilt fine"
+      ]
+    },
+    {
+      "name": "Basic",
+      "channels": 10,
+      "channelNames": [
+        "Color",
+        "Gobo",
+        "Prism Frost macro",
+        "Prism rotation",
+        "Pan",
+        "Tilt",
+        "Pan / Tilt speed",
+        "Shutter Strobe",
+        "Dimmer",
+        "Lamp control / resets / programs"
+      ]
+    },
+    {
+      "name": "Extended",
+      "channels": 16,
+      "channelNames": [
+        "Color",
+        "Color Fine",
+        "Gobo",
+        "Gobo Index",
+        "Pan",
+        "Tilt",
+        "Pan / Tilt speed",
+        "Prism Frost macro",
+        "Prism rotation",
+        "Prism rotation fine",
+        "Shutter Strobe",
+        "Dimmer",
+        "Dimmer fine",
+        "Lamp control / resets / programs",
+        "Pan fine",
+        "Tilt fine"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      300,
+      438,
+      211
+    ],
+    "weight": 11,
+    "power": 210,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "MSD Platinum 2R",
+      "colorTemperature": 8000,
+      "lumens": 5150
+    },
+    "lens": {
+      "degrees": [
+        4,
+        4
+      ]
+    },
+    "panMax": 630,
+    "tiltMax": 270
+  },
+  "source": "qlcplus"
+}

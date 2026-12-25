@@ -1,0 +1,76 @@
+{
+  "name": "LED Mini PAR CAN RGBW 7x8W",
+  "brand": "cameo",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "2-Channel",
+      "channels": 2,
+      "channelNames": [
+        "Master",
+        "Color Mode"
+      ]
+    },
+    {
+      "name": "3-Channel Mode 1",
+      "channels": 3,
+      "channelNames": [
+        "Master",
+        "Stroboscope",
+        "Color Macro"
+      ]
+    },
+    {
+      "name": "3-Channel Mode 2",
+      "channels": 3,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue"
+      ]
+    },
+    {
+      "name": "4-Channel",
+      "channels": 4,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White"
+      ]
+    },
+    {
+      "name": "7-Channel",
+      "channels": 7,
+      "channelNames": [
+        "Master",
+        "Stroboscope",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Color Macro"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      168,
+      183,
+      186
+    ],
+    "weight": 2,
+    "power": 60,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        25,
+        25
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

@@ -1,0 +1,71 @@
+{
+  "name": "Phantom 130 LED Spot",
+  "brand": "Showtec",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "16 channel",
+      "channels": 16,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Pan Fine",
+        "Tilt Fine",
+        "Pan/Tilt Speed",
+        "Dimmer",
+        "Shutter / Strobe",
+        "Color",
+        "Rotating Gobo",
+        "Gobo Rotation",
+        "Static Gobo",
+        "Prism",
+        "Focus",
+        "Zoom",
+        "Channel Functions",
+        "Macros"
+      ]
+    },
+    {
+      "name": "12 channel",
+      "channels": 12,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Dimmer",
+        "Shutter / Strobe",
+        "Color",
+        "Rotating Gobo",
+        "Gobo Rotation",
+        "Static Gobo",
+        "Prism",
+        "Focus",
+        "Zoom",
+        "Macros"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      210,
+      460,
+      330
+    ],
+    "weight": 13.1,
+    "power": 270,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 8000
+    },
+    "lens": {
+      "name": "PC",
+      "degrees": [
+        12,
+        21
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 270
+  },
+  "source": "qlcplus"
+}

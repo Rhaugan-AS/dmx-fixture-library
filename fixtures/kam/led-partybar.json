@@ -1,0 +1,42 @@
+{
+  "name": "LED PartyBar",
+  "brand": "KAM",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "Normal",
+      "channels": 15,
+      "channelNames": [
+        "Sound",
+        "Dimmer",
+        "Strobe",
+        "Spot1 - Red",
+        "Spot1 - Green",
+        "Spot1 - Blue",
+        "Spot2 - Red",
+        "Spot2 - Green",
+        "Spot2 - Blue",
+        "Spot3 - Red",
+        "Spot3 - Green",
+        "Spot3 - Blue",
+        "Spot4 - Red",
+        "Spot4 - Green",
+        "Spot4 - Blue"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      863,
+      220,
+      50
+    ],
+    "weight": 6,
+    "power": 34,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    }
+  },
+  "source": "qlcplus"
+}

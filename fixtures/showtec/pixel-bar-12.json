@@ -1,0 +1,171 @@
+{
+  "name": "Pixel Bar 12",
+  "brand": "Showtec",
+  "category": "Pixel Bar",
+  "modes": [
+    {
+      "name": "7 Channels",
+      "channels": 7,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Master Dimmer",
+        "Built-in Programs",
+        "Speed/Audio Sensitivity",
+        "Sound Mode/Blackout"
+      ]
+    },
+    {
+      "name": "3 Channels",
+      "channels": 3,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue"
+      ]
+    },
+    {
+      "name": "4 Channels",
+      "channels": 4,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Master Dimmer"
+      ]
+    },
+    {
+      "name": "6 Channels",
+      "channels": 6,
+      "channelNames": [
+        "Red Section 1",
+        "Green Section 1",
+        "Blue Section 1",
+        "Red Section 2",
+        "Green Section 2",
+        "Blue Section 2"
+      ]
+    },
+    {
+      "name": "9 Channels",
+      "channels": 9,
+      "channelNames": [
+        "Red Section 1",
+        "Green Section 1",
+        "Blue Section 1",
+        "Red Section 2",
+        "Green Section 2",
+        "Blue Section 2",
+        "Red Section 3",
+        "Blue Section 3",
+        "Green Section 3"
+      ]
+    },
+    {
+      "name": "12 Channels",
+      "channels": 12,
+      "channelNames": [
+        "Red Section 1",
+        "Green Section 1",
+        "Blue Section 1",
+        "Red Section 2",
+        "Green Section 2",
+        "Blue Section 2",
+        "Red Section 3",
+        "Green Section 3",
+        "Blue Section 3",
+        "Red Section 4",
+        "Green Section 4",
+        "Blue Section 4"
+      ]
+    },
+    {
+      "name": "18 Channels",
+      "channels": 18,
+      "channelNames": [
+        "Red Section 1",
+        "Green Section 1",
+        "Blue Section 1",
+        "Red Section 2",
+        "Green Section 2",
+        "Blue Section 2",
+        "Red Section 3",
+        "Green Section 3",
+        "Blue Section 3",
+        "Red Section 4",
+        "Green Section 4",
+        "Blue Section 4",
+        "Red Section 5",
+        "Green Section 5",
+        "Blue Section 5",
+        "Red Section 6",
+        "Green Section 6",
+        "Blue Section 6"
+      ]
+    },
+    {
+      "name": "36 Channels",
+      "channels": 36,
+      "channelNames": [
+        "Red Section 1",
+        "Green Section 1",
+        "Blue Section 1",
+        "Red Section 2",
+        "Green Section 2",
+        "Blue Section 2",
+        "Red Section 3",
+        "Green Section 3",
+        "Blue Section 3",
+        "Red Section 4",
+        "Green Section 4",
+        "Blue Section 4",
+        "Red Section 5",
+        "Green Section 5",
+        "Blue Section 5",
+        "Red Section 6",
+        "Green Section 6",
+        "Blue Section 6",
+        "Red Section 7",
+        "Green Section 7",
+        "Blue Section 7",
+        "Red Section 8",
+        "Green Section 8",
+        "Blue Section 8",
+        "Red Section 9",
+        "Green Section 9",
+        "Blue Section 9",
+        "Red Section 10",
+        "Green Section 10",
+        "Blue Section 10",
+        "Red Section 11",
+        "Green Section 11",
+        "Blue Section 11",
+        "Red Section 12",
+        "Green Section 12",
+        "Blue Section 12"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      1015,
+      74,
+      72
+    ],
+    "weight": 4.28,
+    "power": 45,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "lumens": 1380
+    },
+    "lens": {
+      "degrees": [
+        40,
+        40
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

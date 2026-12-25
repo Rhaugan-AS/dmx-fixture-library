@@ -1,0 +1,85 @@
+{
+  "name": "COB Cannon Wash DW",
+  "brand": "American DJ",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "1 Channel",
+      "channels": 1,
+      "channelNames": [
+        "Colour Temperature"
+      ]
+    },
+    {
+      "name": "2 Channel",
+      "channels": 2,
+      "channelNames": [
+        "Cool White",
+        "Warm White"
+      ]
+    },
+    {
+      "name": "3 Channel",
+      "channels": 3,
+      "channelNames": [
+        "Cool White",
+        "Warm White",
+        "Master-Dimmer"
+      ]
+    },
+    {
+      "name": "4 Channel",
+      "channels": 4,
+      "channelNames": [
+        "Cool White",
+        "Warm White",
+        "Colour Temperature",
+        "Master-Dimmer"
+      ]
+    },
+    {
+      "name": "5 Channel",
+      "channels": 5,
+      "channelNames": [
+        "Cool White",
+        "Warm White",
+        "Colour Temperature",
+        "Shutter/Strobe",
+        "Master-Dimmer"
+      ]
+    },
+    {
+      "name": "6 Channel",
+      "channels": 6,
+      "channelNames": [
+        "Cool White",
+        "Warm White",
+        "Colour Temperature",
+        "Shutter/Strobe",
+        "Master-Dimmer",
+        "Dimmer Curves"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      245,
+      192,
+      415
+    ],
+    "weight": 4.1,
+    "power": 135,
+    "dmxConnector": "3-pin and 5-pin",
+    "bulb": {
+      "type": "LED",
+      "lumens": 8000
+    },
+    "lens": {
+      "degrees": [
+        40,
+        80
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

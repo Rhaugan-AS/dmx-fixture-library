@@ -1,0 +1,153 @@
+{
+  "name": "PowerBar AT10.sx",
+  "brand": "Litecraft",
+  "category": "Pixel Bar",
+  "modes": [
+    {
+      "name": "1 channel",
+      "channels": 1,
+      "channelNames": [
+        "Colour Macro"
+      ]
+    },
+    {
+      "name": "2 channel",
+      "channels": 2,
+      "channelNames": [
+        "Colour Macro",
+        "Dimmer"
+      ]
+    },
+    {
+      "name": "3 channel",
+      "channels": 3,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue"
+      ]
+    },
+    {
+      "name": "4 channel",
+      "channels": 4,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White"
+      ]
+    },
+    {
+      "name": "8 channel",
+      "channels": 8,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Colour Macro",
+        "Strobe",
+        "Mode selection",
+        "Dimmer"
+      ]
+    },
+    {
+      "name": "72 channel",
+      "channels": 72,
+      "channelNames": [
+        "H01 red",
+        "H01 Green",
+        "H01 Blue",
+        "H01 white",
+        "H02 red",
+        "H02 Green",
+        "H02 Blue",
+        "H02 white",
+        "H03 red",
+        "H03 Green",
+        "H03 Blue",
+        "H03 white",
+        "H04 red",
+        "H04 Green",
+        "H04 Blue",
+        "H04 white",
+        "H05 red",
+        "H05 Green",
+        "H05 Blue",
+        "H05 white",
+        "H06 red",
+        "H06 Green",
+        "H06 Blue",
+        "H06 white",
+        "H07 red",
+        "H07 Green",
+        "H07 Blue",
+        "H07 white",
+        "H08 red",
+        "H08 Green",
+        "H08 Blue",
+        "H08 white",
+        "H09 red",
+        "H09 Green",
+        "H09 Blue",
+        "H09 white",
+        "H10 red",
+        "H10 Green",
+        "H10 Blue",
+        "H10 white",
+        "H11 red",
+        "H11 Green",
+        "H11 Blue",
+        "H11 white",
+        "H12 red",
+        "H12 Green",
+        "H12 Blue",
+        "H12 white",
+        "H13 red",
+        "H13 Green",
+        "H13 Blue",
+        "H13 white",
+        "H14 red",
+        "H14 Green",
+        "H14 Blue",
+        "H14 white",
+        "H15 red",
+        "H15 Green",
+        "H15 Blue",
+        "H15 white",
+        "H16 red",
+        "H16 Green",
+        "H16 Blue",
+        "H16 white",
+        "H17 red",
+        "H17 Green",
+        "H17 Blue",
+        "H17 white",
+        "H18 red",
+        "H18 Green",
+        "H18 Blue",
+        "H18 white"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      1000,
+      210,
+      210
+    ],
+    "weight": 7.8,
+    "power": 138,
+    "dmxConnector": "5-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        20,
+        50
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

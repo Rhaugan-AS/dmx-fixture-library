@@ -1,0 +1,37 @@
+{
+  "name": "Super Solar RGBW",
+  "brand": "JB Systems",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "1-Channel",
+      "channels": 1,
+      "channelNames": [
+        "Function"
+      ]
+    },
+    {
+      "name": "3-Channel",
+      "channels": 3,
+      "channelNames": [
+        "Dimmer/Strobe",
+        "Color",
+        "Rotation/Sound Active"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      220,
+      180,
+      214
+    ],
+    "weight": 1.8,
+    "power": 27,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    }
+  },
+  "source": "qlcplus"
+}

@@ -1,0 +1,45 @@
+{
+  "name": "EL-200RGY",
+  "brand": "Laserworld",
+  "category": "Laser",
+  "modes": [
+    {
+      "name": "Default",
+      "channels": 10,
+      "channelNames": [
+        "Mode",
+        "Pattern",
+        "Strobe",
+        "Point Speed",
+        "Horizontal movement",
+        "Vertical movement",
+        "Zoom",
+        "Colour",
+        "Reset",
+        "Colour Effect"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      265,
+      125,
+      192
+    ],
+    "weight": 3.8,
+    "power": 40,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        30,
+        50
+      ]
+    },
+    "panMax": 40,
+    "tiltMax": 40
+  },
+  "source": "qlcplus"
+}

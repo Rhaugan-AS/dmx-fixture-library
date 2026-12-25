@@ -1,0 +1,57 @@
+{
+  "name": "TS 200 WW",
+  "brand": "cameo",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "5 Channel",
+      "channels": 5,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer fine",
+        "Strobe",
+        "Set Dimmer Curve",
+        "Device Settings"
+      ]
+    },
+    {
+      "name": "3 Channel",
+      "channels": 3,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer fine",
+        "Strobe"
+      ]
+    },
+    {
+      "name": "1 Channel",
+      "channels": 1,
+      "channelNames": [
+        "Dimmer"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      320,
+      370,
+      310
+    ],
+    "weight": 7.5,
+    "power": 200,
+    "dmxConnector": "3-pin and 5-pin",
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 3100,
+      "lumens": 6600
+    },
+    "lens": {
+      "name": "Fresnel",
+      "degrees": [
+        14,
+        38
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

@@ -1,0 +1,79 @@
+{
+  "name": "CLPFLATPRO Series",
+  "brand": "cameo",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "2-Channel",
+      "channels": 2,
+      "channelNames": [
+        "Master Dimmer",
+        "Colour Macros"
+      ]
+    },
+    {
+      "name": "3-Channel M1",
+      "channels": 3,
+      "channelNames": [
+        "Master Dimmer",
+        "Stroboscope rate",
+        "Colour Macros 1"
+      ]
+    },
+    {
+      "name": "3-Channel M2",
+      "channels": 3,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue"
+      ]
+    },
+    {
+      "name": "5-Channel",
+      "channels": 5,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber"
+      ]
+    },
+    {
+      "name": "8-Channel",
+      "channels": 8,
+      "channelNames": [
+        "Master Dimmer",
+        "Stroboscope rate",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber",
+        "Colour Macros 2"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      280,
+      280,
+      130
+    ],
+    "weight": 7.4,
+    "power": 200,
+    "dmxConnector": "3-pin and 5-pin",
+    "bulb": {
+      "type": "LED",
+      "lumens": 28000
+    },
+    "lens": {
+      "degrees": [
+        30,
+        30
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

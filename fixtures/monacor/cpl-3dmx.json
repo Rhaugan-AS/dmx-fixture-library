@@ -1,0 +1,31 @@
+{
+  "name": "CPL-3DMX",
+  "brand": "Monacor",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "Default mode",
+      "channels": 4,
+      "channelNames": [
+        "Proportion of red",
+        "Proportion of green",
+        "Proportion of blue",
+        "Dimmer / music control / stroboscope"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      193,
+      40,
+      72
+    ],
+    "weight": 0.46,
+    "power": 108,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    }
+  },
+  "source": "qlcplus"
+}

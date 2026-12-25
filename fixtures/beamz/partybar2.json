@@ -1,0 +1,63 @@
+{
+  "name": "PartyBar2",
+  "brand": "BeamZ",
+  "category": "Effect",
+  "modes": [
+    {
+      "name": "15 Channel",
+      "channels": 15,
+      "channelNames": [
+        "Derby 1 Red",
+        "Derby 1 Green",
+        "Derby 1 Blue",
+        "Derby 1 White",
+        "Derby 1 Speed",
+        "PARs Red",
+        "PARs Green",
+        "PARs Blue",
+        "PARs White",
+        "Derby 2 Red",
+        "Derby 2 Green",
+        "Derby 2 Blue",
+        "Derby 2 White",
+        "Derby 2 Speed",
+        "Strobe Speed"
+      ]
+    },
+    {
+      "name": "3 Channel",
+      "channels": 3,
+      "channelNames": [
+        "Dim/Sound programs",
+        "Auto/strobe programs",
+        "Show mode speed"
+      ]
+    },
+    {
+      "name": "6 Channel",
+      "channels": 6,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Strobe",
+        "Speed"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      920,
+      390,
+      190
+    ],
+    "weight": 7.15,
+    "power": 100,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    }
+  },
+  "source": "qlcplus"
+}

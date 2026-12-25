@@ -1,0 +1,83 @@
+{
+  "name": "Dotz Par",
+  "brand": "American DJ",
+  "category": "Blinder",
+  "modes": [
+    {
+      "name": "3ch",
+      "channels": 3,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue"
+      ]
+    },
+    {
+      "name": "4ch",
+      "channels": 4,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Master Dimmer"
+      ]
+    },
+    {
+      "name": "5ch",
+      "channels": 5,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Master Dimmer",
+        "Dimmer Curves"
+      ]
+    },
+    {
+      "name": "9ch",
+      "channels": 9,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Master Dimmer",
+        "Color Macros",
+        "Programs",
+        "Program Speed / Sound Sensitivity",
+        "Strobe",
+        "Dimmer Curves"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      114,
+      222,
+      209
+    ],
+    "weight": 2,
+    "power": 36,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "36W COB Tri LED"
+    },
+    "lens": {
+      "degrees": [
+        25,
+        60
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://cdb.s3.amazonaws.com/ItemRelatedFiles/8795/ADJ%20Dotz%20Par%20-%20User%20Manual.pdf"
+    ],
+    "productPage": [
+      "https://www.adj.com/products/dotz-par"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=0KXL39CwBp8"
+    ]
+  },
+  "source": "ofl"
+}

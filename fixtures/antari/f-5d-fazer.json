@@ -1,0 +1,40 @@
+{
+  "name": "F-5D Fazer",
+  "brand": "Antari",
+  "category": "Smoke",
+  "modes": [
+    {
+      "name": "2 Channel",
+      "channels": 2,
+      "channelNames": [
+        "Faze",
+        "Fan"
+      ]
+    },
+    {
+      "name": "1 Channel",
+      "channels": 1,
+      "channelNames": [
+        "Faze and Fan"
+      ]
+    },
+    {
+      "name": "Sync",
+      "channels": 1,
+      "channelNames": [
+        "Fan and Haze Sync Mode"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      535,
+      225,
+      465
+    ],
+    "weight": 14.1,
+    "power": 810,
+    "dmxConnector": "5-pin"
+  },
+  "source": "qlcplus"
+}

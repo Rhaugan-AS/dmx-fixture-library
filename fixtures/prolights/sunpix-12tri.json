@@ -1,0 +1,112 @@
+{
+  "name": "SunPix 12TRI",
+  "brand": "Prolights",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "9 Channel",
+      "channels": 9,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "Color Macro",
+        "Strobe",
+        "Auto Programs",
+        "Speed",
+        "Dimmer Curve"
+      ]
+    },
+    {
+      "name": "3 Channel",
+      "channels": 3,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue"
+      ]
+    },
+    {
+      "name": "12 Channel",
+      "channels": 12,
+      "channelNames": [
+        "Group 1 Red",
+        "Group 1 Green",
+        "Group 1 Blue",
+        "Group 2 Red",
+        "Group 2 Green",
+        "Group 2 Blue",
+        "Group 3 Red",
+        "Group 3 Green",
+        "Group 3 Blue",
+        "Group 4 Red",
+        "Group 4 Green",
+        "Group 4 Blue"
+      ]
+    },
+    {
+      "name": "36 Channel",
+      "channels": 36,
+      "channelNames": [
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "Red 2",
+        "Green 2",
+        "Blue 2",
+        "Red 3",
+        "Green 3",
+        "Blue 3",
+        "Red 4",
+        "Green 4",
+        "Blue 4",
+        "Red 5",
+        "Green 5",
+        "Blue 5",
+        "Red 6",
+        "Green 6",
+        "Blue 6",
+        "Red 7",
+        "Green 7",
+        "Blue 7",
+        "Red 8",
+        "Green 8",
+        "Blue 8",
+        "Red 9",
+        "Green 9",
+        "Blue 9",
+        "Red 10",
+        "Green 10",
+        "Blue 10",
+        "Red 11",
+        "Green 11",
+        "Blue 11",
+        "Red 12",
+        "Green 12",
+        "Blue 12"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      260,
+      195,
+      220
+    ],
+    "weight": 3.1,
+    "power": 45,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 10000
+    },
+    "lens": {
+      "degrees": [
+        20,
+        20
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

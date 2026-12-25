@@ -1,0 +1,62 @@
+{
+  "name": "CromoSpot150",
+  "brand": "Prolights",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Basic Mode (9 ch)",
+      "channels": 9,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Color Wheel",
+        "Gobo Wheel & Gobo Shake",
+        "Gobo Rotation",
+        "Prism",
+        "Dimmer",
+        "Strobe",
+        "Control"
+      ]
+    },
+    {
+      "name": "Advanced Mode (12 ch)",
+      "channels": 12,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Pan/Tilt Speed",
+        "Color Wheel",
+        "Gobo Wheel & Gobo Shake",
+        "Gobo Rotation",
+        "Prism",
+        "Dimmer",
+        "Strobe",
+        "Control"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      240,
+      210,
+      370
+    ],
+    "weight": 7,
+    "power": 45,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        16,
+        16
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 270
+  },
+  "source": "qlcplus"
+}

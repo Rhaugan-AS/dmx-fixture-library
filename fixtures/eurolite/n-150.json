@@ -1,0 +1,39 @@
+{
+  "name": "N-150",
+  "brand": "Eurolite",
+  "category": "Smoke",
+  "modes": [
+    {
+      "name": "4ch",
+      "channels": 4,
+      "channelNames": [
+        "Mode",
+        "Fog Volume",
+        "Timer Duration",
+        "Timer Interval"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      300,
+      240,
+      670
+    ],
+    "weight": 15,
+    "power": 1500,
+    "dmxConnector": "3-pin"
+  },
+  "links": {
+    "manual": [
+      "https://www.steinigke.de/download/51701970-Manual-58249-1.700-eurolite-n-150-smoke-machine-de_en_es_fr.pdf"
+    ],
+    "productPage": [
+      "https://www.steinigke.de/en/mpn51701970-eurolite-n-150-smoke-machine.html"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=Jwrp7I_kYVs"
+    ]
+  },
+  "source": "ofl"
+}

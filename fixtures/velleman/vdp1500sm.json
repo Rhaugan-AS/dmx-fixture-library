@@ -1,0 +1,25 @@
+{
+  "name": "VDP1500SM",
+  "brand": "Velleman",
+  "category": "Smoke",
+  "modes": [
+    {
+      "name": "Standard",
+      "channels": 1,
+      "channelNames": [
+        "Smoke"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      336,
+      214,
+      511
+    ],
+    "weight": 10,
+    "power": 1500,
+    "dmxConnector": "3-pin and 5-pin"
+  },
+  "source": "qlcplus"
+}

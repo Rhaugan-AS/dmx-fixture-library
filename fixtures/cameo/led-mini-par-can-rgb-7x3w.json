@@ -1,0 +1,39 @@
+{
+  "name": "LED Mini PAR CAN RGB 7x3W",
+  "brand": "cameo",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "6-Channel",
+      "channels": 6,
+      "channelNames": [
+        "Master",
+        "Red",
+        "Green",
+        "Blue",
+        "Color Macro",
+        "Stroboscope"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      168,
+      183,
+      186
+    ],
+    "weight": 2,
+    "power": 30,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        25,
+        25
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

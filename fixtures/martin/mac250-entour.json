@@ -1,0 +1,77 @@
+{
+  "name": "MAC250 Entour",
+  "brand": "Martin",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "16 Bt (16 Bit Mode)",
+      "channels": 15,
+      "channelNames": [
+        "Shutter, strobe, reset, lamp",
+        "Dimmer",
+        "Color",
+        "Gobo",
+        "Gobo rotation",
+        "Gobo rotation fine (Least Significant By",
+        "Gobo 2 Static",
+        "Focus",
+        "Prism",
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/tilt speed",
+        "Effect speed/Color/Gobo selection/Gobo r"
+      ]
+    },
+    {
+      "name": "16 Ex (16 Bit Extended)",
+      "channels": 18,
+      "channelNames": [
+        "Shutter, strobe, reset, lamp",
+        "Dimmer",
+        "Dimmer fine (Least Significant Byte)",
+        "Color",
+        "Color (Least Significant Byte)",
+        "Gobo",
+        "Gobo rotation",
+        "Gobo rotation fine (Least Significant By",
+        "Gobo 2 Static",
+        "Focus",
+        "Focus fine (Least Significant Byte)",
+        "Prism",
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/tilt speed",
+        "Effect speed/Color/Gobo selection/Gobo r"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      384,
+      525,
+      330
+    ],
+    "weight": 22,
+    "power": 350,
+    "dmxConnector": "3-pin and 5-pin",
+    "bulb": {
+      "type": "MSD 250W",
+      "colorTemperature": 6500,
+      "lumens": 3180
+    },
+    "lens": {
+      "name": "PC",
+      "degrees": [
+        18,
+        18
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 270
+  },
+  "source": "qlcplus"
+}

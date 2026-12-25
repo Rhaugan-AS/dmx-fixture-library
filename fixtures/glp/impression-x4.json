@@ -1,0 +1,103 @@
+{
+  "name": "Impression X4",
+  "brand": "GLP",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Normal",
+      "channels": 20,
+      "channelNames": [
+        "Pan coarse",
+        "Pan fine",
+        "Tilt coarse",
+        "Tilt fine",
+        "Color (fixed)",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Shutter",
+        "Dimmer",
+        "CTO",
+        "Special",
+        "Movement macros",
+        "Speed Pan / Tilt",
+        "Zoom",
+        "Pattern",
+        "Pattern Byte 1",
+        "Pattern Byte 2",
+        "Pattern Byte 3"
+      ]
+    },
+    {
+      "name": "Compress",
+      "channels": 14,
+      "channelNames": [
+        "Pan coarse",
+        "Pan fine",
+        "Tilt coarse",
+        "Tilt fine",
+        "Color (fixed)",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Shutter",
+        "Dimmer",
+        "Zoom",
+        "Special",
+        "Pattern (Compress-Mode)"
+      ]
+    },
+    {
+      "name": "Extended",
+      "channels": 21,
+      "channelNames": [
+        "Pan coarse",
+        "Pan fine",
+        "Tilt coarse",
+        "Tilt fine",
+        "Red",
+        "Red fine",
+        "Green",
+        "Green fine",
+        "Blue",
+        "Blue fine",
+        "White",
+        "White fine",
+        "Shutter",
+        "Dimmer",
+        "Dimmer fine",
+        "Zoom (Extended Mode)",
+        "Special",
+        "Pattern",
+        "Pattern Byte 1",
+        "Pattern Byte 2",
+        "Pattern Byte 3"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      341,
+      375,
+      338
+    ],
+    "weight": 8,
+    "power": 350,
+    "dmxConnector": "5-pin",
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 5600
+    },
+    "lens": {
+      "degrees": [
+        7,
+        50
+      ]
+    },
+    "panMax": 623,
+    "tiltMax": 295
+  },
+  "source": "qlcplus"
+}

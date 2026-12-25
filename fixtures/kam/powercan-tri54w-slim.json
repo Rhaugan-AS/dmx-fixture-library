@@ -1,0 +1,64 @@
+{
+  "name": "Powercan TRI54W Slim",
+  "brand": "KAM",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "9 channel mode",
+      "channels": 9,
+      "channelNames": [
+        "Master dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "Colour",
+        "Strobe",
+        "Program",
+        "Speed",
+        "Dimmer mode"
+      ]
+    },
+    {
+      "name": "3 channel mode",
+      "channels": 3,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue"
+      ]
+    },
+    {
+      "name": "4 channel mode",
+      "channels": 4,
+      "channelNames": [
+        "Master dimmer",
+        "Red",
+        "Green",
+        "Blue"
+      ]
+    },
+    {
+      "name": "HSV mode",
+      "channels": 3,
+      "channelNames": [
+        "Hue",
+        "Saturation",
+        "Luminance"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      220,
+      340,
+      60
+    ],
+    "weight": 3,
+    "power": 60,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    }
+  },
+  "source": "qlcplus"
+}

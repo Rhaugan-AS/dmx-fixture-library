@@ -1,0 +1,39 @@
+{
+  "name": "Parl 73-RGB",
+  "brand": "IMG Stageline",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "Mode 1",
+      "channels": 6,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "Strobe, speed adjust",
+        "Show programs"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      155,
+      180,
+      200
+    ],
+    "weight": 2,
+    "power": 25,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        30,
+        30
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

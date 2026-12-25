@@ -1,0 +1,26 @@
+{
+  "name": "StadiumShot III",
+  "brand": "MagicFX",
+  "category": "Effect",
+  "modes": [
+    {
+      "name": "DMX",
+      "channels": 2,
+      "channelNames": [
+        "Enable",
+        "Effect"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      400,
+      870,
+      600
+    ],
+    "weight": 86,
+    "power": 350,
+    "dmxConnector": "5-pin"
+  },
+  "source": "qlcplus"
+}

@@ -1,0 +1,38 @@
+{
+  "name": "LED Flood Light 252 RGB 19°",
+  "brand": "Eurolite",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "DMX",
+      "channels": 5,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Dimmer",
+        "Flash"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      455,
+      240,
+      125
+    ],
+    "weight": 4,
+    "power": 35,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        19,
+        19
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

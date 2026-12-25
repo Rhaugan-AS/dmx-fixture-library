@@ -1,0 +1,61 @@
+{
+  "name": "Vega Spot 60",
+  "brand": "lightmaXX",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "15 Channel",
+      "channels": 15,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt Speed",
+        "Dimmer",
+        "Strobe",
+        "Color Wheel",
+        "Gobo Wheel",
+        "Gobo Rotation",
+        "Focus",
+        "Prism",
+        "Auto Play",
+        "X/Y Auto Run",
+        "Speed/Reset"
+      ]
+    },
+    {
+      "name": "5 Channel",
+      "channels": 5,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Auto Play",
+        "X/Y Auto Run",
+        "Speed/Reset"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      195,
+      190,
+      290
+    ],
+    "weight": 4.5,
+    "power": 90,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        13,
+        13
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 210
+  },
+  "source": "qlcplus"
+}

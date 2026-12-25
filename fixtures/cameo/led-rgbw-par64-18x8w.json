@@ -1,0 +1,76 @@
+{
+  "name": "LED RGBW PAR64 18x8W",
+  "brand": "cameo",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "2-Channel Mode",
+      "channels": 2,
+      "channelNames": [
+        "Master Dimmer",
+        "Color Macros"
+      ]
+    },
+    {
+      "name": "3-Channel Mode 1",
+      "channels": 3,
+      "channelNames": [
+        "Master Dimmer",
+        "Strobe",
+        "Color Macros/Effects"
+      ]
+    },
+    {
+      "name": "3-Channel Mode 2",
+      "channels": 3,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue"
+      ]
+    },
+    {
+      "name": "4-Channel Mode",
+      "channels": 4,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White"
+      ]
+    },
+    {
+      "name": "7-Channel Mode",
+      "channels": 7,
+      "channelNames": [
+        "Master Dimmer",
+        "Strobe",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Color Macros/Effects"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      230,
+      220,
+      255
+    ],
+    "weight": 4.5,
+    "power": 170,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        25,
+        25
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

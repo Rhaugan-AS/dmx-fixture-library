@@ -1,0 +1,69 @@
+{
+  "name": "Mini PAR AT10",
+  "brand": "Litecraft",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "8 Channel",
+      "channels": 8,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "Macro Color",
+        "Strobe",
+        "Mode",
+        "Dimmer"
+      ]
+    },
+    {
+      "name": "1 Channel",
+      "channels": 1,
+      "channelNames": [
+        "Macro Color"
+      ]
+    },
+    {
+      "name": "2 Channel",
+      "channels": 2,
+      "channelNames": [
+        "Macro Color",
+        "Dimmer"
+      ]
+    },
+    {
+      "name": "3 Channel",
+      "channels": 3,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue"
+      ]
+    },
+    {
+      "name": "4 Channel",
+      "channels": 4,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Amber"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      145,
+      185,
+      250
+    ],
+    "weight": 1.9,
+    "power": 70,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    }
+  },
+  "source": "qlcplus"
+}

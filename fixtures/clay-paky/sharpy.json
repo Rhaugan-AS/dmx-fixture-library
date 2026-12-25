@@ -1,0 +1,93 @@
+{
+  "name": "Sharpy",
+  "brand": "Clay Paky",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Standard",
+      "channels": 16,
+      "channelNames": [
+        "Color Wheel",
+        "Shutter / Strobe",
+        "Dimmer",
+        "Gobo Wheel",
+        "Prism Insertion",
+        "Prism Rotation",
+        "Effects Movement",
+        "Frost",
+        "Focus",
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Function",
+        "Reset",
+        "Lamp Control"
+      ]
+    },
+    {
+      "name": "Vector",
+      "channels": 20,
+      "channelNames": [
+        "Color Wheel",
+        "Shutter / Strobe",
+        "Dimmer",
+        "Gobo Wheel",
+        "Prism Insertion",
+        "Prism Rotation",
+        "Effects Movement",
+        "Frost",
+        "Focus",
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Function",
+        "Reset",
+        "Lamp Control",
+        "Pan/Tilt Time",
+        "Color Wheel Time",
+        "Beam Time",
+        "Gobo Time"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      405,
+      450,
+      330
+    ],
+    "weight": 19,
+    "power": 200,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "MSD 200W",
+      "colorTemperature": 8000,
+      "lumens": 7950
+    },
+    "lens": {
+      "name": "Other",
+      "degrees": [
+        0,
+        3.8
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://service.claypaky.it/servlet/checkDocumentsFile?Id=284"
+    ],
+    "productPage": [
+      "https://www.claypaky.it/en/ultimo-sharpy/"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=wcwxPytxm10",
+      "https://www.youtube.com/watch?v=XNa2c79-Wgw"
+    ]
+  },
+  "images": [
+    "https://www.claypaky.it/wp-content/uploads/2025/06/Claypaky_UltimoSharpy.jpg"
+  ],
+  "source": "ofl"
+}

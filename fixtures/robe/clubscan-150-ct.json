@@ -1,0 +1,34 @@
+{
+  "name": "ClubScan 150 CT",
+  "brand": "Robe",
+  "category": "Scanner",
+  "modes": [
+    {
+      "name": "8bit",
+      "channels": 5,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Colour",
+        "Gobo",
+        "No Func"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      238,
+      310,
+      493
+    ],
+    "weight": 11,
+    "power": 220,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "HSD 150W"
+    },
+    "panMax": 187,
+    "tiltMax": 58
+  },
+  "source": "qlcplus"
+}

@@ -1,0 +1,71 @@
+{
+  "name": "LED Flood Panel 150",
+  "brand": "Stairville",
+  "category": "Blinder",
+  "modes": [
+    {
+      "name": "3ch",
+      "channels": 3,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue"
+      ]
+    },
+    {
+      "name": "4ch",
+      "channels": 4,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue"
+      ]
+    },
+    {
+      "name": "8ch",
+      "channels": 8,
+      "channelNames": [
+        "Dimmer",
+        "Red / Color Presets / Program Speed / So",
+        "Green",
+        "Blue",
+        "Strobe",
+        "Internal Programs",
+        "ID Select",
+        "Dimmer Delay"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      200,
+      210,
+      68
+    ],
+    "weight": 1.8,
+    "power": 20,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "48 red, 51 green and 51 blue 10mm LEDs"
+    },
+    "lens": {
+      "degrees": [
+        20,
+        20
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://images.thomann.de/pics/prod/253358_manual_en.pdf"
+    ],
+    "productPage": [
+      "https://www.thomann.de/intl/stairville_led_flood_panel_150_20.htm"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=ntFuKR7bSfw"
+    ]
+  },
+  "source": "ofl"
+}

@@ -1,0 +1,33 @@
+{
+  "name": "LED Par 56",
+  "brand": "Showtec",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "6 Channel",
+      "channels": 6,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Full Color",
+        "Strobe and Speed",
+        "Mode"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      223,
+      215,
+      220
+    ],
+    "weight": 1.56,
+    "power": 15,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    }
+  },
+  "source": "qlcplus"
+}

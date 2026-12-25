@@ -1,0 +1,43 @@
+{
+  "name": "Fusion FX Bar 2",
+  "brand": "American DJ",
+  "category": "Effect",
+  "modes": [
+    {
+      "name": "16 Channel",
+      "channels": 16,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Red 2",
+        "Green 2",
+        "Blue 2",
+        "Red 3",
+        "Green 3",
+        "Blue 3",
+        "Red 4",
+        "Green 4",
+        "Blue 4",
+        "Moon Flower 1 Dimmer/Strobe",
+        "Moon Flower 1 Rotation",
+        "Moon Flower 2 Dimmer/Strobe",
+        "Moon Flower 2 Rotation"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      542,
+      194,
+      143
+    ],
+    "weight": 3.7,
+    "power": 33,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    }
+  },
+  "source": "qlcplus"
+}

@@ -1,0 +1,62 @@
+{
+  "name": "LS 600D",
+  "brand": "Aputure",
+  "category": "Dimmer",
+  "modes": [
+    {
+      "name": "P1",
+      "channels": 1,
+      "channelNames": [
+        "Intensity"
+      ]
+    },
+    {
+      "name": "P2",
+      "channels": 5,
+      "channelNames": [
+        "Intensity",
+        "Effects",
+        "Frequency",
+        "Lightning",
+        "Explosion"
+      ]
+    },
+    {
+      "name": "P3",
+      "channels": 6,
+      "channelNames": [
+        "Intensity",
+        "Mode Selection",
+        "Effects",
+        "Frequency",
+        "Lightning",
+        "Explosion"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      308,
+      156,
+      121
+    ],
+    "weight": 4.7,
+    "power": 600,
+    "dmxConnector": "5-pin",
+    "bulb": {
+      "type": "LED"
+    }
+  },
+  "links": {
+    "manual": [
+      "https://docs.aputure.com/hubfs/Knowledge%20Base/Aputure/LS%20600d/All%20files/LS-600d-DMX-Profile-Specification-V1.0-.pdf"
+    ],
+    "productPage": [
+      "https://aputure.com/products/ls-600d/"
+    ]
+  },
+  "images": [
+    "https://cdn.shopify.com/s/files/1/1343/1935/files/LS600d-_1.png?v=1708329257"
+  ],
+  "source": "ofl"
+}

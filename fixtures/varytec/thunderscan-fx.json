@@ -1,0 +1,37 @@
+{
+  "name": "Thunderscan FX",
+  "brand": "Varytec",
+  "category": "Effect",
+  "modes": [
+    {
+      "name": "DMX 10-channel",
+      "channels": 10,
+      "channelNames": [
+        "Mirror 1 Rotation",
+        "Mirror 2 Rotation",
+        "Mirror 1 Pattern",
+        "Mirror 2 Pattern",
+        "Mirror Pattern Speed",
+        "Dimmer for White LEDs 0-100%",
+        "Shutter for White LEDs",
+        "Dimmer for UV LEDs 0-100%",
+        "Shutter for UV LEDs",
+        "Effect Combination Programs"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      360,
+      460,
+      190
+    ],
+    "weight": 4.8,
+    "power": 30,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    }
+  },
+  "source": "qlcplus"
+}

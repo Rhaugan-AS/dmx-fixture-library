@@ -1,0 +1,54 @@
+{
+  "name": "LED ML-56 RGBW",
+  "brand": "Eurolite",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "4ch",
+      "channels": 4,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Cool White"
+      ]
+    },
+    {
+      "name": "6ch",
+      "channels": 6,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Cool White",
+        "Dimmer",
+        "Function"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      240,
+      300,
+      310
+    ],
+    "weight": 5,
+    "power": 150,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "36× 3W RGBW LEDs"
+    }
+  },
+  "links": {
+    "manual": [
+      "https://www.steinigke.de/download/51913667-Anleitung-56894-1.00-eurolite-led-ml-56-rgbw-36x3w-sil-de_en.pdf"
+    ],
+    "productPage": [
+      "https://www.steinigke.de/en/mpn51913667-eurolite-led-ml-56-rgbw-36x3w-sil.html"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=gEsY_2H1XfI"
+    ]
+  },
+  "source": "ofl"
+}

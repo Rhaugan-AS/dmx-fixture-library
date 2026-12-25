@@ -1,0 +1,33 @@
+{
+  "name": "4-Channel Dimmer Pack",
+  "brand": "Generic",
+  "category": "Dimmer",
+  "modes": [
+    {
+      "name": "1ch",
+      "channels": 1,
+      "channelNames": [
+        "Dimmer Master"
+      ]
+    },
+    {
+      "name": "2ch",
+      "channels": 2,
+      "channelNames": [
+        "Dimmer 1/2",
+        "Dimmer 3/4"
+      ]
+    },
+    {
+      "name": "4ch",
+      "channels": 4,
+      "channelNames": [
+        "Dimmer 1",
+        "Dimmer 2",
+        "Dimmer 3",
+        "Dimmer 4"
+      ]
+    }
+  ],
+  "source": "ofl"
+}

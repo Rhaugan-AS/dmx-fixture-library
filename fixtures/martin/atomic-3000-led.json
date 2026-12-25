@@ -1,0 +1,61 @@
+{
+  "name": "Atomic 3000 LED",
+  "brand": "Martin",
+  "category": "Strobe",
+  "modes": [
+    {
+      "name": "3-Channel",
+      "channels": 3,
+      "channelNames": [
+        "Beam Flash Intensity",
+        "Beam flash duration",
+        "Beam flash rate"
+      ]
+    },
+    {
+      "name": "4-Channel",
+      "channels": 4,
+      "channelNames": [
+        "Beam Flash Intensity",
+        "Beam flash duration",
+        "Beam flash rate",
+        "Beam special effects"
+      ]
+    },
+    {
+      "name": "Extended",
+      "channels": 14,
+      "channelNames": [
+        "Beam Flash Intensity",
+        "Beam flash duration",
+        "Beam flash rate",
+        "Beam special effects",
+        "Control / settings",
+        "FX Select",
+        "FX Adjustment",
+        "FX synchronization",
+        "Aura strobe/shutter effect",
+        "Aura dimmer",
+        "Aura Red",
+        "Aura Green",
+        "Aura Blue",
+        "Aura color presets (‘color wheel’ effect"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      425,
+      240,
+      245
+    ],
+    "weight": 7.8,
+    "power": 740,
+    "dmxConnector": "5-pin",
+    "bulb": {
+      "type": "LED",
+      "lumens": 180000
+    }
+  },
+  "source": "qlcplus"
+}

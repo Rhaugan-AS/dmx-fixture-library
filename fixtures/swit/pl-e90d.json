@@ -1,0 +1,42 @@
+{
+  "name": "PL-E90D",
+  "brand": "Swit",
+  "category": "Other",
+  "modes": [
+    {
+      "name": "normal",
+      "channels": 2,
+      "channelNames": [
+        "Dimmer",
+        "Color Temperature"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      650,
+      403,
+      48
+    ],
+    "weight": 4.8,
+    "power": 90,
+    "bulb": {
+      "type": "480× SMD LEDs"
+    },
+    "lens": {
+      "degrees": [
+        70,
+        70
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://www.swit.cc/uploads/2025/03/121414508150.pdf"
+    ],
+    "productPage": [
+      "https://www.swit.cc/index.php?c=article&id=512"
+    ]
+  },
+  "source": "ofl"
+}

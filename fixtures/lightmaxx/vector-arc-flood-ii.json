@@ -1,0 +1,43 @@
+{
+  "name": "Vector ARC Flood II",
+  "brand": "lightmaXX",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "10 Channel",
+      "channels": 10,
+      "channelNames": [
+        "Master dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber",
+        "UV",
+        "Strobe",
+        "Color macro",
+        "Macro function Speed adjust"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      240,
+      240,
+      280
+    ],
+    "weight": 3,
+    "power": 350,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        45,
+        45
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

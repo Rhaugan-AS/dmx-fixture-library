@@ -1,0 +1,102 @@
+{
+  "name": "Performer 2000 RGBAL",
+  "brand": "Showtec",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "8 Channel",
+      "channels": 8,
+      "channelNames": [
+        "Dimmer",
+        "Hue",
+        "Hue fine",
+        "Red Saturation",
+        "CCT",
+        "Strobe",
+        "Zoom",
+        "Dimmer Speed"
+      ]
+    },
+    {
+      "name": "10 Channel",
+      "channels": 10,
+      "channelNames": [
+        "Master dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "Lime",
+        "Color Presets",
+        "Strobe",
+        "Zoom",
+        "Dimmer Speed"
+      ]
+    },
+    {
+      "name": "13 Channel",
+      "channels": 13,
+      "channelNames": [
+        "Master dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "Lime",
+        "Color Presets",
+        "Color Macros",
+        "Strobe",
+        "Zoom",
+        "Auto Programs",
+        "Program Speed",
+        "Dimmer Speed"
+      ]
+    },
+    {
+      "name": "19 Channel",
+      "channels": 19,
+      "channelNames": [
+        "Master dimmer",
+        "Master dimmer fine",
+        "Red",
+        "Red fine",
+        "Green",
+        "Green fine",
+        "Blue",
+        "Blue fine",
+        "Amber",
+        "Amber fine",
+        "Lime",
+        "Lime fine",
+        "Color Presets",
+        "Color Macros",
+        "Strobe",
+        "Zoom",
+        "Auto Programs",
+        "Program Speed",
+        "Dimmer Speed"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      455,
+      285,
+      435
+    ],
+    "weight": 7.42,
+    "power": 230,
+    "dmxConnector": "3-pin and 5-pin",
+    "bulb": {
+      "type": "LED",
+      "lumens": 5500
+    },
+    "lens": {
+      "degrees": [
+        15,
+        45
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

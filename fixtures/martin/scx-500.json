@@ -1,0 +1,56 @@
+{
+  "name": "SCX-500",
+  "brand": "Martin",
+  "category": "Scanner",
+  "modes": [
+    {
+      "name": "Mode 1",
+      "channels": 6,
+      "channelNames": [
+        "Strobe, macros",
+        "Dimmer",
+        "Colour",
+        "Gobo",
+        "Pan",
+        "Tilt"
+      ]
+    },
+    {
+      "name": "Mode 2",
+      "channels": 8,
+      "channelNames": [
+        "Strobe, macros",
+        "Dimmer",
+        "Colour",
+        "Gobo",
+        "Pan",
+        "Tilt",
+        "Movement speed",
+        "Color & gobo speed"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      204,
+      445,
+      178
+    ],
+    "weight": 7,
+    "power": 173,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "EFR 150W",
+      "colorTemperature": 3100
+    },
+    "lens": {
+      "degrees": [
+        15,
+        15
+      ]
+    },
+    "panMax": 180,
+    "tiltMax": 72
+  },
+  "source": "qlcplus"
+}

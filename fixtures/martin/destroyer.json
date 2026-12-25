@@ -1,0 +1,39 @@
+{
+  "name": "Destroyer",
+  "brand": "Martin",
+  "category": "Flower",
+  "modes": [
+    {
+      "name": "Normal",
+      "channels": 5,
+      "channelNames": [
+        "Lamp On/Off",
+        "Trigger Mode",
+        "Parabol Speed",
+        "Trigger Decay",
+        "Colour/Gobo Wheel"
+      ]
+    },
+    {
+      "name": "Single",
+      "channels": 1,
+      "channelNames": [
+        "Control"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      265,
+      303,
+      340
+    ],
+    "weight": 7,
+    "power": 270,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "EHJ/EVC 24V/250W"
+    }
+  },
+  "source": "qlcplus"
+}

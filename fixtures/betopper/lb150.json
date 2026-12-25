@@ -1,0 +1,47 @@
+{
+  "name": "LB150",
+  "brand": "Betopper",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "12 Channel",
+      "channels": 12,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Pan/Tilt Speed",
+        "Dimming",
+        "Strobe",
+        "Color Wheel",
+        "Gobo Wheel",
+        "Prism",
+        "Reserved",
+        "Reset/Function"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      236,
+      329,
+      174
+    ],
+    "weight": 4.6,
+    "power": 150,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        2,
+        2
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 270
+  },
+  "source": "qlcplus"
+}

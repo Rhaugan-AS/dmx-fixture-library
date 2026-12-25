@@ -1,0 +1,103 @@
+{
+  "name": "LED Funstrip DMX",
+  "brand": "OXO",
+  "category": "Pixel Bar",
+  "modes": [
+    {
+      "name": "7-Channel",
+      "channels": 7,
+      "channelNames": [
+        "LED 1-10 Dimmer",
+        "Macro Program",
+        "Speed",
+        "Fade Time",
+        "Lamp Mode",
+        "Play Mode",
+        "Program Master"
+      ]
+    },
+    {
+      "name": "8-Channel",
+      "channels": 8,
+      "channelNames": [
+        "LED 1-5 Dimmer",
+        "LED 6-10 Dimmer",
+        "Macro Program",
+        "Speed",
+        "Fade Time",
+        "Lamp Mode",
+        "Play Mode",
+        "Program Master"
+      ]
+    },
+    {
+      "name": "10-Channel",
+      "channels": 10,
+      "channelNames": [
+        "LED 1 Dimmer",
+        "LED 2 Dimmer",
+        "LED 3 Dimmer",
+        "LED 4 Dimmer",
+        "LED 5 Dimmer",
+        "LED 6 Dimmer",
+        "LED 7 Dimmer",
+        "LED 8 Dimmer",
+        "LED 9 Dimmer",
+        "LED 10 Dimmer"
+      ]
+    },
+    {
+      "name": "11-Channel",
+      "channels": 11,
+      "channelNames": [
+        "LED 1-2 Dimmer",
+        "LED 3-4 Dimmer",
+        "LED 5-6 Dimmer",
+        "LED 7-8 Dimmer",
+        "LED 9-10 Dimmer",
+        "Macro Program",
+        "Speed",
+        "Fade Time",
+        "Lamp Mode",
+        "Play Mode",
+        "Program Master"
+      ]
+    },
+    {
+      "name": "16-Channel",
+      "channels": 16,
+      "channelNames": [
+        "LED 1 Dimmer",
+        "LED 2 Dimmer",
+        "LED 3 Dimmer",
+        "LED 4 Dimmer",
+        "LED 5 Dimmer",
+        "LED 6 Dimmer",
+        "LED 7 Dimmer",
+        "LED 8 Dimmer",
+        "LED 9 Dimmer",
+        "LED 10 Dimmer",
+        "Macro Program",
+        "Speed",
+        "Fade Time",
+        "Lamp Mode",
+        "Play Mode",
+        "Program Master"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      1040,
+      140,
+      130
+    ],
+    "weight": 6.3,
+    "power": 90,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    }
+  },
+  "source": "qlcplus"
+}

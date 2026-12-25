@@ -1,0 +1,44 @@
+{
+  "name": "Accu Fog 1000",
+  "brand": "American DJ",
+  "category": "Smoke",
+  "modes": [
+    {
+      "name": "5 Channel DMX Traits",
+      "channels": 5,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Speed of Pan/Tilt Movement",
+        "Pump Duration (Fog) Time",
+        "Auto program - 5 Channel"
+      ]
+    },
+    {
+      "name": "7 Channel DMX Traits",
+      "channels": 7,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Speed of Pan/Tilt Movement",
+        "Pump On/Off",
+        "Auto program - 7 Channel",
+        "Pump Interval (Pause) Time",
+        "Fog Duration Time"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      442,
+      345,
+      295
+    ],
+    "weight": 13,
+    "power": 1000,
+    "dmxConnector": "3-pin",
+    "panMax": 360,
+    "tiltMax": 265
+  },
+  "source": "qlcplus"
+}

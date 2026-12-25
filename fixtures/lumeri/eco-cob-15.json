@@ -1,0 +1,49 @@
+{
+  "name": "Eco COB 15",
+  "brand": "Lumeri",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "7 Channel (A)",
+      "channels": 7,
+      "channelNames": [
+        "Master dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "Strobe",
+        "Color Macro",
+        "Macro Speed"
+      ]
+    },
+    {
+      "name": "3 Channel (d)",
+      "channels": 3,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      100,
+      100,
+      95
+    ],
+    "weight": 0.47,
+    "power": 15,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        40,
+        40
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

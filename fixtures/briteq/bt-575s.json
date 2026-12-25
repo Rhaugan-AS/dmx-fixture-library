@@ -1,0 +1,67 @@
+{
+  "name": "BT 575S",
+  "brand": "Briteq",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "16 Channel",
+      "channels": 16,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Pan & Tilt speed",
+        "Dimmer",
+        "Shutter shaking",
+        "Color",
+        "No function",
+        "Gobo 1",
+        "Gobo 2",
+        "Gobo rotation",
+        "Prism",
+        "Prism rotation",
+        "Focus",
+        "Pan 16 bit",
+        "Tilt 16 bit",
+        "Reset lamp on-off"
+      ]
+    },
+    {
+      "name": "8 Channel",
+      "channels": 8,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Shutter shaking",
+        "Gobo",
+        "Color 2",
+        "Gobo rotation",
+        "Prism/Prism rotation/Dimmer",
+        "Focus"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      427,
+      478,
+      39
+    ],
+    "weight": 27.7,
+    "power": 600,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "MSD 575W",
+      "colorTemperature": 6500
+    },
+    "lens": {
+      "name": "PC",
+      "degrees": [
+        14,
+        14
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 270
+  },
+  "source": "qlcplus"
+}

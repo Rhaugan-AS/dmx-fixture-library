@@ -1,0 +1,54 @@
+{
+  "name": "Dekker LED",
+  "brand": "American DJ",
+  "category": "Flower",
+  "modes": [
+    {
+      "name": "2ch",
+      "channels": 2,
+      "channelNames": [
+        "Programs",
+        "Program Speed"
+      ]
+    },
+    {
+      "name": "8ch",
+      "channels": 8,
+      "channelNames": [
+        "Rotation",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Intensity",
+        "Programs",
+        "Program Speed"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      280,
+      260,
+      251
+    ],
+    "weight": 3.85,
+    "power": 25,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "2x 5W RGBW LEDs"
+    }
+  },
+  "links": {
+    "manual": [
+      "https://cdb.s3-us-west-1.amazonaws.com/ItemRelatedFiles/7156/dekker_led.pdf"
+    ],
+    "productPage": [
+      "https://www.adj.com/products/dekker-led"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=vq36Zvue0dU"
+    ]
+  },
+  "source": "ofl"
+}

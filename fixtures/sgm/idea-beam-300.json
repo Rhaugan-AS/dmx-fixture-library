@@ -1,0 +1,183 @@
+{
+  "name": "Idea BEAM 300",
+  "brand": "SGM",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Standard v1.1",
+      "channels": 19,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Speed pan/tilt",
+        "Pan/Tilt movement Mode",
+        "Color Wheel",
+        "Cyan Color",
+        "Magenta Color",
+        "Yellow Color",
+        "Rotating gobos, cont. rotation",
+        "Rotating gobo index,rotating gobo rotati",
+        "Shutter, Strobe",
+        "Dimmer",
+        "Rotating Effect index, rotating Effect r",
+        "Frost",
+        "Speed Of CMY & Colour macro Speed",
+        "Colour macros - CMY and colour wheel",
+        "Lamp on/off, Reset, Internal programs"
+      ]
+    },
+    {
+      "name": "Base v1.1",
+      "channels": 17,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Speed pan/tilt",
+        "Pan/Tilt movement Mode",
+        "Color Wheel",
+        "Cyan Color",
+        "Magenta Color",
+        "Yellow Color",
+        "Rotating gobos, cont. rotation",
+        "Rotating gobo index,rotating gobo rotati",
+        "Shutter, Strobe",
+        "Dimmer",
+        "Rotating Effect index, rotating Effect r",
+        "Frost",
+        "Speed Of CMY & Colour macro Speed",
+        "Colour macros - CMY and colour wheel",
+        "Lamp on/off, Reset, Internal programs"
+      ]
+    },
+    {
+      "name": "Extended v1.1",
+      "channels": 27,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Speed pan/tilt",
+        "Pan/Tilt movement Mode",
+        "Color Wheel",
+        "Color Wheel Fine",
+        "Cyan Color",
+        "Cyan Color Fine",
+        "Magenta Color",
+        "Magenta Color Fine",
+        "Yellow Color",
+        "Yellow Color Fine",
+        "Rotating gobos, cont. rotation",
+        "Rotating gobo index,rotating gobo rotati",
+        "Rotating gobo indexing Fine",
+        "Shutter, Strobe",
+        "Dimmer",
+        "Fine Dimmer intensity",
+        "Rotating Effect index, rotating Effect r",
+        "Rotating Effect indexing Fine",
+        "Frost",
+        "Frost Fine",
+        "Speed Of CMY & Colour macro Speed",
+        "Colour macros - CMY and colour wheel",
+        "Lamp on/off, Reset, Internal programs"
+      ]
+    },
+    {
+      "name": "Standard v1.0",
+      "channels": 18,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Speed pan/tilt",
+        "Color Wheel",
+        "Cyan Color",
+        "Magenta Color",
+        "Yellow Color",
+        "Rotating gobos, cont. rotation",
+        "Rotating gobo index,rotating gobo rotati",
+        "Shutter, Strobe",
+        "Dimmer",
+        "Rotating Effect index, rotating Effect r",
+        "Frost",
+        "Speed Of CMY & Colour macro Speed",
+        "Colour macros - CMY and colour wheel",
+        "Lamp on/off, Reset, Internal programs"
+      ]
+    },
+    {
+      "name": "Base v1.0",
+      "channels": 16,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Speed pan/tilt",
+        "Color Wheel",
+        "Cyan Color",
+        "Magenta Color",
+        "Yellow Color",
+        "Rotating gobos, cont. rotation",
+        "Rotating gobo index,rotating gobo rotati",
+        "Shutter, Strobe",
+        "Dimmer",
+        "Rotating Effect index, rotating Effect r",
+        "Frost",
+        "Speed Of CMY & Colour macro Speed",
+        "Colour macros - CMY and colour wheel",
+        "Lamp on/off, Reset, Internal programs"
+      ]
+    },
+    {
+      "name": "Extended v1.0",
+      "channels": 26,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Speed pan/tilt",
+        "Color Wheel",
+        "Color Wheel Fine",
+        "Cyan Color",
+        "Cyan Color Fine",
+        "Magenta Color",
+        "Magenta Color Fine",
+        "Yellow Color",
+        "Yellow Color Fine",
+        "Rotating gobos, cont. rotation",
+        "Rotating gobo index,rotating gobo rotati",
+        "Rotating gobo indexing Fine",
+        "Shutter, Strobe",
+        "Dimmer",
+        "Fine Dimmer intensity",
+        "Rotating Effect index, rotating Effect r",
+        "Rotating Effect indexing Fine",
+        "Frost",
+        "Frost Fine",
+        "Speed Of CMY & Colour macro Speed",
+        "Colour macros - CMY and colour wheel",
+        "Lamp on/off, Reset, Internal programs"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      500,
+      390,
+      500
+    ],
+    "weight": 38.5,
+    "power": 780,
+    "dmxConnector": "5-pin",
+    "bulb": {
+      "type": "MSR 700W",
+      "colorTemperature": 7200
+    },
+    "panMax": 630,
+    "tiltMax": 265
+  },
+  "source": "qlcplus"
+}

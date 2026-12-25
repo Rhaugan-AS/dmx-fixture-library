@@ -1,0 +1,39 @@
+{
+  "name": "200W COB LED Ellipsoidal",
+  "brand": "Stage Right",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "3 Channel",
+      "channels": 3,
+      "channelNames": [
+        "Dimmer",
+        "Strobe",
+        "Dimmer Speed"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      210,
+      280,
+      580
+    ],
+    "weight": 8,
+    "power": 200,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 3200,
+      "lumens": 5274
+    },
+    "lens": {
+      "name": "PC",
+      "degrees": [
+        26,
+        26
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

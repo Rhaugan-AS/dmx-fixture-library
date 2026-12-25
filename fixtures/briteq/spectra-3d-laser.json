@@ -1,0 +1,71 @@
+{
+  "name": "Spectra 3D Laser",
+  "brand": "Briteq",
+  "category": "Laser",
+  "modes": [
+    {
+      "name": "1CH without ILDA",
+      "channels": 1,
+      "channelNames": [
+        "Mode"
+      ]
+    },
+    {
+      "name": "2CH without ILDA",
+      "channels": 2,
+      "channelNames": [
+        "Mode",
+        "Speed"
+      ]
+    },
+    {
+      "name": "19CH without ILDA",
+      "channels": 19,
+      "channelNames": [
+        "Mode 19",
+        "Group",
+        "Pattern Group",
+        "Colour",
+        "Clipping",
+        "Zooming",
+        "Zoom Speed",
+        "Y-Axis Rolling",
+        "Y-Axis Roll Speed",
+        "X-Axis Rolling",
+        "X-Axis Roll Speed",
+        "Z-Axis Rolling",
+        "Z Axis Roll Speed",
+        "Y-Axis Moving",
+        "Y-Axis Move Speed",
+        "X Axis Moving",
+        "X-Axis Move Speed",
+        "Grating Rotation",
+        "Grating Effect"
+      ]
+    },
+    {
+      "name": "2CH with ILDA",
+      "channels": 2,
+      "channelNames": [
+        "Grating Rotation",
+        "Grating Effect"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      290,
+      110,
+      240
+    ],
+    "weight": 4.5,
+    "power": 40,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "RGB Laser"
+    },
+    "panMax": 90,
+    "tiltMax": 90
+  },
+  "source": "qlcplus"
+}

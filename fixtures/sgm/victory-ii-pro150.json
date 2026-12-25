@@ -1,0 +1,41 @@
+{
+  "name": "Victory II Pro150",
+  "brand": "SGM",
+  "category": "Scanner",
+  "modes": [
+    {
+      "name": "Mode 1",
+      "channels": 12,
+      "channelNames": [
+        "Not used",
+        "Colour",
+        "Gobo",
+        "Shutter",
+        "Pan",
+        "Tilt",
+        "Gobo rotation",
+        "Palette",
+        "Prism",
+        "Reset",
+        "Pan fine",
+        "Tilt fine"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      180,
+      650,
+      350
+    ],
+    "weight": 18,
+    "power": 375,
+    "dmxConnector": "5-pin",
+    "bulb": {
+      "type": "HTI 150W"
+    },
+    "panMax": 90,
+    "tiltMax": 180
+  },
+  "source": "qlcplus"
+}

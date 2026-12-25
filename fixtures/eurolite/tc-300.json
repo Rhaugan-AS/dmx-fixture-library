@@ -1,0 +1,38 @@
+{
+  "name": "TC-300",
+  "brand": "Eurolite",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "Normal",
+      "channels": 3,
+      "channelNames": [
+        "Colour",
+        "Dimmer",
+        "Shutter, strobe"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      280,
+      300,
+      290
+    ],
+    "weight": 7,
+    "power": 400,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "MSD 250W",
+      "colorTemperature": 6500,
+      "lumens": 18000
+    },
+    "lens": {
+      "degrees": [
+        18,
+        18
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

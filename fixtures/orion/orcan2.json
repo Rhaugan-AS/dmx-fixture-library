@@ -1,0 +1,38 @@
+{
+  "name": "ORCAN2",
+  "brand": "Orion Effects Lighting",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "7ch",
+      "channels": 7,
+      "channelNames": [
+        "Master Dimmer",
+        "Strobe",
+        "Effects",
+        "Effect Speed",
+        "Red",
+        "Green",
+        "Blue"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      255,
+      365,
+      255
+    ],
+    "weight": 2.8,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "36 x 3W RGB LEDs (12 x Red / 12 x Green"
+    }
+  },
+  "links": {
+    "manual": [
+      "https://orion-fxlights.com/downloads/ownersman/om_orcan2.pdf?v=1427215602"
+    ]
+  },
+  "source": "ofl"
+}

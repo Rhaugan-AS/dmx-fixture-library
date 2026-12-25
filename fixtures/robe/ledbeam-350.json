@@ -1,0 +1,110 @@
+{
+  "name": "LEDBeam 350",
+  "brand": "Robe",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Standard 16-bit",
+      "channels": 22,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Pan/Tilt Speed - Pan/Tilt Time",
+        "Power/Special Functions",
+        "Virtual Colour Wheel",
+        "Red/Cyan",
+        "Red/Cyan Fine",
+        "Green/Magenta",
+        "Green/Magenta Fine",
+        "Blue/Yellow",
+        "Blue/Yellow Fine",
+        "White",
+        "White Fine",
+        "CTC",
+        "Color Mix Control",
+        "Zoom",
+        "Zoom Fine",
+        "Shutter/Strobe",
+        "Dimmer Intensity",
+        "Dimmer Intensity Fine"
+      ]
+    },
+    {
+      "name": "Reduced 8-bit",
+      "channels": 16,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Pan/Tilt Speed - Pan/Tilt Time",
+        "Power/Special Functions",
+        "Virtual Colour Wheel",
+        "Red/Cyan",
+        "Green/Magenta",
+        "Blue/Yellow",
+        "White",
+        "CTC",
+        "Color Mix Control",
+        "Zoom",
+        "Shutter/Strobe",
+        "Dimmer Intensity"
+      ]
+    },
+    {
+      "name": "Cpulse (LED frequency)",
+      "channels": 24,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Pan/Tilt Speed - Pan/Tilt Time",
+        "Power/Special Functions",
+        "LED frequency selection",
+        "LED frequency fine adjusting",
+        "Virtual Colour Wheel",
+        "Red/Cyan",
+        "Red/Cyan Fine",
+        "Green/Magenta",
+        "Green/Magenta Fine",
+        "Blue/Yellow",
+        "Blue/Yellow Fine",
+        "White",
+        "White Fine",
+        "CTC",
+        "Color Mix Control",
+        "Zoom",
+        "Zoom Fine",
+        "Shutter/Strobe",
+        "Dimmer Intensity",
+        "Dimmer Intensity Fine"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      320,
+      426,
+      220
+    ],
+    "weight": 9.9,
+    "power": 450,
+    "dmxConnector": "5-pin",
+    "bulb": {
+      "type": "LED",
+      "lumens": 6500
+    },
+    "lens": {
+      "degrees": [
+        4,
+        60
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 228
+  },
+  "source": "qlcplus"
+}

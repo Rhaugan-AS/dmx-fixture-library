@@ -1,0 +1,67 @@
+{
+  "name": "CromoSpot300",
+  "brand": "Prolights",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Person2",
+      "channels": 11,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Color",
+        "Gobo 1",
+        "Gobo 2",
+        "Gobo 2 Rotation",
+        "Prism & Prism Rotation",
+        "Focus",
+        "Dimmer",
+        "Strobe",
+        "Control"
+      ]
+    },
+    {
+      "name": "Person1",
+      "channels": 14,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Pan/Tilt Speed",
+        "Color",
+        "Gobo 1",
+        "Gobo 2",
+        "Gobo 2 Rotation",
+        "Prism & Prism Rotation",
+        "Focus",
+        "Dimmer",
+        "Strobe",
+        "Control"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      330,
+      270,
+      473
+    ],
+    "weight": 10,
+    "power": 120,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "lumens": 1800
+    },
+    "lens": {
+      "degrees": [
+        16,
+        16
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 270
+  },
+  "source": "qlcplus"
+}

@@ -1,0 +1,66 @@
+{
+  "name": "Xtylos",
+  "brand": "Clay Paky",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Standard",
+      "channels": 31,
+      "channelNames": [
+        "Red",
+        "Red fine",
+        "Green",
+        "Green fine",
+        "Blue",
+        "Blue fine",
+        "CTO",
+        "Show Setup",
+        "Dimmer",
+        "Dimmer fine",
+        "Strobe",
+        "Static Gobo Change",
+        "Rotating Gobo Change",
+        "Gobo Rotation",
+        "Fine Gobo Rotation",
+        "Prisms Wheel Change",
+        "Prisms Wheel Rotation",
+        "Prism insertion",
+        "Prism Rotation",
+        "Smart Fading",
+        "Focus",
+        "Focus fine",
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Function",
+        "Reset",
+        "Function 2",
+        "Frequency",
+        "BAZ Fading"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      388,
+      582,
+      294
+    ],
+    "weight": 24,
+    "power": 400,
+    "dmxConnector": "5-pin",
+    "bulb": {
+      "type": "Laser"
+    },
+    "lens": {
+      "degrees": [
+        1,
+        7
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 250
+  },
+  "source": "qlcplus"
+}

@@ -1,0 +1,87 @@
+{
+  "name": "Dotline180",
+  "brand": "Acme",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "32 Channel",
+      "channels": 32,
+      "channelNames": [
+        "Tilt",
+        "Tilt fine",
+        "Tilt speed",
+        "Zoom",
+        "Dimmer",
+        "Dimmer fine",
+        "Strobe",
+        "LED1 Red",
+        "LED1 Green",
+        "LED1 Blue",
+        "LED1 White",
+        "LED2 Red",
+        "LED2 Green",
+        "LED2 Blue",
+        "LED2 White",
+        "LED3 Red",
+        "LED3 Green",
+        "LED3 Blue",
+        "LED3 White",
+        "LED4 Red",
+        "LED4 Green",
+        "LED4 Blue",
+        "LED4 White",
+        "LED5 Red",
+        "LED5 Green",
+        "LED5 Blue",
+        "LED5 White",
+        "LED6 Red",
+        "LED6 Green",
+        "LED6 Blue",
+        "LED6 White",
+        "Special Function"
+      ]
+    },
+    {
+      "name": "14 Channel",
+      "channels": 14,
+      "channelNames": [
+        "Tilt",
+        "Tilt fine",
+        "Zoom",
+        "Dimmer",
+        "Dimmer fine",
+        "Strobe",
+        "Macro",
+        "Foreground Color",
+        "Background Color",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Special Function"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      278,
+      113,
+      500
+    ],
+    "weight": 10.7,
+    "power": 240,
+    "dmxConnector": "3-pin and 5-pin",
+    "bulb": {
+      "type": "LED",
+      "lumens": 2600
+    },
+    "lens": {
+      "degrees": [
+        3.5,
+        38
+      ]
+    },
+    "tiltMax": 220
+  },
+  "source": "qlcplus"
+}

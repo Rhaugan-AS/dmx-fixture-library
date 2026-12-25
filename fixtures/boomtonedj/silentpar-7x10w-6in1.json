@@ -1,0 +1,63 @@
+{
+  "name": "SilentPAR 7x10W 6in1",
+  "brand": "BoomToneDJ",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "6ch",
+      "channels": 6,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber",
+        "UV"
+      ]
+    },
+    {
+      "name": "10ch",
+      "channels": 10,
+      "channelNames": [
+        "Intensity",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber",
+        "UV",
+        "Strobe",
+        "Program Speed",
+        "Mode"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      270,
+      90,
+      252
+    ],
+    "weight": 3,
+    "power": 70,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "7x 10W RGBWAUV LEDs"
+    },
+    "lens": {
+      "degrees": [
+        45,
+        45
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://static.boomtonedj.com/pdf/manual/49/49096_silentpar7x10w6in12016enfr.pdf"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=wFqLpt4mC8I"
+    ]
+  },
+  "source": "ofl"
+}

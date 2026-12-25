@@ -1,0 +1,37 @@
+{
+  "name": "Fireworks PRO II (LAS-160/FW)",
+  "brand": "Dune Lighting",
+  "category": "Laser",
+  "modes": [
+    {
+      "name": "8 channel",
+      "channels": 8,
+      "channelNames": [
+        "Mode",
+        "Effects",
+        "Vibration",
+        "Multiple Effects",
+        "Vibration 2",
+        "Timer",
+        "Color",
+        "Strobe"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      256,
+      102,
+      202
+    ],
+    "weight": 3,
+    "power": 20,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "panMax": 120,
+    "tiltMax": 120
+  },
+  "source": "qlcplus"
+}

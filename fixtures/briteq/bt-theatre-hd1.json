@@ -1,0 +1,102 @@
+{
+  "name": "BT Theatre HD1",
+  "brand": "Briteq",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "HSIC",
+      "channels": 8,
+      "channelNames": [
+        "Intensity",
+        "Hue",
+        "Hue Fine",
+        "Saturation",
+        "CCT",
+        "Strobe",
+        "Zoom",
+        "Dimmer Speed"
+      ]
+    },
+    {
+      "name": "SSP",
+      "channels": 10,
+      "channelNames": [
+        "Master Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "Lime",
+        "Amber",
+        "Preset Color",
+        "Strobe",
+        "Zoom",
+        "Dimmer Speed"
+      ]
+    },
+    {
+      "name": "TOUR",
+      "channels": 13,
+      "channelNames": [
+        "Master Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "Lime",
+        "Amber",
+        "Preset Color",
+        "Color Macro",
+        "Strobe",
+        "Zoom",
+        "Auto",
+        "Auto Speed Adjustment",
+        "Dimmer Speed"
+      ]
+    },
+    {
+      "name": "TR16",
+      "channels": 19,
+      "channelNames": [
+        "Master Dimmer",
+        "Master Dimmer Fine",
+        "Red",
+        "Red Fine",
+        "Green",
+        "Green Fine",
+        "Blue",
+        "Blue Fine",
+        "Lime",
+        "Lime Fine",
+        "Amber",
+        "Amber Fine",
+        "Preset Color",
+        "Color Macro",
+        "Strobe",
+        "Zoom",
+        "Auto",
+        "Auto Speed Adjustment",
+        "Dimmer Speed"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      442,
+      260,
+      285
+    ],
+    "weight": 7.6,
+    "power": 240,
+    "dmxConnector": "5-pin",
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 8000
+    },
+    "lens": {
+      "degrees": [
+        14,
+        55
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

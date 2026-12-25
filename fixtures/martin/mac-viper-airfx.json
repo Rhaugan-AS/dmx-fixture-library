@@ -1,0 +1,106 @@
+{
+  "name": "MAC Viper AirFX",
+  "brand": "Martin",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "basic",
+      "channels": 20,
+      "channelNames": [
+        "Strobe / Shutter",
+        "Dimmer fade",
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "CTO",
+        "Color Wheel",
+        "Aerial effects wheel: gobo selection",
+        "Aerial effects wheel: gobo indexing / ro",
+        "Aerial effects wheel: gobo indexing / ro",
+        "Static Gobo Wheel",
+        "Wash effect",
+        "Iris",
+        "Zoom",
+        "Focus",
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Fixture control / settings"
+      ]
+    },
+    {
+      "name": "ext",
+      "channels": 33,
+      "channelNames": [
+        "Strobe / Shutter",
+        "Dimmer fade",
+        "Dimmer fade fine",
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "CTO",
+        "Color Wheel",
+        "Aerial effects wheel: gobo selection",
+        "Aerial effects wheel: gobo indexing / ro",
+        "Aerial effects wheel: gobo indexing / ro",
+        "Static Gobo Wheel",
+        "Wash effect",
+        "Iris",
+        "Zoom",
+        "Zoom fine",
+        "Focus",
+        "Focus fine",
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Fixture control / settings",
+        "Reserved for future use 1",
+        "Reserved for future use 2",
+        "Reserved for future use 3",
+        "Reserved for future use 4",
+        "Reserved for future use 5",
+        "Quadray control",
+        "Quadray 1",
+        "Quadray 2",
+        "Quadray 3",
+        "Quadray 4"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      473,
+      749,
+      566
+    ],
+    "weight": 35.7,
+    "power": 1225,
+    "dmxConnector": "5-pin",
+    "bulb": {
+      "type": "1000 W short-arc discharge",
+      "colorTemperature": 6000,
+      "lumens": 35000
+    },
+    "lens": {
+      "degrees": [
+        11,
+        58
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://www.martin.com/files/files/productdocuments/11_MANUALS/999/UM_MACViperAirFX_EN_B.pdf"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=ECt0uykBXWI"
+    ]
+  },
+  "rdm": {
+    "manufacturerId": 19792,
+    "modelId": 44
+  },
+  "source": "ofl"
+}

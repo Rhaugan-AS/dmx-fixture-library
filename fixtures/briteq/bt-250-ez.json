@@ -1,0 +1,73 @@
+{
+  "name": "BT-250 EZ",
+  "brand": "Briteq",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "3 Channel 8bit",
+      "channels": 3,
+      "channelNames": [
+        "Dimmer",
+        "Strobe",
+        "Zoom"
+      ]
+    },
+    {
+      "name": "1 Channel",
+      "channels": 1,
+      "channelNames": [
+        "Dimmer"
+      ]
+    },
+    {
+      "name": "2 Channel",
+      "channels": 2,
+      "channelNames": [
+        "Dimmer fine",
+        "Dimmer"
+      ]
+    },
+    {
+      "name": "3 Channel 16bit",
+      "channels": 3,
+      "channelNames": [
+        "Dimmer fine",
+        "Dimmer",
+        "Strobe"
+      ]
+    },
+    {
+      "name": "4 Channel",
+      "channels": 4,
+      "channelNames": [
+        "Zoom",
+        "Dimmer",
+        "Dimmer fine",
+        "Strobe"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      336,
+      399,
+      458
+    ],
+    "weight": 9,
+    "power": 260,
+    "dmxConnector": "3-pin and 5-pin",
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 3200,
+      "lumens": 3000
+    },
+    "lens": {
+      "name": "Fresnel",
+      "degrees": [
+        10,
+        50
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

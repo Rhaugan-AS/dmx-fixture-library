@@ -1,0 +1,62 @@
+{
+  "name": "LED TMH-W36",
+  "brand": "Eurolite",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "15ch",
+      "channels": 15,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt Speed",
+        "Dimmer",
+        "Strobe",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Zoom",
+        "Internal Programs",
+        "Program Speed / Mic Sensitivity",
+        "Motion Macros / Reset"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      155,
+      255,
+      145
+    ],
+    "weight": 2.5,
+    "power": 65,
+    "dmxConnector": "3-pin",
+    "powerConnectors": [
+      "powerCON in"
+    ],
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        6,
+        25
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://www.steinigke.de/download/51785880-Manual-127374-1.0000-eurolite-led-tmh-w36-moving-head-zoom-wash-de_en.pdf"
+    ],
+    "productPage": [
+      "https://www.steinigke.de/en/mpn51785880-eurolite-led-tmh-w36-moving-head-zoom-wash.html"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=FgVN-SWgsuE"
+    ]
+  },
+  "source": "ofl"
+}

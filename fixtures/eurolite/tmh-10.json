@@ -1,0 +1,41 @@
+{
+  "name": "TMH-10",
+  "brand": "Eurolite",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "default",
+      "channels": 12,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Pan/Tilt-speed",
+        "Colour wheel",
+        "Rotating gobo wheel",
+        "Gobo rotation",
+        "Strobe",
+        "Dimmer intensity",
+        "Prism",
+        "Reset",
+        "Pan 16 bit",
+        "Tilt 16 bit"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      250,
+      320,
+      280
+    ],
+    "weight": 7.5,
+    "power": 170,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "panMax": 585,
+    "tiltMax": 270
+  },
+  "source": "qlcplus"
+}

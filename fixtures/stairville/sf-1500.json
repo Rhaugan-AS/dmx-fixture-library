@@ -1,0 +1,28 @@
+{
+  "name": "SF-1500",
+  "brand": "Stairville",
+  "category": "Smoke",
+  "modes": [
+    {
+      "name": "Normal",
+      "channels": 4,
+      "channelNames": [
+        "On-Off",
+        "Intensity",
+        "Fog Duration",
+        "Time interval"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      300,
+      210,
+      620
+    ],
+    "weight": 15,
+    "power": 1500,
+    "dmxConnector": "3-pin"
+  },
+  "source": "qlcplus"
+}

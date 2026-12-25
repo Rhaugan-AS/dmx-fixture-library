@@ -1,0 +1,41 @@
+{
+  "name": "LED PAR CAN 12x3W 3-in-1 RGB",
+  "brand": "Ibiza light",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "PAR-MINI-RGB3",
+      "channels": 7,
+      "channelNames": [
+        "Mode",
+        "Color Macro",
+        "Effect Speed",
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      120,
+      120,
+      90
+    ],
+    "weight": 0.6,
+    "power": 40,
+    "bulb": {
+      "type": "12x 3W RGB LEDs"
+    }
+  },
+  "links": {
+    "manual": [
+      "https://lotronic.net/gb/index.php?controller=attachment&id_attachment=84"
+    ],
+    "productPage": [
+      "https://lotronic.net/gb/projector/159-PAR-MINI-RGB3-5420047129680.html"
+    ]
+  },
+  "source": "ofl"
+}

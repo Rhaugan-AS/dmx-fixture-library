@@ -1,0 +1,37 @@
+{
+  "name": "Radiance Hazer",
+  "brand": "Ultratec",
+  "category": "Hazer",
+  "modes": [
+    {
+      "name": "2ch",
+      "channels": 2,
+      "channelNames": [
+        "Haze",
+        "Fan"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      279,
+      180,
+      419
+    ],
+    "weight": 13,
+    "power": 500,
+    "dmxConnector": "5-pin"
+  },
+  "links": {
+    "manual": [
+      "https://gmbh.ultratecfx.com/docs/default-source/downloads-radiance-hazer/radiance-haze-manual-2020.pdf?sfvrsn=2"
+    ],
+    "productPage": [
+      "https://ultratecfx.com/atmospherics/products-catalog/radiance-hazer/"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=yOKOLkTNOuw"
+    ]
+  },
+  "source": "ofl"
+}

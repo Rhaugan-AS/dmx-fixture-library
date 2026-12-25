@@ -1,0 +1,37 @@
+{
+  "name": "LED Magic Mushroom",
+  "brand": "Varytec",
+  "category": "Effect",
+  "modes": [
+    {
+      "name": "4-Channel Mode",
+      "channels": 4,
+      "channelNames": [
+        "Blue",
+        "Red",
+        "Green",
+        "Stroboscope rate"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      406,
+      279,
+      279
+    ],
+    "weight": 5,
+    "power": 30,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        70,
+        70
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

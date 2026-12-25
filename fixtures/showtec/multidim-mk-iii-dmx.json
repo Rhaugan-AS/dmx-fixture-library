@@ -1,0 +1,28 @@
+{
+  "name": "MultiDim MK III DMX",
+  "brand": "Showtec",
+  "category": "Dimmer",
+  "modes": [
+    {
+      "name": "4 Channel",
+      "channels": 4,
+      "channelNames": [
+        "Channel 1",
+        "Channel 2",
+        "Channel 3",
+        "Channel 4"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      212,
+      71,
+      188
+    ],
+    "weight": 2.4,
+    "power": 1000,
+    "dmxConnector": "3-pin"
+  },
+  "source": "qlcplus"
+}

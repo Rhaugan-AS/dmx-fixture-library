@@ -1,0 +1,119 @@
+{
+  "name": "Proteus Beam",
+  "brand": "Elation",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Basic",
+      "channels": 19,
+      "channelNames": [
+        "Pan Movement",
+        "Tilt Movement",
+        "Cyan Color",
+        "Magenta Color",
+        "Yellow Color",
+        "Color Wheel",
+        "Rotating Gobos, Continuous Rotating (Gob",
+        "Rotating Gobos, Index Rotation (Gobo Whe",
+        "Static / Fixed Gobos (Gobo Wheel 2)",
+        "Rotating Prism, Prism / Gobo Macros",
+        "Rotating prism, prism index rotation",
+        "Focus",
+        "Shutter, strobe",
+        "Dimmer intensity",
+        "Frost",
+        "CMY color macro speed",
+        "CMY color macros",
+        "Pan / Tilt movement speed",
+        "Lamp on/off, reset, internal programs"
+      ]
+    },
+    {
+      "name": "Stand",
+      "channels": 21,
+      "channelNames": [
+        "Pan Movement",
+        "Pan Fine Movement (16 Bit)",
+        "Tilt Movement",
+        "Tilt  Fine Movement (16 Bit)",
+        "Cyan Color",
+        "Magenta Color",
+        "Yellow Color",
+        "Color Wheel",
+        "Rotating Gobos, Continuous Rotating (Gob",
+        "Rotating Gobos, Index Rotation (Gobo Whe",
+        "Static / Fixed Gobos (Gobo Wheel 2)",
+        "Rotating Prism, Prism / Gobo Macros",
+        "Rotating prism, prism index rotation",
+        "Focus",
+        "Shutter, strobe",
+        "Dimmer intensity",
+        "Frost",
+        "CMY color macro speed",
+        "CMY color macros",
+        "Pan / Tilt movement speed",
+        "Lamp on/off, reset, internal programs"
+      ]
+    },
+    {
+      "name": "Extend",
+      "channels": 30,
+      "channelNames": [
+        "Pan Movement",
+        "Pan Fine Movement (16 Bit)",
+        "Tilt Movement",
+        "Tilt  Fine Movement (16 Bit)",
+        "Cyan Color",
+        "Cyan Color Fine (16 Bit)",
+        "Magenta Color",
+        "Magenta Color Fine (16 Bit)",
+        "Yellow Color",
+        "Yellow Color Fine (16 Bit)",
+        "Color Wheel",
+        "Color Wheel Fine Adjustment (16 Bit)",
+        "Rotating Gobos, Continuous Rotating (Gob",
+        "Rotating Gobos, Index Rotation (Gobo Whe",
+        "Rotating Gobos, Fine Index Rotating (Gob",
+        "Static / Fixed Gobos (Gobo Wheel 2)",
+        "Static / Fixed Gobos, Fine Index Rotatio",
+        "Rotating Prism, Prism / Gobo Macros",
+        "Rotating prism, prism index rotation",
+        "Rotating prism, prism index rotation (16",
+        "Focus",
+        "Focus fine (16 bit)",
+        "Shutter, strobe",
+        "Dimmer intensity",
+        "Dimmer intensity fine (16 bit)",
+        "Frost",
+        "CMY color macro speed",
+        "CMY color macros",
+        "Pan / Tilt movement speed",
+        "Lamp on/off, reset, internal programs"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      454,
+      680,
+      445
+    ],
+    "weight": 35,
+    "power": 500,
+    "dmxConnector": "5-pin",
+    "bulb": {
+      "type": "MSD Platinum 14R 280W",
+      "colorTemperature": 7800,
+      "lumens": 12000
+    },
+    "lens": {
+      "degrees": [
+        2.5,
+        2.5
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 260
+  },
+  "source": "qlcplus"
+}

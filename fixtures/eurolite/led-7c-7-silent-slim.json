@@ -1,0 +1,98 @@
+{
+  "name": "LED 7C-7 Silent Slim",
+  "brand": "Eurolite",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "3ch",
+      "channels": 3,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue"
+      ]
+    },
+    {
+      "name": "5ch",
+      "channels": 5,
+      "channelNames": [
+        "Master Dimmer",
+        "Strobe Effect",
+        "Preset Colors",
+        "Internal Programs",
+        "Color temperature"
+      ]
+    },
+    {
+      "name": "7ch",
+      "channels": 7,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Cold white",
+        "Warm white",
+        "Amber",
+        "UV"
+      ]
+    },
+    {
+      "name": "9ch",
+      "channels": 9,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Cold white",
+        "Warm white",
+        "Amber",
+        "UV",
+        "Master Dimmer",
+        "Strobe Effect"
+      ]
+    },
+    {
+      "name": "12ch",
+      "channels": 12,
+      "channelNames": [
+        "Master Dimmer",
+        "Strobe Effect",
+        "Red",
+        "Green",
+        "Blue",
+        "Cold white",
+        "Warm white",
+        "Amber",
+        "UV",
+        "Preset Colors",
+        "Internal Programs",
+        "Color temperature"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      220,
+      255,
+      110
+    ],
+    "weight": 2.4,
+    "power": 45,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    }
+  },
+  "links": {
+    "manual": [
+      "https://www.steinigke.de/download/51915320-Manual-117485-1.000-eurolite-led-7c-7-silent-slim-spot-de_en.pdf"
+    ],
+    "productPage": [
+      "https://www.steinigke.de/en/mpn51915320-eurolite-led-7c-7-silent-slim-spot.html"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=tbf4f3Hc1M4"
+    ]
+  },
+  "source": "ofl"
+}

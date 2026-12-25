@@ -1,0 +1,60 @@
+{
+  "name": "ColorBeam 7 FCW IR",
+  "brand": "OXO",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "1 Channel",
+      "channels": 1,
+      "channelNames": [
+        "Macro"
+      ]
+    },
+    {
+      "name": "2 Channel",
+      "channels": 2,
+      "channelNames": [
+        "Macro",
+        "Luminance"
+      ]
+    },
+    {
+      "name": "4 Channel",
+      "channels": 4,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White"
+      ]
+    },
+    {
+      "name": "8 Channel",
+      "channels": 8,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Macro",
+        "Speed/Strobe",
+        "Mode",
+        "Master dimmer"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      184,
+      146,
+      254
+    ],
+    "weight": 1.9,
+    "power": 35,
+    "dmxConnector": "5-pin",
+    "bulb": {
+      "type": "LED"
+    }
+  },
+  "source": "qlcplus"
+}

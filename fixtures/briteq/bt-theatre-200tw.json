@@ -1,0 +1,67 @@
+{
+  "name": "BT-Theatre 200TW",
+  "brand": "Briteq",
+  "category": "Dimmer",
+  "modes": [
+    {
+      "name": "1 Channel 8bit",
+      "channels": 1,
+      "channelNames": [
+        "Master dimmer"
+      ]
+    },
+    {
+      "name": "2 Channel 8bit",
+      "channels": 2,
+      "channelNames": [
+        "Master dimmer",
+        "CCT"
+      ]
+    },
+    {
+      "name": "3 Channel 16bit",
+      "channels": 3,
+      "channelNames": [
+        "Master dimmer",
+        "Master dimmer fine",
+        "CCT"
+      ]
+    },
+    {
+      "name": "4 Channel 16bit with shutter",
+      "channels": 4,
+      "channelNames": [
+        "Master dimmer",
+        "Master dimmer fine",
+        "CCT",
+        "Strobe"
+      ]
+    },
+    {
+      "name": "5 Channel 16bit full",
+      "channels": 5,
+      "channelNames": [
+        "Master dimmer",
+        "Master dimmer fine",
+        "CCT",
+        "Strobe",
+        "Function"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      223,
+      392,
+      350
+    ],
+    "weight": 7.25,
+    "power": 105,
+    "dmxConnector": "3-pin and 5-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "panMax": 360
+  },
+  "source": "qlcplus"
+}

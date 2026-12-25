@@ -1,0 +1,43 @@
+{
+  "name": "DJ Lase 25+25-G MK-II",
+  "brand": "Stairville",
+  "category": "Laser",
+  "modes": [
+    {
+      "name": "8 Channel",
+      "channels": 8,
+      "channelNames": [
+        "Operating Mode Selection",
+        "Pattern selection",
+        "Zoom",
+        "Rotation around the Y-axis (rolling)",
+        "Rotation around the X-axis (rolling)",
+        "Rotation around the Z-axis (rolling)",
+        "X-axis movement",
+        "Y-axis movement"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      195,
+      85,
+      145
+    ],
+    "weight": 1.5,
+    "power": 12,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "Laser"
+    },
+    "lens": {
+      "degrees": [
+        90,
+        90
+      ]
+    },
+    "panMax": 90,
+    "tiltMax": 90
+  },
+  "source": "qlcplus"
+}

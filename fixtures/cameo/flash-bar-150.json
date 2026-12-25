@@ -1,0 +1,103 @@
+{
+  "name": "Flash Bar 150",
+  "brand": "cameo",
+  "category": "Strobe",
+  "modes": [
+    {
+      "name": "1 Channel",
+      "channels": 1,
+      "channelNames": [
+        "Auto Programs"
+      ]
+    },
+    {
+      "name": "2 Channel",
+      "channels": 2,
+      "channelNames": [
+        "Master Dimmer",
+        "Strobe"
+      ]
+    },
+    {
+      "name": "3 Channel",
+      "channels": 3,
+      "channelNames": [
+        "Master Dimmer",
+        "Strobe",
+        "Duration"
+      ]
+    },
+    {
+      "name": "5 Channel",
+      "channels": 5,
+      "channelNames": [
+        "Master Dimmer",
+        "Strobe",
+        "Duration",
+        "Auto Programs",
+        "Auto Speed / Sound Sensitivity"
+      ]
+    },
+    {
+      "name": "15 Channel",
+      "channels": 15,
+      "channelNames": [
+        "Light Control LED 1",
+        "Light Control LED 2",
+        "Light Control LED 3",
+        "Light Control LED 4",
+        "Light Control LED 5",
+        "Light Control LED 6",
+        "Light Control LED 7",
+        "Light Control LED 8",
+        "Light Control LED 9",
+        "Light Control LED 10",
+        "Light Control LED 11",
+        "Light Control LED 12",
+        "Light Control LED 13",
+        "Light Control LED 14",
+        "Light Control LED 15"
+      ]
+    },
+    {
+      "name": "20 Channel",
+      "channels": 20,
+      "channelNames": [
+        "Master Dimmer",
+        "Strobe",
+        "Duration",
+        "Auto Programs",
+        "Auto Speed / Sound Sensitivity",
+        "Light Control LED 1",
+        "Light Control LED 2",
+        "Light Control LED 3",
+        "Light Control LED 4",
+        "Light Control LED 5",
+        "Light Control LED 6",
+        "Light Control LED 7",
+        "Light Control LED 8",
+        "Light Control LED 9",
+        "Light Control LED 10",
+        "Light Control LED 11",
+        "Light Control LED 12",
+        "Light Control LED 13",
+        "Light Control LED 14",
+        "Light Control LED 15"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      906,
+      73,
+      115
+    ],
+    "weight": 3.3,
+    "power": 90,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    }
+  },
+  "source": "qlcplus"
+}

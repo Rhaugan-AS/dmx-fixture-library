@@ -1,0 +1,224 @@
+{
+  "name": "NanoPix Cyc",
+  "brand": "LDDE",
+  "category": "Pixel Bar",
+  "modes": [
+    {
+      "name": "11 Channel",
+      "channels": 11,
+      "channelNames": [
+        "Red",
+        "Red fine",
+        "Green",
+        "Green fine",
+        "Blue",
+        "Blue fine",
+        "Warm white",
+        "Warm white fine",
+        "Cold white",
+        "Cold white fine",
+        "Strobe"
+      ]
+    },
+    {
+      "name": "10 Channel",
+      "channels": 10,
+      "channelNames": [
+        "Red",
+        "Red fine",
+        "Green",
+        "Green fine",
+        "Blue",
+        "Blue fine",
+        "Warm white",
+        "Warm white fine",
+        "Cold white",
+        "Cold white fine"
+      ]
+    },
+    {
+      "name": "5 Channel",
+      "channels": 5,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Warm white",
+        "Cold white"
+      ]
+    },
+    {
+      "name": "7 Channel",
+      "channels": 7,
+      "channelNames": [
+        "Master dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "Warm white",
+        "Cold white",
+        "Strobe"
+      ]
+    },
+    {
+      "name": "15 Channel",
+      "channels": 15,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Warm white",
+        "Cold white",
+        "Red 2",
+        "Green 2",
+        "Blue 2",
+        "Warm white 2",
+        "Cold white 2",
+        "Red 3",
+        "Green 3",
+        "Blue 3",
+        "Warm white 3",
+        "Cold white 3"
+      ]
+    },
+    {
+      "name": "16 Channel",
+      "channels": 16,
+      "channelNames": [
+        "Master dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "Warm white",
+        "Cold white",
+        "Red 2",
+        "Green 2",
+        "Blue 2",
+        "Warm white 2",
+        "Cold white 2",
+        "Red 3",
+        "Green 3",
+        "Blue 3",
+        "Warm white 3",
+        "Cold white 3"
+      ]
+    },
+    {
+      "name": "17 Channel",
+      "channels": 17,
+      "channelNames": [
+        "Master dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "Warm white",
+        "Cold white",
+        "Red 2",
+        "Green 2",
+        "Blue 2",
+        "Warm white 2",
+        "Cold white 2",
+        "Red 3",
+        "Green 3",
+        "Blue 3",
+        "Warm white 3",
+        "Cold white 3",
+        "Strobe"
+      ]
+    },
+    {
+      "name": "30 Channel",
+      "channels": 30,
+      "channelNames": [
+        "Red",
+        "Red fine",
+        "Green",
+        "Green fine",
+        "Blue",
+        "Blue fine",
+        "Warm white",
+        "Warm white fine",
+        "Cold white",
+        "Cold white fine",
+        "Red 2",
+        "Red fine 2",
+        "Green 2",
+        "Green fine 2",
+        "Blue 2",
+        "Blue fine 2",
+        "Warm white 2",
+        "Warm white fine 2",
+        "Cold white 2",
+        "Cold white fine 2",
+        "Red 3",
+        "Red fine 3",
+        "Green 3",
+        "Green fine 3",
+        "Blue 3",
+        "Blue fine 3",
+        "Warm white 3",
+        "Warm white fine 3",
+        "Cold white 3",
+        "Cold white fine 3"
+      ]
+    },
+    {
+      "name": "31 Channel",
+      "channels": 31,
+      "channelNames": [
+        "Red",
+        "Red fine",
+        "Green",
+        "Green fine",
+        "Blue",
+        "Blue fine",
+        "Warm white",
+        "Warm white fine",
+        "Cold white",
+        "Cold white fine",
+        "Red 2",
+        "Red fine 2",
+        "Green 2",
+        "Green fine 2",
+        "Blue 2",
+        "Blue fine 2",
+        "Warm white 2",
+        "Warm white fine 2",
+        "Cold white 2",
+        "Cold white fine 2",
+        "Red 3",
+        "Red fine 3",
+        "Green 3",
+        "Green fine 3",
+        "Blue 3",
+        "Blue fine 3",
+        "Warm white 3",
+        "Warm white fine 3",
+        "Cold white 3",
+        "Cold white fine 3",
+        "Strobe"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      334,
+      140,
+      610
+    ],
+    "weight": 10,
+    "power": 210,
+    "dmxConnector": "5-pin",
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 4500
+    },
+    "lens": {
+      "degrees": [
+        90,
+        90
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

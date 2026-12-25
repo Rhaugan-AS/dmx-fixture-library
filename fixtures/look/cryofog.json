@@ -1,0 +1,35 @@
+{
+  "name": "Cryofog",
+  "brand": "Look Solutions",
+  "category": "Smoke",
+  "modes": [
+    {
+      "name": "3ch",
+      "channels": 3,
+      "channelNames": [
+        "Fog Intensity",
+        "Fan",
+        "Cooling"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      510,
+      300,
+      670
+    ],
+    "weight": 33,
+    "power": 2300,
+    "dmxConnector": "5-pin"
+  },
+  "links": {
+    "manual": [
+      "https://www.looksolutions.com/uploads/pdf/bed_cryo_hp_1d.pdf"
+    ],
+    "productPage": [
+      "https://www.looksolutions.com/produkte/cryo_fog/2.html"
+    ]
+  },
+  "source": "ofl"
+}

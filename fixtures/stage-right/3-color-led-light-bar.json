@@ -1,0 +1,119 @@
+{
+  "name": "3-Color LED Light Bar",
+  "brand": "Stage Right",
+  "category": "Pixel Bar",
+  "modes": [
+    {
+      "name": "A",
+      "channels": 2,
+      "channelNames": [
+        "Effect",
+        "Speed"
+      ]
+    },
+    {
+      "name": "d",
+      "channels": 3,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue"
+      ]
+    },
+    {
+      "name": "C",
+      "channels": 4,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Dimmer"
+      ]
+    },
+    {
+      "name": "P",
+      "channels": 7,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Effect",
+        "Speed",
+        "Flash",
+        "Dimmer"
+      ]
+    },
+    {
+      "name": "E",
+      "channels": 14,
+      "channelNames": [
+        "Zone 1 Red",
+        "Zone 1 Green",
+        "Zone 1 Blue",
+        "Zone 2 Red",
+        "Zone 2 Green",
+        "Zone 2 Blue",
+        "Zone 3 Red",
+        "Zone 3 Green",
+        "Zone 3 Blue",
+        "Zone 4 Red",
+        "Zone 4 Green",
+        "Zone 4 Blue",
+        "Strobe",
+        "Dimmer"
+      ]
+    },
+    {
+      "name": "H",
+      "channels": 26,
+      "channelNames": [
+        "Zone 1 Red",
+        "Zone 1 Green",
+        "Zone 1 Blue",
+        "Zone 2 Red",
+        "Zone 2 Green",
+        "Zone 2 Blue",
+        "Zone 3 Red",
+        "Zone 3 Green",
+        "Zone 3 Blue",
+        "Zone 4 Red",
+        "Zone 4 Green",
+        "Zone 4 Blue",
+        "Zone 5 Red",
+        "Zone 5 Green",
+        "Zone 5 Blue",
+        "Zone 6 Red",
+        "Zone 6 Green",
+        "Zone 6 Blue",
+        "Zone 7 Red",
+        "Zone 7 Green",
+        "Zone 7 Blue",
+        "Zone 8 Red",
+        "Zone 8 Green",
+        "Zone 8 Blue",
+        "Strobe",
+        "Dimmer"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      1080,
+      88,
+      65
+    ],
+    "weight": 2.6,
+    "power": 36,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        40,
+        40
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

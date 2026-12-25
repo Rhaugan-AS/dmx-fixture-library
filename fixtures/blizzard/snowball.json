@@ -1,0 +1,37 @@
+{
+  "name": "Snowball",
+  "brand": "Blizzard",
+  "category": "Flower",
+  "modes": [
+    {
+      "name": "DMX",
+      "channels": 9,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Strobe",
+        "Color Macro",
+        "Beam Rotation",
+        "Sound Active"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      168,
+      152,
+      174
+    ],
+    "weight": 3.5,
+    "power": 20,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "panMax": 360
+  },
+  "source": "qlcplus"
+}

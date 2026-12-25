@@ -1,0 +1,90 @@
+{
+  "name": "Shark 150C",
+  "brand": "Studio Due",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "8bit",
+      "channels": 9,
+      "channelNames": [
+        "Motors Speed",
+        "Colours",
+        "Gobos",
+        "Strobe",
+        "Pan Coarse",
+        "Tilt Coarse",
+        "Dimmer",
+        "Focus",
+        "Rotation Gobos"
+      ]
+    },
+    {
+      "name": "16bit",
+      "channels": 11,
+      "channelNames": [
+        "Motors Speed",
+        "Colours",
+        "Gobos",
+        "Strobe",
+        "Pan Coarse",
+        "Pan Fine",
+        "Tilt Coarse",
+        "Tilt Fine",
+        "Dimmer",
+        "Focus",
+        "Rotation Gobos"
+      ]
+    },
+    {
+      "name": "8bit+remote",
+      "channels": 10,
+      "channelNames": [
+        "Motors Speed",
+        "Colours",
+        "Gobos",
+        "Strobe",
+        "Pan Coarse",
+        "Tilt Coarse",
+        "Dimmer",
+        "Focus",
+        "Rotation Gobos",
+        "Remote Reset"
+      ]
+    },
+    {
+      "name": "16bit+remote",
+      "channels": 12,
+      "channelNames": [
+        "Motors Speed",
+        "Colours",
+        "Gobos",
+        "Strobe",
+        "Pan Coarse",
+        "Pan Fine",
+        "Tilt Coarse",
+        "Tilt Fine",
+        "Dimmer",
+        "Focus",
+        "Rotation Gobos",
+        "Remote Reset"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      350,
+      420,
+      315
+    ],
+    "weight": 10,
+    "power": 230,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "HTI 150W",
+      "colorTemperature": 6900
+    },
+    "panMax": 540,
+    "tiltMax": 270
+  },
+  "source": "qlcplus"
+}

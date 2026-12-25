@@ -1,0 +1,41 @@
+{
+  "name": "SoftLED 4 VW",
+  "brand": "Desisti",
+  "category": "Dimmer",
+  "modes": [
+    {
+      "name": "S4",
+      "channels": 3,
+      "channelNames": [
+        "Dimmer",
+        "CCT Linear Mode / CCT Step Mode",
+        "Color Temperature Mode"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      465,
+      480,
+      132
+    ],
+    "weight": 6.7,
+    "power": 205,
+    "dmxConnector": "5-pin",
+    "powerConnectors": [
+      "powerCON in/out"
+    ],
+    "bulb": {
+      "type": "LED"
+    }
+  },
+  "links": {
+    "manual": [
+      "https://www.desisti.it/wp-content/uploads/2018/10/CE-Instruction-Manual-De-Sisti-SOFT-LED-4VW.pdf"
+    ],
+    "productPage": [
+      "https://www.desisti.it/soft-led-4/"
+    ]
+  },
+  "source": "ofl"
+}

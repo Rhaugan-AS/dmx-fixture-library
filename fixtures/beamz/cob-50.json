@@ -1,0 +1,44 @@
+{
+  "name": "COB 50",
+  "brand": "BeamZ",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "9 Channel",
+      "channels": 9,
+      "channelNames": [
+        "Master Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber",
+        "Strobe",
+        "Auto/Sound",
+        "Speed"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      200,
+      191,
+      170
+    ],
+    "weight": 1.1,
+    "power": 65,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 4000,
+      "lumens": 400
+    },
+    "lens": {
+      "degrees": [
+        60,
+        60
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

@@ -1,0 +1,56 @@
+{
+  "name": "Revo Burst",
+  "brand": "American DJ",
+  "category": "Flower",
+  "modes": [
+    {
+      "name": "4ch",
+      "channels": 4,
+      "channelNames": [
+        "Mode",
+        "Pattern / Chase All Beams",
+        "Strobe / Chase Speed",
+        "Dimmer"
+      ]
+    },
+    {
+      "name": "10ch",
+      "channels": 10,
+      "channelNames": [
+        "Mode",
+        "Pattern / Chase Beam 1",
+        "Pattern / Chase Beam 2",
+        "Pattern / Chase Beam 3",
+        "Pattern / Chase Beam 4",
+        "Pattern / Chase Beam 5",
+        "Pattern / Chase Beam 6",
+        "Pattern / Chase Beam 7",
+        "Strobe / Chase Speed",
+        "Dimmer"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      216,
+      239,
+      312
+    ],
+    "weight": 3.2,
+    "power": 20,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "RGBW LEDs"
+    }
+  },
+  "links": {
+    "video": [
+      "https://www.youtube.com/watch?v=wRo1JwMHJQE",
+      "https://www.youtube.com/watch?v=HnwEm7ExALw"
+    ],
+    "other": [
+      "https://www.qlcplus.org/forum/viewtopic.php?f=6&t=11824"
+    ]
+  },
+  "source": "ofl"
+}

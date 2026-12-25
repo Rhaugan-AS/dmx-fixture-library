@@ -1,0 +1,25 @@
+{
+  "name": "AF-150",
+  "brand": "Stairville",
+  "category": "Smoke",
+  "modes": [
+    {
+      "name": "1ch",
+      "channels": 1,
+      "channelNames": [
+        "Pump"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      290,
+      265,
+      450
+    ],
+    "weight": 5.5,
+    "power": 800,
+    "dmxConnector": "3-pin"
+  },
+  "source": "qlcplus"
+}

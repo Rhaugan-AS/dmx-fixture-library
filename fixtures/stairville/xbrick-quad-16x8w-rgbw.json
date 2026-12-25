@@ -1,0 +1,124 @@
+{
+  "name": "xBrick Quad 16x8W RGBW",
+  "brand": "Stairville",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "4ch",
+      "channels": 4,
+      "channelNames": [
+        "Red All",
+        "Green All",
+        "Blue All",
+        "White All"
+      ]
+    },
+    {
+      "name": "6ch",
+      "channels": 6,
+      "channelNames": [
+        "Red All",
+        "Green All",
+        "Blue All",
+        "White All",
+        "Dimmer",
+        "Strobe"
+      ]
+    },
+    {
+      "name": "8ch",
+      "channels": 8,
+      "channelNames": [
+        "Intensity red / NoFunctionR",
+        "Intensity green / NoFunctionG",
+        "Intensity blue / NoFunctionB",
+        "Intensity white / NoFunctionW",
+        "Dimmer / NoFunctionD",
+        "Strobe / NoFunctionS",
+        "Function select",
+        "NoFunction / Program Speed / Microphone"
+      ]
+    },
+    {
+      "name": "16ch",
+      "channels": 16,
+      "channelNames": [
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "White 1",
+        "Red 2",
+        "Green 2",
+        "Blue 2",
+        "White 2",
+        "Red 3",
+        "Green 3",
+        "Blue 3",
+        "White 3",
+        "Red 4",
+        "Green 4",
+        "Blue 4",
+        "White 4"
+      ]
+    },
+    {
+      "name": "18ch",
+      "channels": 18,
+      "channelNames": [
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "White 1",
+        "Red 2",
+        "Green 2",
+        "Blue 2",
+        "White 2",
+        "Red 3",
+        "Green 3",
+        "Blue 3",
+        "White 3",
+        "Red 4",
+        "Green 4",
+        "Blue 4",
+        "White 4",
+        "Dimmer",
+        "Strobe"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      315,
+      88,
+      195
+    ],
+    "weight": 4.3,
+    "power": 125,
+    "dmxConnector": "3-pin",
+    "powerConnectors": [
+      "IEC C13 in/out"
+    ],
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        25,
+        25
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://images.static-thomann.de/pics/atg/atgdata/document/manual/c_385641_v4_en_online.pdf",
+      "https://images.thomann.de/pics/atg/atgdata/document/manual/c_385641_r4_en_online.pdf"
+    ],
+    "productPage": [
+      "https://www.thomann.co.uk/stairville_xbrick_quad_16x8w_rgbw.htm"
+    ],
+    "video": [
+      "https://video2.thomann.de/vidiot/02591c1c/video_i5704p10_yd59vqpa.mp4"
+    ]
+  },
+  "source": "ofl"
+}

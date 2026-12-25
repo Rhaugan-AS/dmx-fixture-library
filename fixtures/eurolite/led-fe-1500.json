@@ -1,0 +1,54 @@
+{
+  "name": "LED FE-1500",
+  "brand": "Eurolite",
+  "category": "Flower",
+  "modes": [
+    {
+      "name": "9ch",
+      "channels": 9,
+      "channelNames": [
+        "Operating Mode",
+        "RGBWA LEDs",
+        "Color Change Speed",
+        "RGBWA LED Strobe",
+        "White LED Strobe",
+        "Laser",
+        "Laser Strobe",
+        "RGBWA LED rotation",
+        "Laser rotation"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      313,
+      315,
+      246
+    ],
+    "weight": 4.2,
+    "power": 40,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "5x 3W RGBWA, 8x 1W white, red & green la"
+    },
+    "lens": {
+      "degrees": [
+        17,
+        17
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://www.steinigke.de/download/51741080-Manual-89092-1.000-eurolite-led-fe-1500-hybrid-laser-flower-de_en.pdf"
+    ],
+    "productPage": [
+      "https://www.steinigke.de/en/mpn51741080-eurolite-led-fe-1500-hybrid-laser-flower.html"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=3bB3ZE9Rm-o",
+      "https://www.youtube.com/watch?v=anZ5xqb2MEY"
+    ]
+  },
+  "source": "ofl"
+}

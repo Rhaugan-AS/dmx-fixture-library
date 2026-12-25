@@ -1,0 +1,40 @@
+{
+  "name": "LED PAR-64 RGBW+UV",
+  "brand": "Eurolite",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "7 Channel",
+      "channels": 7,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "UV",
+        "Dimmer",
+        "Control"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      278,
+      275,
+      330
+    ],
+    "weight": 2.3,
+    "power": 130,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        20,
+        20
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

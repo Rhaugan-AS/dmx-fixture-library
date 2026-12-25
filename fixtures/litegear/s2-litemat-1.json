@@ -1,0 +1,76 @@
+{
+  "name": "S2 LiteMat 1",
+  "brand": "LiteGear",
+  "category": "Dimmer",
+  "modes": [
+    {
+      "name": "1x8bit",
+      "channels": 2,
+      "channelNames": [
+        "Dimmer",
+        "Color Temperature"
+      ]
+    },
+    {
+      "name": "1x16bit",
+      "channels": 4,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer fine",
+        "Color Temperature",
+        "Color Temperature fine"
+      ]
+    },
+    {
+      "name": "2x8bit",
+      "channels": 4,
+      "channelNames": [
+        "Dimmer",
+        "Color Temperature",
+        "Dimmer 2",
+        "Color Temperature 2"
+      ]
+    },
+    {
+      "name": "2x16bit",
+      "channels": 8,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer fine",
+        "Color Temperature",
+        "Color Temperature fine",
+        "Dimmer 2",
+        "Dimmer 2 fine",
+        "Color Temperature 2",
+        "Color Temperature 2 fine"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      533,
+      292,
+      23
+    ],
+    "weight": 1.1,
+    "power": 50,
+    "bulb": {
+      "type": "LED",
+      "lumens": 2735
+    }
+  },
+  "links": {
+    "manual": [
+      "https://www.litegear.com/download/300/litemat-s2/10000/s2-litemat-1-data-sheet.pdf",
+      "https://www.litegear.com/download/340/litedimmer-plus-duo/3042/litedimmer-plus-dc200-ac400-user-guide-2.pdf"
+    ],
+    "productPage": [
+      "https://www.litegear.com/litemat-3-2/"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=MIG3IwVRmw8",
+      "https://www.youtube.com/watch?v=T8otm9VL_gc"
+    ]
+  },
+  "source": "ofl"
+}

@@ -1,0 +1,60 @@
+{
+  "name": "Inno Scan LED",
+  "brand": "American DJ",
+  "category": "Scanner",
+  "modes": [
+    {
+      "name": "8 Channel Mode",
+      "channels": 8,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Strobe",
+        "Color Wheel",
+        "Gobo Wheel",
+        "Gobo Rotation",
+        "Dimmer",
+        "Reset / Blackout"
+      ]
+    },
+    {
+      "name": "11 Channel Mode",
+      "channels": 11,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Pan / Tilt Speed",
+        "Dimmer",
+        "Strobe",
+        "Color Wheel",
+        "Gobo Wheel",
+        "Gobo Rotation",
+        "Reset / Blackout"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      208,
+      555,
+      274
+    ],
+    "weight": 6.3,
+    "power": 103,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        9,
+        9
+      ]
+    },
+    "panMax": 180,
+    "tiltMax": 70
+  },
+  "source": "qlcplus"
+}

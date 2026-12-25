@@ -1,0 +1,47 @@
+{
+  "name": "PAR LED 712IR",
+  "brand": "Ibiza light",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "4 Channel",
+      "channels": 4,
+      "channelNames": [
+        "Colour",
+        "Strobe",
+        "Effect",
+        "Speed"
+      ]
+    },
+    {
+      "name": "10 Channel",
+      "channels": 10,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber",
+        "UV",
+        "Dimming",
+        "Strobe",
+        "Effect",
+        "Speed"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      218,
+      245,
+      123
+    ],
+    "weight": 1.75,
+    "power": 50,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    }
+  },
+  "source": "qlcplus"
+}

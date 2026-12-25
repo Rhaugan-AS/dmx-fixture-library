@@ -1,0 +1,123 @@
+{
+  "name": "TS 200 FC",
+  "brand": "cameo",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "1ch",
+      "channels": 1,
+      "channelNames": [
+        "Dimmer"
+      ]
+    },
+    {
+      "name": "3-channel 1",
+      "channels": 3,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer fine",
+        "Strobe"
+      ]
+    },
+    {
+      "name": "3-channel 2 HSI coarse",
+      "channels": 3,
+      "channelNames": [
+        "Dimmer",
+        "Hue",
+        "Saturation"
+      ]
+    },
+    {
+      "name": "3-channel 3 CCT coarse",
+      "channels": 3,
+      "channelNames": [
+        "Dimmer",
+        "CCT",
+        "Tint"
+      ]
+    },
+    {
+      "name": "6-channel Direct",
+      "channels": 6,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "Lime",
+        "Cyan"
+      ]
+    },
+    {
+      "name": "12-channel HSI fine",
+      "channels": 12,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer fine",
+        "Strobe functions",
+        "Hue",
+        "Hue fine",
+        "Saturation",
+        "Saturation fine",
+        "CCT",
+        "Tint",
+        "Color Macros",
+        "Color Mode Crossfade",
+        "Device Settings"
+      ]
+    },
+    {
+      "name": "14-channel Direct fine",
+      "channels": 14,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer fine",
+        "Strobe functions",
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "Lime",
+        "Cyan",
+        "CCT",
+        "Tint",
+        "Color Macros",
+        "Color Mode Crossfade",
+        "Device Settings"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      320,
+      370,
+      310
+    ],
+    "weight": 8,
+    "power": 200,
+    "dmxConnector": "3-pin and 5-pin",
+    "powerConnectors": [
+      "powerCON in/out"
+    ],
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "name": "Fresnell"
+    }
+  },
+  "links": {
+    "manual": [
+      "https://www.cameolight.com/en/downloads/file/id/-204356236",
+      "https://www.cameolight.com/en/downloads/file/id/966404022"
+    ],
+    "productPage": [
+      "https://www.cameolight.com/en/solutions/dj-musicians/static-lighting/theater-lights/20479/ts-200-fc"
+    ]
+  },
+  "images": [
+    "https://cdn.adamhall.com/media/article/productbrand_cameo/CLTS200FC/CLTS200FC_1.jpg"
+  ],
+  "source": "ofl"
+}

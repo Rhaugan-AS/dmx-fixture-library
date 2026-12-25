@@ -1,0 +1,44 @@
+{
+  "name": "LED SLS-6 UV Floor",
+  "brand": "Eurolite",
+  "category": "Dimmer",
+  "modes": [
+    {
+      "name": "2ch",
+      "channels": 2,
+      "channelNames": [
+        "UV",
+        "Strobe"
+      ]
+    },
+    {
+      "name": "4ch",
+      "channels": 4,
+      "channelNames": [
+        "UV",
+        "Strobe",
+        "Programs",
+        "Program Speed"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      230,
+      230,
+      110
+    ],
+    "weight": 1,
+    "power": 20,
+    "dmxConnector": "3-pin"
+  },
+  "links": {
+    "manual": [
+      "https://media.steinigke.de/download_t/51915282-MANUAL-1.10-en-de_00102317.pdf"
+    ],
+    "productPage": [
+      "https://www.steinigke.de/en/mpn51915282-eurolite-led-sls-6-uv-floor.html"
+    ]
+  },
+  "source": "ofl"
+}

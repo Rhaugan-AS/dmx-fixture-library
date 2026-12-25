@@ -1,0 +1,60 @@
+{
+  "name": "FREQ 5 Strobe",
+  "brand": "American DJ",
+  "category": "Pixel Bar",
+  "modes": [
+    {
+      "name": "7 Channels",
+      "channels": 7,
+      "channelNames": [
+        "Dimmer 1",
+        "Dimmer 2",
+        "Dimmer 3",
+        "Dimmer 4",
+        "Dimmer 5",
+        "Master Dimmer",
+        "Strobing"
+      ]
+    },
+    {
+      "name": "5 Channels",
+      "channels": 5,
+      "channelNames": [
+        "Dimmer 1",
+        "Dimmer 2",
+        "Dimmer 3",
+        "Dimmer 4",
+        "Dimmer 5"
+      ]
+    },
+    {
+      "name": "2 Channels",
+      "channels": 2,
+      "channelNames": [
+        "Master Dimmer",
+        "Strobing Simple"
+      ]
+    },
+    {
+      "name": "1 Channel",
+      "channels": 1,
+      "channelNames": [
+        "Strobing Shows"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      1025,
+      65,
+      88
+    ],
+    "weight": 3.6,
+    "power": 28,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    }
+  },
+  "source": "qlcplus"
+}

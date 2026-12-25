@@ -1,0 +1,47 @@
+{
+  "name": "LED PAR 56 RGB DMX",
+  "brand": "Eurolite",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "3 Channels",
+      "channels": 3,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue"
+      ]
+    },
+    {
+      "name": "5 Channels",
+      "channels": 5,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Dimmer",
+        "Effects"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      205,
+      240,
+      165
+    ],
+    "weight": 1.5,
+    "power": 23,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        21,
+        21
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

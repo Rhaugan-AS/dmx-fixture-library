@@ -1,0 +1,57 @@
+{
+  "name": "PSC-930",
+  "brand": "Contest",
+  "category": "Scanner",
+  "modes": [
+    {
+      "name": "Movement 8 bits",
+      "channels": 10,
+      "channelNames": [
+        "Color",
+        "Gobo",
+        "Gobo rotation",
+        "Shutter",
+        "Pan",
+        "Tilt",
+        "Movement Speed",
+        "Effects",
+        "Prism Rotation Speed",
+        "Prog"
+      ]
+    },
+    {
+      "name": "Movement 16 bits",
+      "channels": 12,
+      "channelNames": [
+        "Color",
+        "Gobo",
+        "Gobo rotation",
+        "Shutter",
+        "Pan",
+        "Tilt",
+        "Movement Speed",
+        "Effects",
+        "Prism Rotation Speed",
+        "Prog",
+        "Pan Fine",
+        "Tilt Fine"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      242,
+      677,
+      212
+    ],
+    "weight": 23,
+    "power": 400,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "MSD 250W"
+    },
+    "panMax": 156,
+    "tiltMax": 45
+  },
+  "source": "qlcplus"
+}

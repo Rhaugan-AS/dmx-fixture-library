@@ -1,0 +1,40 @@
+{
+  "name": "Dynamo 250",
+  "brand": "JB Systems",
+  "category": "Scanner",
+  "modes": [
+    {
+      "name": "4 Channel",
+      "channels": 4,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Shutter",
+        "Gobo"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      385,
+      170,
+      120
+    ],
+    "weight": 4.4,
+    "power": 300,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "ELC 250W",
+      "lumens": 550
+    },
+    "lens": {
+      "degrees": [
+        13,
+        13
+      ]
+    },
+    "panMax": 160,
+    "tiltMax": 120
+  },
+  "source": "qlcplus"
+}

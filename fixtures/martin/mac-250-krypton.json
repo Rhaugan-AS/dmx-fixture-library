@@ -1,0 +1,90 @@
+{
+  "name": "Mac 250 Krypton",
+  "brand": "Martin",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "16BT",
+      "channels": 14,
+      "channelNames": [
+        "Shutter / Maintenance",
+        "Dimmer",
+        "Color Wheel",
+        "Gobo Wheel",
+        "Gobo Rotation",
+        "Gobo Rotation fine",
+        "Focus",
+        "Prism / Macros",
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt Speed",
+        "Dimmer/Focus/Color/Gobo/Prism Speed"
+      ]
+    },
+    {
+      "name": "16EX",
+      "channels": 17,
+      "channelNames": [
+        "Shutter / Maintenance",
+        "Dimmer",
+        "Dimmer fine",
+        "Color Wheel",
+        "Color Wheel fine",
+        "Gobo Wheel",
+        "Gobo Rotation",
+        "Gobo Rotation fine",
+        "Focus",
+        "Focus fine",
+        "Prism / Macros",
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt Speed",
+        "Dimmer/Focus/Color/Gobo/Prism Speed"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      393,
+      538,
+      315
+    ],
+    "weight": 22.4,
+    "power": 326,
+    "dmxConnector": "3-pin and 5-pin",
+    "powerConnectors": [
+      "IEC C13 in"
+    ],
+    "bulb": {
+      "type": "Halogen",
+      "colorTemperature": 8500,
+      "lumens": 5000
+    },
+    "lens": {
+      "degrees": [
+        20.1,
+        20.1
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://adn.harmanpro.com/site_elements/executables/5646_1526694591/UM_MAC250KryptonEntour_EN_K_original.pdf"
+    ],
+    "productPage": [
+      "https://www.martin.com/en/products/mac-250-krypton"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=HUzUeKIRmVo",
+      "https://www.youtube.com/watch?v=gdBW29YXsuM"
+    ]
+  },
+  "images": [
+    "https://adn.harmanpro.com/productattachment/6148/product_attachment/x_large-2aa9712a17f241d6b07725c9d52ca8df.webp"
+  ],
+  "source": "ofl"
+}

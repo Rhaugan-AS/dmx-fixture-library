@@ -1,0 +1,74 @@
+{
+  "name": "Infinity iB-5R",
+  "brand": "Showtec",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "15 Channel (Basic)",
+      "channels": 15,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Pan fine 16 bit",
+        "Tilt fine 16 bit",
+        "Pan/Tilt Speed",
+        "Dimmer",
+        "Shutter",
+        "Color Wheel",
+        "Gobo Wheel",
+        "Prism",
+        "Prism Rotation",
+        "Prism Enlarge (Zoom)",
+        "Focus",
+        "Frost",
+        "Channel Functions"
+      ]
+    },
+    {
+      "name": "18 Channel (Advanced)",
+      "channels": 18,
+      "channelNames": [
+        "Pan",
+        "Pan fine 16 bit",
+        "Tilt",
+        "Tilt fine 16 bit",
+        "Pan/Tilt Speed",
+        "Dimmer",
+        "Dimmer Fine",
+        "Shutter",
+        "Color Wheel",
+        "Gobo Wheel",
+        "Prism",
+        "Prism Rotation",
+        "Prism Enlarge (Zoom)",
+        "Focus",
+        "Frost",
+        "Channel Functions",
+        "Built-in Programs",
+        "Built-in Speed"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      346,
+      417,
+      490
+    ],
+    "weight": 20.5,
+    "power": 385,
+    "dmxConnector": "3-pin and 5-pin",
+    "bulb": {
+      "type": "Osram Sirius 230W"
+    },
+    "lens": {
+      "degrees": [
+        1,
+        3.8
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 270
+  },
+  "source": "qlcplus"
+}

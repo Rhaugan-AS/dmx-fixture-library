@@ -1,0 +1,56 @@
+{
+  "name": "40W Beam Spot Light RGBW",
+  "brand": "HSL",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "7ch",
+      "channels": 7,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "SMD Red",
+        "SMD Green",
+        "SMD Blue"
+      ]
+    },
+    {
+      "name": "11ch",
+      "channels": 11,
+      "channelNames": [
+        "Dimmer",
+        "Strobe",
+        "Program Mode",
+        "Program Speed",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "SMD Red",
+        "SMD Green",
+        "SMD Blue"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      127,
+      127,
+      190
+    ],
+    "weight": 1.36,
+    "power": 40,
+    "dmxConnector": "3-pin"
+  },
+  "links": {
+    "productPage": [
+      "https://www.amazon.com/Stage-Spotlight-Beam-Light-Package/dp/B07XYYK28H"
+    ],
+    "other": [
+      "https://www.amazon.com/ask/questions/Tx3CE66RTIHOGZL/ref=ask_dp_dpmw_al_hza"
+    ]
+  },
+  "source": "ofl"
+}

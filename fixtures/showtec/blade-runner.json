@@ -1,0 +1,44 @@
+{
+  "name": "Blade Runner",
+  "brand": "Showtec",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "2 Channels",
+      "channels": 2,
+      "channelNames": [
+        "Built-in Programs - 2-Channel Mode",
+        "No function/Strobe/Audio Sensitivity"
+      ]
+    },
+    {
+      "name": "3 Channels",
+      "channels": 3,
+      "channelNames": [
+        "Built-in Programs - 3-Channel Mode",
+        "No function/LED Running Speed/Audio Sens",
+        "No function/Strobe"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      550,
+      130,
+      350
+    ],
+    "weight": 4.32,
+    "power": 92,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        15,
+        15
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

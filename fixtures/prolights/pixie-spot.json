@@ -1,0 +1,104 @@
+{
+  "name": "Pixie Spot",
+  "brand": "Prolights",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "15 Channel",
+      "channels": 15,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt speed",
+        "Special Function",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Gobo wheel",
+        "Gobo Rotation",
+        "Prism rotation",
+        "Strobe",
+        "Focus"
+      ]
+    },
+    {
+      "name": "18 Channel",
+      "channels": 18,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt speed",
+        "Special Function",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Color wheel",
+        "Gobo wheel",
+        "Gobo Rotation",
+        "Prism rotation",
+        "Strobe",
+        "Focus",
+        "Dimmer",
+        "Dimmer Speed Mode"
+      ]
+    },
+    {
+      "name": "23 Channel",
+      "channels": 23,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt speed",
+        "Special Function",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Color wheel",
+        "Gobo wheel",
+        "Gobo Rotation",
+        "Prism rotation",
+        "Strobe",
+        "Focus",
+        "Dimmer",
+        "Color macro",
+        "Auto Program",
+        "Auto Program Speed",
+        "Motor Show",
+        "Motor Show Speed",
+        "Dimmer Speed Mode"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      253,
+      352,
+      192
+    ],
+    "weight": 7,
+    "power": 118,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "lumens": 1069
+    },
+    "lens": {
+      "degrees": [
+        18,
+        18
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 270
+  },
+  "source": "qlcplus"
+}

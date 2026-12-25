@@ -1,0 +1,71 @@
+{
+  "name": "MiniCube-6TCb",
+  "brand": "Contest",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "2-channel mode",
+      "channels": 2,
+      "channelNames": [
+        "Colour macros",
+        "Dimmer/Speed/Mode"
+      ]
+    },
+    {
+      "name": "3-channel mode",
+      "channels": 3,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue"
+      ]
+    },
+    {
+      "name": "4-channel mode",
+      "channels": 4,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Dimmer/Strobe"
+      ]
+    },
+    {
+      "name": "5-channel mode",
+      "channels": 5,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Dimmer",
+        "Strobe"
+      ]
+    },
+    {
+      "name": "6-channel mode (channel 6 overrides 1-4)",
+      "channels": 6,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Dimmer",
+        "Strobe",
+        "Colour macros"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      166,
+      180,
+      110
+    ],
+    "weight": 1.35,
+    "power": 30,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    }
+  },
+  "source": "qlcplus"
+}

@@ -1,0 +1,108 @@
+{
+  "name": "OBY 5",
+  "brand": "Geni",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "14 Channe (CH1 On / 16bit Off)",
+      "channels": 14,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Dimmer",
+        "Shutter / Strobe",
+        "Color 1",
+        "Color 2",
+        "Gobo 1",
+        "Gobo 2",
+        "Gobo 2 Rotate",
+        "Prism Rotation",
+        "Iris",
+        "Focus",
+        "Control",
+        "Lamp switch"
+      ]
+    },
+    {
+      "name": "16 Channel (CH1 On / 16bit On)",
+      "channels": 16,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Pan fine",
+        "Tilt fine",
+        "Dimmer",
+        "Shutter / Strobe",
+        "Color 1",
+        "Color 2",
+        "Gobo 1",
+        "Gobo 2",
+        "Gobo 2 Rotate",
+        "Prism Rotation",
+        "Iris",
+        "Focus",
+        "Control",
+        "Lamp switch"
+      ]
+    },
+    {
+      "name": "16 Channel (CH1 Off / 16bit On)",
+      "channels": 16,
+      "channelNames": [
+        "Dimmer",
+        "Shutter / Strobe",
+        "Color 1",
+        "Color 2",
+        "Gobo 1",
+        "Gobo 2",
+        "Gobo 2 Rotate",
+        "Prism Rotation",
+        "Iris",
+        "Focus",
+        "Pan",
+        "Tilt",
+        "Pan fine",
+        "Tilt fine",
+        "Control",
+        "Lamp switch"
+      ]
+    },
+    {
+      "name": "14 Channel (CH1 Off / 16bit Off)",
+      "channels": 14,
+      "channelNames": [
+        "Dimmer",
+        "Shutter / Strobe",
+        "Color 1",
+        "Color 2",
+        "Gobo 1",
+        "Gobo 2",
+        "Gobo 2 Rotate",
+        "Prism Rotation",
+        "Iris",
+        "Focus",
+        "Pan",
+        "Tilt",
+        "Control",
+        "Lamp switch"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      400,
+      280,
+      540
+    ],
+    "weight": 26,
+    "power": 800,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "HTI 575W",
+      "colorTemperature": 6000
+    },
+    "panMax": 570,
+    "tiltMax": 270
+  },
+  "source": "qlcplus"
+}

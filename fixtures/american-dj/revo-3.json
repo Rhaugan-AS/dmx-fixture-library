@@ -1,0 +1,44 @@
+{
+  "name": "Revo 3",
+  "brand": "American DJ",
+  "category": "Flower",
+  "modes": [
+    {
+      "name": "Standard",
+      "channels": 4,
+      "channelNames": [
+        "Mode",
+        "Pattern/Chase",
+        "Speed",
+        "Dimmer"
+      ]
+    },
+    {
+      "name": "Pattern",
+      "channels": 4,
+      "channelNames": [
+        "Mode",
+        "Pattern",
+        "Speed",
+        "Dimmer"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      306,
+      334,
+      312
+    ],
+    "weight": 4.04,
+    "power": 50,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "name": "Fresnel"
+    }
+  },
+  "source": "qlcplus"
+}

@@ -1,0 +1,96 @@
+{
+  "name": "Birdy Wash 122",
+  "brand": "Nicols",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "9 channel",
+      "channels": 9,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Strobe",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Dimmer",
+        "Function"
+      ]
+    },
+    {
+      "name": "12 channel",
+      "channels": 12,
+      "channelNames": [
+        "Strobe",
+        "Dimmer",
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Sound Activation",
+        "Color Effect",
+        "Red",
+        "Green",
+        "Blue",
+        "White"
+      ]
+    },
+    {
+      "name": "28 channel",
+      "channels": 28,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Pan/Tilt speed",
+        "Pan/Tilt macro",
+        "Pan/Tilt Macro Speed",
+        "Function",
+        "Dimmer",
+        "Strobe",
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "White 1",
+        "Red 2",
+        "Green 2",
+        "Blue 2",
+        "White 2",
+        "Red 3",
+        "Green 3",
+        "Blue 3",
+        "White 3",
+        "Red 4",
+        "Green 4",
+        "Blue 4",
+        "White 4",
+        "Color Macro",
+        "Color Macro Fade Speed"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      258,
+      304,
+      168
+    ],
+    "weight": 5.2,
+    "power": 150,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        35,
+        35
+      ]
+    },
+    "panMax": 630,
+    "tiltMax": 200
+  },
+  "source": "qlcplus"
+}

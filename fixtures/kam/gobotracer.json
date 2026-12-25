@@ -1,0 +1,63 @@
+{
+  "name": "GoboTracer",
+  "brand": "KAM",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "9ch",
+      "channels": 9,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Color Wheel",
+        "Gobo Wheel",
+        "Strobe",
+        "Dimmer",
+        "Horizontal Vertical Run",
+        "Auto Mode",
+        "Reset"
+      ]
+    },
+    {
+      "name": "11ch",
+      "channels": 11,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Color Wheel",
+        "Gobo Wheel",
+        "Strobe",
+        "Dimmer",
+        "Horizontal Vertical Run",
+        "Auto Mode",
+        "Reset"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      210,
+      285,
+      147
+    ],
+    "weight": 3.2,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        12,
+        12
+      ]
+    }
+  },
+  "links": {
+    "video": [
+      "https://www.youtube.com/watch?v=ZW2WMacskD0"
+    ]
+  },
+  "source": "ofl"
+}

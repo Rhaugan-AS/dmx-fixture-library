@@ -1,0 +1,54 @@
+{
+  "name": "Vesuvio RGBA",
+  "brand": "Chauvet Professional",
+  "category": "Smoke",
+  "modes": [
+    {
+      "name": "9ch",
+      "channels": 9,
+      "channelNames": [
+        "Fog",
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "Strobe",
+        "Color Macros",
+        "Effect Speed"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      336,
+      488,
+      231
+    ],
+    "weight": 13.6,
+    "power": 1590,
+    "dmxConnector": "3-pin and 5-pin",
+    "powerConnectors": [
+      "powerCON in"
+    ],
+    "bulb": {
+      "type": "LED"
+    }
+  },
+  "links": {
+    "manual": [
+      "https://web.archive.org/web/20250319023429/https://www.chauvetprofessional.com/wp-content/uploads/2015/06/Vesuvio-RGBA_UM_Rev4_WO.pdf"
+    ],
+    "productPage": [
+      "https://web.archive.org/web/20160421173724/http://www.chauvetprofessional.com/products/vesuvio-rgba/"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=HH5G92l4USw"
+    ]
+  },
+  "rdm": {
+    "manufacturerId": 8612,
+    "modelId": 37266
+  },
+  "source": "ofl"
+}

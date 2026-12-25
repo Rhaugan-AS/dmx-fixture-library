@@ -1,0 +1,38 @@
+{
+  "name": "TSL-150",
+  "brand": "Eurolite",
+  "category": "Scanner",
+  "modes": [
+    {
+      "name": "Standard",
+      "channels": 9,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Color wheel",
+        "Static gobo wheel, gobo shake",
+        "Shutter, Strobe",
+        "Dimmer",
+        "Pan/Tilt speed",
+        "Internal programs",
+        "PAN/TILT movement/Reset"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      330,
+      195,
+      165
+    ],
+    "weight": 3,
+    "power": 50,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "panMax": 180,
+    "tiltMax": 90
+  },
+  "source": "qlcplus"
+}

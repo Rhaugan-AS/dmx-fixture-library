@@ -1,0 +1,65 @@
+{
+  "name": "LED Pot 12x1W RGBW",
+  "brand": "Fun Generation",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "4 channel",
+      "channels": 4,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White"
+      ]
+    },
+    {
+      "name": "6 channel",
+      "channels": 6,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Strobe effect"
+      ]
+    },
+    {
+      "name": "8 channel",
+      "channels": 8,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Run mode",
+        "Program settings",
+        "Strobe effect"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      172,
+      130,
+      168
+    ],
+    "weight": 0.76,
+    "power": 15,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 8300,
+      "lumens": 5520
+    },
+    "lens": {
+      "degrees": [
+        25,
+        25
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

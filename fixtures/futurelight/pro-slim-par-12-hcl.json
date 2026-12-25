@@ -1,0 +1,83 @@
+{
+  "name": "PRO Slim PAR-12 HCL",
+  "brand": "Futurelight",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "6 channel",
+      "channels": 6,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "White",
+        "Purple"
+      ]
+    },
+    {
+      "name": "8 channel",
+      "channels": 8,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "White",
+        "Purple",
+        "Dimmer",
+        "Strobe_8ch"
+      ]
+    },
+    {
+      "name": "12 channel",
+      "channels": 12,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "White",
+        "Purple",
+        "Strobe_12ch",
+        "Color presets",
+        "Internal programs",
+        "Speed internal programs/microphone sensi",
+        "Dimmer speed"
+      ]
+    },
+    {
+      "name": "HSV",
+      "channels": 3,
+      "channelNames": [
+        "Hue",
+        "Saturation",
+        "Value (brightness)"
+      ]
+    },
+    {
+      "name": "HSI",
+      "channels": 3,
+      "channelNames": [
+        "Hue",
+        "Saturation",
+        "Intensity"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      298,
+      323,
+      112
+    ],
+    "weight": 5,
+    "power": 95,
+    "dmxConnector": "3-pin and 5-pin",
+    "bulb": {
+      "type": "LED"
+    }
+  },
+  "source": "qlcplus"
+}

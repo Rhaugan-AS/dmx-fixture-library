@@ -1,0 +1,55 @@
+{
+  "name": "LED TMH-7",
+  "brand": "Eurolite",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "11ch",
+      "channels": 11,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Pan / Tilt Speed",
+        "Red",
+        "Green",
+        "Blue",
+        "Color Macros",
+        "Shutter",
+        "Dimmer Intensity",
+        "Pan fine",
+        "Tilt fine"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      175,
+      245,
+      175
+    ],
+    "weight": 3,
+    "power": 75,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "18x 3W tricolor LED"
+    },
+    "lens": {
+      "degrees": [
+        25,
+        25
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://www.steinigke.de/download/51785973-Anleitung-93407-2.1000-eurolite-led-tmh-7-moving-head-wash-de_en.pdf"
+    ],
+    "productPage": [
+      "https://www.steinigke.de/en/mpn51785973-eurolite-led-tmh-7-moving-head-wash.html"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=XvNNbRJAUKE"
+    ]
+  },
+  "source": "ofl"
+}

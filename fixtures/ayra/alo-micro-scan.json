@@ -1,0 +1,68 @@
+{
+  "name": "ALO Micro Scan",
+  "brand": "Ayra",
+  "category": "Scanner",
+  "modes": [
+    {
+      "name": "8 Channel",
+      "channels": 8,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Color wheel",
+        "Gobo",
+        "Shutter",
+        "Dimmer",
+        "Pan/Tilt speed",
+        "Diverse functions"
+      ]
+    },
+    {
+      "name": "10 Channel",
+      "channels": 10,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Color wheel",
+        "Gobo",
+        "Shutter",
+        "Dimmer",
+        "Pan/Tilt speed",
+        "Diverse functions"
+      ]
+    },
+    {
+      "name": "1 Channel",
+      "channels": 1,
+      "channelNames": [
+        "Sound-controlled Shows"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      130,
+      280,
+      130
+    ],
+    "weight": 2.6,
+    "power": 35,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 7000,
+      "lumens": 1200
+    },
+    "lens": {
+      "degrees": [
+        13,
+        13
+      ]
+    },
+    "panMax": 170,
+    "tiltMax": 85
+  },
+  "source": "qlcplus"
+}

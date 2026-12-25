@@ -1,0 +1,30 @@
+{
+  "name": "Matrixx FL-110 DMX",
+  "brand": "Stairville",
+  "category": "Flower",
+  "modes": [
+    {
+      "name": "3 channel",
+      "channels": 3,
+      "channelNames": [
+        "Pattern/Macro",
+        "Strobe/Speed",
+        "Dimmer"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      196,
+      139,
+      225
+    ],
+    "weight": 2,
+    "power": 12,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    }
+  },
+  "source": "qlcplus"
+}

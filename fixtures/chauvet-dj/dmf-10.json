@@ -1,0 +1,30 @@
+{
+  "name": "DMF-10",
+  "brand": "Chauvet DJ",
+  "category": "Flower",
+  "modes": [
+    {
+      "name": "Default",
+      "channels": 6,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Strobe",
+        "Light rotation/auto programs"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      240,
+      181,
+      221
+    ],
+    "weight": 2,
+    "power": 27,
+    "dmxConnector": "3-pin"
+  },
+  "source": "qlcplus"
+}

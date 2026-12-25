@@ -1,0 +1,75 @@
+{
+  "name": "ZQ-B20 Mini Spider Light",
+  "brand": "U`King",
+  "category": "Effect",
+  "modes": [
+    {
+      "name": "7ch",
+      "channels": 7,
+      "channelNames": [
+        "Tilt 1",
+        "Tilt 2",
+        "Dimmer",
+        "Strobe",
+        "Effect",
+        "Effect Speed",
+        "Reset"
+      ]
+    },
+    {
+      "name": "15ch",
+      "channels": 15,
+      "channelNames": [
+        "Tilt 1",
+        "Tilt 2",
+        "Dimmer",
+        "Strobe",
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "White 1",
+        "Red 2",
+        "Green 2",
+        "Blue 2",
+        "White 2",
+        "Effect",
+        "Effect Speed",
+        "Reset"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      280,
+      150,
+      130
+    ],
+    "weight": 1.99,
+    "power": 80,
+    "dmxConnector": "3-pin",
+    "powerConnectors": [
+      "IEC C13 in/out"
+    ],
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        3,
+        3
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://web.archive.org/web/20240603043146/https://www.uking-online.com/wp-content/uploads/2020/10/ZQ-B20.pdf"
+    ],
+    "productPage": [
+      "https://web.archive.org/web/20240526171539/https://www.uking-online.com/product/uking-zq-b20-mini-60w-spider-light/"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=4KL1MdtnQ34"
+    ]
+  },
+  "source": "ofl"
+}

@@ -1,0 +1,89 @@
+{
+  "name": "Challenger BSW",
+  "brand": "JB Systems",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "5 Channel",
+      "channels": 5,
+      "channelNames": [
+        "Dimmer",
+        "Strobe",
+        "Colours",
+        "Gobo",
+        "Pan/Tilt sound controll"
+      ]
+    },
+    {
+      "name": "17 Channel",
+      "channels": 17,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Pan/Tilt speed",
+        "Special Show",
+        "Pan/Tilt Macros",
+        "Pan/Tilt speed Macro",
+        "Colours 1",
+        "Fixed Gobos",
+        "Rotating Gobos",
+        "Gobo Rotation",
+        "Beam",
+        "Prism",
+        "Prism rotation",
+        "Focus",
+        "Shutter/Strobe",
+        "Dimmer",
+        "Maintenance Functions 1"
+      ]
+    },
+    {
+      "name": "20 Channel",
+      "channels": 20,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt speed",
+        "Special Show",
+        "Pan/Tilt Macros",
+        "Pan/Tilt speed Macro",
+        "Colours 1",
+        "Fixed Gobos",
+        "Rotating Gobos",
+        "Gobo Rotation",
+        "Beam",
+        "Prism",
+        "Prism rotation",
+        "Focus",
+        "Shutter/Strobe",
+        "Dimmer",
+        "Dimmer fine",
+        "Maintenance Functions 1"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      452,
+      256,
+      29
+    ],
+    "weight": 12.32,
+    "power": 189,
+    "dmxConnector": "5-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        2,
+        28
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 270
+  },
+  "source": "qlcplus"
+}

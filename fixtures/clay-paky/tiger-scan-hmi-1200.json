@@ -1,0 +1,37 @@
+{
+  "name": "Tiger Scan HMI 1200",
+  "brand": "Clay Paky",
+  "category": "Scanner",
+  "modes": [
+    {
+      "name": "6 Channel",
+      "channels": 6,
+      "channelNames": [
+        "Gobo Rotation",
+        "Color Wheel",
+        "Gobo Selection",
+        "Dimmer / Strobe",
+        "Pan",
+        "Tilt"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      1230,
+      445,
+      435
+    ],
+    "weight": 35.5,
+    "power": 1300,
+    "dmxConnector": "5-pin",
+    "bulb": {
+      "type": "HMI 1200W",
+      "colorTemperature": 6000,
+      "lumens": 49000
+    },
+    "panMax": 150,
+    "tiltMax": 110
+  },
+  "source": "qlcplus"
+}

@@ -1,0 +1,82 @@
+{
+  "name": "LED TMH-X4",
+  "brand": "Eurolite",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "16 Channel",
+      "channels": 16,
+      "channelNames": [
+        "Pan",
+        "Pan-Movement with 16-bit resolution",
+        "Tilt",
+        "Tilt-Movement with 16-bit resolution",
+        "Pan/Tilt Speed",
+        "Dimmer",
+        "Strobe",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Zoom",
+        "Preset colors and macros",
+        "Color Macros Speed",
+        "Function Control",
+        "Reset"
+      ]
+    },
+    {
+      "name": "24 Channel",
+      "channels": 24,
+      "channelNames": [
+        "Pan",
+        "Pan-Movement with 16-bit resolution",
+        "Tilt",
+        "Tilt-Movement with 16-bit resolution",
+        "Pan/Tilt Speed",
+        "Zoom",
+        "Dimmer",
+        "Strobe",
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "White 1",
+        "Red 2",
+        "Green 2",
+        "Blue 2",
+        "White 2",
+        "Red 3",
+        "Green 3",
+        "Blue 3",
+        "White 3",
+        "Preset colors and macros",
+        "Color Macros Speed",
+        "Function Control",
+        "Reset"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      305,
+      400,
+      200
+    ],
+    "weight": 7.8,
+    "power": 225,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "lumens": 1
+    },
+    "lens": {
+      "degrees": [
+        1,
+        25
+      ]
+    },
+    "panMax": 630,
+    "tiltMax": 270
+  },
+  "source": "qlcplus"
+}

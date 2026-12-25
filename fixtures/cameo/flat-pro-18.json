@@ -1,0 +1,77 @@
+{
+  "name": "Flat Pro 18",
+  "brand": "cameo",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "2ch",
+      "channels": 2,
+      "channelNames": [
+        "Dimmer",
+        "Color Macro Simple"
+      ]
+    },
+    {
+      "name": "3ch1",
+      "channels": 3,
+      "channelNames": [
+        "Dimmer",
+        "Strobe",
+        "Color Macro Advanced"
+      ]
+    },
+    {
+      "name": "3ch2",
+      "channels": 3,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue"
+      ]
+    },
+    {
+      "name": "5ch",
+      "channels": 5,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber"
+      ]
+    },
+    {
+      "name": "8ch",
+      "channels": 8,
+      "channelNames": [
+        "Dimmer",
+        "Strobe",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber",
+        "Color Macro Advanced"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      280,
+      280,
+      130
+    ],
+    "weight": 7.4,
+    "power": 200,
+    "dmxConnector": "3-pin and 5-pin"
+  },
+  "links": {
+    "manual": [
+      "https://adamhall.s3.amazonaws.com/media/MARKEN/CAMEO/CLPFLATPRO7/CLPFLATPRO7-12-18_Cameo_Bedienungsanleitung_EN_DE_FR_ES.pdf"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=MtzWwkFTuFk"
+    ]
+  },
+  "source": "ofl"
+}

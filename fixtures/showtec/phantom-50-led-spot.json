@@ -1,0 +1,72 @@
+{
+  "name": "Phantom 50 LED Spot",
+  "brand": "Showtec",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "13ch",
+      "channels": 13,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Pan fine",
+        "Tilt fine",
+        "Pan/Tilt Speed",
+        "Color Wheel",
+        "Strobe",
+        "Intensity",
+        "Gobo",
+        "Gobo Rotation",
+        "Prism",
+        "Functions",
+        "Programs"
+      ]
+    },
+    {
+      "name": "8ch",
+      "channels": 8,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Color Wheel",
+        "Strobe",
+        "Intensity",
+        "Gobo",
+        "Gobo Rotation",
+        "Prism"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      225,
+      340,
+      210
+    ],
+    "weight": 5.64,
+    "power": 185,
+    "dmxConnector": "3-pin",
+    "powerConnectors": [
+      "IEC C13 in"
+    ],
+    "bulb": {
+      "type": "LED",
+      "lumens": 1298
+    },
+    "lens": {
+      "degrees": [
+        17,
+        17
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://www.highlite.com/media/attachments/MANUAL/40187_MANUAL_GB_V1.pdf"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=Z2YgfTfpUQo"
+    ]
+  },
+  "source": "ofl"
+}

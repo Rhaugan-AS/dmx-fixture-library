@@ -1,0 +1,57 @@
+{
+  "name": "Precision DMX",
+  "brand": "Gantom",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "3ch",
+      "channels": 3,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue"
+      ]
+    },
+    {
+      "name": "7ch",
+      "channels": 7,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Color Macros",
+        "Strobe / Effect Speed",
+        "Built-in Functions",
+        "Master Dimmer"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      44.5,
+      52.5,
+      52
+    ],
+    "power": 3.8,
+    "dmxConnector": "3.5mm stereo jack",
+    "bulb": {
+      "type": "RGB LED"
+    },
+    "lens": {
+      "degrees": [
+        21,
+        21
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://www.gantom.com/wp-content/uploads/2018/07/Precision-DMX-User-Guide-1.1.pdf",
+      "https://www.gantom.com/wp-content/uploads/2018/05/Precision_DMX_2018.pdf"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=Oi_wBNiZeQk"
+    ]
+  },
+  "source": "ofl"
+}

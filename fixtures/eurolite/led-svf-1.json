@@ -1,0 +1,47 @@
+{
+  "name": "LED SVF-1",
+  "brand": "Eurolite",
+  "category": "Flower",
+  "modes": [
+    {
+      "name": "2ch",
+      "channels": 2,
+      "channelNames": [
+        "Programs",
+        "Program Speed"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      580,
+      325,
+      625
+    ],
+    "weight": 6,
+    "power": 60,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED 5mm"
+    },
+    "lens": {
+      "degrees": [
+        25,
+        25
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://www.steinigke.de/download/51918662-Manual-73902-1.100-eurolite-led-svf-1-flower-effect-de_en.pdf"
+    ],
+    "productPage": [
+      "https://www.steinigke.com/mpn51918662-eurolite-led-svf-1-flower-effect.html"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=fg8kl3vCfD4",
+      "https://www.youtube.com/watch?v=DyPYm84KdFQ"
+    ]
+  },
+  "source": "ofl"
+}

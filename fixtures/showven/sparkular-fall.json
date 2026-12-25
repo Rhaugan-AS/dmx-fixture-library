@@ -1,0 +1,41 @@
+{
+  "name": "Sparkular Fall (BT04)",
+  "brand": "Showven",
+  "category": "Effect",
+  "modes": [
+    {
+      "name": "Default",
+      "channels": 2,
+      "channelNames": [
+        "Fountain",
+        "Control"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      192,
+      208,
+      192
+    ],
+    "weight": 6,
+    "power": 400,
+    "dmxConnector": "3-pin"
+  },
+  "links": {
+    "manual": [
+      "https://www.vlammen.com/sparkular/Sparkular%20fall.pdf"
+    ],
+    "productPage": [
+      "https://www.sparkular-fx.com/index.php/en/unkategorisiert/sparkular/sparkular-fall-bt04-2"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=_vun0DvkvgY",
+      "https://www.youtube.com/watch?v=nCAtCLBoXxs"
+    ]
+  },
+  "images": [
+    "https://www.sparkular-fx.com/images/BT04/Saprkular-fall-5.jpg"
+  ],
+  "source": "ofl"
+}

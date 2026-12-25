@@ -1,0 +1,140 @@
+{
+  "name": "Giga Flash RGB",
+  "brand": "Briteq",
+  "category": "Strobe",
+  "modes": [
+    {
+      "name": "1 Channel (White color)",
+      "channels": 1,
+      "channelNames": [
+        "Strobe"
+      ]
+    },
+    {
+      "name": "3 Channel (White color)",
+      "channels": 3,
+      "channelNames": [
+        "Dimmer",
+        "Flash Duration",
+        "Strobe rate"
+      ]
+    },
+    {
+      "name": "4 Channel (White color)",
+      "channels": 4,
+      "channelNames": [
+        "Dimmer",
+        "Flash Duration",
+        "Strobe rate",
+        "Strobe Effect"
+      ]
+    },
+    {
+      "name": "4 Channel (Multi color)",
+      "channels": 4,
+      "channelNames": [
+        "Dimmer",
+        "Flash Duration",
+        "Strobe rate",
+        "Color Pixel Effect"
+      ]
+    },
+    {
+      "name": "6 Channel (Multi color)",
+      "channels": 6,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "Flash Duration",
+        "Strobe rate"
+      ]
+    },
+    {
+      "name": "7 Channel (Multi color)",
+      "channels": 7,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "Flash Duration",
+        "Strobe rate",
+        "Color Pixel Effect"
+      ]
+    },
+    {
+      "name": "13 Channel (Multi color)",
+      "channels": 13,
+      "channelNames": [
+        "Dimmer",
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "Red 2",
+        "Green 2",
+        "Blue 2",
+        "Red 3",
+        "Green 3",
+        "Blue 3",
+        "Flash Duration",
+        "Strobe rate",
+        "Color Pixel Effect"
+      ]
+    },
+    {
+      "name": "1 Channel Pixel (White color)",
+      "channels": 1,
+      "channelNames": [
+        "Dimmer"
+      ]
+    },
+    {
+      "name": "3 Channel Pixel (Multi color)",
+      "channels": 3,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue"
+      ]
+    },
+    {
+      "name": "9 Channel Pixel (Multi color)",
+      "channels": 9,
+      "channelNames": [
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "Red 2",
+        "Green 2",
+        "Blue 2",
+        "Red 3",
+        "Green 3",
+        "Blue 3"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      471,
+      195,
+      274
+    ],
+    "weight": 8.54,
+    "power": 800,
+    "dmxConnector": "3-pin and 5-pin",
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 4500,
+      "lumens": 100000
+    },
+    "lens": {
+      "degrees": [
+        140,
+        140
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

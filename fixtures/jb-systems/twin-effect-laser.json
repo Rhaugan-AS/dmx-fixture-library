@@ -1,0 +1,97 @@
+{
+  "name": "Twin Effect Laser",
+  "brand": "JB Systems",
+  "category": "Laser",
+  "modes": [
+    {
+      "name": "1ch",
+      "channels": 1,
+      "channelNames": [
+        "Laser Mode"
+      ]
+    },
+    {
+      "name": "10ch",
+      "channels": 10,
+      "channelNames": [
+        "Laser Mode",
+        "Channel 2",
+        "Channel 3",
+        "Channel 4",
+        "Channel 5",
+        "Channel 6",
+        "Channel 7",
+        "Channel 8",
+        "Channel 9",
+        "Channel 10"
+      ]
+    },
+    {
+      "name": "10ch-A",
+      "channels": 10,
+      "channelNames": [
+        "Laser Mode",
+        "X Axis Moving",
+        "Y Axis Moving",
+        "Colors",
+        "Strobe",
+        "Grating Rotation",
+        "No function",
+        "No function",
+        "No function",
+        "No function"
+      ]
+    },
+    {
+      "name": "10ch-B",
+      "channels": 10,
+      "channelNames": [
+        "Laser Mode",
+        "Patterns",
+        "Zooming",
+        "Y Axis Rolling",
+        "X Axis Rolling",
+        "Z Axis Rolling",
+        "X Axis Moving",
+        "Y Axis Moving",
+        "Colors",
+        "Grating Rotation"
+      ]
+    },
+    {
+      "name": "10ch-C",
+      "channels": 10,
+      "channelNames": [
+        "Laser Mode",
+        "Patterns",
+        "Zooming",
+        "Y Axis Rolling",
+        "X Axis Rolling",
+        "Z Axis Rolling",
+        "X Axis Moving",
+        "Y Axis Moving",
+        "Colors",
+        "No function"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      240,
+      110,
+      215
+    ],
+    "weight": 2.6,
+    "power": 28,
+    "dmxConnector": "3-pin"
+  },
+  "links": {
+    "manual": [
+      "https://www.manualslib.com/download/1126183/Jbsystems-Light-Twin-Effect.html"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=rCnrJEq-BV0"
+    ]
+  },
+  "source": "ofl"
+}

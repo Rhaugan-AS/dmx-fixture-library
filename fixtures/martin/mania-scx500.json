@@ -1,0 +1,72 @@
+{
+  "name": "Mania SCX500",
+  "brand": "Martin",
+  "category": "Scanner",
+  "modes": [
+    {
+      "name": "6ch",
+      "channels": 6,
+      "channelNames": [
+        "Effects",
+        "Intensity",
+        "Color Wheel",
+        "Gobo Wheel",
+        "Pan",
+        "Tilt"
+      ]
+    },
+    {
+      "name": "8ch",
+      "channels": 8,
+      "channelNames": [
+        "Effects",
+        "Intensity",
+        "Color Wheel",
+        "Gobo Wheel",
+        "Pan",
+        "Tilt",
+        "Pan/Tilt Speed",
+        "Color/Gobo Wheel Speed"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      445,
+      178,
+      204
+    ],
+    "weight": 6.7,
+    "power": 164,
+    "dmxConnector": "3-pin",
+    "powerConnectors": [
+      "IEC C13 in"
+    ],
+    "bulb": {
+      "type": "H5 MR16 halogen",
+      "colorTemperature": 4000
+    },
+    "lens": {
+      "degrees": [
+        15,
+        15
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://www.manualslib.com/manual/786449/Martin-Mania-Scx500.html",
+      "https://adn.harmanpro.com/site_elements/executables/5792_1526694868/UM_ManiaSCX500_EN_C_original.pdf"
+    ],
+    "productPage": [
+      "https://www.martin.com/en-US/products/mania-scx500"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=0Vl3DwUR9Xo"
+    ]
+  },
+  "images": [
+    "https://adn.harmanpro.com/productattachment/6164/product_attachment/x_large-51a1310b61cc296003156294f09587c3.webp"
+  ],
+  "source": "ofl"
+}

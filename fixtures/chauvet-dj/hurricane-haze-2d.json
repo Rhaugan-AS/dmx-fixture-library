@@ -1,0 +1,37 @@
+{
+  "name": "Hurricane Haze 2D",
+  "brand": "Chauvet DJ",
+  "category": "Hazer",
+  "modes": [
+    {
+      "name": "2ch",
+      "channels": 2,
+      "channelNames": [
+        "Blower Speed",
+        "Haze Volume"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      267,
+      350,
+      285
+    ],
+    "weight": 8.5,
+    "power": 533,
+    "dmxConnector": "3-pin"
+  },
+  "links": {
+    "manual": [
+      "https://www.chauvetdj.com/wp-content/uploads/2015/12/Hurricane_Haze_2D_UM_Rev12_WO-1.pdf"
+    ],
+    "productPage": [
+      "https://www.chauvetdj.com/products/hurricane-haze-2d/"
+    ]
+  },
+  "images": [
+    "https://www.chauvetdj.com/wp-content/uploads/2015/12/hurricane-haze-2d-cat.jpg"
+  ],
+  "source": "ofl"
+}

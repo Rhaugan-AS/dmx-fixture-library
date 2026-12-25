@@ -1,0 +1,83 @@
+{
+  "name": "Inno Pocket Spot Twins",
+  "brand": "American DJ",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "19 Channel",
+      "channels": 19,
+      "channelNames": [
+        "Pan 1 Movement",
+        "Tilt 1 Movement",
+        "Pan 2 Movement",
+        "Tilt 2 Movement",
+        "Colors Moving Head 1",
+        "Colors Moving Head 2",
+        "Gobo Wheel 1",
+        "Gobo Wheel 2",
+        "Built-In Shows",
+        "Show Speed",
+        "Shutter/Strobe 1",
+        "Shutter/Strobe 2",
+        "Dimmer 1",
+        "Dimmer 2",
+        "Pan/Tilt 1 Speed",
+        "Pan/Tilt 2 Speed",
+        "Function (Head 1)",
+        "Function (Head 2)",
+        "Dimmer Curves"
+      ]
+    },
+    {
+      "name": "23 Channel",
+      "channels": 23,
+      "channelNames": [
+        "Pan 1 Movement",
+        "Pan 1 Fine",
+        "Tilt 1 Movement",
+        "Tilt 1 Fine",
+        "Pan 2 Movement",
+        "Pan 2 Fine",
+        "Tilt 2 Movement",
+        "Tilt 2 Fine",
+        "Colors Moving Head 1",
+        "Colors Moving Head 2",
+        "Gobo Wheel 1",
+        "Gobo Wheel 2",
+        "Built-In Shows",
+        "Show Speed",
+        "Shutter/Strobe 1",
+        "Shutter/Strobe 2",
+        "Dimmer 1",
+        "Dimmer 2",
+        "Pan/Tilt 1 Speed",
+        "Pan/Tilt 2 Speed",
+        "Function (Head 1)",
+        "Function (Head 2)",
+        "Dimmer Curves"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      153,
+      327,
+      487
+    ],
+    "weight": 7.6,
+    "power": 85,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        13,
+        13
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 270
+  },
+  "source": "qlcplus"
+}

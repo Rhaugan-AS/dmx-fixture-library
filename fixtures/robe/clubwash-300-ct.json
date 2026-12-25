@@ -1,0 +1,65 @@
+{
+  "name": "ClubWash 300 CT",
+  "brand": "Robe",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "16bit",
+      "channels": 16,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt Speed",
+        "Control",
+        "Colour",
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "CMY Speed",
+        "Colour Macros",
+        "Effect",
+        "Reserved",
+        "Shutter",
+        "Dimmer"
+      ]
+    },
+    {
+      "name": "8bit",
+      "channels": 14,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Pan/Tilt Speed",
+        "Control",
+        "Colour",
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "CMY Speed",
+        "Colour Macros",
+        "Effect",
+        "Reserved",
+        "Shutter",
+        "Dimmer"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      417,
+      520,
+      398
+    ],
+    "weight": 20.5,
+    "power": 500,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "HSD 250W"
+    },
+    "panMax": 530,
+    "tiltMax": 280
+  },
+  "source": "qlcplus"
+}

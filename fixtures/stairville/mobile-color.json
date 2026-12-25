@@ -1,0 +1,28 @@
+{
+  "name": "Mobile Color",
+  "brand": "Stairville",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "Default",
+      "channels": 1,
+      "channelNames": [
+        "Colour"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      140,
+      160,
+      265
+    ],
+    "weight": 5,
+    "power": 200,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "JCR 15V 150W"
+    }
+  },
+  "source": "qlcplus"
+}

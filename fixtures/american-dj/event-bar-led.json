@@ -1,0 +1,98 @@
+{
+  "name": "Event Bar LED",
+  "brand": "American DJ",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "12 Channel Mode",
+      "channels": 12,
+      "channelNames": [
+        "Pan 1",
+        "Tilt 1",
+        "Dimmer 1",
+        "Pan 2",
+        "Tilt 2",
+        "Dimmer 2",
+        "Pan 3",
+        "Tilt 3",
+        "Dimmer 3",
+        "Pan 4",
+        "Tilt 4",
+        "Dimmer 4"
+      ]
+    },
+    {
+      "name": "14 Channel Mode",
+      "channels": 14,
+      "channelNames": [
+        "Pan 1",
+        "Tilt 1",
+        "Dimmer 1",
+        "Pan 2",
+        "Tilt 2",
+        "Dimmer 2",
+        "Pan 3",
+        "Tilt 3",
+        "Pan 4",
+        "Dimmer 3",
+        "Tilt 4",
+        "Dimmer 4",
+        "Strobe",
+        "Master Dimmer"
+      ]
+    },
+    {
+      "name": "25 Channel Mode",
+      "channels": 25,
+      "channelNames": [
+        "Pan 1",
+        "Pan 1 (Fine)",
+        "Tilt 1",
+        "Tilt 1 (Fine)",
+        "Dimmer 1",
+        "Pan 2",
+        "Pan 2 (Fine)",
+        "Tilt 2",
+        "Tilt 2 (Fine)",
+        "Dimmer 2",
+        "Pan 3",
+        "Pan 3 (Fine)",
+        "Tilt 3",
+        "Tilt 3 (Fine)",
+        "Dimmer 3",
+        "Pan 4",
+        "Pan 4 (Fine)",
+        "Tilt 4",
+        "Tilt 4 (Fine)",
+        "Dimmer 4",
+        "Movement",
+        "Movement Speed",
+        "Movement (Fine)",
+        "Strobe",
+        "Master Dimmer"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      80,
+      202,
+      1000
+    ],
+    "weight": 7.6,
+    "power": 54,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        6,
+        12
+      ]
+    },
+    "panMax": 360,
+    "tiltMax": 270
+  },
+  "source": "qlcplus"
+}

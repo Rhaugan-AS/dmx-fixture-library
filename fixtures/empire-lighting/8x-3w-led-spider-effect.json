@@ -1,0 +1,52 @@
+{
+  "name": "8x 3W LED Spider Effect",
+  "brand": "EMPiRE Lighting",
+  "category": "Effect",
+  "modes": [
+    {
+      "name": "10ch",
+      "channels": 10,
+      "channelNames": [
+        "Tilt Head 1",
+        "Tilt Head 2",
+        "Tilt Speed",
+        "Master Dimmer",
+        "Strobe",
+        "Red Left",
+        "Green Middle-Left",
+        "Blue Middle-Right",
+        "White Right",
+        "Mode"
+      ]
+    },
+    {
+      "name": "14ch",
+      "channels": 14,
+      "channelNames": [
+        "Tilt Head 1",
+        "Tilt Head 2",
+        "Tilt Speed",
+        "Master Dimmer",
+        "Strobe",
+        "Red LED 1",
+        "Green LED 2",
+        "Blue LED 3",
+        "White LED 4",
+        "Red LED 5",
+        "Green LED 6",
+        "Blue LED 7",
+        "White LED 8",
+        "Mode"
+      ]
+    }
+  ],
+  "physical": {
+    "dmxConnector": "3-pin"
+  },
+  "links": {
+    "manual": [
+      "https://forum.dmxcontrol-projects.org/core/file-download/9272/"
+    ]
+  },
+  "source": "ofl"
+}

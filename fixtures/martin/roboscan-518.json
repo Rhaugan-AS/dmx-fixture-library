@@ -1,0 +1,76 @@
+{
+  "name": "Roboscan 518",
+  "brand": "Martin",
+  "category": "Scanner",
+  "modes": [
+    {
+      "name": "Mode 2",
+      "channels": 9,
+      "channelNames": [
+        "Strobe, Stand-alone, Reset, Lamp",
+        "Dimmer",
+        "Color",
+        "Gobo",
+        "Effect",
+        "Pan",
+        "Tilt",
+        "Pan/tilt speed",
+        "Color/dimmer speed"
+      ]
+    },
+    {
+      "name": "Mode 1",
+      "channels": 7,
+      "channelNames": [
+        "Strobe, Stand-alone, Reset, Lamp",
+        "Dimmer",
+        "Color",
+        "Gobo",
+        "Effect",
+        "Pan",
+        "Tilt"
+      ]
+    },
+    {
+      "name": "Mode 3",
+      "channels": 11,
+      "channelNames": [
+        "Strobe, Stand-alone, Reset, Lamp",
+        "Dimmer",
+        "Color",
+        "Gobo",
+        "Effect",
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/tilt speed",
+        "Color/dimmer speed"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      280,
+      533,
+      325
+    ],
+    "weight": 14,
+    "power": 335,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "MSD 250W",
+      "colorTemperature": 8500,
+      "lumens": 2000
+    },
+    "lens": {
+      "degrees": [
+        16,
+        16
+      ]
+    },
+    "panMax": 176,
+    "tiltMax": 85
+  },
+  "source": "qlcplus"
+}

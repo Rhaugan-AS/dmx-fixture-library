@@ -1,0 +1,77 @@
+{
+  "name": "Vizi Beam 5RX",
+  "brand": "American DJ",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "19 Channel",
+      "channels": 19,
+      "channelNames": [
+        "Pan Movement",
+        "Pan Fine",
+        "Tilt Movement",
+        "Tilt Fine",
+        "Color Wheel",
+        "Gobos",
+        "Prism Effect",
+        "Prism Rotation",
+        "Focus",
+        "Frost",
+        "Shutter & Strobe",
+        "Master Dimmer",
+        "Pan/Tilt Macros",
+        "Pan/Tilt Macro Speed",
+        "Color Time",
+        "Beam Time",
+        "Gobo Time",
+        "Pan/Tilt Movement Speed",
+        "Special Functions"
+      ]
+    },
+    {
+      "name": "15 Channel",
+      "channels": 16,
+      "channelNames": [
+        "Pan Movement",
+        "Pan Fine",
+        "Tilt Movement",
+        "Tilt Fine",
+        "Color Wheel",
+        "Gobos",
+        "Prism Effect",
+        "Prism Rotation",
+        "Focus",
+        "Frost",
+        "Shutter & Strobe",
+        "Master Dimmer",
+        "Pan/Tilt Macros",
+        "Pan/Tilt Macro Speed",
+        "Pan/Tilt Movement Speed",
+        "Special Functions"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      325,
+      522,
+      394
+    ],
+    "weight": 19,
+    "power": 250,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "Platinum 5R",
+      "lumens": 8000
+    },
+    "lens": {
+      "degrees": [
+        5,
+        5
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 270
+  },
+  "source": "qlcplus"
+}

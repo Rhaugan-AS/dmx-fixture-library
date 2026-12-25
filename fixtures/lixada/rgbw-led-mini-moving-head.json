@@ -1,0 +1,58 @@
+{
+  "name": "RGBW LED Mini Moving Head",
+  "brand": "Lixada",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "14 Channels",
+      "channels": 14,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt Speed",
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Color selector",
+        "Color jumps",
+        "Custom controls",
+        "Reset"
+      ]
+    },
+    {
+      "name": "9 Channels",
+      "channels": 9,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Pan/Tilt Speed",
+        "Reset"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      175,
+      245,
+      170
+    ],
+    "weight": 2.8,
+    "power": 70,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "panMax": 540,
+    "tiltMax": 270
+  },
+  "source": "qlcplus"
+}

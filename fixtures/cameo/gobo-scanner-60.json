@@ -1,0 +1,39 @@
+{
+  "name": "Gobo Scanner 60",
+  "brand": "cameo",
+  "category": "Scanner",
+  "modes": [
+    {
+      "name": "10 Channel",
+      "channels": 10,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Colour wheel",
+        "Gobo wheel",
+        "Gobo rotation",
+        "Focus",
+        "Strobe",
+        "Dimmer",
+        "Prism",
+        "Function/program"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      205,
+      150,
+      475
+    ],
+    "weight": 4.4,
+    "power": 90,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "CREE LED 60W"
+    },
+    "panMax": 180,
+    "tiltMax": 90
+  },
+  "source": "qlcplus"
+}

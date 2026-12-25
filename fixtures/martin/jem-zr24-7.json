@@ -1,0 +1,26 @@
+{
+  "name": "JEM ZR24/7",
+  "brand": "Martin",
+  "category": "Hazer",
+  "modes": [
+    {
+      "name": "Default",
+      "channels": 2,
+      "channelNames": [
+        "Fog output level",
+        "Fan speed"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      246,
+      303,
+      420
+    ],
+    "weight": 11,
+    "power": 1000,
+    "dmxConnector": "3-pin and 5-pin"
+  },
+  "source": "qlcplus"
+}

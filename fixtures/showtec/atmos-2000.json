@@ -1,0 +1,33 @@
+{
+  "name": "Atmos 2000",
+  "brand": "Showtec",
+  "category": "Smoke",
+  "modes": [
+    {
+      "name": "1ch",
+      "channels": 1,
+      "channelNames": [
+        "Fog"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      320,
+      320,
+      500
+    ],
+    "weight": 7.04,
+    "power": 2000,
+    "dmxConnector": "3-pin"
+  },
+  "links": {
+    "manual": [
+      "https://www.highlite.com/media/attachments/MANUAL/60873_MANUAL_GB_V1.pdf"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=0WMvc7GCGFQ"
+    ]
+  },
+  "source": "ofl"
+}

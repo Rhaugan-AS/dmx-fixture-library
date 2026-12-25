@@ -1,0 +1,59 @@
+{
+  "name": "LED TMH-6",
+  "brand": "Eurolite",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "13 DMX channel mode",
+      "channels": 13,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Pan / Tilt Speed",
+        "Dimmer/strobe",
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "Color macros",
+        "RGB speed",
+        "Motion macros",
+        "Gobos"
+      ]
+    },
+    {
+      "name": "5 DMX channel mode",
+      "channels": 5,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Dimmer/strobe",
+        "Color macros",
+        "Gobos"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      175,
+      170,
+      240
+    ],
+    "weight": 3.6,
+    "power": 60,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        11,
+        11
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 270
+  },
+  "source": "qlcplus"
+}

@@ -1,0 +1,145 @@
+{
+  "name": "Gigabar",
+  "brand": "Equinox",
+  "category": "Stand",
+  "modes": [
+    {
+      "name": "3ch",
+      "channels": 3,
+      "channelNames": [
+        "Red Master",
+        "Green Master",
+        "Blue Master"
+      ]
+    },
+    {
+      "name": "4ch",
+      "channels": 4,
+      "channelNames": [
+        "Colors 1",
+        "Colors 2",
+        "Colors 3",
+        "Colors 4"
+      ]
+    },
+    {
+      "name": "5ch",
+      "channels": 5,
+      "channelNames": [
+        "Red Master",
+        "Green Master",
+        "Blue Master",
+        "PowerOutput 1",
+        "PowerOutput 2"
+      ]
+    },
+    {
+      "name": "6ch",
+      "channels": 6,
+      "channelNames": [
+        "Red 1&2",
+        "Green 1&2",
+        "Blue 1&2",
+        "Red 3&4",
+        "Green 3&4",
+        "Blue 3&4"
+      ]
+    },
+    {
+      "name": "7ch",
+      "channels": 7,
+      "channelNames": [
+        "Red Master",
+        "Green Master",
+        "Blue Master",
+        "Master Dimmer",
+        "Sound Sensitivity / Strobe",
+        "PowerOutput 1",
+        "PowerOutput 2"
+      ]
+    },
+    {
+      "name": "8ch",
+      "channels": 8,
+      "channelNames": [
+        "Programs",
+        "Master Dimmer / Program Speed / Sound Se",
+        "Flash",
+        "Red Master",
+        "Green Master",
+        "Blue Master",
+        "PowerOutput 1",
+        "PowerOutput 2"
+      ]
+    },
+    {
+      "name": "12ch",
+      "channels": 12,
+      "channelNames": [
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "Red 2",
+        "Green 2",
+        "Blue 2",
+        "Red 3",
+        "Green 3",
+        "Blue 3",
+        "Red 4",
+        "Green 4",
+        "Blue 4"
+      ]
+    },
+    {
+      "name": "17ch",
+      "channels": 17,
+      "channelNames": [
+        "Programs",
+        "Master Dimmer / Program Speed / Sound Se",
+        "Flash",
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "Red 2",
+        "Green 2",
+        "Blue 2",
+        "Red 3",
+        "Green 3",
+        "Blue 3",
+        "Red 4",
+        "Green 4",
+        "Blue 4",
+        "PowerOutput 1",
+        "PowerOutput 2"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      1000,
+      320,
+      82
+    ],
+    "weight": 13,
+    "power": 135,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "4x30W tri-color COB LEDs"
+    },
+    "lens": {
+      "degrees": [
+        20,
+        20
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://www.prolight.co.uk/ftp-in/EQLED65_Manual.pdf"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=MndFfN5n__8"
+    ]
+  },
+  "source": "ofl"
+}

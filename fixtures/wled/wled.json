@@ -1,0 +1,132 @@
+{
+  "name": "WLED",
+  "brand": "WLED",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "rgb",
+      "channels": 3,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue"
+      ]
+    },
+    {
+      "name": "rgbw",
+      "channels": 4,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White"
+      ]
+    },
+    {
+      "name": "drgb",
+      "channels": 4,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue"
+      ]
+    },
+    {
+      "name": "drgbw",
+      "channels": 5,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "White"
+      ]
+    },
+    {
+      "name": "effect",
+      "channels": 15,
+      "channelNames": [
+        "Dimmer",
+        "Effect Mode",
+        "Effect Speed",
+        "Effect Intensity",
+        "Effect Palette",
+        "Effect Option",
+        "Red",
+        "Green",
+        "Blue",
+        "Red 2nd",
+        "Green 2nd",
+        "Blue 2nd",
+        "Red 3rd",
+        "Green 3rd",
+        "Blue 3rd"
+      ]
+    },
+    {
+      "name": "effwht",
+      "channels": 18,
+      "channelNames": [
+        "Dimmer",
+        "Effect Mode",
+        "Effect Speed",
+        "Effect Intensity",
+        "Effect Palette",
+        "Effect Option",
+        "Red",
+        "Green",
+        "Blue",
+        "Red 2nd",
+        "Green 2nd",
+        "Blue 2nd",
+        "Red 3rd",
+        "Green 3rd",
+        "Blue 3rd",
+        "White",
+        "White 2nd",
+        "White 3rd"
+      ]
+    },
+    {
+      "name": "effrgb",
+      "channels": 11,
+      "channelNames": [
+        "Dimmer",
+        "Effect Mode",
+        "Effect Speed",
+        "Effect Intensity",
+        "Effect Palette",
+        "Red",
+        "Green",
+        "Blue",
+        "Red 2nd",
+        "Green 2nd",
+        "Blue 2nd"
+      ]
+    },
+    {
+      "name": "preset",
+      "channels": 2,
+      "channelNames": [
+        "Dimmer",
+        "Preset"
+      ]
+    }
+  ],
+  "physical": {
+    "bulb": {
+      "type": "LED"
+    }
+  },
+  "links": {
+    "productPage": [
+      "https://kno.wled.ge/interfaces/e1.31-dmx/",
+      "https://kno.wled.ge/features/effects"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=J2tsm4LEXWs"
+    ]
+  },
+  "source": "ofl"
+}

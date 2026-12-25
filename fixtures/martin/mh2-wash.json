@@ -1,0 +1,48 @@
+{
+  "name": "MH2 Wash",
+  "brand": "Martin",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "12 Channel",
+      "channels": 12,
+      "channelNames": [
+        "Electronic Shutter Effect",
+        "Dimmer",
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Fixture Control Settings",
+        "Color Wheel Effect",
+        "Red",
+        "Green",
+        "Blue",
+        "White"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      258,
+      156,
+      305
+    ],
+    "weight": 5.7,
+    "power": 125,
+    "dmxConnector": "3-pin and 5-pin",
+    "bulb": {
+      "type": "RGBW LED",
+      "lumens": 2300
+    },
+    "lens": {
+      "degrees": [
+        17,
+        17
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 180
+  },
+  "source": "qlcplus"
+}

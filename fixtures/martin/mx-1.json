@@ -1,0 +1,43 @@
+{
+  "name": "MX-1",
+  "brand": "Martin",
+  "category": "Scanner",
+  "modes": [
+    {
+      "name": "Mode 1",
+      "channels": 7,
+      "channelNames": [
+        "Dimmer, strobe, reset",
+        "Not used",
+        "Colour / gobo wheel",
+        "Pan",
+        "Tilt",
+        "Pan/tilt speed",
+        "Colour / gobo speed"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      269,
+      537,
+      263
+    ],
+    "weight": 6,
+    "power": 265,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "ELC 250W",
+      "colorTemperature": 3200
+    },
+    "lens": {
+      "degrees": [
+        16,
+        16
+      ]
+    },
+    "panMax": 230,
+    "tiltMax": 77
+  },
+  "source": "qlcplus"
+}

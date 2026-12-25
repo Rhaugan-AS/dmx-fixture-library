@@ -1,0 +1,54 @@
+{
+  "name": "Plasmawave 1 RGB",
+  "brand": "Microh",
+  "category": "Laser",
+  "modes": [
+    {
+      "name": "No ILDA",
+      "channels": 19,
+      "channelNames": [
+        "Mode",
+        "Patterns - Columns",
+        "Patterns - Rows",
+        "Color",
+        "Clipping",
+        "Zooming",
+        "Zoom Speed",
+        "Y-Axis Rolling",
+        "Y-Axis Roll Speed",
+        "X-Axis Rolling",
+        "X-Axis Roll Speed",
+        "Z-Axis Rolling",
+        "Z-Axis Roll Speed",
+        "Y-Axis Move",
+        "Y-Axis Move Speed",
+        "X-Axis Move",
+        "X-Axis Move Speed",
+        "Grating Rotation",
+        "Different Effect"
+      ]
+    },
+    {
+      "name": "ILDA",
+      "channels": 2,
+      "channelNames": [
+        "Grating Rotation",
+        "Grating Effect"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      340,
+      150,
+      250
+    ],
+    "weight": 4.5,
+    "power": 50,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    }
+  },
+  "source": "qlcplus"
+}

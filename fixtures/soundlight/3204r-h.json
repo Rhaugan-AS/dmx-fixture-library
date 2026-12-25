@@ -1,0 +1,35 @@
+{
+  "name": "3204R-H",
+  "brand": "SoundLight",
+  "category": "Dimmer",
+  "modes": [
+    {
+      "name": "Relay control",
+      "channels": 4,
+      "channelNames": [
+        "Relay 1",
+        "Relay 2",
+        "Relay 3",
+        "Relay 4"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      86,
+      67,
+      90
+    ],
+    "power": 3,
+    "dmxConnector": "3-pin"
+  },
+  "links": {
+    "manual": [
+      "https://soundlight.de/produkte/manuals/3204r-h/english/3204r-h%20rdm%20mk1%20e.pdf"
+    ],
+    "productPage": [
+      "https://soundlight.de/produkte/3204r-h/index.htm"
+    ]
+  },
+  "source": "ofl"
+}

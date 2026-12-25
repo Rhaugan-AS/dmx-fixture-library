@@ -1,0 +1,97 @@
+{
+  "name": "MAC 700 Profile",
+  "brand": "Martin",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "16-bit Basic",
+      "channels": 23,
+      "channelNames": [
+        "Shutter, Strobe, Functions",
+        "Dimmer (MSB)",
+        "Cyan (MSB)",
+        "Magenta (MSB)",
+        "Yellow (MSB)",
+        "Color Wheel",
+        "Gobo1",
+        "Rotating Gobo: Indexing, speed",
+        "Rotating Gobo, fine indexing",
+        "Gobo2",
+        "Gobo/Color Macros",
+        "Gobo animation wheel control 1",
+        "Gobo animation wheel control 2",
+        "Prism",
+        "Iris (MSB)",
+        "Focus (MSB)",
+        "Zoom (MSB)",
+        "Pan (MSB)",
+        "Pan, fine (LSB)",
+        "Tilt (MSB)",
+        "Tilt, fine (LSB)",
+        "Pan/tilt speed",
+        "Effects Speed"
+      ]
+    },
+    {
+      "name": "16-bit Extended Mode",
+      "channels": 31,
+      "channelNames": [
+        "Shutter, Strobe, Functions",
+        "Dimmer (MSB)",
+        "Dimmer, fine (LSB)",
+        "Cyan (MSB)",
+        "Cyan, fine (LSB)",
+        "Magenta (MSB)",
+        "Magenta, fine (LSB)",
+        "Yellow (MSB)",
+        "Yellow, fine (LSB)",
+        "Color Wheel",
+        "Color Wheel, Fine",
+        "Gobo1",
+        "Rotating Gobo: Indexing, speed",
+        "Rotating Gobo, fine indexing",
+        "Gobo2",
+        "Gobo/Color Macros",
+        "Gobo animation wheel control 1",
+        "Gobo animation wheel control 2",
+        "Prism",
+        "Iris (MSB)",
+        "Iris, fine (LSB)",
+        "Focus (MSB)",
+        "Focus, fine (LSB)",
+        "Zoom (MSB)",
+        "Zoom, fine (LSB)",
+        "Pan (MSB)",
+        "Pan, fine (LSB)",
+        "Tilt (MSB)",
+        "Tilt, fine (LSB)",
+        "Pan/tilt speed",
+        "Effects Speed"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      365,
+      636,
+      450
+    ],
+    "weight": 34.5,
+    "power": 1019,
+    "dmxConnector": "3-pin and 5-pin",
+    "bulb": {
+      "type": "HTI 700W",
+      "colorTemperature": 7500,
+      "lumens": 16700
+    },
+    "lens": {
+      "degrees": [
+        16,
+        30
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 246
+  },
+  "source": "qlcplus"
+}

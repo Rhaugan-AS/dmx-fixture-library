@@ -1,0 +1,37 @@
+{
+  "name": "Stryder SFB150",
+  "brand": "Ikan",
+  "category": "Other",
+  "modes": [
+    {
+      "name": "Default",
+      "channels": 2,
+      "channelNames": [
+        "Intensity",
+        "CCT"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      406,
+      254,
+      178
+    ],
+    "weight": 4.8,
+    "power": 98,
+    "dmxConnector": "5-pin",
+    "bulb": {
+      "type": "LED"
+    }
+  },
+  "links": {
+    "manual": [
+      "https://ikancorp.com/Downloads/SFB150-QuickStartGuide.pdf"
+    ],
+    "productPage": [
+      "https://ikancorp.com/shop/lighting/stryder-series/stryder-fanless-bi-color-2800k-6500k-150-watt-led-fresnel-light-w-dmx/"
+    ]
+  },
+  "source": "ofl"
+}

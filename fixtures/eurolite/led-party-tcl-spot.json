@@ -1,0 +1,49 @@
+{
+  "name": "LED PARty TCL Spot",
+  "brand": "Eurolite",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "5ch",
+      "channels": 5,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Dimmer",
+        "Effects"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      150,
+      160,
+      90
+    ],
+    "weight": 0.46,
+    "power": 10,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "12x 3W TCL RGB LEDs"
+    },
+    "lens": {
+      "degrees": [
+        17,
+        17
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://www.steinigke.de/download/42110193-Manual-138613-2.100-eurolite-led-party-tcl-spot-de_en.pdf"
+    ],
+    "productPage": [
+      "https://www.steinigke.de/en/mpn42110193-eurolite-led-party-tcl-spot.html"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=lrAatXEygvI"
+    ]
+  },
+  "source": "ofl"
+}

@@ -1,0 +1,57 @@
+{
+  "name": "Victory II 250",
+  "brand": "SGM",
+  "category": "Scanner",
+  "modes": [
+    {
+      "name": "Mode 2",
+      "channels": 12,
+      "channelNames": [
+        "Dimmer",
+        "Colour",
+        "Gobo",
+        "Shutter",
+        "Pan",
+        "Tilt",
+        "Gobo rotation",
+        "Palette",
+        "Prism",
+        "Reset",
+        "Pan fine",
+        "Tilt fine"
+      ]
+    },
+    {
+      "name": "Mode 1",
+      "channels": 10,
+      "channelNames": [
+        "Dimmer",
+        "Colour",
+        "Gobo",
+        "Shutter",
+        "Pan",
+        "Tilt",
+        "Gobo rotation",
+        "Palette",
+        "Prism",
+        "Reset"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      180,
+      350,
+      650
+    ],
+    "weight": 14,
+    "power": 300,
+    "dmxConnector": "5-pin",
+    "bulb": {
+      "type": "250W 24V-EVC M/33"
+    },
+    "panMax": 90,
+    "tiltMax": 180
+  },
+  "source": "qlcplus"
+}

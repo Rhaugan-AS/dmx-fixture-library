@@ -1,0 +1,49 @@
+{
+  "name": "Inno Color Beam Z7",
+  "brand": "American DJ",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "14 Channels",
+      "channels": 14,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Color Macros",
+        "Shutter/Strobing",
+        "Master Dimmer",
+        "Zoom",
+        "Pan/Tilt speed",
+        "Rest"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      262,
+      340,
+      168
+    ],
+    "weight": 7.5,
+    "power": 104,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        10,
+        60
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 220
+  },
+  "source": "qlcplus"
+}

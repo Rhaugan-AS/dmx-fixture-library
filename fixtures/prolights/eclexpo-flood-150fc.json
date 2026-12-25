@@ -1,0 +1,120 @@
+{
+  "name": "EclExpo Flood 150FC",
+  "brand": "Prolights",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "Uno",
+      "channels": 1,
+      "channelNames": [
+        "Dimmer"
+      ]
+    },
+    {
+      "name": "Duo",
+      "channels": 2,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer fine"
+      ]
+    },
+    {
+      "name": "Basic",
+      "channels": 5,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "White"
+      ]
+    },
+    {
+      "name": "Basic 16bits",
+      "channels": 10,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer fine",
+        "Red",
+        "Red fine",
+        "Green",
+        "Green fine",
+        "Blue",
+        "Blue fine",
+        "White",
+        "White fine"
+      ]
+    },
+    {
+      "name": "Standard",
+      "channels": 9,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer fine",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Color macro",
+        "Strobe",
+        "Control"
+      ]
+    },
+    {
+      "name": "Extended",
+      "channels": 12,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer fine",
+        "CCT",
+        "Tint correction",
+        "Crossfade between CCT and Color",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Color macro",
+        "Strobe",
+        "Control"
+      ]
+    },
+    {
+      "name": "Advanced",
+      "channels": 18,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer fine",
+        "CCT",
+        "CCT fine",
+        "Tint correction",
+        "Crossfade between CCT and Color",
+        "Red",
+        "Red fine",
+        "Green",
+        "Green fine",
+        "Blue",
+        "Blue fine",
+        "White",
+        "White fine",
+        "Color macro",
+        "CTO on colors",
+        "Strobe",
+        "Control"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      283,
+      192,
+      176
+    ],
+    "weight": 3.2,
+    "power": 175,
+    "dmxConnector": "5-pin",
+    "bulb": {
+      "type": "LED"
+    }
+  },
+  "source": "qlcplus"
+}

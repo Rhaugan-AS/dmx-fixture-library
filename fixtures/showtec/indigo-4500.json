@@ -1,0 +1,68 @@
+{
+  "name": "Indigo 4500",
+  "brand": "Showtec",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "11 Channel",
+      "channels": 11,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Color Wheel",
+        "Static Gobo",
+        "Rotating Gobo",
+        "Gobo Rotation",
+        "Prism Rotation",
+        "Focus",
+        "Dimmer",
+        "Shutter/Strobe",
+        "Channel Functions"
+      ]
+    },
+    {
+      "name": "14 Channel",
+      "channels": 14,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Pan/Tilt Speed",
+        "Color Wheel",
+        "Static Gobo",
+        "Rotating Gobo",
+        "Gobo Rotation",
+        "Prism Rotation",
+        "Focus",
+        "Dimmer",
+        "Shutter/Strobe",
+        "Channel Functions"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      330,
+      473,
+      270
+    ],
+    "weight": 10,
+    "power": 60,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "lumens": 1800
+    },
+    "lens": {
+      "name": "PC",
+      "degrees": [
+        16,
+        16
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 270
+  },
+  "source": "qlcplus"
+}

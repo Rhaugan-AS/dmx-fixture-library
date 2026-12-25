@@ -1,0 +1,63 @@
+{
+  "name": "LED Gobo Scanner 80",
+  "brand": "cameo",
+  "category": "Scanner",
+  "modes": [
+    {
+      "name": "12 Channel",
+      "channels": 12,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Master dimmer",
+        "Strobe",
+        "Flash Duration",
+        "Colour Wheel",
+        "Gobo Wheel",
+        "Auto Movement",
+        "Pan/Tilt speed",
+        "Device Settings"
+      ]
+    },
+    {
+      "name": "9 Channel",
+      "channels": 9,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Master dimmer",
+        "Strobe",
+        "Flash Duration",
+        "Colour Wheel",
+        "Gobo Wheel",
+        "Auto Movement",
+        "Device Settings"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      190,
+      450,
+      150
+    ],
+    "weight": 4.9,
+    "power": 130,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "lumens": 1354
+    },
+    "lens": {
+      "degrees": [
+        12,
+        12
+      ]
+    },
+    "panMax": 180,
+    "tiltMax": 90
+  },
+  "source": "qlcplus"
+}

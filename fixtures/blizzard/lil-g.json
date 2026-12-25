@@ -1,0 +1,66 @@
+{
+  "name": "Lil' G",
+  "brand": "Blizzard",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "11ch",
+      "channels": 11,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Pan fine",
+        "Tilt fine",
+        "Movement Speed",
+        "Dimmer",
+        "Strobe",
+        "Color Wheel",
+        "Gobo Wheel",
+        "Program",
+        "Reset"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      201,
+      317,
+      196
+    ],
+    "weight": 3.5,
+    "power": 59,
+    "dmxConnector": "3-pin",
+    "powerConnectors": [
+      "powerCON in",
+      "IEC C13 in"
+    ],
+    "bulb": {
+      "type": "40W White LED",
+      "lumens": 723
+    },
+    "lens": {
+      "degrees": [
+        9,
+        9
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://cdn.shopify.com/s/files/1/1741/5055/files/lil-g_manual_rev_a.pdf"
+    ],
+    "productPage": [
+      "https://www.blizzardpro.com/products/lil-g"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=-lwu9weWlBk"
+    ],
+    "other": [
+      "https://cdn.shopify.com/s/files/1/1741/5055/files/lil-g_cutsheet.pdf"
+    ]
+  },
+  "images": [
+    "https://cdn.prod.website-files.com/63c80568891bfe007679d3f3/65959d662df743f05a15fa43_products%252F3300%252Fimages%252FLil_G_Right_-_Orange_1440x1440.webp"
+  ],
+  "source": "ofl"
+}

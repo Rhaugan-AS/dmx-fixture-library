@@ -1,0 +1,39 @@
+{
+  "name": "LED PAR56",
+  "brand": "Varytec",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "6 DMX channels",
+      "channels": 6,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Macro",
+        "Speed/Strobe",
+        "Mode"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      210,
+      210,
+      300
+    ],
+    "weight": 1.2,
+    "power": 20,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        30,
+        30
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

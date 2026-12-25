@@ -1,0 +1,66 @@
+{
+  "name": "Encore Profile 1000 WW",
+  "brand": "American DJ",
+  "category": "Blinder",
+  "modes": [
+    {
+      "name": "1ch",
+      "channels": 1,
+      "channelNames": [
+        "Warm White"
+      ]
+    },
+    {
+      "name": "2ch",
+      "channels": 2,
+      "channelNames": [
+        "Warm White",
+        "Dimmer"
+      ]
+    },
+    {
+      "name": "3ch",
+      "channels": 3,
+      "channelNames": [
+        "Warm White",
+        "Dimmer",
+        "Strobe"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      250,
+      385,
+      560
+    ],
+    "weight": 8.5,
+    "power": 144,
+    "dmxConnector": "3-pin and 5-pin",
+    "bulb": {
+      "type": "120W warm white COB LED",
+      "colorTemperature": 3200
+    },
+    "lens": {
+      "degrees": [
+        12,
+        30
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://d295jznhem2tn9.cloudfront.net/ItemRelatedFiles/8872/ADJ%20Encore%20Profile%201000%20WW%20-%20User%20Manual%2006-06-2023.pdf"
+    ],
+    "productPage": [
+      "https://www.adj.com/products/encore-profile-1000-ww"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=zz6L0bJZoF8",
+      "https://www.youtube.com/watch?v=MdO71QLiFZ4",
+      "https://www.youtube.com/watch?v=SwFZg45s_hE",
+      "https://www.youtube.com/watch?v=2twVkEXGRBg"
+    ]
+  },
+  "source": "ofl"
+}

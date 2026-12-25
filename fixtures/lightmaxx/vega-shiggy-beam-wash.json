@@ -1,0 +1,46 @@
+{
+  "name": "Vega Shiggy Beam Wash",
+  "brand": "lightmaXX",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Default",
+      "channels": 17,
+      "channelNames": [
+        "Pan Position (X)",
+        "Pan Movement Speed (X)",
+        "Tilt Position (Y)",
+        "Switch Wash / Beam",
+        "Tilt Movement Speed (Y)",
+        "Dimmer",
+        "Strobe",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Y1 RGB mixer",
+        "Y2 RGB mixer",
+        "LED Auto Play",
+        "LED Auto Play Speed",
+        "X/Y Auto Run",
+        "Reset"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      180,
+      230,
+      150
+    ],
+    "weight": 2.5,
+    "power": 70,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "panMax": 540,
+    "tiltMax": 360
+  },
+  "source": "qlcplus"
+}

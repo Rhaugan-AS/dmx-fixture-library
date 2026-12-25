@@ -1,0 +1,120 @@
+{
+  "name": "Photon",
+  "brand": "Equinox",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "1 Channel",
+      "channels": 1,
+      "channelNames": [
+        "Show mode"
+      ]
+    },
+    {
+      "name": "6 Channel",
+      "channels": 6,
+      "channelNames": [
+        "Master dimmer",
+        "Strobe",
+        "Show mode",
+        "Show mode speed",
+        "Colour control",
+        "Colour chase speed"
+      ]
+    },
+    {
+      "name": "14 Channel",
+      "channels": 14,
+      "channelNames": [
+        "Pan",
+        "Pan speed",
+        "Head 1 Tilt",
+        "Colour control 1",
+        "Head 2 Tilt",
+        "Colour control 2",
+        "Head 3 Tilt",
+        "Colour control 3",
+        "Head 4 Tilt",
+        "Colour control 4",
+        "Head 5 Tilt",
+        "Colour control 5",
+        "Head 6 Tilt",
+        "Colour control 6"
+      ]
+    },
+    {
+      "name": "16 Channel",
+      "channels": 16,
+      "channelNames": [
+        "Master dimmer",
+        "Strobe",
+        "Pan",
+        "Pan speed",
+        "Head 1 Tilt",
+        "Colour control 1",
+        "Head 2 Tilt",
+        "Colour control 2",
+        "Head 3 Tilt",
+        "Colour control 3",
+        "Head 4 Tilt",
+        "Colour control 4",
+        "Head 5 Tilt",
+        "Colour control 5",
+        "Head 6 Tilt",
+        "Colour control 6"
+      ]
+    },
+    {
+      "name": "30 Channel",
+      "channels": 30,
+      "channelNames": [
+        "Master dimmer",
+        "Strobe",
+        "Pan",
+        "Pan Fine",
+        "Pan speed",
+        "Head 1 Tilt",
+        "Head 1 Tilt Fine",
+        "Head 1 Tilt Speed",
+        "Colour control 1",
+        "Head 2 Tilt",
+        "Head 2 Tilt Fine",
+        "Head 2 Tilt Speed",
+        "Colour control 2",
+        "Head 3 Tilt",
+        "Head 3 Tilt Fine",
+        "Head 3 Tilt Speed",
+        "Colour control 3",
+        "Head 4 Tilt",
+        "Head 4 Tilt Fine",
+        "Head 4 Tilt Speed",
+        "Colour control 4",
+        "Head 5 Tilt",
+        "Head 5 Tilt Fine",
+        "Head 5 Tilt Speed",
+        "Colour control 5",
+        "Head 6 Tilt",
+        "Head 6 Tilt Fine",
+        "Head 6 Tilt Speed",
+        "Colour control 6",
+        "Reset / Sound Active"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      400,
+      270,
+      260
+    ],
+    "weight": 8.9,
+    "power": 125,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "panMax": 360,
+    "tiltMax": 270
+  },
+  "source": "qlcplus"
+}

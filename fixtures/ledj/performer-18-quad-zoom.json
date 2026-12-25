@@ -1,0 +1,53 @@
+{
+  "name": "Performer 18 Quad Zoom",
+  "brand": "LEDJ",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "6 channel",
+      "channels": 6,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Master dimmer",
+        "Zoom"
+      ]
+    },
+    {
+      "name": "8 channel",
+      "channels": 8,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Programs",
+        "Chase/fade speed",
+        "Master dimmer",
+        "Zoom"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      270,
+      255,
+      290
+    ],
+    "weight": 2.6,
+    "power": 148,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        25,
+        75
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

@@ -1,0 +1,44 @@
+{
+  "name": "Warlock",
+  "brand": "American DJ",
+  "category": "Scanner",
+  "modes": [
+    {
+      "name": "8 Channel",
+      "channels": 7,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Colour",
+        "Gobos",
+        "Reflector Rotation",
+        "Shutter",
+        "Special Functions"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      512,
+      354,
+      516
+    ],
+    "weight": 10,
+    "power": 202,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "MSD 2R 132W",
+      "colorTemperature": 8000,
+      "lumens": 18650
+    },
+    "lens": {
+      "degrees": [
+        28,
+        28
+      ]
+    },
+    "panMax": 180,
+    "tiltMax": 360
+  },
+  "source": "qlcplus"
+}

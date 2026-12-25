@@ -1,0 +1,51 @@
+{
+  "name": "Performer 18 Quad",
+  "brand": "LEDJ",
+  "category": "Other",
+  "modes": [
+    {
+      "name": "8 channel",
+      "channels": 8,
+      "channelNames": [
+        "Master dimmer",
+        "Strobe speed",
+        "Programme",
+        "Chase / fade speed",
+        "Red intensity",
+        "Green intensity",
+        "Blue intensity",
+        "White intensity"
+      ]
+    },
+    {
+      "name": "4 channel",
+      "channels": 4,
+      "channelNames": [
+        "Red intensity",
+        "Green intensity",
+        "Blue intensity",
+        "White intensity"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      297,
+      255,
+      325
+    ],
+    "weight": 2.6,
+    "power": 160,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        40,
+        40
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

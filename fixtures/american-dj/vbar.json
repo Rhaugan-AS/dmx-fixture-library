@@ -1,0 +1,112 @@
+{
+  "name": "VBar",
+  "brand": "American DJ",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "8 Channel Mode",
+      "channels": 8,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "Master Dimmer",
+        "Strobing/Program Speed/Sound Sensitivity",
+        "Dimming/Static Color Select/Color Change",
+        "Color Change"
+      ]
+    },
+    {
+      "name": "7 Channel Mode",
+      "channels": 7,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "Master Dimmer",
+        "Strobing",
+        "Color Macros"
+      ]
+    },
+    {
+      "name": "6 Channel Mode",
+      "channels": 6,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "Master Dimmer",
+        "Color Macros"
+      ]
+    },
+    {
+      "name": "5 Channel Mode",
+      "channels": 5,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "Master Dimmer"
+      ]
+    },
+    {
+      "name": "4 Channel Mode",
+      "channels": 4,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Amber"
+      ]
+    },
+    {
+      "name": "3 Channel Mode",
+      "channels": 3,
+      "channelNames": [
+        "Master Dimmer",
+        "Color Macros",
+        "Strobing"
+      ]
+    },
+    {
+      "name": "2 Channel Mode",
+      "channels": 2,
+      "channelNames": [
+        "Color Macros",
+        "Master Dimmer"
+      ]
+    },
+    {
+      "name": "1 Channel Mode",
+      "channels": 1,
+      "channelNames": [
+        "Color Macros"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      560,
+      90,
+      63
+    ],
+    "weight": 1.7,
+    "power": 21,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "lumens": 8000
+    },
+    "lens": {
+      "degrees": [
+        40,
+        40
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

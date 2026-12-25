@@ -1,0 +1,73 @@
+{
+  "name": "SL-250",
+  "brand": "Movitec",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "16bit",
+      "channels": 16,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Speed of movement",
+        "Lamp On/Off, reset, fan",
+        "Colour",
+        "No function",
+        "Effect wheel",
+        "Prism rotation",
+        "Gobo",
+        "Gobo rotation",
+        "No function2",
+        "Focus",
+        "Shutter, strobe",
+        "Dimmer intensity"
+      ]
+    },
+    {
+      "name": "8bit",
+      "channels": 14,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Speed of movement",
+        "Lamp On/Off, reset, fan",
+        "Colour",
+        "No function",
+        "Effect wheel",
+        "Prism rotation",
+        "Gobo",
+        "Gobo rotation",
+        "No function2",
+        "Focus",
+        "Shutter, strobe",
+        "Dimmer intensity"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      379,
+      476,
+      426
+    ],
+    "weight": 16,
+    "power": 500,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "MSD 250W",
+      "colorTemperature": 6500,
+      "lumens": 4500
+    },
+    "lens": {
+      "degrees": [
+        12,
+        15
+      ]
+    },
+    "panMax": 530,
+    "tiltMax": 280
+  },
+  "source": "qlcplus"
+}

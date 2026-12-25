@@ -1,0 +1,126 @@
+{
+  "name": "CLB5 6P RGB WW Compact LED Bar",
+  "brand": "Stairville",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "4 Channel",
+      "channels": 4,
+      "channelNames": [
+        "Intensity red, all LEDs",
+        "Intensity green, all LEDs",
+        "Intensity blue, all LEDs",
+        "Intensity white, all LEDs"
+      ]
+    },
+    {
+      "name": "6 Channel",
+      "channels": 6,
+      "channelNames": [
+        "Dimmer",
+        "Intensity red, all LEDs",
+        "Intensity green, all LEDs",
+        "Intensity blue, all LEDs",
+        "Intensity white, all LEDs",
+        "Strobe effect"
+      ]
+    },
+    {
+      "name": "8 Channel",
+      "channels": 8,
+      "channelNames": [
+        "Dimmer",
+        "Intensity red, all LEDs",
+        "Intensity green, all LEDs",
+        "Intensity blue, all LEDs",
+        "Intensity white, all LEDs",
+        "Preprogrammed automatic show",
+        "Function depending on the setting of cha",
+        "Strobe effect"
+      ]
+    },
+    {
+      "name": "24 Channel",
+      "channels": 24,
+      "channelNames": [
+        "Intensity red, spot 1",
+        "Intensity green, spot 1",
+        "Intensity blue, spot 1",
+        "Intensity white, spot 1",
+        "Intensity red, spot 2",
+        "Intensity green, spot 2",
+        "Intensity blue, spot 2",
+        "Intensity white, spot 2",
+        "Intensity red, spot 3",
+        "Intensity green, spot 3",
+        "Intensity blue, spot 3",
+        "Intensity white, spot 3",
+        "Intensity red, spot 4",
+        "Intensity green, spot 4",
+        "Intensity blue, spot 4",
+        "Intensity white, spot 4",
+        "Intensity red, spot 5",
+        "Intensity green, spot 5",
+        "Intensity blue, spot 5",
+        "Intensity white, spot 5",
+        "Intensity red, spot 6",
+        "Intensity green, spot 6",
+        "Intensity blue, spot 6",
+        "Intensity white, spot 6"
+      ]
+    },
+    {
+      "name": "26 Channel",
+      "channels": 26,
+      "channelNames": [
+        "Dimmer",
+        "Intensity red, spot 1",
+        "Intensity green, spot 1",
+        "Intensity blue, spot 1",
+        "Intensity white, spot 1",
+        "Intensity red, spot 2",
+        "Intensity green, spot 2",
+        "Intensity blue, spot 2",
+        "Intensity white, spot 2",
+        "Intensity red, spot 3",
+        "Intensity green, spot 3",
+        "Intensity blue, spot 3",
+        "Intensity white, spot 3",
+        "Intensity red, spot 4",
+        "Intensity green, spot 4",
+        "Intensity blue, spot 4",
+        "Intensity white, spot 4",
+        "Intensity red, spot 5",
+        "Intensity green, spot 5",
+        "Intensity blue, spot 5",
+        "Intensity white, spot 5",
+        "Intensity red, spot 6",
+        "Intensity green, spot 6",
+        "Intensity blue, spot 6",
+        "Intensity white, spot 6",
+        "Strobe effect"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      984,
+      240,
+      68
+    ],
+    "weight": 7.6,
+    "power": 120,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "lumens": 9900
+    },
+    "lens": {
+      "degrees": [
+        35,
+        35
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

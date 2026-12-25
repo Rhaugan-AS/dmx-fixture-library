@@ -1,0 +1,30 @@
+{
+  "name": "UVLed Bar 16",
+  "brand": "American DJ",
+  "category": "Pixel Bar",
+  "modes": [
+    {
+      "name": "3 Channels",
+      "channels": 3,
+      "channelNames": [
+        "Dimmer",
+        "Program Speed",
+        "Programs"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      320,
+      61,
+      175
+    ],
+    "weight": 2.2,
+    "power": 30,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    }
+  },
+  "source": "qlcplus"
+}

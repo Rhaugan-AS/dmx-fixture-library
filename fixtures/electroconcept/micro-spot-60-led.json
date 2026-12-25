@@ -1,0 +1,49 @@
+{
+  "name": "Micro Spot 60 LED",
+  "brand": "Electroconcept",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "15 Channel",
+      "channels": 14,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt speed",
+        "Shutter",
+        "Dimmer",
+        "Color",
+        "Gobo",
+        "Gobo Rotation",
+        "Prism",
+        "Color Effect",
+        "Macro",
+        "Reset"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      240,
+      340,
+      240
+    ],
+    "weight": 5.6,
+    "power": 100,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        17,
+        17
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 270
+  },
+  "source": "qlcplus"
+}

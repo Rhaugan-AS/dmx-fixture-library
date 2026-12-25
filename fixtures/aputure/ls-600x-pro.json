@@ -1,0 +1,68 @@
+{
+  "name": "LS 600X Pro",
+  "brand": "Aputure",
+  "category": "Dimmer",
+  "modes": [
+    {
+      "name": "P1",
+      "channels": 2,
+      "channelNames": [
+        "Intensity",
+        "CCT"
+      ]
+    },
+    {
+      "name": "P2",
+      "channels": 6,
+      "channelNames": [
+        "Intensity",
+        "CCT",
+        "Effects",
+        "Frequency",
+        "Lightning",
+        "Explosion"
+      ]
+    },
+    {
+      "name": "P3",
+      "channels": 7,
+      "channelNames": [
+        "Intensity",
+        "CCT",
+        "Mode Selection",
+        "Effects",
+        "Frequency",
+        "Lightning",
+        "Explosion"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      302,
+      147,
+      149
+    ],
+    "weight": 5.2,
+    "power": 600,
+    "dmxConnector": "5-pin",
+    "powerConnectors": [
+      "powerCON TRUE1 TOP in"
+    ],
+    "bulb": {
+      "type": "LED"
+    }
+  },
+  "links": {
+    "manual": [
+      "https://docs.aputure.com/hubfs/Knowledge%20Base/Aputure/LS%20600x%20Pro/All%20Files/LS600X-Pro-DMX-Profile-Specification-V1.0-.pdf"
+    ],
+    "productPage": [
+      "https://aputure.com/products/ls-600x-pro/"
+    ]
+  },
+  "images": [
+    "https://cdn.shopify.com/s/files/1/1343/1935/files/LS600xPro-_2.png?v=1708329145"
+  ],
+  "source": "ofl"
+}

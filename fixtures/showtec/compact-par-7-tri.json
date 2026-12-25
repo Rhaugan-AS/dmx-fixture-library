@@ -1,0 +1,72 @@
+{
+  "name": "Compact Par 7 Tri",
+  "brand": "Showtec",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "3ch",
+      "channels": 3,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue"
+      ]
+    },
+    {
+      "name": "4ch",
+      "channels": 4,
+      "channelNames": [
+        "Master Dimmer",
+        "Red",
+        "Green",
+        "Blue"
+      ]
+    },
+    {
+      "name": "8ch",
+      "channels": 8,
+      "channelNames": [
+        "Master Dimmer",
+        "Red / RGB Macros / Program Speed / Sound",
+        "Green",
+        "Blue",
+        "Strobe",
+        "Color Programs",
+        "ID Address",
+        "Fader Response"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      275,
+      256,
+      95
+    ],
+    "weight": 2.2,
+    "power": 50,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "7× RGB LEDs",
+      "lumens": 1540
+    },
+    "lens": {
+      "degrees": [
+        40,
+        40
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://assets.highlite.com/attachments/MANUAL/42580_MANUAL_GB_V2.pdf"
+    ],
+    "productPage": [
+      "https://www.highlite.com/en/42580-compact-par-7-tri.html"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=Zu3i_x9KKoU"
+    ]
+  },
+  "source": "ofl"
+}

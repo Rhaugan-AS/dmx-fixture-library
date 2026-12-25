@@ -1,0 +1,68 @@
+{
+  "name": "xBrick Full-Colour",
+  "brand": "Stairville",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "5ch",
+      "channels": 5,
+      "channelNames": [
+        "Red All",
+        "Green All",
+        "Blue All",
+        "Master Dimmer",
+        "Strobe Speed"
+      ]
+    },
+    {
+      "name": "13ch",
+      "channels": 13,
+      "channelNames": [
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "Red 2",
+        "Green 2",
+        "Blue 2",
+        "Red 3",
+        "Green 3",
+        "Blue 3",
+        "Red 4",
+        "Green 4",
+        "Blue 4",
+        "Master Dimmer"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      310,
+      175,
+      72
+    ],
+    "weight": 3,
+    "power": 60,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        30,
+        30
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://images.static-thomann.de/pics/atg/atgdata/document/manual/c_259187_v4_en_online.pdf"
+    ],
+    "productPage": [
+      "https://www.thomann.de/intl/stairville_xbrick_fullcolour_16x3w.htm"
+    ],
+    "video": [
+      "https://video2.thomann.de/vidiot/02591c1c/video_i1301p10_yd59vqpa.mp4"
+    ]
+  },
+  "source": "ofl"
+}

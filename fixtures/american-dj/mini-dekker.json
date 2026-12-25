@@ -1,0 +1,42 @@
+{
+  "name": "Mini Dekker",
+  "brand": "American DJ",
+  "category": "Flower",
+  "modes": [
+    {
+      "name": "9 Channel",
+      "channels": 9,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Strobe",
+        "Master Dimmer",
+        "Motor Function Control",
+        "Color Selection",
+        "DMX Control"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      200,
+      218,
+      198
+    ],
+    "weight": 1.7,
+    "power": 25,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        120,
+        120
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

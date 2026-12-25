@@ -1,0 +1,86 @@
+{
+  "name": "Evora Beam 5R",
+  "brand": "Contest",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Basic",
+      "channels": 12,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Speed Pan/Tilt movement",
+        "Shutter, strobe",
+        "Dimmer",
+        "Color wheel",
+        "Gobos",
+        "Rotating gobo index",
+        "Prism",
+        "Focus",
+        "Frost",
+        "Lamp on/off, reset, internal programs"
+      ]
+    },
+    {
+      "name": "Standard",
+      "channels": 14,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Speed Pan/Tilt movement",
+        "Shutter, strobe",
+        "Dimmer",
+        "Color wheel",
+        "Gobos",
+        "Rotating gobo index",
+        "Prism",
+        "Focus",
+        "Frost",
+        "Lamp on/off, reset, internal programs"
+      ]
+    },
+    {
+      "name": "Extended",
+      "channels": 18,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Speed Pan/Tilt movement",
+        "Shutter, strobe",
+        "Dimmer",
+        "Dimmer Fine",
+        "Color wheel",
+        "Color wheel Fine",
+        "Gobos",
+        "Rotating gobo index",
+        "Rotating gobo indexing Fine",
+        "Prism",
+        "Focus",
+        "Focus fine",
+        "Frost",
+        "Lamp on/off, reset, internal programs"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      329,
+      509,
+      352
+    ],
+    "weight": 20,
+    "power": 350,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "MSD 200W",
+      "lumens": 10000
+    },
+    "panMax": 540,
+    "tiltMax": 270
+  },
+  "source": "qlcplus"
+}

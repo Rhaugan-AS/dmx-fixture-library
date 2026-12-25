@@ -1,0 +1,67 @@
+{
+  "name": "STUDIOCOBPLUSFC",
+  "brand": "Prolights",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "4 channels",
+      "channels": 4,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White"
+      ]
+    },
+    {
+      "name": "6 channels",
+      "channels": 6,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Strobe"
+      ]
+    },
+    {
+      "name": "10 channels",
+      "channels": 10,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Strobe",
+        "Color function",
+        "No presets",
+        "Color Macro Speed",
+        "Dimmer fade"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      259,
+      187,
+      370
+    ],
+    "weight": 4.83,
+    "power": 135,
+    "dmxConnector": "5-pin IP65",
+    "bulb": {
+      "type": "LED",
+      "lumens": 4261
+    },
+    "lens": {
+      "name": "Fresnel",
+      "degrees": [
+        18,
+        38
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

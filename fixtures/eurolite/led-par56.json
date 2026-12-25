@@ -1,0 +1,40 @@
+{
+  "name": "LED PAR56",
+  "brand": "Eurolite",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "Mode 1",
+      "channels": 6,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Colour macro",
+        "Speed/strobe",
+        "Mode"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      40,
+      40,
+      30
+    ],
+    "weight": 2,
+    "power": 100,
+    "dmxConnector": "5-pin",
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 4500
+    },
+    "lens": {
+      "degrees": [
+        15,
+        15
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

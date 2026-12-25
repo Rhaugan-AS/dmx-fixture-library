@@ -1,0 +1,110 @@
+{
+  "name": "Wild Wash 132 LED RGB DMX",
+  "brand": "Stairville",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "1ch",
+      "channels": 1,
+      "channelNames": [
+        "Strobe"
+      ]
+    },
+    {
+      "name": "2ch1",
+      "channels": 2,
+      "channelNames": [
+        "Dimmer",
+        "Color Presets"
+      ]
+    },
+    {
+      "name": "2ch2",
+      "channels": 2,
+      "channelNames": [
+        "Dimmer",
+        "Shutter / Strobe"
+      ]
+    },
+    {
+      "name": "3ch1",
+      "channels": 3,
+      "channelNames": [
+        "Dimmer",
+        "Shutter / Strobe",
+        "Flash Duration"
+      ]
+    },
+    {
+      "name": "3ch2",
+      "channels": 3,
+      "channelNames": [
+        "Dimmer",
+        "Shutter / Strobe",
+        "Color Presets"
+      ]
+    },
+    {
+      "name": "3ch3",
+      "channels": 3,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue"
+      ]
+    },
+    {
+      "name": "4ch",
+      "channels": 4,
+      "channelNames": [
+        "Dimmer",
+        "Shutter / Strobe Advanced",
+        "Color Presets",
+        "Sound Sensitivity"
+      ]
+    },
+    {
+      "name": "6ch",
+      "channels": 6,
+      "channelNames": [
+        "Dimmer",
+        "Shutter / Strobe Advanced",
+        "Red",
+        "Green",
+        "Blue",
+        "Sound Sensitivity"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      310,
+      70,
+      70
+    ],
+    "weight": 1.05,
+    "power": 30,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "132× 0.2W RGB LED"
+    },
+    "lens": {
+      "degrees": [
+        75,
+        75
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://images.static-thomann.de/pics/atg/atgdata/document/manual/c_399664_399663_399658_399662_v3_en_online.pdf"
+    ],
+    "productPage": [
+      "https://www.thomannmusic.com/stairville_wild_wash_132_led_rgb_dmx.htm"
+    ],
+    "video": [
+      "https://video1.thomann.de/vidiot/02591c1c/video_i6100p8_yd59vq0a.mp4"
+    ]
+  },
+  "source": "ofl"
+}

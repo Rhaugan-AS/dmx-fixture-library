@@ -1,0 +1,65 @@
+{
+  "name": "Moving Spot 60E",
+  "brand": "ETEC",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "8 Channel",
+      "channels": 8,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Dimmer",
+        "Strobe",
+        "Color & Gobo Macros",
+        "Color / Gobo Speed",
+        "Movement Macros",
+        "Reset"
+      ]
+    },
+    {
+      "name": "16 Channel",
+      "channels": 16,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Pan/Tilt Speed",
+        "Dimmer",
+        "Strobe",
+        "Color",
+        "Gobo",
+        "Gobo Rotation",
+        "Focus",
+        "Prism",
+        "Color & Gobo Macros",
+        "Color / Gobo Speed",
+        "Movement Macros",
+        "Reset"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      270,
+      140,
+      380
+    ],
+    "weight": 7.8,
+    "power": 120,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "60W LED"
+    },
+    "lens": {
+      "degrees": [
+        13,
+        13
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 270
+  },
+  "source": "qlcplus"
+}

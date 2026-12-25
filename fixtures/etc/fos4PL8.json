@@ -1,0 +1,97 @@
+{
+  "name": "fos/4 PL8",
+  "brand": "ETC",
+  "category": "Dimmer",
+  "modes": [
+    {
+      "name": "Direct",
+      "channels": 12,
+      "channelNames": [
+        "Intensity",
+        "Deep Red",
+        "Red",
+        "Amber",
+        "Lime",
+        "Green",
+        "Cyan",
+        "Blue",
+        "Indigo",
+        "Strobe",
+        "Dimmer Curve",
+        "Fan"
+      ]
+    },
+    {
+      "name": "Expanded",
+      "channels": 11,
+      "channelNames": [
+        "Intensity",
+        "Color Temperature",
+        "Tint",
+        "Tuning",
+        "Mix",
+        "Red",
+        "Green",
+        "Blue",
+        "Strobe",
+        "Dimmer Curve",
+        "Fan"
+      ]
+    },
+    {
+      "name": "Studio",
+      "channels": 7,
+      "channelNames": [
+        "Intensity",
+        "Color Temperature",
+        "Tint",
+        "Tuning",
+        "Strobe",
+        "Dimmer Curve",
+        "Fan"
+      ]
+    },
+    {
+      "name": "3 Ch RGB",
+      "channels": 3,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue"
+      ]
+    },
+    {
+      "name": "Intensity",
+      "channels": 1,
+      "channelNames": [
+        "Intensity"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      203,
+      610,
+      631
+    ],
+    "weight": 14.5,
+    "power": 540,
+    "dmxConnector": "5-pin",
+    "bulb": {
+      "type": "LED"
+    }
+  },
+  "links": {
+    "manual": [
+      "https://www.etcconnect.com/WorkArea/DownloadAsset.aspx?id=10737501734",
+      "https://www.etcconnect.com/WorkArea/DownloadAsset.aspx?id=10737501408"
+    ],
+    "productPage": [
+      "https://www.etcconnect.com/Products/Lighting-Fixtures/fos/4-Panels/Features.aspx"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=VTWd9qrpuW8"
+    ]
+  },
+  "source": "ofl"
+}

@@ -1,0 +1,74 @@
+{
+  "name": "LED ML-56 QCL RGBW-RGBA 18x8W",
+  "brand": "Eurolite",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "8 Channel Mode",
+      "channels": 8,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "Secondary Red",
+        "Secondary Green",
+        "Secondary Blue",
+        "White"
+      ]
+    },
+    {
+      "name": "7 Channel Mode",
+      "channels": 7,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "White",
+        "Dimmer",
+        "Sound Control, Strobe"
+      ]
+    },
+    {
+      "name": "5 Channel Mode",
+      "channels": 5,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "White"
+      ]
+    },
+    {
+      "name": "3 Channel Mode",
+      "channels": 3,
+      "channelNames": [
+        "Color Selection",
+        "Dimmer",
+        "Sound Control, Strobe"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      300,
+      310,
+      240
+    ],
+    "weight": 5,
+    "power": 190,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        18,
+        18
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

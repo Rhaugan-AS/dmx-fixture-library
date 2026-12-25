@@ -1,0 +1,65 @@
+{
+  "name": "Hero Spot 60",
+  "brand": "Varytec",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "8 Channel",
+      "channels": 8,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Moving Speed",
+        "Dimmer",
+        "Shutter",
+        "Focus",
+        "Automatic Shows",
+        "Moving Programs (Open Shutter)"
+      ]
+    },
+    {
+      "name": "14 Channel",
+      "channels": 14,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Moving Speed",
+        "Dimmer",
+        "Shutter",
+        "Color",
+        "Gobo",
+        "Gobo Rotation",
+        "Focus",
+        "Prism",
+        "Moving Programs (Open Shutter)",
+        "Automatic Shows"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      214,
+      355,
+      144
+    ],
+    "weight": 4.6,
+    "power": 100,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 8000,
+      "lumens": 44600
+    },
+    "lens": {
+      "degrees": [
+        15,
+        15
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 190
+  },
+  "source": "qlcplus"
+}

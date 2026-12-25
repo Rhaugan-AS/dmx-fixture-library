@@ -1,0 +1,52 @@
+{
+  "name": "EVO90F",
+  "brand": "Prolights",
+  "category": "Dimmer",
+  "modes": [
+    {
+      "name": "UNO",
+      "channels": 1,
+      "channelNames": [
+        "Dimmer"
+      ]
+    },
+    {
+      "name": "DOS",
+      "channels": 2,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer fine"
+      ]
+    },
+    {
+      "name": "STD.P",
+      "channels": 3,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer fine",
+        "Strobe"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      325,
+      281,
+      266
+    ],
+    "weight": 5.5,
+    "power": 100,
+    "dmxConnector": "3-pin and 5-pin",
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 5600
+    },
+    "lens": {
+      "degrees": [
+        10,
+        60
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

@@ -1,0 +1,84 @@
+{
+  "name": "Wash FX2",
+  "brand": "Chauvet DJ",
+  "category": "Flower",
+  "modes": [
+    {
+      "name": "8 Channel",
+      "channels": 8,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "UV",
+        "Strobe",
+        "Program",
+        "Speed",
+        "Dimmer"
+      ]
+    },
+    {
+      "name": "28 Channel",
+      "channels": 28,
+      "channelNames": [
+        "Program",
+        "Speed",
+        "Dimmer",
+        "Strobe",
+        "Red zone 1",
+        "Green zone 1",
+        "Blue zone 1",
+        "UV zone 1",
+        "Red zone 2",
+        "Green zone 2",
+        "Blue zone 2",
+        "UV zone 2",
+        "Red zone 3",
+        "Green zone 3",
+        "Blue zone 3",
+        "UV zone 3",
+        "Red zone 4",
+        "Green zone 4",
+        "Blue zone 4",
+        "UV zone 4",
+        "Red zone 5",
+        "Green zone 5",
+        "Blue zone 5",
+        "UV zone 5",
+        "Red zone 6",
+        "Green zone 6",
+        "Blue zone 6",
+        "UV zone 6"
+      ]
+    },
+    {
+      "name": "3 Channel",
+      "channels": 3,
+      "channelNames": [
+        "Program",
+        "Speed",
+        "Dimmer"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      310,
+      230,
+      140
+    ],
+    "weight": 2.6,
+    "power": 145,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        40,
+        40
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

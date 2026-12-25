@@ -1,0 +1,25 @@
+{
+  "name": "DF-50",
+  "brand": "ReelEfx",
+  "category": "Hazer",
+  "modes": [
+    {
+      "name": "1 channel",
+      "channels": 1,
+      "channelNames": [
+        "hazer"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      210,
+      350,
+      380
+    ],
+    "weight": 16,
+    "power": 1000,
+    "dmxConnector": "3-pin"
+  },
+  "source": "qlcplus"
+}

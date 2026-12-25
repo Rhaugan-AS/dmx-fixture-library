@@ -1,0 +1,141 @@
+{
+  "name": "PR 5000 Spot",
+  "brand": "PR LIGHTING",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Extented Mode",
+      "channels": 38,
+      "channelNames": [
+        "Strobe",
+        "Dimmer",
+        "Dimmer Fine",
+        "CYM Macro",
+        "Cyan",
+        "Cyan Fine",
+        "Yellow",
+        "Yellow Fine",
+        "Magenta",
+        "Magenta Fine",
+        "CTO",
+        "CTO Fine",
+        "Color Wheel",
+        "Iris",
+        "Iris Fine",
+        "Iris Macro",
+        "Fixed Gobo Wheel",
+        "Rotating Gobo Wheel 1",
+        "Gobo rotation 1",
+        "Gobo rotation 1 Fine",
+        "Rotating Gobo Wheel 2",
+        "Gobo rotation 2",
+        "Gobo rotation 2 Fine",
+        "Prism",
+        "Prism rotation",
+        "Effect wheel",
+        "Effect wheel rotation",
+        "Frost effect wheel",
+        "Focus",
+        "Focus Fine",
+        "Zoom",
+        "Zoom Fine",
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Pan/Tilt Speed",
+        "Control"
+      ]
+    },
+    {
+      "name": "Standard Mode",
+      "channels": 31,
+      "channelNames": [
+        "Strobe",
+        "Dimmer",
+        "Dimmer Fine",
+        "CYM Macro",
+        "Cyan",
+        "Yellow",
+        "Magenta",
+        "CTO",
+        "Color Wheel",
+        "Iris",
+        "Iris Macro",
+        "Fixed Gobo Wheel",
+        "Rotating Gobo Wheel 1",
+        "Gobo rotation 1",
+        "Gobo rotation 1 Fine",
+        "Rotating Gobo Wheel 2",
+        "Gobo rotation 2",
+        "Gobo rotation 2 Fine",
+        "Prism",
+        "Prism rotation",
+        "Effect wheel",
+        "Effect wheel rotation",
+        "Frost effect wheel",
+        "Focus",
+        "Zoom",
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Pan/Tilt Speed",
+        "Control"
+      ]
+    },
+    {
+      "name": "Short Mode",
+      "channels": 25,
+      "channelNames": [
+        "Strobe",
+        "Dimmer",
+        "CYM Macro",
+        "Cyan",
+        "Yellow",
+        "Magenta",
+        "CTO",
+        "Color Wheel",
+        "Iris",
+        "Iris Macro",
+        "Fixed Gobo Wheel",
+        "Rotating Gobo Wheel 1",
+        "Gobo rotation 1",
+        "Rotating Gobo Wheel 2",
+        "Gobo rotation 2",
+        "Prism",
+        "Prism rotation",
+        "Effect wheel",
+        "Effect wheel rotation",
+        "Frost effect wheel",
+        "Focus",
+        "Zoom",
+        "Pan",
+        "Tilt",
+        "Control"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      544,
+      873,
+      609
+    ],
+    "weight": 48,
+    "power": 1800,
+    "dmxConnector": "3-pin and 5-pin",
+    "bulb": {
+      "type": "HTI 1500W/60/P50"
+    },
+    "lens": {
+      "degrees": [
+        10,
+        68
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 270
+  },
+  "source": "qlcplus"
+}

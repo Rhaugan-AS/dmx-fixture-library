@@ -1,0 +1,45 @@
+{
+  "name": "G-Flame",
+  "brand": "Galaxis",
+  "category": "Effect",
+  "modes": [
+    {
+      "name": "flame",
+      "channels": 1,
+      "channelNames": [
+        "Flame"
+      ]
+    },
+    {
+      "name": "safety",
+      "channels": 1,
+      "channelNames": [
+        "Safety"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      300,
+      300,
+      350
+    ],
+    "weight": 10.5,
+    "dmxConnector": "5-pin XLR IP65"
+  },
+  "links": {
+    "manual": [
+      "https://www.firing-system.com/wp-content/uploads/User-Manual-G-Flame-V2.43-036.pdf"
+    ],
+    "productPage": [
+      "https://www.firing-system.com/project/g-flame/"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=8wesqf4VVOQ"
+    ]
+  },
+  "images": [
+    "https://www.firing-system.com/wp-content/uploads/G-Flame-Redesign-Portfolio-1024x768-1.jpg"
+  ],
+  "source": "ofl"
+}

@@ -1,0 +1,72 @@
+{
+  "name": "PARL-4SET",
+  "brand": "IMG Stageline",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "16-Channel",
+      "channels": 16,
+      "channelNames": [
+        "spotlight S 1: red",
+        "spotlight S 1: green",
+        "spotlight S 1: blue",
+        "spotlight S 1: dimmer",
+        "spotlight S 2: red",
+        "spotlight S 2: green",
+        "spotlight S 2: blue",
+        "spotlight S 2: dimmer",
+        "spotlight S 3: red",
+        "spotlight S 3: green",
+        "spotlight S 3: blue",
+        "spotlight S 3: dimmer",
+        "spotlight S 4: red",
+        "spotlight S 4: green",
+        "spotlight S 4: blue",
+        "spotlight S 4: dimmer"
+      ]
+    },
+    {
+      "name": "13-Channel",
+      "channels": 13,
+      "channelNames": [
+        "spotlight S 1: red",
+        "spotlight S 1: green",
+        "spotlight S 1: blue",
+        "spotlight S 2: red",
+        "spotlight S 2: green",
+        "spotlight S 2: blue",
+        "spotlight S 3: red",
+        "spotlight S 3: green",
+        "spotlight S 3: blue",
+        "spotlight S 4: red",
+        "spotlight S 4: green",
+        "spotlight S 4: blue",
+        "Control of dimmer and stroboscope"
+      ]
+    },
+    {
+      "name": "4-Channel",
+      "channels": 4,
+      "channelNames": [
+        "red",
+        "green",
+        "blue",
+        "Control of dimmer and stroboscope"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      1060,
+      330,
+      90
+    ],
+    "weight": 9.2,
+    "power": 110,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    }
+  },
+  "source": "qlcplus"
+}

@@ -1,0 +1,60 @@
+{
+  "name": "Rush Scanner 1 LED",
+  "brand": "Martin",
+  "category": "Scanner",
+  "modes": [
+    {
+      "name": "16ch",
+      "channels": 16,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer fine",
+        "Strobe",
+        "Color Wheel 1",
+        "Color Wheel 2",
+        "Rotating Gobo Wheel",
+        "Gobo Indexing / Rotation",
+        "Static Gobo Wheel",
+        "Prism",
+        "Prism Indexing / Rotation",
+        "Focus",
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Functions / Settings"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      303,
+      193,
+      588
+    ],
+    "weight": 9.6,
+    "power": 168,
+    "dmxConnector": "3-pin and 5-pin",
+    "powerConnectors": [
+      "powerCON in/out"
+    ],
+    "bulb": {
+      "type": "90W LED"
+    }
+  },
+  "links": {
+    "manual": [
+      "https://adn.harmanpro.com/site_elements/executables/6809_1526699780/UM_RUSHScanner1LED_EN_B_original.pdf"
+    ],
+    "productPage": [
+      "https://www.martin.com/en-US/products/rush-scanner-1-led"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=Hz23QxIo-Zc"
+    ]
+  },
+  "images": [
+    "https://adn.harmanpro.com/productattachment/4841/product_attachment/x_large-0bf1eaf76edfb18fa1f79baaf7dd6c3b.webp"
+  ],
+  "source": "ofl"
+}

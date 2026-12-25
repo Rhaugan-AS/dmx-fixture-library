@@ -1,0 +1,45 @@
+{
+  "name": "Astute LED 108",
+  "brand": "Scanic",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Mode 1",
+      "channels": 11,
+      "channelNames": [
+        "RGB Control Mode",
+        "Red",
+        "Green",
+        "Blue",
+        "Schutter",
+        "Dimmer",
+        "Tilt coarse",
+        "Pan coarse",
+        "Speed",
+        "Pan Fine",
+        "Tilt Fine"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      250,
+      220,
+      376
+    ],
+    "weight": 7,
+    "power": 150,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 7000,
+      "lumens": 1000
+    },
+    "lens": {
+      "name": "PC"
+    },
+    "panMax": 540,
+    "tiltMax": 230
+  },
+  "source": "qlcplus"
+}

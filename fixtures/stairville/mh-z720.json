@@ -1,0 +1,85 @@
+{
+  "name": "MH-z720",
+  "brand": "Stairville",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "14 Channel",
+      "channels": 14,
+      "channelNames": [
+        "Rotation",
+        "Inclination",
+        "Movement Speed (Fast to Slow)",
+        "Intensity Red",
+        "Intensity Green",
+        "Intersity Blue",
+        "Intensity White",
+        "Light Effects",
+        "Effect Speed",
+        "Dimmer",
+        "Shutter",
+        "Zoom",
+        "Special Settings",
+        "Preprogrammed movement pattern"
+      ]
+    },
+    {
+      "name": "29 Channel",
+      "channels": 29,
+      "channelNames": [
+        "Rotation",
+        "Rotation Fine",
+        "Inclination",
+        "Inclination Fine",
+        "Movement Speed (Fast to Slow)",
+        "Intensity Red, LED group 1",
+        "Intensity Green, LED group 1",
+        "Intensity Blue, LED group 1",
+        "Intensity White, LED group 1",
+        "Intensity Red, LED group 2",
+        "Intensity Green, LED group 2",
+        "Intensity Blue, LED group 2",
+        "Intensity White, LED group 2",
+        "Intensity Red, LED group 3",
+        "Intensity Green, LED group 3",
+        "Intensity Blue, LED group 3",
+        "Intensity White, LED group 3",
+        "Intensity Red, LED group 4",
+        "Intensity Green, LED group 4",
+        "Intensity Blue, LED group 4",
+        "Intensity White, LED group 4",
+        "Colour setting",
+        "Light Effects",
+        "Effect Speed",
+        "Dimmer",
+        "Shutter",
+        "Zoom",
+        "Special Settings",
+        "Preprogrammed movement pattern"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      330,
+      230,
+      380
+    ],
+    "weight": 8.7,
+    "power": 185,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "lumens": 2700
+    },
+    "lens": {
+      "degrees": [
+        10,
+        54
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 200
+  },
+  "source": "qlcplus"
+}

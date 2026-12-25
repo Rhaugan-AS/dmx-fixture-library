@@ -1,0 +1,40 @@
+{
+  "name": "SP-1500",
+  "brand": "Botex",
+  "category": "Strobe",
+  "modes": [
+    {
+      "name": "Default",
+      "channels": 2,
+      "channelNames": [
+        "Speed",
+        "Brightness"
+      ]
+    },
+    {
+      "name": "Henne's Mod",
+      "channels": 3,
+      "channelNames": [
+        "Speed",
+        "Brightness",
+        "Control"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      480,
+      220,
+      124
+    ],
+    "weight": 5.65,
+    "power": 1600,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "XOP-15",
+      "colorTemperature": 8000,
+      "lumens": 7500
+    }
+  },
+  "source": "qlcplus"
+}

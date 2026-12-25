@@ -1,0 +1,74 @@
+{
+  "name": "Swing Batten",
+  "brand": "Equinox",
+  "category": "Pixel Bar",
+  "modes": [
+    {
+      "name": "6 Channel",
+      "channels": 6,
+      "channelNames": [
+        "Dimmer",
+        "Strobe",
+        "Shows",
+        "Show Mode Speed",
+        "Colour Macros",
+        "Colour Chase Speed"
+      ]
+    },
+    {
+      "name": "12 Channel",
+      "channels": 12,
+      "channelNames": [
+        "Tilt",
+        "Tilt Movement Speed",
+        "Dimmer",
+        "Strobe",
+        "LED 1 Colour",
+        "LED 2 Colour",
+        "LED 3 Colour",
+        "LED 4 Colour",
+        "LED 5 Colour",
+        "LED 6 Colour",
+        "LED 7 Colour",
+        "LED 8 Colour"
+      ]
+    },
+    {
+      "name": "16 Channel",
+      "channels": 16,
+      "channelNames": [
+        "Tilt",
+        "Tilt Movement Speed",
+        "Dimmer",
+        "Strobe",
+        "LED 1 Colour",
+        "LED 2 Colour",
+        "LED 3 Colour",
+        "LED 4 Colour",
+        "LED 5 Colour",
+        "LED 6 Colour",
+        "LED 7 Colour",
+        "LED 8 Colour",
+        "Shows",
+        "Show Mode Speed",
+        "Colour Macros",
+        "Colour Chase Speed"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      1065,
+      160,
+      80
+    ],
+    "weight": 7.5,
+    "power": 100,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "tiltMax": 270
+  },
+  "source": "qlcplus"
+}

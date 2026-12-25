@@ -1,0 +1,76 @@
+{
+  "name": "Xpression 2000W Wash Beam",
+  "brand": "Showtec",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "13 Channel",
+      "channels": 13,
+      "channelNames": [
+        "Tilt",
+        "Pan",
+        "Tilt Infinite",
+        "Dimmer",
+        "Strobe",
+        "Color Macro",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "CTC",
+        "Zoom",
+        "Control"
+      ]
+    },
+    {
+      "name": "21 Channel",
+      "channels": 21,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Tilt Infinite",
+        "Pan/Tilt Speed",
+        "Dimmer",
+        "Strobe",
+        "Color Macro",
+        "Red",
+        "Red Fine",
+        "Green",
+        "Green Fine",
+        "Blue",
+        "Blue Fine",
+        "White",
+        "White Fine",
+        "CTC",
+        "Zoom",
+        "Zoom Fine",
+        "Control"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      310,
+      409,
+      205
+    ],
+    "weight": 9.8,
+    "power": 280,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "lumens": 3166
+    },
+    "lens": {
+      "degrees": [
+        4,
+        35
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 360
+  },
+  "source": "qlcplus"
+}

@@ -1,0 +1,44 @@
+{
+  "name": "Mini Double Sided Moving Head",
+  "brand": "U`King",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "15 Channel",
+      "channels": 15,
+      "channelNames": [
+        "Horizontal",
+        "Horizontal fine tuning",
+        "Vertical",
+        "Vertical fine tuning",
+        "Speed",
+        "Total dimming",
+        "Strobe / flash",
+        "Red dimming",
+        "Green dimming",
+        "Blue dimming",
+        "White dimming",
+        "Laser dimming",
+        "Custom1",
+        "Custom2",
+        "Custom3"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      146,
+      195,
+      129
+    ],
+    "weight": 1.5,
+    "power": 30,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "panMax": 540,
+    "tiltMax": 270
+  },
+  "source": "qlcplus"
+}

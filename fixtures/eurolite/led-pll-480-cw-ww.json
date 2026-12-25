@@ -1,0 +1,40 @@
+{
+  "name": "LED PLL-480 CW/WW",
+  "brand": "Eurolite",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "Standard",
+      "channels": 5,
+      "channelNames": [
+        "Warm White",
+        "Cold White",
+        "Dimmer",
+        "Strobe",
+        "Dimmer Speed (step response)"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      640,
+      330,
+      125
+    ],
+    "weight": 12.6,
+    "power": 205,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 3200,
+      "lumens": 17470
+    },
+    "lens": {
+      "degrees": [
+        120,
+        120
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

@@ -1,0 +1,32 @@
+{
+  "name": "Strob LED 18",
+  "brand": "BoomToneDJ",
+  "category": "Strobe",
+  "modes": [
+    {
+      "name": "2 channels",
+      "channels": 2,
+      "channelNames": [
+        "Dimmer",
+        "Strobe"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      383,
+      95,
+      170
+    ],
+    "weight": 2.65,
+    "power": 54,
+    "dmxConnector": "3-pin",
+    "lens": {
+      "degrees": [
+        120,
+        120
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

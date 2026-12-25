@@ -1,0 +1,62 @@
+{
+  "name": "LED KLS-801",
+  "brand": "Eurolite",
+  "category": "Stand",
+  "modes": [
+    {
+      "name": "15ch",
+      "channels": 15,
+      "channelNames": [
+        "Preset programs",
+        "Master Dimmer",
+        "Strobe",
+        "Red 1 / Running Speed",
+        "Green 1 / Fade Time",
+        "Blue 1",
+        "Red 2",
+        "Green 2",
+        "Blue 2",
+        "Red 3",
+        "Green 3",
+        "Blue 3",
+        "Red 4",
+        "Green 4",
+        "Blue 4"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      1200,
+      315,
+      65
+    ],
+    "weight": 9,
+    "power": 130,
+    "dmxConnector": "3-pin",
+    "powerConnectors": [
+      "IEC C13 in/out"
+    ],
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        30,
+        30
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://www.steinigke.de/download/42109851-Manual-60662-1.200-eurolite-led-kls-801-compact-light-set-de_en.pdf"
+    ],
+    "productPage": [
+      "https://www.steinigke.de/en/mpn42109851-eurolite-led-kls-801-compact-light-set.html"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=QjuPg9DT9Ok"
+    ]
+  },
+  "source": "ofl"
+}

@@ -1,0 +1,84 @@
+{
+  "name": "BEAM FURY-1",
+  "brand": "Briteq",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "12ch",
+      "channels": 12,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Pan/Tilt Speed",
+        "Pan Continuous Rotation",
+        "Tilt Continuous Rotation",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Shutter / Strobe",
+        "Dimmer",
+        "Color Macros"
+      ]
+    },
+    {
+      "name": "14ch",
+      "channels": 14,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt Speed",
+        "Pan Continuous Rotation",
+        "Tilt Continuous Rotation",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Shutter / Strobe",
+        "Dimmer",
+        "Color Macros"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      235.6,
+      304.5,
+      185.6
+    ],
+    "weight": 6.17,
+    "power": 80,
+    "dmxConnector": "3-pin and 5-pin",
+    "powerConnectors": [
+      "powerCON in/out"
+    ],
+    "bulb": {
+      "type": "60W LED",
+      "lumens": 490
+    },
+    "lens": {
+      "name": "Manual Frost",
+      "degrees": [
+        4,
+        45
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://briteq-lighting.com/fileuploader/download/download/?d=0&file=custom%2Fupload%2FFile-1492782829.pdf"
+    ],
+    "productPage": [
+      "https://briteq-lighting.com/beam-fury-1"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=C25Oex-b_HA"
+    ]
+  },
+  "images": [
+    "https://briteq-lighting.com/media/catalog/product/b/e/beam_fury-1_front_7hr_2.jpg"
+  ],
+  "source": "ofl"
+}

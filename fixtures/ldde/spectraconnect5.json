@@ -1,0 +1,32 @@
+{
+  "name": "SpectraConnecT5",
+  "brand": "LDDE",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "Spectra",
+      "channels": 6,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Strobe"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      1488,
+      116,
+      80
+    ],
+    "weight": 8.6,
+    "power": 175,
+    "bulb": {
+      "type": "LED"
+    }
+  },
+  "source": "qlcplus"
+}

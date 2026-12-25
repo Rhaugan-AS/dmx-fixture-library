@@ -1,0 +1,151 @@
+{
+  "name": "Proteus Hybrid",
+  "brand": "Elation",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "bas",
+      "channels": 24,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "CTO",
+        "Color Wheel",
+        "Rotating Gobo Wheel",
+        "Gobo Rotation",
+        "Static Gobo Wheel",
+        "Rotating Prism / Prism/Gobo Macros",
+        "Prism Rotation",
+        "Focus",
+        "Zoom",
+        "Auto Focus",
+        "Auto Focus fine",
+        "Shutter / Strobe",
+        "Dimmer",
+        "Frost",
+        "Animation Wheel",
+        "CMY Speed",
+        "CMY Macros",
+        "Pan / Tilt Speed",
+        "Maintenance / Programs"
+      ]
+    },
+    {
+      "name": "std",
+      "channels": 26,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "CTO",
+        "Color Wheel",
+        "Rotating Gobo Wheel",
+        "Gobo Rotation",
+        "Static Gobo Wheel",
+        "Rotating Prism / Prism/Gobo Macros",
+        "Prism Rotation",
+        "Focus",
+        "Zoom",
+        "Auto Focus",
+        "Auto Focus fine",
+        "Shutter / Strobe",
+        "Dimmer",
+        "Frost",
+        "Animation Wheel",
+        "CMY Speed",
+        "CMY Macros",
+        "Pan / Tilt Speed",
+        "Maintenance / Programs"
+      ]
+    },
+    {
+      "name": "ext",
+      "channels": 37,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Cyan",
+        "Cyan fine",
+        "Magenta",
+        "Magenta fine",
+        "Yellow",
+        "Yellow fine",
+        "CTO",
+        "CTO fine",
+        "Color Wheel",
+        "Color Wheel fine",
+        "Rotating Gobo Wheel",
+        "Gobo Rotation",
+        "Gobo Rotation fine",
+        "Static Gobo Wheel",
+        "Static Gobo Wheel fine",
+        "Rotating Prism / Prism/Gobo Macros",
+        "Prism Rotation",
+        "Prism Rotation fine",
+        "Focus",
+        "Focus fine",
+        "Zoom",
+        "Zoom fine",
+        "Auto Focus",
+        "Auto Focus fine",
+        "Shutter / Strobe",
+        "Dimmer",
+        "Dimmer fine",
+        "Frost",
+        "Animation Wheel",
+        "CMY Speed",
+        "CMY Macros",
+        "Pan / Tilt Speed",
+        "Maintenance / Programs"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      465,
+      650,
+      571
+    ],
+    "weight": 38,
+    "power": 750,
+    "dmxConnector": "5-pin XLR IP65",
+    "bulb": {
+      "type": "Philips MSD Platinum 21R 470W",
+      "colorTemperature": 8000,
+      "lumens": 23000
+    },
+    "lens": {
+      "degrees": [
+        2,
+        40
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://d295jznhem2tn9.cloudfront.net/ItemRelatedFiles/10677/ELATION%20PROTEUS%20HYBRID%20-%20PROTEUS%20HYBRID%20WMG%20-%20USER%20MANUAL.pdf"
+    ],
+    "productPage": [
+      "https://www.elationlighting.com/products/proteus-hybrid"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=w_GtudSQ8BU",
+      "https://www.youtube.com/watch?v=TPU1p4mMNlo&t=20",
+      "https://www.youtube.com/watch?v=v8iZYjFaTDA"
+    ]
+  },
+  "rdm": {
+    "manufacturerId": 8870,
+    "modelId": 22
+  },
+  "source": "ofl"
+}

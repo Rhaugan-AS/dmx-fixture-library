@@ -1,0 +1,126 @@
+{
+  "name": "Stage Lite LED",
+  "brand": "Coemar",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "Global",
+      "channels": 12,
+      "channelNames": [
+        "Master Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Strobe Effect",
+        "LED line 1",
+        "LED line 2",
+        "LED line 3",
+        "Automated Functions and Fade Speed",
+        "Effects movement",
+        "Motors reset / special functions"
+      ]
+    },
+    {
+      "name": "Zone",
+      "channels": 16,
+      "channelNames": [
+        "Master Dimmer",
+        "Zone 1 Red",
+        "Zone 1 Green",
+        "Zone 1 Blue",
+        "Zone 1 White",
+        "Zone 2 Red",
+        "Zone 2 Green",
+        "Zone 2 Blue",
+        "Zone 2 White",
+        "Strobe Effect",
+        "LED line 1",
+        "LED line 2",
+        "LED line 3",
+        "Automated Functions and Fade Speed",
+        "Effects movement",
+        "Motors reset / special functions"
+      ]
+    },
+    {
+      "name": "Line",
+      "channels": 20,
+      "channelNames": [
+        "Master Dimmer",
+        "Line 1 Red",
+        "Line 1 Green",
+        "Line 1 Blue",
+        "Line 1 White",
+        "Line 2 Red",
+        "Line 2 Green",
+        "Line 2 Blue",
+        "Line 2 White",
+        "Line 3 Red",
+        "Line 3 Green",
+        "Line 3 Blue",
+        "Line 3 White",
+        "Strobe Effect",
+        "LED line 1",
+        "LED line 2",
+        "LED line 3",
+        "Automated Functions and Fade Speed",
+        "Effects movement",
+        "Motors reset / special functions"
+      ]
+    },
+    {
+      "name": "Frames",
+      "channels": 32,
+      "channelNames": [
+        "Master Dimmer",
+        "Frame 1 Red",
+        "Frame 1 Green",
+        "Frame 1 Blue",
+        "Frame 1 White",
+        "Frame 2 Red",
+        "Frame 2 Green",
+        "Frame 2 Blue",
+        "Frame 2 White",
+        "Frame 3 Red",
+        "Frame 3 Green",
+        "Frame 3 Blue",
+        "Frame 3 White",
+        "Frame 4 Red",
+        "Frame 4 Green",
+        "Frame 4 Blue",
+        "Frame 4 White",
+        "Frame 5 Red",
+        "Frame 5 Green",
+        "Frame 5 Blue",
+        "Frame 5 White",
+        "Frame 6 Red",
+        "Frame 6 Green",
+        "Frame 6 Blue",
+        "Frame 6 White",
+        "Strobe Effect",
+        "LED line 1",
+        "LED line 2",
+        "LED line 3",
+        "Automated Functions and Fade Speed",
+        "Effects movement",
+        "Motors reset / special functions"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      609,
+      211,
+      182
+    ],
+    "weight": 12,
+    "power": 230,
+    "dmxConnector": "3-pin and 5-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "tiltMax": 180
+  },
+  "source": "qlcplus"
+}

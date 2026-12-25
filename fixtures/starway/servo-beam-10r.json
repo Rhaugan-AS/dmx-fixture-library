@@ -1,0 +1,81 @@
+{
+  "name": "Servo Beam 10R",
+  "brand": "Starway",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "16 Channel",
+      "channels": 16,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Pan/Tilt speed",
+        "Control",
+        "Colour",
+        "Reserved",
+        "Static Gobos",
+        "Rotating Gobos",
+        "Gobo rotation",
+        "Prism",
+        "Prism Rotation",
+        "Frost",
+        "Zoom",
+        "Focus",
+        "Strobe",
+        "Dimmer"
+      ]
+    },
+    {
+      "name": "24 Channel",
+      "channels": 24,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt speed",
+        "Control",
+        "Colour",
+        "Colour fine",
+        "Reserved",
+        "Static Gobos",
+        "Rotating Gobos",
+        "Gobo rotation",
+        "Gobo Rotation Fine",
+        "Prism",
+        "Prism Rotation",
+        "Frost",
+        "Zoom",
+        "Zoom fine",
+        "Focus",
+        "Focus fine",
+        "Reserved2",
+        "Strobe",
+        "Dimmer",
+        "Dimmer fine"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      365,
+      587,
+      256
+    ],
+    "weight": 19,
+    "power": 470,
+    "dmxConnector": "3-pin and 5-pin",
+    "bulb": {
+      "type": "HRI 280W"
+    },
+    "lens": {
+      "degrees": [
+        10,
+        45
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 270
+  },
+  "source": "qlcplus"
+}

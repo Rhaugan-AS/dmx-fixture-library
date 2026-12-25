@@ -1,0 +1,70 @@
+{
+  "name": "MAC Axiom Hybrid",
+  "brand": "Martin",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "std",
+      "channels": 23,
+      "channelNames": [
+        "Strobe",
+        "Dimmer",
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "CTO",
+        "Color Wheel",
+        "Rotating Gobo Wheel",
+        "Gobo indexing angle / rotation",
+        "Gobo indexing angle / rotation fine",
+        "Fixed Gobo Wheel",
+        "Frost",
+        "Prism deployment",
+        "Prism rotation",
+        "Prism lineator",
+        "Zoom",
+        "Focus",
+        "Focus fine",
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Fixture control settings"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      414,
+      630,
+      399
+    ],
+    "weight": 24.8,
+    "power": 600,
+    "dmxConnector": "5-pin",
+    "powerConnectors": [
+      "powerCON TRUE1 in"
+    ],
+    "bulb": {
+      "type": "440 W short-arc discharge",
+      "colorTemperature": 7000,
+      "lumens": 16000
+    },
+    "lens": {
+      "degrees": [
+        2,
+        44
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://www.martin.com/files/files/productdocuments/11_MANUALS/999/UM_MACAxiomHybrid_EN_D.pdf"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=TfERaCQ_WzU",
+      "https://www.youtube.com/watch?v=AxdUJgscNHg"
+    ]
+  },
+  "source": "ofl"
+}

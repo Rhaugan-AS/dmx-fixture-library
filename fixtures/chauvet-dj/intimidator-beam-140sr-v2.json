@@ -1,0 +1,64 @@
+{
+  "name": "Intimidator Beam 140SR V2",
+  "brand": "Chauvet DJ",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "14 Channel",
+      "channels": 14,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Pan/Tilt Speed",
+        "Color Wheel",
+        "Gobo Wheel",
+        "Prism",
+        "Focus",
+        "Dimmer",
+        "Shutter",
+        "Frost",
+        "Function",
+        "Movement Macros"
+      ]
+    },
+    {
+      "name": "8 Channel",
+      "channels": 8,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Color Wheel",
+        "Gobo Wheel",
+        "Prism",
+        "Focus",
+        "Shutter",
+        "Frost"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      220,
+      165,
+      322
+    ],
+    "weight": 11.7,
+    "power": 228,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "Osram Sirius HRI Discharge Lamp",
+      "lumens": 934
+    },
+    "lens": {
+      "degrees": [
+        3,
+        21
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 270
+  },
+  "source": "qlcplus"
+}

@@ -1,0 +1,106 @@
+{
+  "name": "IntenZ CB-150",
+  "brand": "Ayra",
+  "category": "Pixel Bar",
+  "modes": [
+    {
+      "name": "1 channel",
+      "channels": 1,
+      "channelNames": [
+        "Show"
+      ]
+    },
+    {
+      "name": "3 channel",
+      "channels": 3,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue"
+      ]
+    },
+    {
+      "name": "5 channel",
+      "channels": 5,
+      "channelNames": [
+        "The 1st head Color",
+        "The 2nd head Color",
+        "The 3rd head Color",
+        "The 4th head Color",
+        "The 5th head Color"
+      ]
+    },
+    {
+      "name": "7 channel",
+      "channels": 7,
+      "channelNames": [
+        "The 1st head Color",
+        "The 2nd head Color",
+        "The 3rd head Color",
+        "The 4th head Color",
+        "The 5th head Color",
+        "Dimmer",
+        "Strobe"
+      ]
+    },
+    {
+      "name": "15 channel",
+      "channels": 15,
+      "channelNames": [
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "Red 2",
+        "Green 2",
+        "Blue 2",
+        "Red 3",
+        "Green 3",
+        "Blue 3",
+        "Red 4",
+        "Green 4",
+        "Blue 4",
+        "Red 5",
+        "Green 5",
+        "Blue 5"
+      ]
+    },
+    {
+      "name": "18 channel",
+      "channels": 18,
+      "channelNames": [
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "Red 2",
+        "Green 2",
+        "Blue 2",
+        "Red 3",
+        "Green 3",
+        "Blue 3",
+        "Red 4",
+        "Green 4",
+        "Blue 4",
+        "Red 5",
+        "Green 5",
+        "Blue 5",
+        "Color",
+        "Dimmer",
+        "Strobe"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      620,
+      150,
+      160
+    ],
+    "weight": 3.5,
+    "power": 150,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    }
+  },
+  "source": "qlcplus"
+}

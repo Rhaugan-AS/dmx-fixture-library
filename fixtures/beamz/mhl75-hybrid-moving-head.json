@@ -1,0 +1,53 @@
+{
+  "name": "MHL75 Hybrid Moving Head",
+  "brand": "BeamZ",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "16 Channel",
+      "channels": 16,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Speed",
+        "RGBW Dimmer",
+        "White Dimmer",
+        "Strobe",
+        "Colourwheel",
+        "Gobo",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Wash Strobe",
+        "Special"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      160,
+      230,
+      150
+    ],
+    "weight": 2.25,
+    "power": 60,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "lumens": 2500
+    },
+    "lens": {
+      "name": "PC",
+      "degrees": [
+        13,
+        18
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 180
+  },
+  "source": "qlcplus"
+}

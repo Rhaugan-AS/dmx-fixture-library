@@ -1,0 +1,61 @@
+{
+  "name": "YPOC 700 CMY",
+  "brand": "GLP",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Mode 1",
+      "channels": 24,
+      "channelNames": [
+        "Pan coarse",
+        "Pan fine",
+        "Tilt coarse",
+        "Tilt fine",
+        "Color 1",
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "Gobo 1",
+        "Gobo 1 rotation",
+        "Gobo 2",
+        "Shutter",
+        "Dimmer",
+        "Focus",
+        "Zoom",
+        "Frost",
+        "Prism",
+        "Iris",
+        "CTO",
+        "Effect",
+        "Effect speed",
+        "Special",
+        "Movement",
+        "Movement speed"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      490,
+      646,
+      380
+    ],
+    "weight": 29,
+    "power": 800,
+    "dmxConnector": "5-pin",
+    "bulb": {
+      "type": "HTI 700W",
+      "colorTemperature": 7500,
+      "lumens": 59000
+    },
+    "lens": {
+      "degrees": [
+        8,
+        22
+      ]
+    },
+    "panMax": 530,
+    "tiltMax": 280
+  },
+  "source": "qlcplus"
+}

@@ -1,0 +1,60 @@
+{
+  "name": "MaxSpot 500",
+  "brand": "Starway",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "14 CH - Advanced",
+      "channels": 14,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Speed Pan/Tilt",
+        "Colour",
+        "Gobo",
+        "Rotating Gobo",
+        "Gobos Rotation",
+        "Prism",
+        "Focus",
+        "Dimmer",
+        "Shutter",
+        "Control"
+      ]
+    },
+    {
+      "name": "11 CH -BASIC",
+      "channels": 11,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Colour",
+        "Gobo",
+        "Rotating Gobo",
+        "Gobos Rotation",
+        "Prism",
+        "Focus",
+        "Dimmer",
+        "Shutter",
+        "Control"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      290,
+      485,
+      295
+    ],
+    "weight": 14,
+    "power": 150,
+    "dmxConnector": "3-pin and 5-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "panMax": 540,
+    "tiltMax": 270
+  },
+  "source": "qlcplus"
+}

@@ -1,0 +1,48 @@
+{
+  "name": "WashX.432 sw",
+  "brand": "Litecraft",
+  "category": "Dimmer",
+  "modes": [
+    {
+      "name": "MC+DIM",
+      "channels": 2,
+      "channelNames": [
+        "Color Temperature",
+        "Intensity"
+      ]
+    },
+    {
+      "name": "CW+WW",
+      "channels": 2,
+      "channelNames": [
+        "Cold White",
+        "Warm White"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      370,
+      227,
+      113
+    ],
+    "weight": 3.5,
+    "power": 120,
+    "dmxConnector": "5-pin",
+    "powerConnectors": [
+      "powerCON TRUE1 in/out"
+    ],
+    "bulb": {
+      "type": "432x Multichip LEDs"
+    }
+  },
+  "links": {
+    "manual": [
+      "https://lmp.de/media/pdf/40/96/0b/A184886_washx-432-sw_manual_de_en.pdf"
+    ],
+    "productPage": [
+      "https://www.thomann.de/de/litecraft_washx.432_sw.htm"
+    ]
+  },
+  "source": "ofl"
+}

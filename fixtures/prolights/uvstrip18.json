@@ -1,0 +1,36 @@
+{
+  "name": "UVStrip18",
+  "brand": "Prolights",
+  "category": "Strobe",
+  "modes": [
+    {
+      "name": "3 Ch",
+      "channels": 3,
+      "channelNames": [
+        "Strobe",
+        "Dimmer",
+        "Sound"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      1065,
+      128,
+      65
+    ],
+    "weight": 2.35,
+    "power": 53,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        126,
+        126
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

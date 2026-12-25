@@ -1,0 +1,101 @@
+{
+  "name": "MAC 2000 Performance II",
+  "brand": "Martin",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "31 Channel - 16 Bit",
+      "channels": 31,
+      "channelNames": [
+        "Shutter, Strobe, Reset, Lamp On/Off",
+        "Dimmer",
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "CTC",
+        "Gobo Wheel, Gobo & Function",
+        "Gobo Wheel, Rotation Coarse",
+        "Gobo Wheel, Fine Position",
+        "Gobo Animation wheel position",
+        "Gobo Animation Wheel, Position/Velocity",
+        "Effect Wheel Selection",
+        "Iris",
+        "Framing MACRO functions",
+        "Focus",
+        "Zoom",
+        "Framing shutter 1",
+        "Framing shutter 1 Angle",
+        "Framing shutter 2",
+        "Framing shutter 2 Angle",
+        "Framing shutter 3",
+        "Framing shutter 3 Angle",
+        "Framing shutter 4",
+        "Framing shutter 4 Angle",
+        "Rotate framing shutters",
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Pan/Tilt Speed",
+        "Dimmer Speed and Gobo Speed"
+      ]
+    },
+    {
+      "name": "28 Channel - 8 Bit",
+      "channels": 28,
+      "channelNames": [
+        "Shutter, Strobe, Reset, Lamp On/Off",
+        "Dimmer",
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "CTC",
+        "Gobo Wheel, Gobo & Function",
+        "Gobo Wheel, Rotation Coarse",
+        "Gobo Animation wheel position",
+        "Gobo Animation Wheel, Position/Velocity",
+        "Effect Wheel Selection",
+        "Iris",
+        "Framing MACRO functions",
+        "Focus",
+        "Zoom",
+        "Framing shutter 1",
+        "Framing shutter 1 Angle",
+        "Framing shutter 2",
+        "Framing shutter 2 Angle",
+        "Framing shutter 3",
+        "Framing shutter 3 Angle",
+        "Framing shutter 4",
+        "Framing shutter 4 Angle",
+        "Rotate framing shutters",
+        "Tilt",
+        "Pan",
+        "Pan/Tilt Speed",
+        "Dimmer Speed and Gobo Speed"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      408,
+      490,
+      743
+    ],
+    "weight": 39.5,
+    "power": 1480,
+    "dmxConnector": "5-pin",
+    "bulb": {
+      "type": "HMI 1200W",
+      "lumens": 23000
+    },
+    "lens": {
+      "degrees": [
+        12,
+        29
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 267
+  },
+  "source": "qlcplus"
+}

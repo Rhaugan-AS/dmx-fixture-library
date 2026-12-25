@@ -1,0 +1,46 @@
+{
+  "name": "Kolorado 4000",
+  "brand": "Griven",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "2ch",
+      "channels": 2,
+      "channelNames": [
+        "Lamp On/Off",
+        "Dimmer"
+      ]
+    },
+    {
+      "name": "5ch",
+      "channels": 5,
+      "channelNames": [
+        "Lamp On/Off",
+        "Dimmer",
+        "Yellow",
+        "Cyan",
+        "Magenta"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      620,
+      821,
+      623
+    ],
+    "weight": 53,
+    "power": 4000,
+    "bulb": {
+      "type": "HMI 4000W SE G38",
+      "colorTemperature": 6000,
+      "lumens": 380000
+    }
+  },
+  "links": {
+    "manual": [
+      "https://web.archive.org/web/20240226032407/http://www.carlosmendoza.com.mx/Descargas/Griven_Kolorado_4000_manual.pdf"
+    ]
+  },
+  "source": "ofl"
+}

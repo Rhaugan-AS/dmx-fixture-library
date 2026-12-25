@@ -1,0 +1,106 @@
+{
+  "name": "Shark The Meg Hybrid One",
+  "brand": "Showtec",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "8ch",
+      "channels": 8,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Pan/Tilt Speed",
+        "Dimmer",
+        "Shutter / Strobe",
+        "Focus",
+        "Zoom",
+        "Channel Functions"
+      ]
+    },
+    {
+      "name": "16ch",
+      "channels": 16,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt Speed",
+        "Dimmer",
+        "Shutter / Strobe",
+        "Color Wheel",
+        "Gobo Wheel 1",
+        "Gobo Rotation",
+        "Gobo Wheel 2",
+        "Focus",
+        "Zoom",
+        "Prism",
+        "Frost",
+        "Channel Functions"
+      ]
+    },
+    {
+      "name": "18ch",
+      "channels": 18,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt Speed",
+        "Dimmer",
+        "Shutter / Strobe",
+        "Color Wheel",
+        "Gobo Wheel 1",
+        "Gobo Rotation",
+        "Gobo Wheel 2",
+        "Focus",
+        "Zoom",
+        "Prism",
+        "Frost",
+        "Channel Functions",
+        "Color Time",
+        "Gobo Time"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      283,
+      165,
+      435
+    ],
+    "weight": 9.85,
+    "power": 200,
+    "dmxConnector": "3-pin",
+    "powerConnectors": [
+      "powerCON in/out"
+    ],
+    "bulb": {
+      "type": "LED",
+      "lumens": 3075
+    },
+    "lens": {
+      "name": "Motorised Lens",
+      "degrees": [
+        3.8,
+        15.8
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://www.showtec-lights.com/en/mwdownloads/download/link/id/17451689"
+    ],
+    "productPage": [
+      "https://www.showtec-lights.com/en/45041-shark-the-meg-hybrid-one.html"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=mKnNAuy2t4c"
+    ]
+  },
+  "images": [
+    "https://www.showtec-lights.com/media/catalog/product/cache/cf45802cd465083d13f645e2a66e0ee8/4/5/45041_38.png"
+  ],
+  "source": "ofl"
+}

@@ -1,0 +1,52 @@
+{
+  "name": "EZLink Par Q6 BT",
+  "brand": "Chauvet DJ",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "8 Channel",
+      "channels": 8,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "Strobe",
+        "Auto Programs",
+        "Speed",
+        "Dimmer"
+      ]
+    },
+    {
+      "name": "4 Channel",
+      "channels": 4,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Amber"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      206,
+      244,
+      86
+    ],
+    "weight": 1.9,
+    "power": 40,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "lumens": 1587
+    },
+    "lens": {
+      "degrees": [
+        19,
+        19
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

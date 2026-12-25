@@ -1,0 +1,57 @@
+{
+  "name": "Best Strip 60",
+  "brand": "Rockville",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "6 Channel",
+      "channels": 6,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber",
+        "UV"
+      ]
+    },
+    {
+      "name": "10 Channel",
+      "channels": 10,
+      "channelNames": [
+        "Master Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber",
+        "UV",
+        "Strobe Mode (Slow to Fast)",
+        "Color Select/Fade - Sound Active Strobe/",
+        "Speed"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      2273,
+      304,
+      574
+    ],
+    "weight": 4.25,
+    "power": 45,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 6500,
+      "lumens": 1
+    },
+    "lens": {
+      "degrees": [
+        30,
+        30
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

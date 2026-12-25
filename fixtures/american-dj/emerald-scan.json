@@ -1,0 +1,33 @@
+{
+  "name": "Emerald Scan",
+  "brand": "American DJ",
+  "category": "Scanner",
+  "modes": [
+    {
+      "name": "4 Channel",
+      "channels": 4,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Pattern",
+        "Lazer Glitter"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      203,
+      407,
+      140
+    ],
+    "weight": 3,
+    "power": 240,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "Green Lazer Diode"
+    },
+    "panMax": 150,
+    "tiltMax": 90
+  },
+  "source": "qlcplus"
+}

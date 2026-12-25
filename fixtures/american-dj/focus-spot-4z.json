@@ -1,0 +1,103 @@
+{
+  "name": "Focus Spot 4Z",
+  "brand": "American DJ",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "16 Channel",
+      "channels": 16,
+      "channelNames": [
+        "Pan Movement",
+        "Tilt Movement",
+        "Color Wheel",
+        "Gobo Wheel",
+        "Gobo Rotation",
+        "Shutter & Strobing",
+        "Master Dimmer",
+        "Prism 1",
+        "Prism 1 Indexing & Rotation",
+        "Prism 2",
+        "Prism 2 Indexing & Rotation",
+        "Focus",
+        "Zoom",
+        "Dim curves",
+        "Pan/Tilt Speed",
+        "Function, reset, internal programs"
+      ]
+    },
+    {
+      "name": "18 Channel",
+      "channels": 18,
+      "channelNames": [
+        "Pan Movement",
+        "Pan Fine 16-bit",
+        "Tilt Movement",
+        "Tilt Fine 16-bit",
+        "Color Wheel",
+        "Gobo Wheel",
+        "Gobo Rotation",
+        "Shutter & Strobing",
+        "Master Dimmer",
+        "Prism 1",
+        "Prism 1 Indexing & Rotation",
+        "Prism 2",
+        "Prism 2 Indexing & Rotation",
+        "Focus",
+        "Zoom",
+        "Dim curves",
+        "Pan/Tilt Speed",
+        "Function, reset, internal programs"
+      ]
+    },
+    {
+      "name": "22 Channel",
+      "channels": 22,
+      "channelNames": [
+        "Pan Movement",
+        "Pan Fine 16-bit",
+        "Tilt Movement",
+        "Tilt Fine 16-bit",
+        "Color Wheel",
+        "Gobo Wheel",
+        "Gobo Rotation",
+        "Shutter & Strobing",
+        "Master Dimmer",
+        "Dimmer Fine 16-bit",
+        "Prism 1",
+        "Prism 1 Indexing & Rotation",
+        "Prism 1 Indexing Fine 16-bit",
+        "Prism 2",
+        "Prism 2 Indexing & Rotation",
+        "Prism 2 Indexing Fine 16-bit",
+        "Focus",
+        "Zoom",
+        "Zoom Fine 16-bit",
+        "Dim curves",
+        "Pan/Tilt Speed",
+        "Function, reset, internal programs"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      279,
+      457,
+      182
+    ],
+    "weight": 10,
+    "power": 240,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        11,
+        22
+      ]
+    },
+    "panMax": 630,
+    "tiltMax": 270
+  },
+  "source": "qlcplus"
+}

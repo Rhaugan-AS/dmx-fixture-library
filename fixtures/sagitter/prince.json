@@ -1,0 +1,79 @@
+{
+  "name": "Prince",
+  "brand": "Sagitter",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "16 Channel",
+      "channels": 16,
+      "channelNames": [
+        "Color wheel",
+        "Shutter",
+        "Dimmer",
+        "Gobo wheel",
+        "Prism insertion",
+        "Prism rotation",
+        "Reserved 1",
+        "Reserved 2",
+        "Focus",
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan / Tilt Speed",
+        "Color / Gobo Speed",
+        "Fixture Control"
+      ]
+    },
+    {
+      "name": "20 Channel",
+      "channels": 20,
+      "channelNames": [
+        "Color wheel",
+        "Shutter",
+        "Dimmer",
+        "Gobo wheel",
+        "Prism insertion",
+        "Prism rotation",
+        "Reserved 1",
+        "Reserved 2",
+        "Focus",
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Dimmer fine",
+        "Reserved 3",
+        "Pan / Tilt Speed",
+        "Pan / Tilt macro selection",
+        "Color / Gobo Speed",
+        "Fixture Control",
+        "Pan / Tilt macro speed"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      425,
+      332,
+      443
+    ],
+    "weight": 11.8,
+    "power": 230,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "Osram Sirius HRI 132W",
+      "colorTemperature": 9200,
+      "lumens": 5150
+    },
+    "lens": {
+      "degrees": [
+        2.7,
+        2.7
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 280
+  },
+  "source": "qlcplus"
+}

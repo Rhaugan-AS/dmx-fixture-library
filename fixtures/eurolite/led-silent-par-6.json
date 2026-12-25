@@ -1,0 +1,56 @@
+{
+  "name": "LED Silent PAR 6",
+  "brand": "Eurolite",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "6 Channel",
+      "channels": 6,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Warm white",
+        "Dimmer",
+        "Strobe (simple)"
+      ]
+    },
+    {
+      "name": "11 Channel",
+      "channels": 11,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Warm white",
+        "Dimmer",
+        "Strobe (full)",
+        "Color mixing presets",
+        "Color presets",
+        "Color change / sound control",
+        "Speed internal programs",
+        "Dimmer speed (step response)"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      177,
+      211,
+      143
+    ],
+    "weight": 2.1,
+    "power": 45,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        16,
+        16
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

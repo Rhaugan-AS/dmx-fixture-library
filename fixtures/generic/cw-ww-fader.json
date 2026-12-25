@@ -1,0 +1,68 @@
+{
+  "name": "CW/WW Fader",
+  "brand": "Generic",
+  "category": "Dimmer",
+  "modes": [
+    {
+      "name": "8bit-wc",
+      "channels": 2,
+      "channelNames": [
+        "Warm White",
+        "Cold White"
+      ]
+    },
+    {
+      "name": "8bit-cw",
+      "channels": 2,
+      "channelNames": [
+        "Cold White",
+        "Warm White"
+      ]
+    },
+    {
+      "name": "16bit-wc",
+      "channels": 4,
+      "channelNames": [
+        "Warm White",
+        "Warm White fine",
+        "Cold White",
+        "Cold White fine"
+      ]
+    },
+    {
+      "name": "16bit-cw",
+      "channels": 4,
+      "channelNames": [
+        "Cold White",
+        "Cold White fine",
+        "Warm White",
+        "Warm White fine"
+      ]
+    },
+    {
+      "name": "24bit-wc",
+      "channels": 6,
+      "channelNames": [
+        "Warm White",
+        "Warm White fine",
+        "Warm White fine^2",
+        "Cold White",
+        "Cold White fine",
+        "Cold White fine^2"
+      ]
+    },
+    {
+      "name": "24bit-cw",
+      "channels": 6,
+      "channelNames": [
+        "Cold White",
+        "Cold White fine",
+        "Cold White fine^2",
+        "Warm White",
+        "Warm White fine",
+        "Warm White fine^2"
+      ]
+    }
+  ],
+  "source": "ofl"
+}

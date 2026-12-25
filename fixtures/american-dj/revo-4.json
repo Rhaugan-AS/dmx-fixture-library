@@ -1,0 +1,37 @@
+{
+  "name": "Revo 4",
+  "brand": "American DJ",
+  "category": "Flower",
+  "modes": [
+    {
+      "name": "4-CH",
+      "channels": 4,
+      "channelNames": [
+        "Function",
+        "Pattern (Chase)",
+        "Colour (Chase Speed)",
+        "Strobe"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      306,
+      334,
+      312
+    ],
+    "weight": 4,
+    "power": 29,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        50,
+        50
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

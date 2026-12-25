@@ -1,0 +1,42 @@
+{
+  "name": "MOV-LED/60W",
+  "brand": "Dune Lighting",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "12 channels",
+      "channels": 12,
+      "channelNames": [
+        "Obturator",
+        "Dimmer",
+        "Colour",
+        "Gobos",
+        "Gobos rotation",
+        "Focal",
+        "Prism",
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan & Tilt speed"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      325,
+      401,
+      250
+    ],
+    "weight": 8.5,
+    "power": 150,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "lumens": 18000
+    },
+    "panMax": 540,
+    "tiltMax": 270
+  },
+  "source": "qlcplus"
+}

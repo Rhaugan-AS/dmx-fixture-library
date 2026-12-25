@@ -1,0 +1,79 @@
+{
+  "name": "LED SLS-12 BCL",
+  "brand": "Eurolite",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "2ch",
+      "channels": 2,
+      "channelNames": [
+        "White",
+        "Amber"
+      ]
+    },
+    {
+      "name": "3ch",
+      "channels": 3,
+      "channelNames": [
+        "White",
+        "Amber",
+        "Dimmer"
+      ]
+    },
+    {
+      "name": "4ch",
+      "channels": 4,
+      "channelNames": [
+        "White",
+        "Amber",
+        "Dimmer",
+        "Sound / Strobe"
+      ]
+    },
+    {
+      "name": "5ch",
+      "channels": 5,
+      "channelNames": [
+        "White",
+        "Amber",
+        "Dimmer",
+        "Strobe / Speed / Sensitivity",
+        "Effect"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      270,
+      310,
+      110
+    ],
+    "weight": 3.5,
+    "power": 60,
+    "dmxConnector": "3-pin",
+    "powerConnectors": [
+      "IEC C13 out"
+    ],
+    "bulb": {
+      "type": "12× 5W BCL LED (White+Amber)"
+    },
+    "lens": {
+      "degrees": [
+        23,
+        23
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://www.steinigke.de/download/51915395-Manual-80943-1.300-eurolite-led-sls-12-bcl-12x5w-floor-de_en.pdf"
+    ],
+    "productPage": [
+      "https://www.steinigke.de/en/mpn51915395-eurolite-led-sls-12-bcl-12x5w-floor.html"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=cwewR_yjDso"
+    ]
+  },
+  "source": "ofl"
+}

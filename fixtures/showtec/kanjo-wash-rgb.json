@@ -1,0 +1,72 @@
+{
+  "name": "Kanjo Wash RGB",
+  "brand": "Showtec",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "8ch",
+      "channels": 8,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Dimmer",
+        "Strobe",
+        "Red",
+        "Green",
+        "Blue",
+        "Pan/Tilt Speed"
+      ]
+    },
+    {
+      "name": "14ch",
+      "channels": 14,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt Speed",
+        "Dimmer",
+        "Strobe",
+        "Red",
+        "Green",
+        "Blue",
+        "Color Presets",
+        "Color Speed",
+        "Programs",
+        "Factory reset"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      169,
+      270,
+      156
+    ],
+    "weight": 2.52,
+    "power": 43,
+    "dmxConnector": "3-pin",
+    "powerConnectors": [
+      "IEC C13 in"
+    ],
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        25,
+        25
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://www.highlite.com/media/attachments/MANUAL/45000_MANUAL_GB_V1.pdf"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=rjNdcv8ciAI"
+    ]
+  },
+  "source": "ofl"
+}

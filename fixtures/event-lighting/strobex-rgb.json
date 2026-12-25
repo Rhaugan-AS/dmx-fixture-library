@@ -1,0 +1,135 @@
+{
+  "name": "StrobeX RGB",
+  "brand": "Event Lighting",
+  "category": "Strobe",
+  "modes": [
+    {
+      "name": "3 Channel",
+      "channels": 3,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue"
+      ]
+    },
+    {
+      "name": "6 Channel",
+      "channels": 6,
+      "channelNames": [
+        "Master Dimmer",
+        "Strobe On Duration",
+        "Strobe Rate",
+        "Random Strobe",
+        "Special Effect",
+        "Speed of Special Effect"
+      ]
+    },
+    {
+      "name": "9 Channel",
+      "channels": 9,
+      "channelNames": [
+        "Master Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "Strobe On Duration",
+        "Strobe Rate",
+        "Random Strobe",
+        "Special Effect",
+        "Speed of Special Effect"
+      ]
+    },
+    {
+      "name": "10 Channel",
+      "channels": 10,
+      "channelNames": [
+        "Master Dimmer",
+        "Red",
+        "Strobe Rate for Red",
+        "Green",
+        "Strobe Rate for Green",
+        "Blue",
+        "Strobe Rate for Blue",
+        "Color Macro",
+        "Special Effect",
+        "Speed of Special Effect"
+      ]
+    },
+    {
+      "name": "18 Channel",
+      "channels": 18,
+      "channelNames": [
+        "Master Dimmer",
+        "Block 1 Red",
+        "Block 1 Green",
+        "Block 1 Blue",
+        "Block 2 Red",
+        "Block 2 Green",
+        "Block 2 Blue",
+        "Block 3 Red",
+        "Block 3 Green",
+        "Block 3 Blue",
+        "Block 4 Red",
+        "Block 4 Green",
+        "Block 4 Blue",
+        "Strobe On Duration",
+        "Strobe Rate",
+        "Random Strobe",
+        "Special Effect",
+        "Speed of Special Effect"
+      ]
+    },
+    {
+      "name": "25 Channel",
+      "channels": 25,
+      "channelNames": [
+        "Master Dimmer",
+        "Block 1 Red",
+        "Strobe Rate for Red 1",
+        "Block 1 Green",
+        "Strobe Rate for Green 1",
+        "Block 1 Blue",
+        "Strobe Rate for Blue 1",
+        "Block 2 Red",
+        "Strobe Rate for Red 2",
+        "Block 2 Green",
+        "Strobe Rate for Green 2",
+        "Block 2 Blue",
+        "Strobe Rate for Blue 2",
+        "Block 3 Red",
+        "Strobe Rate for Red 3",
+        "Block 3 Green",
+        "Strobe Rate for Green 3",
+        "Block 3 Blue",
+        "Strobe Rate for Blue 3",
+        "Block 4 Red",
+        "Strobe Rate for Red 4",
+        "Block 4 Green",
+        "Strobe Rate for Green 4",
+        "Block 4 Blue",
+        "Strobe Rate for Blue 4"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      500,
+      270,
+      135
+    ],
+    "weight": 6.5,
+    "power": 480,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "lumens": 18380
+    },
+    "lens": {
+      "degrees": [
+        120,
+        120
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

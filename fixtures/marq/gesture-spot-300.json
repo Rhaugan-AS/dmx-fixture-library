@@ -1,0 +1,62 @@
+{
+  "name": "Gesture Spot 300",
+  "brand": "MARQ",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "13 Channel",
+      "channels": 13,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Pan/Tilt Speed",
+        "Dimmer",
+        "Shutter",
+        "Colour",
+        "Gobo",
+        "Gobo Rotation",
+        "Prism",
+        "Macro Effects",
+        "Control"
+      ]
+    },
+    {
+      "name": "7 Channel",
+      "channels": 7,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Shutter",
+        "Colour",
+        "Gobo",
+        "Gobo Rotation",
+        "Prism"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      240,
+      320,
+      220
+    ],
+    "weight": 5.6,
+    "power": 84,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "lumens": 41700
+    },
+    "lens": {
+      "degrees": [
+        18,
+        18
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 270
+  },
+  "source": "qlcplus"
+}

@@ -1,0 +1,63 @@
+{
+  "name": "Fury FY250W",
+  "brand": "Prolights",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Advanced",
+      "channels": 15,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Pan Fine",
+        "Tilt Fine",
+        "Speed",
+        "Shutter",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Led Color Saturation (Dark > Light)",
+        "Color Macro",
+        "Led Speed",
+        "Channel Function",
+        "Effect"
+      ]
+    },
+    {
+      "name": "Basic",
+      "channels": 6,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Shutter",
+        "White",
+        "Led Color Saturation (Dark > Light)",
+        "Color Macro"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      208,
+      225,
+      213
+    ],
+    "weight": 3.2,
+    "power": 67,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "lumens": 42000
+    },
+    "lens": {
+      "degrees": [
+        25,
+        25
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 270
+  },
+  "source": "qlcplus"
+}

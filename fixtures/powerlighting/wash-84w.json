@@ -1,0 +1,81 @@
+{
+  "name": "Wash 84W",
+  "brand": "Power Lighting",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "9ch",
+      "channels": 9,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Dimmer / Strobe",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Movement Speed",
+        "Reset"
+      ]
+    },
+    {
+      "name": "13ch",
+      "channels": 13,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Movement Speed",
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "RGBW Presets",
+        "Strobe",
+        "Music control"
+      ]
+    },
+    {
+      "name": "14ch",
+      "channels": 14,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Movement Speed",
+        "Dimmer / Strobe",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "RGBW Presets / Chase",
+        "Chase Speed",
+        "Sound Effects",
+        "Reset"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      177,
+      230,
+      177
+    ],
+    "weight": 2.7,
+    "power": 90,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    }
+  },
+  "links": {
+    "other": [
+      "https://github.com/OpenLightingProject/open-fixture-library/pull/461",
+      "https://github.com/OpenLightingProject/open-fixture-library/issues/792"
+    ]
+  },
+  "source": "ofl"
+}

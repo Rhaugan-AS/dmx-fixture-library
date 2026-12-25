@@ -1,0 +1,97 @@
+{
+  "name": "Q-Spot 40 RGBW",
+  "brand": "cameo",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "2ch",
+      "channels": 2,
+      "channelNames": [
+        "Dimmer",
+        "Color Macros"
+      ]
+    },
+    {
+      "name": "3ch 1",
+      "channels": 3,
+      "channelNames": [
+        "Dimmer",
+        "Strobe",
+        "Color Macros"
+      ]
+    },
+    {
+      "name": "3ch 2",
+      "channels": 3,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue"
+      ]
+    },
+    {
+      "name": "4ch",
+      "channels": 4,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White"
+      ]
+    },
+    {
+      "name": "9ch",
+      "channels": 9,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer fine",
+        "Strobe functions",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Color Macros",
+        "Color Temperature"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      151,
+      130,
+      168
+    ],
+    "weight": 2.75,
+    "power": 55,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "lumens": 780
+    },
+    "lens": {
+      "name": "Manual",
+      "degrees": [
+        4.5,
+        25
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://www.cameolight.com/en/downloads/file/id/694585978"
+    ],
+    "productPage": [
+      "https://www.cameolight.com/en/solutions/dj-musicians/static-lighting/spotlights/16459/q-spot-40-rgbw"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=RzElVR8wCVA"
+    ],
+    "other": [
+      "https://www.cameolight.com/en/downloads/file/id/940935430"
+    ]
+  },
+  "images": [
+    "https://cdn.adamhall.com/media/article/productbrand_cameo/CLQS40RGBW/CLQS40RGBW_1.jpg"
+  ],
+  "source": "ofl"
+}

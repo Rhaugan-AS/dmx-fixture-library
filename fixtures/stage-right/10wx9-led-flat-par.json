@@ -1,0 +1,35 @@
+{
+  "name": "10Wx9 LED Flat PAR",
+  "brand": "Stage Right",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "Default",
+      "channels": 8,
+      "channelNames": [
+        "Dimmer",
+        "Red Dimmer",
+        "Green Dimmer",
+        "Blue Dimmer",
+        "White Dimmer",
+        "Strobe",
+        "Macro",
+        "Macro Speed"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      250,
+      250,
+      100
+    ],
+    "weight": 1.2,
+    "power": 90,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    }
+  },
+  "source": "qlcplus"
+}

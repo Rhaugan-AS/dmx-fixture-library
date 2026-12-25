@@ -1,0 +1,57 @@
+{
+  "name": "PAR LED 7x9W",
+  "brand": "Fractal Lights",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "7ch",
+      "channels": 7,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "Strobe",
+        "Mode",
+        "Color Presets / Effect Speed / Sound Col"
+      ]
+    },
+    {
+      "name": "RGB",
+      "channels": 3,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      180,
+      180,
+      110
+    ],
+    "weight": 2,
+    "power": 80,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "7×9W RGB LEDs"
+    },
+    "lens": {
+      "degrees": [
+        25,
+        25
+      ]
+    }
+  },
+  "links": {
+    "productPage": [
+      "https://fractallights.com/en/par-led-7-x-9w/"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=2CFWcla3nOc"
+    ]
+  },
+  "source": "ofl"
+}

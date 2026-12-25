@@ -1,0 +1,59 @@
+{
+  "name": "Fusion Spot Max MKIII",
+  "brand": "Equinox",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "8 Channel",
+      "channels": 8,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Colour",
+        "Gobo",
+        "Shutter",
+        "Pan / Tilt Speed",
+        "Function",
+        "Dimmer"
+      ]
+    },
+    {
+      "name": "10 Channel",
+      "channels": 10,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Colour",
+        "Gobo",
+        "Shutter",
+        "Pan / Tilt Speed",
+        "Function",
+        "Dimmer"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      159,
+      265,
+      147
+    ],
+    "weight": 2.6,
+    "power": 60,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "30 W LED"
+    },
+    "lens": {
+      "degrees": [
+        12,
+        12
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 190
+  },
+  "source": "qlcplus"
+}

@@ -1,0 +1,59 @@
+{
+  "name": "SCX-700",
+  "brand": "Martin",
+  "category": "Scanner",
+  "modes": [
+    {
+      "name": "Normal",
+      "channels": 6,
+      "channelNames": [
+        "Shutter, strobe",
+        "Colour",
+        "Gobo",
+        "Gobo rotation",
+        "Pan",
+        "Tilt"
+      ]
+    },
+    {
+      "name": "Extended",
+      "channels": 10,
+      "channelNames": [
+        "Shutter, strobe",
+        "Colour",
+        "Gobo",
+        "Gobo rotation",
+        "Pan",
+        "Tilt",
+        "Macro 1",
+        "Macro 2",
+        "Movement speed",
+        "Effects speed"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      172,
+      203,
+      525
+    ],
+    "weight": 13,
+    "power": 214,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "HTI 150W",
+      "colorTemperature": 5000,
+      "lumens": 9500
+    },
+    "lens": {
+      "degrees": [
+        18,
+        18
+      ]
+    },
+    "panMax": 198,
+    "tiltMax": 72
+  },
+  "source": "qlcplus"
+}

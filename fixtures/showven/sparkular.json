@@ -1,0 +1,40 @@
+{
+  "name": "Sparkular (BT01)",
+  "brand": "Showven",
+  "category": "Effect",
+  "modes": [
+    {
+      "name": "Default",
+      "channels": 2,
+      "channelNames": [
+        "Fountain",
+        "Control"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      200,
+      215,
+      285
+    ],
+    "weight": 8.5,
+    "power": 365,
+    "dmxConnector": "3-pin"
+  },
+  "links": {
+    "manual": [
+      "https://www.vlammen.com/sparkular/Sparkular%20Manual.pdf"
+    ],
+    "productPage": [
+      "https://www.sparkular-fx.com/index.php/en/unkategorisiert/sparkular/sparkular-2"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=U1PnWVvIn2w"
+    ]
+  },
+  "images": [
+    "https://www.sparkular-fx.com/images/BT01/Sparkular_4.png"
+  ],
+  "source": "ofl"
+}

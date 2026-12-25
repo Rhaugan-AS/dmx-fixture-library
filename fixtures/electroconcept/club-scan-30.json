@@ -1,0 +1,61 @@
+{
+  "name": "Club Scan 30",
+  "brand": "Electroconcept",
+  "category": "Scanner",
+  "modes": [
+    {
+      "name": "9 Channel",
+      "channels": 9,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Color",
+        "Gobo",
+        "Shutter",
+        "Dimmer",
+        "Pan/Tilt speed",
+        "Show modes",
+        "Reset"
+      ]
+    },
+    {
+      "name": "11 Channel",
+      "channels": 11,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Color",
+        "Gobo",
+        "Shutter",
+        "Dimmer",
+        "Pan/Tilt speed",
+        "Show modes",
+        "Reset"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      165,
+      330,
+      130
+    ],
+    "weight": 2.55,
+    "power": 50,
+    "dmxConnector": "5-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        13.6,
+        13.6
+      ]
+    },
+    "panMax": 165,
+    "tiltMax": 70
+  },
+  "source": "qlcplus"
+}

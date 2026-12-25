@@ -1,0 +1,41 @@
+{
+  "name": "LS-005LED",
+  "brand": "Ibiza light",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "4ch",
+      "channels": 4,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      460,
+      160,
+      140
+    ],
+    "power": 30,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    }
+  },
+  "links": {
+    "productPage": [
+      "https://www.bsacoustic.com/stroboscope/ls-005led/"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=Ojwpf-J7rvQ"
+    ]
+  },
+  "images": [
+    "https://www.bsacoustic.com/sub/bsacoustic.sk/shop/product/ls-005led-544.jpg"
+  ],
+  "source": "ofl"
+}

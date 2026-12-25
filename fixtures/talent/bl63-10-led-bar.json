@@ -1,0 +1,60 @@
+{
+  "name": "BL63 10\" LED Bar",
+  "brand": "Talent",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "3 Channel",
+      "channels": 3,
+      "channelNames": [
+        "Red Dimmer",
+        "Green Dimmer",
+        "Blue Dimmer"
+      ]
+    },
+    {
+      "name": "5 Channel",
+      "channels": 5,
+      "channelNames": [
+        "Red Dimmer",
+        "Green Dimmer",
+        "Blue Dimmer",
+        "Master Dimmer",
+        "Strobe"
+      ]
+    },
+    {
+      "name": "7 Channel",
+      "channels": 7,
+      "channelNames": [
+        "Red Dimmer",
+        "Green Dimmer",
+        "Blue Dimmer",
+        "Master Dimmer",
+        "Strobe/Sound Active Speed/Running Speed",
+        "Static Color",
+        "Function"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      326,
+      120,
+      150
+    ],
+    "weight": 2.25,
+    "power": 12,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        20,
+        40
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

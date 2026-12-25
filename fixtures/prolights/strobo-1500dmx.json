@@ -1,0 +1,26 @@
+{
+  "name": "Strobo 1500DMX",
+  "brand": "Prolights",
+  "category": "Strobe",
+  "modes": [
+    {
+      "name": "Default",
+      "channels": 2,
+      "channelNames": [
+        "Strobe Speed",
+        "Dimmer"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      452,
+      116,
+      1475
+    ],
+    "weight": 3.2,
+    "power": 1500,
+    "dmxConnector": "3-pin"
+  },
+  "source": "qlcplus"
+}

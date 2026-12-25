@@ -1,0 +1,40 @@
+{
+  "name": "LEDrain64",
+  "brand": "Chauvet DJ",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "Default",
+      "channels": 7,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Macro Colors (By LED Levels)",
+        "Strobe or Speed",
+        "Preset Programs",
+        "Dimmer"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      254,
+      279,
+      216
+    ],
+    "weight": 1.8,
+    "power": 18,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        16,
+        16
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

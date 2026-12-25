@@ -1,0 +1,64 @@
+{
+  "name": "MH-110 Wash",
+  "brand": "Stairville",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Standard",
+      "channels": 14,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Pan / Tilt Speed",
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "CTO",
+        "Colour Macro",
+        "Strobe effect",
+        "Special functions"
+      ]
+    },
+    {
+      "name": "9 Channels",
+      "channels": 9,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Pan / Tilt Speed",
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Strobe effect"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      260,
+      310,
+      148
+    ],
+    "weight": 4.5,
+    "power": 100,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        15,
+        15
+      ]
+    },
+    "panMax": 630,
+    "tiltMax": 220
+  },
+  "source": "qlcplus"
+}

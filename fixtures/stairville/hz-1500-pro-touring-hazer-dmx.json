@@ -1,0 +1,26 @@
+{
+  "name": "HZ-1500 Pro Touring Hazer DMX",
+  "brand": "Stairville",
+  "category": "Hazer",
+  "modes": [
+    {
+      "name": "2 Channel",
+      "channels": 2,
+      "channelNames": [
+        "Haze Amount",
+        "Fan Speed"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      490,
+      345,
+      170
+    ],
+    "weight": 16.45,
+    "power": 1420,
+    "dmxConnector": "3-pin and 5-pin"
+  },
+  "source": "qlcplus"
+}

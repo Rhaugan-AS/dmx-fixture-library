@@ -1,0 +1,63 @@
+{
+  "name": "Intimidator Spot 400 IRC",
+  "brand": "Chauvet DJ",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Advanced",
+      "channels": 14,
+      "channelNames": [
+        "Pan",
+        "Fine Pan",
+        "Tilt",
+        "Fine Tilt",
+        "Speed",
+        "Color",
+        "Gobo",
+        "Gobo Rotation",
+        "Prism",
+        "Focus",
+        "Dimmer",
+        "Shutter",
+        "Control Functions",
+        "Auto programs"
+      ]
+    },
+    {
+      "name": "Basic",
+      "channels": 8,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Color",
+        "Gobo",
+        "Gobo Rotation",
+        "Prism",
+        "Focus",
+        "Shutter"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      340,
+      470,
+      248
+    ],
+    "weight": 14.4,
+    "power": 244,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED 140W"
+    },
+    "lens": {
+      "degrees": [
+        18,
+        18
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 270
+  },
+  "source": "qlcplus"
+}

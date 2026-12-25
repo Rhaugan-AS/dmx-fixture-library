@@ -1,0 +1,34 @@
+{
+  "name": "DJ-LEDScan100",
+  "brand": "Futurelight",
+  "category": "Scanner",
+  "modes": [
+    {
+      "name": "Mode 1",
+      "channels": 5,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Gobo",
+        "Gobo rotation",
+        "Strobe"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      190,
+      255,
+      380
+    ],
+    "weight": 4,
+    "power": 23,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "panMax": 160,
+    "tiltMax": 80
+  },
+  "source": "qlcplus"
+}

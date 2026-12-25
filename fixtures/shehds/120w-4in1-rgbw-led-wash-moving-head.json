@@ -1,0 +1,58 @@
+{
+  "name": "120W 4in1 RGBW LED Wash Moving Head",
+  "brand": "Shehds",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "23 Channel",
+      "channels": 23,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt speed",
+        "Master dimmer",
+        "Strobe",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Color Temp (CTO 7000K - 3000K)",
+        "Color Macro",
+        "Color Effect",
+        "Color Effect speed",
+        "Function",
+        "Auxiliary Light Dimmer",
+        "Auxiliary Light Strobe",
+        "Auxiliary Light Red",
+        "Auxiliary Light Green",
+        "Auxiliary Light Blue",
+        "RGB Effect",
+        "RGB Effect Speed"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      210,
+      260,
+      150
+    ],
+    "weight": 3.5,
+    "power": 200,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        25,
+        25
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 200
+  },
+  "source": "qlcplus"
+}

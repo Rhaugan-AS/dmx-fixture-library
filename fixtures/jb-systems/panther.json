@@ -1,0 +1,33 @@
+{
+  "name": "Panther",
+  "brand": "JB Systems",
+  "category": "Scanner",
+  "modes": [
+    {
+      "name": "Standard",
+      "channels": 4,
+      "channelNames": [
+        "Shutter",
+        "Reflector mirror",
+        "Pan",
+        "Tilt"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      470,
+      314,
+      245
+    ],
+    "weight": 10,
+    "power": 250,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "ELC 250W"
+    },
+    "panMax": 160,
+    "tiltMax": 50
+  },
+  "source": "qlcplus"
+}

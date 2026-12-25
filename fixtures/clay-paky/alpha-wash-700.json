@@ -1,0 +1,134 @@
+{
+  "name": "Alpha Wash 700",
+  "brand": "Clay Paky",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Standard - CMY",
+      "channels": 18,
+      "channelNames": [
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "CTO",
+        "Colour wheel",
+        "Stop/strobe",
+        "Dimmer",
+        "Dimmer fine",
+        "Beam shaper insertion",
+        "Beam shaper rotation",
+        "Zoom",
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Function",
+        "Reset",
+        "Lamp control"
+      ]
+    },
+    {
+      "name": "Vector - CMY",
+      "channels": 21,
+      "channelNames": [
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "CTO",
+        "Colour wheel",
+        "Stop/strobe",
+        "Dimmer",
+        "Dimmer fine",
+        "Beam shaper insertion",
+        "Beam shaper rotation",
+        "Zoom",
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Function",
+        "Reset",
+        "Lamp control",
+        "Pan - tilt time",
+        "Colour time",
+        "Beam time"
+      ]
+    },
+    {
+      "name": "Standard - RGB",
+      "channels": 18,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "CTO",
+        "Colour wheel",
+        "Stop/strobe",
+        "Dimmer",
+        "Dimmer fine",
+        "Beam shaper insertion",
+        "Beam shaper rotation",
+        "Zoom",
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Function",
+        "Reset",
+        "Lamp control"
+      ]
+    },
+    {
+      "name": "Vector - RGB",
+      "channels": 21,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "CTO",
+        "Colour wheel",
+        "Stop/strobe",
+        "Dimmer",
+        "Dimmer fine",
+        "Beam shaper insertion",
+        "Beam shaper rotation",
+        "Zoom",
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Function",
+        "Reset",
+        "Lamp control",
+        "Pan - tilt time",
+        "Colour time",
+        "Beam time"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      385,
+      575,
+      405
+    ],
+    "weight": 20.6,
+    "power": 1050,
+    "dmxConnector": "3-pin and 5-pin",
+    "bulb": {
+      "type": "MSR 700W",
+      "colorTemperature": 7200,
+      "lumens": 50000
+    },
+    "lens": {
+      "name": "Fresnel",
+      "degrees": [
+        9,
+        50
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 250
+  },
+  "source": "qlcplus"
+}

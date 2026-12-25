@@ -1,0 +1,59 @@
+{
+  "name": "Intimidator Spot 100 IRC",
+  "brand": "Chauvet DJ",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "11 Channel",
+      "channels": 11,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Fine Pan",
+        "Fine Tilt",
+        "Speed",
+        "Color Wheel",
+        "Shutter",
+        "Dimmer",
+        "Gobo Wheel",
+        "Control Function",
+        "Auto Programs"
+      ]
+    },
+    {
+      "name": "6 Channel",
+      "channels": 6,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Color Wheel",
+        "Shutter",
+        "Dimmer",
+        "Gobo Wheel"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      148,
+      295,
+      198
+    ],
+    "weight": 3,
+    "power": 51,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "lumens": 535
+    },
+    "lens": {
+      "degrees": [
+        13,
+        13
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 270
+  },
+  "source": "qlcplus"
+}

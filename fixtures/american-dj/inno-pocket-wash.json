@@ -1,0 +1,113 @@
+{
+  "name": "Inno Pocket Wash",
+  "brand": "American DJ",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "21 Channel Mode",
+      "channels": 21,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "White 1",
+        "Red 2",
+        "Green 2",
+        "Blue 2",
+        "White 2",
+        "Shutter/Stobe",
+        "Dimmer",
+        "Programs",
+        "Program speed",
+        "Pan/Tilt Macros",
+        "Pan/Tilt Macros speed",
+        "Pan/Tilt Movement speed",
+        "Special Functions",
+        "Dimmer curves"
+      ]
+    },
+    {
+      "name": "19 Channel Mode",
+      "channels": 19,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "White 1",
+        "Red 2",
+        "Green 2",
+        "Blue 2",
+        "White 2",
+        "Shutter/Stobe",
+        "Dimmer",
+        "Programs",
+        "Program speed",
+        "Pan/Tilt Macros",
+        "Pan/Tilt Macros speed",
+        "Pan/Tilt Movement speed",
+        "Special Functions",
+        "Dimmer curves"
+      ]
+    },
+    {
+      "name": "11 Channel Mode",
+      "channels": 11,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "White 1",
+        "Shutter/Stobe",
+        "Dimmer",
+        "Pan/Tilt Macros speed",
+        "Special Functions",
+        "Dimmer curves"
+      ]
+    },
+    {
+      "name": "9 Channel Mode",
+      "channels": 9,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "White 1",
+        "Shutter/Stobe",
+        "Dimmer",
+        "Special Functions"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      171,
+      214,
+      149
+    ],
+    "weight": 7.2,
+    "power": 65,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        28,
+        28
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 270
+  },
+  "source": "qlcplus"
+}

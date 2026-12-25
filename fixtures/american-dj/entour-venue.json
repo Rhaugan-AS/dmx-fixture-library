@@ -1,0 +1,43 @@
+{
+  "name": "Entour Venue",
+  "brand": "American DJ",
+  "category": "Smoke",
+  "modes": [
+    {
+      "name": "1 Channel",
+      "channels": 1,
+      "channelNames": [
+        "Output volume"
+      ]
+    },
+    {
+      "name": "2 Channel",
+      "channels": 2,
+      "channelNames": [
+        "Output volume",
+        "Fan speed"
+      ]
+    },
+    {
+      "name": "4 Channel",
+      "channels": 4,
+      "channelNames": [
+        "Output volume",
+        "Fan speed",
+        "Duration",
+        "Interval"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      394,
+      434,
+      253
+    ],
+    "weight": 10.6,
+    "power": 1500,
+    "dmxConnector": "3-pin"
+  },
+  "source": "qlcplus"
+}

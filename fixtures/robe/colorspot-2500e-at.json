@@ -1,0 +1,138 @@
+{
+  "name": "ColorSpot 2500E AT",
+  "brand": "Robe",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "24ch1",
+      "channels": 24,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt Speed",
+        "Power/Special functions",
+        "Color Wheel",
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "Color Temperature",
+        "Effect Speed",
+        "Gobo Wheel 1",
+        "Gobo 1 indexing/rotation",
+        "Gobo Wheel 2",
+        "Gobo 2 indexing/rotation",
+        "Effect wheel",
+        "Effect indexing/rotation",
+        "Frost",
+        "Iris",
+        "Zoom",
+        "Focus",
+        "Shutter, Strobe",
+        "Dimmer"
+      ]
+    },
+    {
+      "name": "32ch",
+      "channels": 32,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt Speed",
+        "Power/Special functions",
+        "Pan/Tilt Macro",
+        "Pan/Tilt Macro Speed",
+        "Color Wheel",
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "Color Temperature",
+        "Color Macros",
+        "Effect Speed",
+        "Effect Speed assigning",
+        "Gobo Wheel 1",
+        "Gobo 1 indexing/rotation",
+        "Gobo 1 indexing/rotation fine",
+        "Gobo Wheel 2",
+        "Gobo 2 indexing/rotation",
+        "Gobo 2 indexing/rotation fine",
+        "Effect wheel",
+        "Effect indexing/rotation",
+        "Effect indexing/rotation fine",
+        "Frost",
+        "Iris",
+        "Zoom",
+        "Focus",
+        "Shutter, Strobe",
+        "Dimmer",
+        "Dimmer fine"
+      ]
+    },
+    {
+      "name": "24ch2",
+      "channels": 24,
+      "channelNames": [
+        "Shutter, Strobe",
+        "Dimmer",
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "Color Temperature",
+        "Color Wheel",
+        "Gobo Wheel 1",
+        "Gobo 1 indexing/rotation",
+        "Gobo 1 indexing/rotation fine",
+        "Gobo Wheel 2",
+        "Gobo 2 indexing/rotation",
+        "Gobo 2 indexing/rotation fine",
+        "Effect wheel",
+        "Effect indexing/rotation",
+        "Iris",
+        "Focus",
+        "Zoom",
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt Speed",
+        "Power/Special functions"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      536,
+      638,
+      678
+    ],
+    "weight": 42.5,
+    "power": 1760,
+    "dmxConnector": "3-pin and 5-pin",
+    "bulb": {
+      "type": "Philips MSR GOLD 1200 FastFit",
+      "colorTemperature": 6300
+    },
+    "lens": {
+      "degrees": [
+        10,
+        30
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://www.robe.cz/res/downloads/user_manuals/User_manual_ColorSpot_2500E_AT.pdf"
+    ],
+    "productPage": [
+      "https://www.robe.cz/colorspot-2500e-at"
+    ]
+  },
+  "rdm": {
+    "manufacturerId": 21075,
+    "modelId": 7
+  },
+  "source": "ofl"
+}

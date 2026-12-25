@@ -1,0 +1,86 @@
+{
+  "name": "ZW19",
+  "brand": "Elation",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "14ch",
+      "channels": 14,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Color Temperature",
+        "Color Macros",
+        "Shutter / Strobe",
+        "Dimmer",
+        "Dimming Curve Modes",
+        "Zoom",
+        "Pan/Tilt Speed",
+        "Reset / Dimming Modes"
+      ]
+    },
+    {
+      "name": "22ch",
+      "channels": 22,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Red",
+        "Red fine",
+        "Green",
+        "Green fine",
+        "Blue",
+        "Blue fine",
+        "White",
+        "White fine",
+        "Color Temperature",
+        "Color Macros",
+        "Shutter / Strobe",
+        "Dimmer",
+        "Dimmer fine",
+        "Dimming Curve Modes",
+        "Zoom",
+        "Zoom fine",
+        "Pan/Tilt Speed",
+        "Reset / Dimming Modes"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      206,
+      395,
+      321
+    ],
+    "weight": 8.6,
+    "power": 245,
+    "dmxConnector": "3-pin and 5-pin",
+    "powerConnectors": [
+      "powerCON in/out"
+    ],
+    "bulb": {
+      "type": "19× 10W RGBW LEDs"
+    },
+    "lens": {
+      "degrees": [
+        10,
+        60
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://d295jznhem2tn9.cloudfront.net/ItemRelatedFiles/9786/elation_ZW19_user_manual_ver%201-092015.pdf"
+    ],
+    "productPage": [
+      "https://www.elationlighting.com/products/zw19"
+    ]
+  },
+  "source": "ofl"
+}

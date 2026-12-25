@@ -1,0 +1,39 @@
+{
+  "name": "Steam Wizard 2000",
+  "brand": "cameo",
+  "category": "Smoke",
+  "modes": [
+    {
+      "name": "4ch",
+      "channels": 4,
+      "channelNames": [
+        "Fog",
+        "Dimmer",
+        "Strobe",
+        "Color"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      455,
+      197,
+      318
+    ],
+    "weight": 8.3,
+    "power": 1200,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "12x 10W RGBA LEDs"
+    }
+  },
+  "links": {
+    "manual": [
+      "https://adamhall.s3.amazonaws.com/media/MARKEN/CAMEO/CLSW1000/CLSW1000_Cameo_Bedienungsanleitung_EN_DE_FR_ES_PL_IT.pdf"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=EThpqfGSrxk"
+    ]
+  },
+  "source": "ofl"
+}

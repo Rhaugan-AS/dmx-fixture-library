@@ -1,0 +1,316 @@
+{
+  "name": "Skypanel S60C",
+  "brand": "ARRI",
+  "category": "Dimmer",
+  "modes": [
+    {
+      "name": "P01",
+      "channels": 12,
+      "channelNames": [
+        "Dimmer",
+        "Color Temperature",
+        "Green-Magenta Point",
+        "Cross Fade to Color",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Fan Control",
+        "Presets",
+        "Strobe",
+        "Reserved for future use"
+      ]
+    },
+    {
+      "name": "P02",
+      "channels": 7,
+      "channelNames": [
+        "Dimmer",
+        "Color Temperature",
+        "Green-Magenta Point",
+        "Fan Control",
+        "Presets",
+        "Strobe",
+        "Reserved for future use"
+      ]
+    },
+    {
+      "name": "P03",
+      "channels": 10,
+      "channelNames": [
+        "Dimmer",
+        "Color Temperature",
+        "Green-Magenta Point",
+        "Cross Fade to Color",
+        "Hue",
+        "Saturation",
+        "Fan Control",
+        "Presets",
+        "Strobe",
+        "Reserved for future use"
+      ]
+    },
+    {
+      "name": "P04",
+      "channels": 9,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Fan Control",
+        "Presets",
+        "Strobe",
+        "Reserved for future use"
+      ]
+    },
+    {
+      "name": "P05",
+      "channels": 7,
+      "channelNames": [
+        "Dimmer",
+        "Hue",
+        "Saturation",
+        "Fan Control",
+        "Presets",
+        "Strobe",
+        "Reserved for future use"
+      ]
+    },
+    {
+      "name": "P06",
+      "channels": 20,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer fine",
+        "Color Temperature",
+        "Color Temperature fine",
+        "Green-Magenta Point",
+        "Green-Magenta Point 16bit fine",
+        "Cross Fade to Color",
+        "Cross Fade to Color fine",
+        "Red",
+        "Red fine",
+        "Green",
+        "Green fine",
+        "Blue",
+        "Blue fine",
+        "White",
+        "White fine",
+        "Fan Control",
+        "Presets",
+        "Strobe",
+        "Reserved for future use"
+      ]
+    },
+    {
+      "name": "P07",
+      "channels": 10,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer fine",
+        "Color Temperature",
+        "Color Temperature fine",
+        "Green-Magenta Point",
+        "Green-Magenta Point 16bit fine",
+        "Fan Control",
+        "Presets",
+        "Strobe",
+        "Reserved for future use"
+      ]
+    },
+    {
+      "name": "P08",
+      "channels": 16,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer fine",
+        "Color Temperature",
+        "Color Temperature fine",
+        "Green-Magenta Point",
+        "Green-Magenta Point 16bit fine",
+        "Cross Fade to Color",
+        "Cross Fade to Color fine",
+        "Hue",
+        "Hue fine",
+        "Saturation",
+        "Saturation fine",
+        "Fan Control",
+        "Presets",
+        "Strobe",
+        "Reserved for future use"
+      ]
+    },
+    {
+      "name": "P09",
+      "channels": 14,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer fine",
+        "Red",
+        "Red fine",
+        "Green",
+        "Green fine",
+        "Blue",
+        "Blue fine",
+        "White",
+        "White fine",
+        "Fan Control",
+        "Presets",
+        "Strobe",
+        "Reserved for future use"
+      ]
+    },
+    {
+      "name": "P10",
+      "channels": 10,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer fine",
+        "Hue",
+        "Hue fine",
+        "Saturation",
+        "Saturation fine",
+        "Fan Control",
+        "Presets",
+        "Strobe",
+        "Reserved for future use"
+      ]
+    },
+    {
+      "name": "P11",
+      "channels": 18,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer fine",
+        "Color Temperature",
+        "Color Temperature fine",
+        "Green-Magenta Point",
+        "Cross Fade to Color",
+        "Red",
+        "Red fine",
+        "Green",
+        "Green fine",
+        "Blue",
+        "Blue fine",
+        "White",
+        "White fine",
+        "Fan Control",
+        "Presets",
+        "Strobe",
+        "Reserved for future use"
+      ]
+    },
+    {
+      "name": "P12",
+      "channels": 9,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer fine",
+        "Color Temperature",
+        "Color Temperature fine",
+        "Green-Magenta Point",
+        "Fan Control",
+        "Presets",
+        "Strobe",
+        "Reserved for future use"
+      ]
+    },
+    {
+      "name": "P13",
+      "channels": 14,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer fine",
+        "Color Temperature",
+        "Color Temperature fine",
+        "Green-Magenta Point",
+        "Cross Fade to Color",
+        "Hue",
+        "Hue fine",
+        "Saturation",
+        "Saturation fine",
+        "Fan Control",
+        "Presets",
+        "Strobe",
+        "Reserved for future use"
+      ]
+    },
+    {
+      "name": "P14",
+      "channels": 14,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer fine",
+        "Red",
+        "Red fine",
+        "Green",
+        "Green fine",
+        "Blue",
+        "Blue fine",
+        "White",
+        "White fine",
+        "Fan Control",
+        "Presets",
+        "Strobe",
+        "Reserved for future use"
+      ]
+    },
+    {
+      "name": "P15",
+      "channels": 10,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer fine",
+        "Hue",
+        "Hue fine",
+        "Saturation",
+        "Saturation fine",
+        "Fan Control",
+        "Presets",
+        "Strobe",
+        "Reserved for future use"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      688,
+      347,
+      133
+    ],
+    "weight": 12.8,
+    "power": 420,
+    "dmxConnector": "5-pin",
+    "powerConnectors": [
+      "powerCON TRUE1 in/out"
+    ],
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        115,
+        115
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://www.arri.com/resource/blob/31208/e3a435411261f80aee556508014ce2dd/arri-skypanel-user-manual-en-nov2018-l03301-data.pdf",
+      "https://www.arri.com/resource/blob/65958/560471fec7f8f2e186ef8ca9e6cdd489/arri-skypanel-dmx-protocol-specification-v4-4-en-okt2018-data.pdf"
+    ],
+    "productPage": [
+      "https://www.arri.com/en/lighting/led-spotlights/discontinued/s60-c"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=dXyYn9xfGXY",
+      "https://www.youtube.com/watch?v=2xrOoLjaFfU"
+    ]
+  },
+  "images": [
+    "https://www.arri.com/resource/image/77672/landscape_ratio1x0_38/1920/737/727f6571d2d30ac7dd50273686a0b478/2A9A321D3073519D465149CF59225732/skypanel-s60-c-productseriesnavigation.jpg"
+  ],
+  "source": "ofl"
+}

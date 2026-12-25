@@ -1,0 +1,67 @@
+{
+  "name": "WashX.36",
+  "brand": "Litecraft",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "Color Mode",
+      "channels": 7,
+      "channelNames": [
+        "Strobe functions",
+        "Dimmer",
+        "Control",
+        "Red",
+        "Green",
+        "Blue",
+        "White"
+      ]
+    },
+    {
+      "name": "Col. M Mode",
+      "channels": 9,
+      "channelNames": [
+        "Strobe functions",
+        "Dimmer",
+        "Control",
+        "Colour Macros",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Colour temperature"
+      ]
+    },
+    {
+      "name": "Stage Mode",
+      "channels": 12,
+      "channelNames": [
+        "Strobe functions",
+        "Dimmer",
+        "Control",
+        "Colour Macros",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Colour temperature",
+        "Internal programs",
+        "Dimmer Speed",
+        "Select Device ID"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      488,
+      326,
+      210
+    ],
+    "weight": 11.8,
+    "power": 322,
+    "dmxConnector": "3-pin IP65",
+    "bulb": {
+      "type": "LED"
+    }
+  },
+  "source": "qlcplus"
+}

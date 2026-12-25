@@ -1,0 +1,31 @@
+{
+  "name": "TC-5",
+  "brand": "Eurolite",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "Normal",
+      "channels": 2,
+      "channelNames": [
+        "Colour",
+        "Dimmer"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      280,
+      280,
+      320
+    ],
+    "weight": 9,
+    "power": 300,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "ELC 250W",
+      "colorTemperature": 3200,
+      "lumens": 5000
+    }
+  },
+  "source": "qlcplus"
+}

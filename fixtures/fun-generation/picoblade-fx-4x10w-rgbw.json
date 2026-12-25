@@ -1,0 +1,85 @@
+{
+  "name": "PicoBlade FX 4x10W RGBW",
+  "brand": "Fun Generation",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "7ch",
+      "channels": 7,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Lenses Rotation",
+        "Master",
+        "Strobe",
+        "Programs",
+        "Program Speed / Sound Sensitivity"
+      ]
+    },
+    {
+      "name": "11ch",
+      "channels": 11,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Lenses Rotation",
+        "Master",
+        "Strobe",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Programs",
+        "Program Speed / Sound Sensitivity"
+      ]
+    },
+    {
+      "name": "14ch",
+      "channels": 14,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Motor Speed",
+        "Lenses Rotation",
+        "Master",
+        "Strobe",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Programs",
+        "Program Speed / Sound Sensitivity"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      160,
+      250,
+      150
+    ],
+    "weight": 3,
+    "power": 60,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "4× 10W RGBW LED"
+    },
+    "lens": {
+      "degrees": [
+        4,
+        4
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://images.static-thomann.de/pics/atg/atgdata/document/manual/432322_c_432322_en_online.pdf"
+    ],
+    "video": [
+      "https://video1.thomann.de/vidiot/02591c1c/video_i6951p10_yd59vqpa.mp4"
+    ]
+  },
+  "source": "ofl"
+}

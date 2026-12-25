@@ -1,0 +1,26 @@
+{
+  "name": "MB DMX II",
+  "brand": "American DJ",
+  "category": "Other",
+  "modes": [
+    {
+      "name": "Default",
+      "channels": 2,
+      "channelNames": [
+        "Dimmer",
+        "Rotation"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      286,
+      318,
+      216
+    ],
+    "weight": 1.81,
+    "power": 10,
+    "dmxConnector": "3-pin"
+  },
+  "source": "qlcplus"
+}

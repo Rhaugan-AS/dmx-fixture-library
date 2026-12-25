@@ -1,0 +1,60 @@
+{
+  "name": "DW Fresnel",
+  "brand": "Elation",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "2 Channel",
+      "channels": 2,
+      "channelNames": [
+        "Cool White LED",
+        "Warm White LED"
+      ]
+    },
+    {
+      "name": "3 Channel",
+      "channels": 3,
+      "channelNames": [
+        "Cool White LED",
+        "Warm White LED",
+        "Dimmer"
+      ]
+    },
+    {
+      "name": "8 Channel",
+      "channels": 8,
+      "channelNames": [
+        "Cool White LED",
+        "Warm White LED",
+        "Color temperature 1",
+        "Color temperature 2",
+        "Shutter / Strobe",
+        "Dimmer",
+        "Dimmer fine",
+        "Dimming curves"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      264,
+      453,
+      595
+    ],
+    "weight": 10.9,
+    "power": 320,
+    "dmxConnector": "3-pin and 5-pin",
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 4800
+    },
+    "lens": {
+      "name": "Fresnel",
+      "degrees": [
+        13,
+        41
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

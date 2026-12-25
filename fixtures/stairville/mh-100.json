@@ -1,0 +1,74 @@
+{
+  "name": "MH-100",
+  "brand": "Stairville",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "9ch",
+      "channels": 9,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Pan/Tilt Speed",
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Strobe"
+      ]
+    },
+    {
+      "name": "14ch",
+      "channels": 14,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt Speed",
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Color Temperature",
+        "Constant Color",
+        "Strobe",
+        "Special Functions"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      260,
+      310,
+      148
+    ],
+    "weight": 4.9,
+    "power": 150,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "36 × 3 W LEDs (8 × red, 10 × green, 10 ×"
+    },
+    "lens": {
+      "degrees": [
+        8,
+        8
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://images.thomann.de/pics/atg/atgdata/document/manual/c_325876_en_online.pdf"
+    ],
+    "productPage": [
+      "https://www.thomann.de/intl/stairville_mh_100_beam_36x3w_led.htm"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=fasqGFMdPOU",
+      "https://www.youtube.com/watch?v=Qk0iHZVd5-s"
+    ]
+  },
+  "source": "ofl"
+}

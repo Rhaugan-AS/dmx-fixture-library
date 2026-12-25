@@ -1,0 +1,78 @@
+{
+  "name": "LB230",
+  "brand": "Betopper",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "20 Channel",
+      "channels": 20,
+      "channelNames": [
+        "Color",
+        "Strobe",
+        "Dimmer",
+        "Gobo",
+        "Prism",
+        "Prism rotation",
+        "No function",
+        "Frost",
+        "Focus",
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Macro",
+        "Reset",
+        "Lamp Control",
+        "Pan speed",
+        "Color Time",
+        "Beam Speed",
+        "Gobo Time"
+      ]
+    },
+    {
+      "name": "16 Channel",
+      "channels": 16,
+      "channelNames": [
+        "Color",
+        "Strobe",
+        "Dimmer",
+        "Gobo",
+        "Prism",
+        "Prism rotation",
+        "No function",
+        "Frost",
+        "Focus",
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Macro",
+        "Reset",
+        "Lamp Control"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      228,
+      297,
+      170
+    ],
+    "weight": 17.5,
+    "power": 400,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "HTI 250W",
+      "colorTemperature": 8000
+    },
+    "lens": {
+      "degrees": [
+        8,
+        8
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 270
+  },
+  "source": "qlcplus"
+}

@@ -1,0 +1,41 @@
+{
+  "name": "UrbanKolor",
+  "brand": "Starway",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "Standard",
+      "channels": 8,
+      "channelNames": [
+        "Shutter",
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "Color temperature",
+        "Macro",
+        "White Balance"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      367,
+      432,
+      232
+    ],
+    "weight": 13.5,
+    "power": 150,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        25,
+        25
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

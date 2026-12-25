@@ -1,0 +1,88 @@
+{
+  "name": "Mac Quantum Profile",
+  "brand": "Martin",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Basic",
+      "channels": 19,
+      "channelNames": [
+        "Strobe/shutter effect",
+        "Dimmer",
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "Color wheel",
+        "Gobo selection",
+        "Gobo indexing",
+        "Gobo rotation speed",
+        "Static gobo wheel gobo selection, wheel",
+        "Prism rotation",
+        "Iris",
+        "Zoom",
+        "Focus",
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Control/Settings"
+      ]
+    },
+    {
+      "name": "Extended",
+      "channels": 27,
+      "channelNames": [
+        "Strobe/shutter effect",
+        "Dimmer",
+        "Dimmer Fine",
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "Color wheel",
+        "Gobo selection",
+        "Gobo indexing",
+        "Gobo rotation speed",
+        "Static gobo wheel gobo selection, wheel",
+        "Prism rotation",
+        "Iris",
+        "Zoom",
+        "Zoom fine",
+        "Focus",
+        "Focus fine",
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Control/Settings",
+        "FX1 selection",
+        "FX1 adjustment",
+        "FX2 selection",
+        "FX2 adjustment",
+        "FX synchronization"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      431,
+      648,
+      452
+    ],
+    "weight": 23.2,
+    "power": 750,
+    "dmxConnector": "5-pin",
+    "bulb": {
+      "type": "LED",
+      "lumens": 12700
+    },
+    "lens": {
+      "degrees": [
+        12,
+        36
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 268
+  },
+  "source": "qlcplus"
+}

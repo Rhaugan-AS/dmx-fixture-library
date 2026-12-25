@@ -1,0 +1,60 @@
+{
+  "name": "ClubWash 250 CT",
+  "brand": "Robe",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "16bit",
+      "channels": 10,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt Speed",
+        "Control",
+        "Colour",
+        "No Func",
+        "Shutter",
+        "Dimmer"
+      ]
+    },
+    {
+      "name": "8bit",
+      "channels": 8,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Pan/Tilt Speed",
+        "Control",
+        "Colour",
+        "No Func",
+        "Shutter",
+        "Dimmer"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      417,
+      520,
+      375
+    ],
+    "weight": 20.3,
+    "power": 410,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "Sylvania BA 250/2 SE"
+    },
+    "lens": {
+      "name": "Fresnel",
+      "degrees": [
+        8,
+        8
+      ]
+    },
+    "panMax": 530,
+    "tiltMax": 280
+  },
+  "source": "qlcplus"
+}

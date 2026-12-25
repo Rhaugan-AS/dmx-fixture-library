@@ -1,0 +1,168 @@
+{
+  "name": "Mega Bar RGBA",
+  "brand": "American DJ",
+  "category": "Pixel Bar",
+  "modes": [
+    {
+      "name": "4ch",
+      "channels": 4,
+      "channelNames": [
+        "Red Master",
+        "Green Master",
+        "Blue Master",
+        "Amber Master"
+      ]
+    },
+    {
+      "name": "6ch",
+      "channels": 6,
+      "channelNames": [
+        "Red Master",
+        "Green Master",
+        "Blue Master",
+        "Amber Master",
+        "Strobe",
+        "Intensity"
+      ]
+    },
+    {
+      "name": "7ch",
+      "channels": 7,
+      "channelNames": [
+        "Red Master",
+        "Green Master",
+        "Blue Master",
+        "Amber Master",
+        "Color Macros",
+        "Strobe",
+        "Intensity"
+      ]
+    },
+    {
+      "name": "9ch",
+      "channels": 9,
+      "channelNames": [
+        "Red Master",
+        "Green Master",
+        "Blue Master",
+        "Amber Master / Flow Color Macro",
+        "Color Macros",
+        "Programs",
+        "Program Speed / Sound Sensitivity",
+        "Strobe",
+        "Intensity"
+      ]
+    },
+    {
+      "name": "10ch",
+      "channels": 10,
+      "channelNames": [
+        "Red 1/2",
+        "Green 1/2",
+        "Blue 1/2",
+        "Amber 1/2",
+        "Red 2/2",
+        "Green 2/2",
+        "Blue 2/2",
+        "Amber 2/2",
+        "Strobe",
+        "Intensity"
+      ]
+    },
+    {
+      "name": "18ch",
+      "channels": 18,
+      "channelNames": [
+        "Red 1/4",
+        "Green 1/4",
+        "Blue 1/4",
+        "Amber 1/4",
+        "Red 2/4",
+        "Green 2/4",
+        "Blue 2/4",
+        "Amber 2/4",
+        "Red 3/4",
+        "Green 3/4",
+        "Blue 3/4",
+        "Amber 3/4",
+        "Red 4/4",
+        "Green 4/4",
+        "Blue 4/4",
+        "Amber 4/4",
+        "Strobe",
+        "Intensity"
+      ]
+    },
+    {
+      "name": "34ch",
+      "channels": 34,
+      "channelNames": [
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "Amber 1",
+        "Red 2",
+        "Green 2",
+        "Blue 2",
+        "Amber 2",
+        "Red 3",
+        "Green 3",
+        "Blue 3",
+        "Amber 3",
+        "Red 4",
+        "Green 4",
+        "Blue 4",
+        "Amber 4",
+        "Red 5",
+        "Green 5",
+        "Blue 5",
+        "Amber 5",
+        "Red 6",
+        "Green 6",
+        "Blue 6",
+        "Amber 6",
+        "Red 7",
+        "Green 7",
+        "Blue 7",
+        "Amber 7",
+        "Red 8",
+        "Green 8",
+        "Blue 8",
+        "Amber 8",
+        "Strobe",
+        "Intensity"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      1060,
+      145,
+      73
+    ],
+    "weight": 2.7,
+    "power": 32,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "320x 10mm LEDs (64 red, 96 green, 96 blu"
+    },
+    "lens": {
+      "degrees": [
+        30,
+        30
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://d295jznhem2tn9.cloudfront.net/ItemRelatedFiles/6989/ADJ%20Mega%20Bar%20RGBA%20-%20User%20Manual%202023-04-11.pdf"
+    ],
+    "productPage": [
+      "https://www.adj.com/products/mega-bar-rgba"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=WXp4BXd6yC8"
+    ]
+  },
+  "source": "ofl"
+}

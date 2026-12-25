@@ -1,0 +1,127 @@
+{
+  "name": "Sweeper Beam Quad LED",
+  "brand": "American DJ",
+  "category": "Pixel Bar",
+  "modes": [
+    {
+      "name": "1 Channel",
+      "channels": 1,
+      "channelNames": [
+        "Show macros"
+      ]
+    },
+    {
+      "name": "6 Channel",
+      "channels": 6,
+      "channelNames": [
+        "Tilt",
+        "Tilt movement macro",
+        "Tilt movement macro speed",
+        "Chases",
+        "Chase speed",
+        "Master dimmer"
+      ]
+    },
+    {
+      "name": "35 Channel",
+      "channels": 35,
+      "channelNames": [
+        "Tilt",
+        "Master dimmer",
+        "Strobing",
+        "Red (Lens 1)",
+        "Green (Lens 1)",
+        "Blue (Lens 1)",
+        "White (Lens 1)",
+        "Red (Lens 2)",
+        "Green (Lens 2)",
+        "Blue (Lens 2)",
+        "White (Lens 2)",
+        "Red (Lens 3)",
+        "Green (Lens 3)",
+        "Blue (Lens 3)",
+        "White (Lens 3)",
+        "Red (Lens 4)",
+        "Green (Lens 4)",
+        "Blue (Lens 4)",
+        "White (Lens 4)",
+        "Red (Lens 5)",
+        "Green (Lens 5)",
+        "Blue (Lens 5)",
+        "White (Lens 5)",
+        "Red (Lens 6)",
+        "Green (Lens 6)",
+        "Blue (Lens 6)",
+        "White (Lens 6)",
+        "Red (Lens 7)",
+        "Green (Lens 7)",
+        "Blue (Lens 7)",
+        "White (Lens 7)",
+        "Red (Lens 8)",
+        "Green (Lens 8)",
+        "Blue (Lens 8)",
+        "White (Lens 8)"
+      ]
+    },
+    {
+      "name": "39 Channels mode",
+      "channels": 39,
+      "channelNames": [
+        "Tilt",
+        "Tilt movement macro",
+        "Tilt movement macro speed",
+        "Chases",
+        "Chase speed",
+        "Master dimmer",
+        "Strobing",
+        "Red (Lens 1)",
+        "Green (Lens 1)",
+        "Blue (Lens 1)",
+        "White (Lens 1)",
+        "Red (Lens 2)",
+        "Green (Lens 2)",
+        "Blue (Lens 2)",
+        "White (Lens 2)",
+        "Red (Lens 3)",
+        "Green (Lens 3)",
+        "Blue (Lens 3)",
+        "White (Lens 3)",
+        "Red (Lens 4)",
+        "Green (Lens 4)",
+        "Blue (Lens 4)",
+        "White (Lens 4)",
+        "Red (Lens 5)",
+        "Green (Lens 5)",
+        "Blue (Lens 5)",
+        "White (Lens 5)",
+        "Red (Lens 6)",
+        "Green (Lens 6)",
+        "Blue (Lens 6)",
+        "White (Lens 6)",
+        "Red (Lens 7)",
+        "Green (Lens 7)",
+        "Blue (Lens 7)",
+        "White (Lens 7)",
+        "Red (Lens 8)",
+        "Green (Lens 8)",
+        "Blue (Lens 8)",
+        "White (Lens 8)"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      973,
+      132,
+      73
+    ],
+    "weight": 6.3,
+    "power": 81,
+    "dmxConnector": "5-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "tiltMax": 240
+  },
+  "source": "qlcplus"
+}

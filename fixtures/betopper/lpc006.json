@@ -1,0 +1,43 @@
+{
+  "name": "LPC006",
+  "brand": "Betopper",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "10 Channel",
+      "channels": 10,
+      "channelNames": [
+        "Intensity",
+        "Strobe",
+        "Transitions",
+        "Speed for Transitions (ch 3)",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber",
+        "UV"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      290,
+      290,
+      200
+    ],
+    "weight": 2.48,
+    "power": 180,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        1,
+        1
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

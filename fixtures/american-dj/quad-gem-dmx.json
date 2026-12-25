@@ -1,0 +1,90 @@
+{
+  "name": "Quad Gem DMX",
+  "brand": "American DJ",
+  "category": "Flower",
+  "modes": [
+    {
+      "name": "Standard",
+      "channels": 4,
+      "channelNames": [
+        "Mode",
+        "Pattern/Chase",
+        "Speed",
+        "Dimmer"
+      ]
+    },
+    {
+      "name": "Extended",
+      "channels": 7,
+      "channelNames": [
+        "Mode",
+        "Pattern/Chase Lens 1",
+        "Pattern/Chase Lens 2",
+        "Pattern/Chase Lens 3",
+        "Pattern/Chase Lens 4",
+        "Speed",
+        "Dimmer"
+      ]
+    },
+    {
+      "name": "Standard Pattern",
+      "channels": 4,
+      "channelNames": [
+        "Mode",
+        "Pattern",
+        "Pattern Strobe",
+        "Dimmer"
+      ]
+    },
+    {
+      "name": "Standard Chase",
+      "channels": 4,
+      "channelNames": [
+        "Mode",
+        "Chase",
+        "Chase Speed",
+        "Dimmer"
+      ]
+    },
+    {
+      "name": "Extended Pattern",
+      "channels": 7,
+      "channelNames": [
+        "Mode Pattern",
+        "Pattern Lens 1",
+        "Pattern Lens 2",
+        "Pattern Lens 3",
+        "Pattern Lens 4",
+        "Pattern Strobe",
+        "Dimmer"
+      ]
+    },
+    {
+      "name": "Extended Chase",
+      "channels": 7,
+      "channelNames": [
+        "Mode Chase",
+        "Chase Lens 1",
+        "Chase Lens 2",
+        "Chase Lens 3",
+        "Chase Lens 4",
+        "Chase Speed",
+        "Dimmer"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      304,
+      165,
+      491
+    ],
+    "weight": 5,
+    "power": 34,
+    "dmxConnector": "5-pin",
+    "bulb": {
+      "type": "LED"
+    }
+  },
+  "source": "qlcplus"
+}

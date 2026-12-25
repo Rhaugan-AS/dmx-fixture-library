@@ -1,0 +1,41 @@
+{
+  "name": "G-2011 / NOVA",
+  "brand": "Sun Star",
+  "category": "Laser",
+  "modes": [
+    {
+      "name": "Default",
+      "channels": 6,
+      "channelNames": [
+        "Mode",
+        "Programs",
+        "Horizontal Position",
+        "Vertical Position",
+        "Effect Speed",
+        "Rotation Speed"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      150,
+      130,
+      210
+    ],
+    "weight": 8,
+    "power": 30,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "Green laser 532nm"
+    }
+  },
+  "links": {
+    "manual": [
+      "https://sunstarprolight.com.ar/manuales/NOVA-3D.pdf"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=FatnsLLsyKA"
+    ]
+  },
+  "source": "ofl"
+}

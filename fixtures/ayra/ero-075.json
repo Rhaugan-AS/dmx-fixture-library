@@ -1,0 +1,50 @@
+{
+  "name": "ERO 075",
+  "brand": "Ayra",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Default",
+      "channels": 14,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/tilt speed",
+        "Dimmer",
+        "Shutter/Strobe",
+        "Colour",
+        "Gobo",
+        "Gobo rotation",
+        "Focus",
+        "Prism",
+        "Auto mode",
+        "Reset"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      217,
+      340,
+      148
+    ],
+    "weight": 4.65,
+    "power": 105,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "lumens": 7
+    },
+    "lens": {
+      "degrees": [
+        11,
+        11
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 270
+  },
+  "source": "qlcplus"
+}

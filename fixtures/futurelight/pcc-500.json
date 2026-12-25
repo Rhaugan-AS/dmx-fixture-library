@@ -1,0 +1,38 @@
+{
+  "name": "PCC-500",
+  "brand": "Futurelight",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "4 Channel",
+      "channels": 4,
+      "channelNames": [
+        "Colour Wheel 1",
+        "Colour Wheel 2 (linear fade)",
+        "Dimmer",
+        "Program"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      325,
+      350,
+      425
+    ],
+    "weight": 12,
+    "power": 585,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "HPL 575W"
+    },
+    "lens": {
+      "name": "Fresnel",
+      "degrees": [
+        23,
+        23
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

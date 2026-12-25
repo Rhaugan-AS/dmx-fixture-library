@@ -1,0 +1,50 @@
+{
+  "name": "MH-360",
+  "brand": "Stairville",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Default",
+      "channels": 13,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt Speed",
+        "Special",
+        "Dimmer",
+        "Strobe",
+        "Red",
+        "Green",
+        "Blue",
+        "Color/Chase/Fade",
+        "Chase/Fade Speed"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      260,
+      285,
+      317
+    ],
+    "weight": 9,
+    "power": 300,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 3200,
+      "lumens": 800
+    },
+    "lens": {
+      "degrees": [
+        15,
+        45
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 220
+  },
+  "source": "qlcplus"
+}

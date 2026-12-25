@@ -1,0 +1,63 @@
+{
+  "name": "Dominator",
+  "brand": "Showtec",
+  "category": "Laser",
+  "modes": [
+    {
+      "name": "9ch-V1",
+      "channels": 9,
+      "channelNames": [
+        "Programs",
+        "Derby Colors",
+        "Derby Speed",
+        "LED Strobe",
+        "LED Programs",
+        "Laser",
+        "Laser Strobe",
+        "Rotating Derby",
+        "Rotating Laser"
+      ]
+    },
+    {
+      "name": "9ch-V2",
+      "channels": 9,
+      "channelNames": [
+        "Programs",
+        "Derby Colors",
+        "Derby Speed",
+        "LED Strobe",
+        "LED Programs",
+        "Laser",
+        "Laser Strobe",
+        "Rotating Derby",
+        "Rotating Laser"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      298,
+      310,
+      225
+    ],
+    "weight": 4.06,
+    "power": 66,
+    "dmxConnector": "3-pin",
+    "powerConnectors": [
+      "IEC C13 in/out"
+    ],
+    "bulb": {
+      "type": "5x3W LEDs"
+    }
+  },
+  "links": {
+    "manual": [
+      "https://www.highlite.com/media/attachments/MANUAL/43153_MANUAL_GB_V2.pdf"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=gYOyC0gVZfI",
+      "https://www.youtube.com/watch?v=9k_C40lfF5s"
+    ]
+  },
+  "source": "ofl"
+}

@@ -1,0 +1,109 @@
+{
+  "name": "Robin 300E Beam",
+  "brand": "Robe",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "1 - 24-Channel",
+      "channels": 24,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Pan/Tilt Speed, Pan/Tilt Time",
+        "Power/Special Functions",
+        "Colour Wheel",
+        "Colour Wheel - Fine Positioning",
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "CMY Colour Macros",
+        "Effect Speed",
+        "Static Gobo Wheel",
+        "Static Gobo Wheel-Fine",
+        "Rotating Gobo Wheel",
+        "Rot. Gobo Indexing and Rotation",
+        "Rot. Gobo Indexing/Rotation - Fine",
+        "Frost",
+        "Focus",
+        "Focus - Fine",
+        "Shutter/Strobe",
+        "Dimmer Intensity",
+        "Dimmer Intensity - Fine"
+      ]
+    },
+    {
+      "name": "2 - 19-Channel",
+      "channels": 19,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Pan/Tilt Speed, Pan/Tilt Time",
+        "Power/Special Functions",
+        "Colour Wheel",
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "CMY Colour Macros",
+        "Effect Speed",
+        "Static Gobo Wheel",
+        "Rotating Gobo Wheel",
+        "Rot. Gobo Indexing and Rotation",
+        "Frost",
+        "Focus",
+        "Shutter/Strobe",
+        "Dimmer Intensity"
+      ]
+    },
+    {
+      "name": "3 - 17-Channel",
+      "channels": 17,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Pan/Tilt Speed, Pan/Tilt Time",
+        "Power/Special Functions",
+        "Colour Wheel",
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "CMY Colour Macros",
+        "Effect Speed",
+        "Static Gobo Wheel",
+        "Rotating Gobo Wheel",
+        "Rot. Gobo Indexing and Rotation",
+        "Frost",
+        "Focus",
+        "Shutter/Strobe",
+        "Dimmer Intensity"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      433,
+      648,
+      458
+    ],
+    "weight": 21.5,
+    "power": 420,
+    "dmxConnector": "3-pin and 5-pin",
+    "bulb": {
+      "type": "MSR 575W/2",
+      "colorTemperature": 7500,
+      "lumens": 37000
+    },
+    "lens": {
+      "degrees": [
+        1.5,
+        6.5
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 260
+  },
+  "source": "qlcplus"
+}

@@ -1,0 +1,41 @@
+{
+  "name": "Mayhem",
+  "brand": "Chauvet DJ",
+  "category": "Scanner",
+  "modes": [
+    {
+      "name": "7 Channel",
+      "channels": 7,
+      "channelNames": [
+        "Mode",
+        "Strobe",
+        "Speed",
+        "Pod 1 Static Color",
+        "Pod 2 Static Color",
+        "Pod 1 Rotation",
+        "Pod 2 Rotation"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      439,
+      203,
+      208
+    ],
+    "weight": 2.7,
+    "power": 31,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        79,
+        79
+      ]
+    },
+    "panMax": 79
+  },
+  "source": "qlcplus"
+}

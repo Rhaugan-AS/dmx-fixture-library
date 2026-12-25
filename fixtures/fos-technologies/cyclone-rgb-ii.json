@@ -1,0 +1,95 @@
+{
+  "name": "Cyclone RGB II",
+  "brand": "FOS Technologies",
+  "category": "Strobe",
+  "modes": [
+    {
+      "name": "3ch",
+      "channels": 3,
+      "channelNames": [
+        "Red Master",
+        "Green Master",
+        "Blue Master"
+      ]
+    },
+    {
+      "name": "9ch",
+      "channels": 9,
+      "channelNames": [
+        "Dimmer",
+        "Red Master",
+        "Green Master",
+        "Blue Master",
+        "Strobe",
+        "Chase Mode 1",
+        "Chase Mode 2",
+        "Chase Mode 3",
+        "Chase Speed"
+      ]
+    },
+    {
+      "name": "24ch",
+      "channels": 24,
+      "channelNames": [
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "Red 2",
+        "Green 2",
+        "Blue 2",
+        "Red 3",
+        "Green 3",
+        "Blue 3",
+        "Red 4",
+        "Green 4",
+        "Blue 4",
+        "Red 5",
+        "Green 5",
+        "Blue 5",
+        "Red 6",
+        "Green 6",
+        "Blue 6",
+        "Red 7",
+        "Green 7",
+        "Blue 7",
+        "Red 8",
+        "Green 8",
+        "Blue 8"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      460,
+      240,
+      105
+    ],
+    "weight": 5.3,
+    "power": 240,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        120,
+        120
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://www.fos-lighting.eu/uploads/products_0_2_1_118.pdf"
+    ],
+    "productPage": [
+      "https://www.fos-lighting.eu/fos-cyclone-rgb-ii-p-118.html"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=CCZF0vO-c8c"
+    ]
+  },
+  "images": [
+    "https://www.fos-lighting.eu/uploads/thumbnails/products_0_image_118.jpg.thumb_540x360.jpg"
+  ],
+  "source": "ofl"
+}

@@ -1,0 +1,68 @@
+{
+  "name": "Alu Quad Par 64",
+  "brand": "LEDJ",
+  "category": "Other",
+  "modes": [
+    {
+      "name": "3 channel",
+      "channels": 3,
+      "channelNames": [
+        "Static colours",
+        "Master dimmer",
+        "Sound mode / strobe"
+      ]
+    },
+    {
+      "name": "5 channel",
+      "channels": 5,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "White"
+      ]
+    },
+    {
+      "name": "7 channel",
+      "channels": 7,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "White",
+        "Master dimmer",
+        "Sound mode / strobe"
+      ]
+    },
+    {
+      "name": "8 channel",
+      "channels": 8,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "Red 2",
+        "Green 2",
+        "Blue 2",
+        "White"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      270,
+      220,
+      300
+    ],
+    "weight": 4.3,
+    "power": 163,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    }
+  },
+  "source": "qlcplus"
+}

@@ -1,0 +1,115 @@
+{
+  "name": "Robin 300E Wash",
+  "brand": "Robe",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "1st",
+      "channels": 20,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt Speed",
+        "Power/Special Functions",
+        "Color Wheel",
+        "Color Wheel fine",
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "CTO Filter",
+        "CMY Color Macros",
+        "CMY & CTO Speed",
+        "Zoom",
+        "Zoom fine",
+        "Hot-Spot",
+        "Shutter / Strobe",
+        "Dimmer",
+        "Dimmer fine"
+      ]
+    },
+    {
+      "name": "2nd",
+      "channels": 17,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt Speed",
+        "Power/Special Functions",
+        "Color Wheel",
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "CTO Filter",
+        "CMY Color Macros",
+        "CMY & CTO Speed",
+        "Zoom",
+        "Hot-Spot",
+        "Shutter / Strobe",
+        "Dimmer"
+      ]
+    },
+    {
+      "name": "3rd",
+      "channels": 15,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Pan/Tilt Speed",
+        "Power/Special Functions",
+        "Color Wheel",
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "CTO Filter",
+        "CMY Color Macros",
+        "CMY & CTO Speed",
+        "Zoom",
+        "Hot-Spot",
+        "Shutter / Strobe",
+        "Dimmer"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      432.6,
+      516.2,
+      409.2
+    ],
+    "weight": 20,
+    "power": 440,
+    "dmxConnector": "3-pin and 5-pin",
+    "bulb": {
+      "type": "Philips MSR Gold 300/2 MiniFastFit",
+      "colorTemperature": 9300,
+      "lumens": 23000
+    },
+    "lens": {
+      "degrees": [
+        4,
+        40
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://www.robe.cz/res/downloads/user_manuals/User_manual_Robin_300E_Wash.pdf",
+      "https://www.robe.cz/res/downloads/gobo_config/CW_7_1_Robin_300E_Wash.pdf"
+    ],
+    "productPage": [
+      "https://www.robe.cz/robin-300e-wash"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=Eb7pz-xpo2g"
+    ]
+  },
+  "rdm": {
+    "manufacturerId": 21075,
+    "modelId": 34
+  },
+  "source": "ofl"
+}

@@ -1,0 +1,145 @@
+{
+  "name": "CLPIXBAR300PRO",
+  "brand": "cameo",
+  "category": "Pixel Bar",
+  "modes": [
+    {
+      "name": "2-CH",
+      "channels": 2,
+      "channelNames": [
+        "Dimmer",
+        "Colour Macro"
+      ]
+    },
+    {
+      "name": "4-CH 1",
+      "channels": 4,
+      "channelNames": [
+        "Dimmer",
+        "Colour Macro",
+        "Strobe 3CH Mode 1",
+        "White"
+      ]
+    },
+    {
+      "name": "4-CH 2",
+      "channels": 4,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White"
+      ]
+    },
+    {
+      "name": "6-CH",
+      "channels": 6,
+      "channelNames": [
+        "Dimmer",
+        "Strobe",
+        "Red",
+        "Green",
+        "Blue",
+        "White"
+      ]
+    },
+    {
+      "name": "10-CH",
+      "channels": 10,
+      "channelNames": [
+        "Dimmer",
+        "Strobe",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Colour Macro",
+        "Colour Temperature",
+        "Auto Mode",
+        "Sound"
+      ]
+    },
+    {
+      "name": "26-CH",
+      "channels": 26,
+      "channelNames": [
+        "Dimmer",
+        "Strobe",
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "White 1",
+        "Red 2",
+        "Green 2",
+        "Blue 2",
+        "White 2",
+        "Red 3",
+        "Green 3",
+        "Blue 3",
+        "White 3",
+        "Red 4",
+        "Green 4",
+        "Blue 4",
+        "White 4",
+        "Red 5",
+        "Green 5",
+        "Blue 5",
+        "White 5",
+        "Red 6",
+        "Green 6",
+        "Blue 6",
+        "White 6"
+      ]
+    },
+    {
+      "name": "30-CH",
+      "channels": 30,
+      "channelNames": [
+        "Dimmer",
+        "Strobe",
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "White 1",
+        "Red 2",
+        "Green 2",
+        "Blue 2",
+        "White 2",
+        "Red 3",
+        "Green 3",
+        "Blue 3",
+        "White 3",
+        "Red 4",
+        "Green 4",
+        "Blue 4",
+        "White 4",
+        "Red 5",
+        "Green 5",
+        "Blue 5",
+        "White 5",
+        "Red 6",
+        "Green 6",
+        "Blue 6",
+        "White 6",
+        "Colour Macro",
+        "Colour Temperature",
+        "Auto Mode",
+        "Sound"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      450,
+      117,
+      70
+    ],
+    "weight": 6.7,
+    "power": 35,
+    "dmxConnector": "3-pin and 5-pin",
+    "bulb": {
+      "type": "LED"
+    }
+  },
+  "source": "qlcplus"
+}

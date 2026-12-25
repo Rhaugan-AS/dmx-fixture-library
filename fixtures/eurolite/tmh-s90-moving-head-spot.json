@@ -1,0 +1,50 @@
+{
+  "name": "TMH-S90 Moving-Head Spot",
+  "brand": "Eurolite",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "15 Channel",
+      "channels": 15,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt speed",
+        "Dimmer",
+        "Shutter, Strobe",
+        "Color",
+        "Static gobo",
+        "Rotating gobo",
+        "Gobo rotation",
+        "Focus",
+        "Prism",
+        "Internal programs",
+        "Reset"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      250,
+      350,
+      205
+    ],
+    "weight": 6.2,
+    "power": 140,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        12,
+        12
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 200
+  },
+  "source": "qlcplus"
+}

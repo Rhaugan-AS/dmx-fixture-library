@@ -1,0 +1,84 @@
+{
+  "name": "Sunstrip Active MKII",
+  "brand": "Showtec",
+  "category": "Pixel Bar",
+  "modes": [
+    {
+      "name": "1x10",
+      "channels": 1,
+      "channelNames": [
+        "Dimmer Master"
+      ]
+    },
+    {
+      "name": "2x5",
+      "channels": 2,
+      "channelNames": [
+        "Dimmer 1/2",
+        "Dimmer 2/2"
+      ]
+    },
+    {
+      "name": "5x2",
+      "channels": 5,
+      "channelNames": [
+        "Dimmer 1/5",
+        "Dimmer 2/5",
+        "Dimmer 3/5",
+        "Dimmer 4/5",
+        "Dimmer 5/5"
+      ]
+    },
+    {
+      "name": "10x1",
+      "channels": 10,
+      "channelNames": [
+        "Dimmer 1",
+        "Dimmer 2",
+        "Dimmer 3",
+        "Dimmer 4",
+        "Dimmer 5",
+        "Dimmer 6",
+        "Dimmer 7",
+        "Dimmer 8",
+        "Dimmer 9",
+        "Dimmer 10"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      1080,
+      130,
+      130
+    ],
+    "weight": 6.2,
+    "power": 550,
+    "dmxConnector": "3-pin",
+    "powerConnectors": [
+      "powerCON in/out"
+    ],
+    "bulb": {
+      "type": "10 x 240V/50W GU10"
+    },
+    "lens": {
+      "degrees": [
+        35,
+        35
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://www.highlite.com/media/attachments/MANUAL/30714_MANUAL_GB_V2.pdf"
+    ],
+    "productPage": [
+      "https://www.highlite.com/en/30714-sunstrip-active-mkii.html"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=LuGJksbKqcg",
+      "https://www.youtube.com/watch?v=xvT7drytw00"
+    ]
+  },
+  "source": "ofl"
+}

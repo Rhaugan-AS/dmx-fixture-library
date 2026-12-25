@@ -1,0 +1,118 @@
+{
+  "name": "Vizi Q Wash7",
+  "brand": "American DJ",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "17ch",
+      "channels": 17,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Red All",
+        "Green All",
+        "Blue All",
+        "White All",
+        "Color Macros",
+        "Shutter / Strobe",
+        "Dimmer",
+        "Dimmer fine",
+        "Zoom",
+        "Auto Programs",
+        "Program Speed",
+        "Program Fade",
+        "Dimmer Curve",
+        "Pan/Tilt Speed",
+        "Maintenance Functions"
+      ]
+    },
+    {
+      "name": "19ch",
+      "channels": 19,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Red All",
+        "Green All",
+        "Blue All",
+        "White All",
+        "Color Macros",
+        "Shutter / Strobe",
+        "Dimmer",
+        "Dimmer fine",
+        "Zoom",
+        "Auto Programs",
+        "Program Speed",
+        "Program Fade",
+        "Dimmer Curve",
+        "Pan/Tilt Speed",
+        "Maintenance Functions"
+      ]
+    },
+    {
+      "name": "23ch",
+      "channels": 23,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Red Center",
+        "Green Center",
+        "Blue Center",
+        "White Center",
+        "Red Outer",
+        "Green Outer",
+        "Blue Outer",
+        "White Outer",
+        "Color Macros",
+        "Shutter / Strobe",
+        "Dimmer",
+        "Dimmer fine",
+        "Zoom",
+        "Auto Programs",
+        "Program Speed",
+        "Program Fade",
+        "Dimmer Curve",
+        "Pan/Tilt Speed",
+        "Maintenance Functions"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      284.4,
+      411.7,
+      202
+    ],
+    "weight": 8.5,
+    "power": 280,
+    "dmxConnector": "3-pin and 5-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        7,
+        58
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://d295jznhem2tn9.cloudfront.net/ItemRelatedFiles/10532/ADJ%20VIZI%20Q%20WASH7%20-%20USER%20MANUAL%20.pdf"
+    ],
+    "productPage": [
+      "https://www.adj.com/products/vizi-q-wash7"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=EHeTZ_G_8zM"
+    ]
+  },
+  "images": [
+    "https://www.adj.com/cdn/shop/files/cf9e61067a39db49375bdead2735611eca56f93d_VIZ525__IMG__001__f3a97bb419bd.jpg?crop=center&height=1200&v=1776712354&width=1200"
+  ],
+  "source": "ofl"
+}

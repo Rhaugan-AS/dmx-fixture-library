@@ -1,0 +1,45 @@
+{
+  "name": "PAR 180 COB 3in1",
+  "brand": "Acoustic Control",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "7ch",
+      "channels": 7,
+      "channelNames": [
+        "Dimmer",
+        "Strobe",
+        "Mode",
+        "FX Speed",
+        "Red",
+        "Green",
+        "Blue"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      220,
+      220,
+      90
+    ],
+    "weight": 1.5,
+    "power": 150,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "3× 30W COB RGB LED"
+    },
+    "lens": {
+      "degrees": [
+        80,
+        80
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://drive.google.com/drive/folders/1MNU9qpVMQ3880Og8qXIOpQl60UShyjXo"
+    ]
+  },
+  "source": "ofl"
+}

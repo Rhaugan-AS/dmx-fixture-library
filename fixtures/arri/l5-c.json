@@ -1,0 +1,256 @@
+{
+  "name": "L5-C",
+  "brand": "ARRI",
+  "category": "Dimmer",
+  "modes": [
+    {
+      "name": "P01",
+      "channels": 8,
+      "channelNames": [
+        "Dimmer",
+        "Color Temperature",
+        "Green-Magenta Point",
+        "Cross Fade to Color",
+        "Red",
+        "Green",
+        "Blue",
+        "White"
+      ]
+    },
+    {
+      "name": "P02",
+      "channels": 3,
+      "channelNames": [
+        "Dimmer",
+        "Color Temperature",
+        "Green-Magenta Point"
+      ]
+    },
+    {
+      "name": "P03",
+      "channels": 6,
+      "channelNames": [
+        "Dimmer",
+        "Color Temperature",
+        "Green-Magenta Point",
+        "Cross Fade to Color",
+        "Hue",
+        "Saturation"
+      ]
+    },
+    {
+      "name": "P04",
+      "channels": 5,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "White"
+      ]
+    },
+    {
+      "name": "P05",
+      "channels": 3,
+      "channelNames": [
+        "Dimmer",
+        "Hue",
+        "Saturation"
+      ]
+    },
+    {
+      "name": "P06",
+      "channels": 16,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer fine",
+        "Color Temperature",
+        "Color Temperature fine",
+        "Green-Magenta Point",
+        "Green-Magenta Point 16bit fine",
+        "Cross Fade to Color",
+        "Cross Fade to Color fine",
+        "Red",
+        "Red fine",
+        "Green",
+        "Green fine",
+        "Blue",
+        "Blue fine",
+        "White",
+        "White fine"
+      ]
+    },
+    {
+      "name": "P07",
+      "channels": 6,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer fine",
+        "Color Temperature",
+        "Color Temperature fine",
+        "Green-Magenta Point",
+        "Green-Magenta Point 16bit fine"
+      ]
+    },
+    {
+      "name": "P08",
+      "channels": 12,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer fine",
+        "Color Temperature",
+        "Color Temperature fine",
+        "Green-Magenta Point",
+        "Green-Magenta Point 16bit fine",
+        "Cross Fade to Color",
+        "Cross Fade to Color fine",
+        "Hue",
+        "Hue fine",
+        "Saturation",
+        "Saturation fine"
+      ]
+    },
+    {
+      "name": "P09",
+      "channels": 10,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer fine",
+        "Red",
+        "Red fine",
+        "Green",
+        "Green fine",
+        "Blue",
+        "Blue fine",
+        "White",
+        "White fine"
+      ]
+    },
+    {
+      "name": "P10",
+      "channels": 6,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer fine",
+        "Hue",
+        "Hue fine",
+        "Saturation",
+        "Saturation fine"
+      ]
+    },
+    {
+      "name": "P11",
+      "channels": 14,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer fine",
+        "Color Temperature",
+        "Color Temperature fine",
+        "Green-Magenta Point",
+        "Cross Fade to Color",
+        "Red",
+        "Red fine",
+        "Green",
+        "Green fine",
+        "Blue",
+        "Blue fine",
+        "White",
+        "White fine"
+      ]
+    },
+    {
+      "name": "P12",
+      "channels": 5,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer fine",
+        "Color Temperature",
+        "Color Temperature fine",
+        "Green-Magenta Point"
+      ]
+    },
+    {
+      "name": "P13",
+      "channels": 10,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer fine",
+        "Color Temperature",
+        "Color Temperature fine",
+        "Green-Magenta Point",
+        "Cross Fade to Color",
+        "Hue",
+        "Hue fine",
+        "Saturation",
+        "Saturation fine"
+      ]
+    },
+    {
+      "name": "P14",
+      "channels": 10,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer fine",
+        "Red",
+        "Red fine",
+        "Green",
+        "Green fine",
+        "Blue",
+        "Blue fine",
+        "White",
+        "White fine"
+      ]
+    },
+    {
+      "name": "P15",
+      "channels": 6,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer fine",
+        "Hue",
+        "Hue fine",
+        "Saturation",
+        "Saturation fine"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      220,
+      240,
+      373
+    ],
+    "weight": 5.2,
+    "power": 115,
+    "dmxConnector": "5-pin",
+    "powerConnectors": [
+      "powerCON TRUE1 in"
+    ],
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        14,
+        50
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://www.arri.com/resource/blob/31162/7aec274265c90d533cad5ae8b36ee85b/l5-0002357-arri-l-series-l5-user-manual-en-nov2018-l03301-data.pdf",
+      "https://www.arri.com/resource/blob/65926/3b71e4fe69caea09f657fa8d599a55ab/l5-0022935-arri-l-series-dmx-protocol-specification-v3-4-data.pdf"
+    ],
+    "productPage": [
+      "https://www.arri.com/en/lighting/led-spotlights/discontinued/l-series-c/l5-c"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=P5aUA5M-CXU",
+      "https://www.youtube.com/watch?v=FFqDdU5SHOs"
+    ]
+  },
+  "images": [
+    "https://www.arri.com/resource/image/77556/landscape_ratio1x0_38/1920/737/d3b79e9fa2db8a2cf7fe5bdf8aa5153c/8189A07B1B006F81E8092D1401844EDF/l5-c-productseriesnavigation.jpg"
+  ],
+  "source": "ofl"
+}

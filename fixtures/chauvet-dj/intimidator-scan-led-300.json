@@ -1,0 +1,61 @@
+{
+  "name": "Intimidator Scan LED 300",
+  "brand": "Chauvet DJ",
+  "category": "Scanner",
+  "modes": [
+    {
+      "name": "DMX 11-channel",
+      "channels": 11,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Color",
+        "Shutter",
+        "Dimmer",
+        "Gobo Wheel",
+        "Gobo Rotation",
+        "Prism",
+        "Focus",
+        "Function",
+        "Movement Macros"
+      ]
+    },
+    {
+      "name": "DMX 8-Channel",
+      "channels": 8,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Color",
+        "Shutter",
+        "Gobo Wheel",
+        "Gobo Rotation",
+        "Prism",
+        "Focus"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      254,
+      478,
+      279
+    ],
+    "weight": 6.7,
+    "power": 236,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "lumens": 2850
+    },
+    "lens": {
+      "degrees": [
+        21.8,
+        21.8
+      ]
+    },
+    "panMax": 180,
+    "tiltMax": 90
+  },
+  "source": "qlcplus"
+}

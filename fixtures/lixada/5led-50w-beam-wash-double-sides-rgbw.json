@@ -1,0 +1,79 @@
+{
+  "name": "5LED 50W Beam Wash Double Sides RGBW",
+  "brand": "Lixada",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "15 Channel",
+      "channels": 15,
+      "channelNames": [
+        "X Motor",
+        "Y Motor",
+        "Y axis infinite rotation",
+        "XY Motor speed",
+        "Dimmer total",
+        "Strobe",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Motor/Sound mode",
+        "Music Sensitivity",
+        "Light bulb auto run",
+        "Light bulb auto run speed",
+        "Reset"
+      ]
+    },
+    {
+      "name": "21 Channel",
+      "channels": 21,
+      "channelNames": [
+        "X Motor",
+        "X Motor fine",
+        "Y Motor",
+        "Y Motor fine",
+        "Y axis infinite rotation",
+        "XY Motor speed",
+        "Dimmer total",
+        "Strobe",
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "White 1",
+        "Red 2",
+        "Green 2",
+        "Blue 2",
+        "White 2",
+        "Motor/Sound mode",
+        "Music Sensitivity",
+        "Light bulb auto run",
+        "Light bulb auto run speed",
+        "Reset"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      235,
+      145,
+      155
+    ],
+    "weight": 2.37,
+    "power": 35,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 6500,
+      "lumens": 2500
+    },
+    "lens": {
+      "degrees": [
+        25,
+        25
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 740
+  },
+  "source": "qlcplus"
+}

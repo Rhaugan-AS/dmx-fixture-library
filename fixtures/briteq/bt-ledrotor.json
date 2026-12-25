@@ -1,0 +1,107 @@
+{
+  "name": "BT-LEDROTOR",
+  "brand": "Briteq",
+  "category": "Fan",
+  "modes": [
+    {
+      "name": "5ch",
+      "channels": 5,
+      "channelNames": [
+        "Master Dimmer",
+        "Segment Effects",
+        "Segment Effect Control",
+        "Blades",
+        "Fan Rotation"
+      ]
+    },
+    {
+      "name": "12ch",
+      "channels": 12,
+      "channelNames": [
+        "Master Dimmer",
+        "Strobe",
+        "Red Master",
+        "Green Master",
+        "Blue Master",
+        "RGB Segment Effects",
+        "RGB Segment Effect Speed",
+        "Blades",
+        "UV Dimmer",
+        "UV Strobe",
+        "Fan Rotation",
+        "Control"
+      ]
+    },
+    {
+      "name": "33ch",
+      "channels": 33,
+      "channelNames": [
+        "Master Dimmer",
+        "Strobe",
+        "Red Segment 1",
+        "Green Segment 1",
+        "Blue Segment 1",
+        "Red Segment 2",
+        "Green Segment 2",
+        "Blue Segment 2",
+        "Red Segment 3",
+        "Green Segment 3",
+        "Blue Segment 3",
+        "Red Segment 4",
+        "Green Segment 4",
+        "Blue Segment 4",
+        "Red Segment 5",
+        "Green Segment 5",
+        "Blue Segment 5",
+        "Blade A Dimmer",
+        "Blade A Strobe",
+        "Blade B Dimmer",
+        "Blade B Strobe",
+        "Blade C Dimmer",
+        "Blade C Strobe",
+        "Blade D Dimmer",
+        "Blade D Strobe",
+        "Blade E Dimmer",
+        "Blade E Strobe",
+        "Blade F Dimmer",
+        "Blade F Strobe",
+        "UV Dimmer",
+        "UV Strobe",
+        "Fan Rotation",
+        "Control"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      700,
+      700,
+      94.5
+    ],
+    "weight": 18,
+    "power": 240,
+    "dmxConnector": "3-pin and 5-pin",
+    "powerConnectors": [
+      "powerCON in/out"
+    ],
+    "bulb": {
+      "type": "32× 3W UV LEDs, 720× 0.2W RGB LEDs"
+    }
+  },
+  "links": {
+    "manual": [
+      "https://briteq-lighting.com/fileuploader/download/download/?d=0&file=custom%2Fupload%2FFile-1537956760.pdf"
+    ],
+    "productPage": [
+      "https://briteq-lighting.com/bt-ledrotor"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=eP5CmRNi8KA",
+      "https://www.youtube.com/watch?v=tehBZU4Vp1A"
+    ]
+  },
+  "images": [
+    "https://briteq-lighting.com/media/catalog/product/b/t/bt-ledrotor_font_5hr.jpg"
+  ],
+  "source": "ofl"
+}

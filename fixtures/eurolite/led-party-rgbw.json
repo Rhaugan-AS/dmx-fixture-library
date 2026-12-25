@@ -1,0 +1,39 @@
+{
+  "name": "LED PARty RGBW",
+  "brand": "Eurolite",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "6 Channel",
+      "channels": 6,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Dimmer",
+        "Control"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      145,
+      155,
+      90
+    ],
+    "weight": 0.5,
+    "power": 15,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        13,
+        13
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

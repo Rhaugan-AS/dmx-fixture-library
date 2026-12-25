@@ -1,0 +1,83 @@
+{
+  "name": "COLORdash S-Par 1",
+  "brand": "Chauvet Professional",
+  "category": "Dimmer",
+  "modes": [
+    {
+      "name": "4ch",
+      "channels": 4,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Amber"
+      ]
+    },
+    {
+      "name": "6ch",
+      "channels": 6,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "Strobe"
+      ]
+    },
+    {
+      "name": "11ch",
+      "channels": 11,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "Strobe",
+        "Color Macro + White Balance",
+        "Color Temperature",
+        "Auto Programs",
+        "Auto Speed",
+        "Dimmer Curve"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      231,
+      169,
+      313
+    ],
+    "weight": 6.5,
+    "power": 65,
+    "dmxConnector": "5-pin",
+    "powerConnectors": [
+      "powerCON TRUE1 in/out"
+    ],
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        22,
+        42
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://web.archive.org/web/20240808052452/https://www.chauvetprofessional.com/wp-content/uploads/2015/07/COLORdash_S-Par_1_UM_Rev1_WO1.pdf"
+    ],
+    "productPage": [
+      "https://web.archive.org/web/20190303183438/http://www.chauvetprofessional.com/products/colordash-s-par-1/"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=y7crTsEvopc"
+    ],
+    "other": [
+      "https://chauvetprofessional.com/news/chauvet-professionals-ip65-colordash-s-par-1-rgba-wash-breaks-the-led-color-separation-barrier/"
+    ]
+  },
+  "source": "ofl"
+}

@@ -1,0 +1,82 @@
+{
+  "name": "iLink - All Colour Models",
+  "brand": "KAM",
+  "category": "Laser",
+  "modes": [
+    {
+      "name": "Single colour",
+      "channels": 8,
+      "channelNames": [
+        "Mode - Single Colour",
+        "Patterns",
+        "Zooming",
+        "Y-axis rolling",
+        "X-axis rolling",
+        "Z-axis rotating",
+        "X-axis moving",
+        "Y-axis moving"
+      ]
+    },
+    {
+      "name": "Multi-colour - red, blue, purple (RBP)",
+      "channels": 10,
+      "channelNames": [
+        "Mode - red, blue, purple (RBP)",
+        "Patterns",
+        "Colour - red, blue, purple (RBP)",
+        "Colour speed",
+        "Zooming",
+        "X-axis moving",
+        "Y-axis moving",
+        "Y-axis rolling",
+        "X-axis rolling",
+        "Z-axis rotating"
+      ]
+    },
+    {
+      "name": "Multi-colour - green, blue, cyan (GBC)",
+      "channels": 10,
+      "channelNames": [
+        "Mode - green, blue, cyan (GBC)",
+        "Patterns",
+        "Colour - green, blue, cyan (GBC)",
+        "Colour speed",
+        "Zooming",
+        "X-axis moving",
+        "Y-axis moving",
+        "Y-axis rolling",
+        "X-axis rolling",
+        "Z-axis rotating"
+      ]
+    },
+    {
+      "name": "Multi-colour - red, green, yellow (RGY)",
+      "channels": 10,
+      "channelNames": [
+        "Mode - red, green, yellow (RGY)",
+        "Patterns",
+        "Colour - red, green, yellow (RGY)",
+        "Colour speed",
+        "Zooming",
+        "X-axis moving",
+        "Y-axis moving",
+        "Y-axis rolling",
+        "X-axis rolling",
+        "Z-axis rotating"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      165,
+      80,
+      145
+    ],
+    "weight": 1.5,
+    "power": 12,
+    "dmxConnector": "3-pin",
+    "panMax": 90,
+    "tiltMax": 90
+  },
+  "source": "qlcplus"
+}

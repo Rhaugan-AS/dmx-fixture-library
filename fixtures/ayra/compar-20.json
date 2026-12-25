@@ -1,0 +1,60 @@
+{
+  "name": "Compar 20",
+  "brand": "Ayra",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "2ch",
+      "channels": 2,
+      "channelNames": [
+        "Dimmer",
+        "Color Macros"
+      ]
+    },
+    {
+      "name": "3ch1",
+      "channels": 3,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue"
+      ]
+    },
+    {
+      "name": "3ch2",
+      "channels": 3,
+      "channelNames": [
+        "Dimmer",
+        "Strobe",
+        "Color Macros"
+      ]
+    },
+    {
+      "name": "6ch",
+      "channels": 6,
+      "channelNames": [
+        "Dimmer",
+        "Strobe",
+        "Red",
+        "Green",
+        "Blue",
+        "Effect"
+      ]
+    }
+  ],
+  "physical": {
+    "dmxConnector": "3-pin"
+  },
+  "links": {
+    "manual": [
+      "https://www.bax-shop.nl/index3.php?option=com_download_files&product_id=74745&download_id=1571"
+    ],
+    "productPage": [
+      "https://www.bax-shop.nl/led-compact-par/ayra-compar-20-rgb-led-spot"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=ekqFm7sORMQ"
+    ]
+  },
+  "source": "ofl"
+}

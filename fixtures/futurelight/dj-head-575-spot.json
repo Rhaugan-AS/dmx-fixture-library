@@ -1,0 +1,65 @@
+{
+  "name": "DJ-HEAD 575 SPOT",
+  "brand": "Futurelight",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "8-Bit",
+      "channels": 14,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Pan/Tilt-speed",
+        "Switch On/Off the Lamp, Reset, Speed Con",
+        "Colour-wheel 1",
+        "Colour-wheel 2",
+        "Rotating 3-facet-prism, Macros",
+        "Static Gobo-wheel, Gobo Shake",
+        "Rotating Gobo-Wheel",
+        "Rotating gobo index, gobo rotation",
+        "Iris",
+        "Focus & Zoom",
+        "Shutter, Strobe",
+        "Dimmer intensity"
+      ]
+    },
+    {
+      "name": "16-Bit",
+      "channels": 16,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Pan Fine",
+        "Tilt Fine",
+        "Pan/Tilt-speed",
+        "Switch On/Off the Lamp, Reset, Speed Con",
+        "Colour-wheel 1",
+        "Colour-wheel 2",
+        "Rotating 3-facet-prism, Macros",
+        "Static Gobo-wheel, Gobo Shake",
+        "Rotating Gobo-Wheel",
+        "Rotating gobo index, gobo rotation",
+        "Iris",
+        "Focus & Zoom",
+        "Shutter, Strobe",
+        "Dimmer intensity"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      475,
+      560,
+      500
+    ],
+    "weight": 35.5,
+    "power": 1000,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "MSR 575W"
+    },
+    "panMax": 530,
+    "tiltMax": 280
+  },
+  "source": "qlcplus"
+}

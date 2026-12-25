@@ -1,0 +1,28 @@
+{
+  "name": "DDS 405",
+  "brand": "Stairville",
+  "category": "Dimmer",
+  "modes": [
+    {
+      "name": "Mode1",
+      "channels": 4,
+      "channelNames": [
+        "Ch 1",
+        "Ch 2",
+        "Ch 3",
+        "Ch 4"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      170,
+      205,
+      650
+    ],
+    "weight": 1.85,
+    "power": 3500,
+    "dmxConnector": "3-pin"
+  },
+  "source": "qlcplus"
+}

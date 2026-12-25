@@ -1,0 +1,26 @@
+{
+  "name": "X-310 Pro Fazer",
+  "brand": "Antari",
+  "category": "Smoke",
+  "modes": [
+    {
+      "name": "2 Channel",
+      "channels": 2,
+      "channelNames": [
+        "Fan speed",
+        "Volume control"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      635,
+      281,
+      275
+    ],
+    "weight": 18,
+    "power": 1000,
+    "dmxConnector": "3-pin and 5-pin"
+  },
+  "source": "qlcplus"
+}

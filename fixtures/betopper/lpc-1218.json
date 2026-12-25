@@ -1,0 +1,49 @@
+{
+  "name": "LPC-1218",
+  "brand": "Betopper",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "6 Channel (d001)",
+      "channels": 6,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Lime",
+        "Amber",
+        "UV"
+      ]
+    },
+    {
+      "name": "10 Channel (A001)",
+      "channels": 10,
+      "channelNames": [
+        "Master Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "Lime",
+        "Amber",
+        "UV",
+        "Strobe",
+        "Function Select",
+        "Function Speed"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      204,
+      292,
+      79
+    ],
+    "weight": 2,
+    "power": 216,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    }
+  },
+  "source": "qlcplus"
+}

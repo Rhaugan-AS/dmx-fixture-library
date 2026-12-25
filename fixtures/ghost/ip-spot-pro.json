@@ -1,0 +1,47 @@
+{
+  "name": "IP Spot Pro",
+  "brand": "Ghost",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "9ch",
+      "channels": 9,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber",
+        "Strobe",
+        "Macros",
+        "Macro Speed"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      340,
+      240,
+      240
+    ],
+    "weight": 4.5,
+    "power": 200,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "15W RGBWA LEDs"
+    },
+    "lens": {
+      "degrees": [
+        25,
+        25
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://www.manualslib.fr/manual/111371/Ghost-Ip-Spot-Pro.html"
+    ]
+  },
+  "source": "ofl"
+}

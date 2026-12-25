@@ -1,0 +1,56 @@
+{
+  "name": "Moover Spot 120",
+  "brand": "Nicols",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "20 Channel",
+      "channels": 20,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Pan fine",
+        "Tilt fine",
+        "Pan/Tilt speed",
+        "Dimmer",
+        "Strobe",
+        "Focus",
+        "Color wheel",
+        "Gobo wheel",
+        "Gobo rotation",
+        "Gobo 2 index",
+        "Prism rotation",
+        "Dimmer 2/Shutter 2",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Automatic/Sound",
+        "Reset"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      225,
+      210,
+      360
+    ],
+    "weight": 6.3,
+    "power": 200,
+    "dmxConnector": "3-pin and 5-pin",
+    "bulb": {
+      "type": "LED",
+      "lumens": 12400
+    },
+    "lens": {
+      "degrees": [
+        16,
+        16
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 270
+  },
+  "source": "qlcplus"
+}

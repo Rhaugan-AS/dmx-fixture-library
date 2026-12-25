@@ -1,0 +1,78 @@
+{
+  "name": "LED Easy Move Mini Beam + Wash RGBW",
+  "brand": "Varytec",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Standard",
+      "channels": 19,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Speed",
+        "RED led1/led3",
+        "GREEN led1/led3",
+        "BLUE led1/led3",
+        "WHITE led1/led3",
+        "RED led2/led4",
+        "GREEN led2/led4",
+        "BLUE led2/led4",
+        "WHITE led2/led4",
+        "Zoom",
+        "Strobe",
+        "Dimmer",
+        "Colour Macros",
+        "Colour temp presets",
+        "Automatic Programs"
+      ]
+    },
+    {
+      "name": "Basic",
+      "channels": 17,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Speed",
+        "RED led1/led3",
+        "GREEN led1/led3",
+        "BLUE led1/led3",
+        "WHITE led1/led3",
+        "RED led2/led4",
+        "GREEN led2/led4",
+        "BLUE led2/led4",
+        "WHITE led2/led4",
+        "Zoom",
+        "Strobe",
+        "Dimmer",
+        "Colour Macros",
+        "Colour temp presets",
+        "Automatic Programs"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      236,
+      301,
+      134
+    ],
+    "weight": 4.37,
+    "power": 60,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "name": "zoom",
+      "degrees": [
+        5,
+        35
+      ]
+    },
+    "panMax": 630,
+    "tiltMax": 235
+  },
+  "source": "qlcplus"
+}

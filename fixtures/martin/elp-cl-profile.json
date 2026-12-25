@@ -1,0 +1,75 @@
+{
+  "name": "ELP-CL Profile",
+  "brand": "Martin",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "1 Channel",
+      "channels": 1,
+      "channelNames": [
+        "Dimmer 0-100%"
+      ]
+    },
+    {
+      "name": "10 Channel",
+      "channels": 10,
+      "channelNames": [
+        "Shutter",
+        "Dimmer 0-100%",
+        "Dimmer fade time",
+        "CTC 2000K – 10000K",
+        "Red",
+        "Green",
+        "Blue",
+        "Lime",
+        "Amber",
+        "Color Scene"
+      ]
+    },
+    {
+      "name": "17 Channel",
+      "channels": 17,
+      "channelNames": [
+        "Shutter",
+        "Dimmer 0-100%",
+        "Dimmer fine",
+        "Dimmer fade time",
+        "CTC 2000K – 10000K",
+        "CTC fine",
+        "Red",
+        "Red fine",
+        "Green",
+        "Green fine",
+        "Blue",
+        "Blue fine",
+        "Lime",
+        "Lime fine",
+        "Amber",
+        "Amber fine",
+        "Color Scene"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      259,
+      254,
+      648
+    ],
+    "weight": 7.7,
+    "power": 249,
+    "dmxConnector": "5-pin",
+    "bulb": {
+      "type": "91 RGBAL Luxeon Rebel LEDs",
+      "colorTemperature": 6000,
+      "lumens": 5900
+    },
+    "lens": {
+      "degrees": [
+        19,
+        50
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

@@ -1,0 +1,61 @@
+{
+  "name": "Q-Beam 260-LED",
+  "brand": "Chauvet DJ",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Basic",
+      "channels": 8,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Color Wheel",
+        "Gobo Wheel",
+        "Prism",
+        "Dimmer",
+        "Shutter/Strobe",
+        "Control"
+      ]
+    },
+    {
+      "name": "Advanced",
+      "channels": 11,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Pan/Tilt Speed",
+        "Color Wheel",
+        "Gobo Wheel",
+        "Prism",
+        "Dimmer",
+        "Shutter/Strobe",
+        "Control"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      321,
+      545,
+      347
+    ],
+    "weight": 12.6,
+    "power": 150,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "lumens": 6243
+    },
+    "lens": {
+      "degrees": [
+        6,
+        6
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 270
+  },
+  "source": "qlcplus"
+}

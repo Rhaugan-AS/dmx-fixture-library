@@ -1,0 +1,43 @@
+{
+  "name": "Entourage",
+  "brand": "American DJ",
+  "category": "Smoke",
+  "modes": [
+    {
+      "name": "1 Channel",
+      "channels": 1,
+      "channelNames": [
+        "Fog"
+      ]
+    },
+    {
+      "name": "2 Channel",
+      "channels": 2,
+      "channelNames": [
+        "Output Volume",
+        "Fan Speed"
+      ]
+    },
+    {
+      "name": "4 Channel",
+      "channels": 4,
+      "channelNames": [
+        "Output Volume",
+        "Fan Speed",
+        "Duration",
+        "Interval"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      533,
+      249,
+      387
+    ],
+    "weight": 21.3,
+    "power": 1500,
+    "dmxConnector": "3-pin"
+  },
+  "source": "qlcplus"
+}

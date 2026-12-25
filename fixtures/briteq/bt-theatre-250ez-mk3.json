@@ -1,0 +1,98 @@
+{
+  "name": "BT Theatre 250EZ Mk3",
+  "brand": "Briteq",
+  "category": "Dimmer",
+  "modes": [
+    {
+      "name": "1 Channel Dimmer",
+      "channels": 1,
+      "channelNames": [
+        "Dimmer"
+      ]
+    },
+    {
+      "name": "2 Channel Dimmer + Strobe",
+      "channels": 2,
+      "channelNames": [
+        "Dimmer",
+        "Strobe"
+      ]
+    },
+    {
+      "name": "4 Channel Dimmer + Strobe + Focus + Control",
+      "channels": 4,
+      "channelNames": [
+        "Dimmer",
+        "Strobe",
+        "Focus",
+        "Control"
+      ]
+    },
+    {
+      "name": "2 Channel Dimmer 16 bit",
+      "channels": 2,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer fine"
+      ]
+    },
+    {
+      "name": "3 Channel Dimmer 16 bit + Strobe",
+      "channels": 3,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer fine",
+        "Strobe"
+      ]
+    },
+    {
+      "name": "5 Channel Dimmer 16 bit + Strobe + Focus + Control",
+      "channels": 5,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer fine",
+        "Strobe",
+        "Focus",
+        "Control"
+      ]
+    },
+    {
+      "name": "9 Channel Full",
+      "channels": 9,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer fine",
+        "WW",
+        "WW fine",
+        "Amber",
+        "Amber fine",
+        "Strobe",
+        "Focus",
+        "Control"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      336,
+      297,
+      458
+    ],
+    "weight": 9,
+    "power": 250,
+    "dmxConnector": "3-pin and 5-pin",
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 3200,
+      "lumens": 14000
+    },
+    "lens": {
+      "name": "Fresnel",
+      "degrees": [
+        10,
+        50
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

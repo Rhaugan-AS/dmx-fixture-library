@@ -1,0 +1,43 @@
+{
+  "name": "DJ Spot 250",
+  "brand": "American DJ",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Normal",
+      "channels": 6,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Color",
+        "Gobo",
+        "Special Functions",
+        "Pan and tilt speed"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      356,
+      495,
+      343
+    ],
+    "weight": 18,
+    "power": 250,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LL-EHJ 24v/250w",
+      "colorTemperature": 6500,
+      "lumens": 2500
+    },
+    "lens": {
+      "degrees": [
+        15,
+        15
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 265
+  },
+  "source": "qlcplus"
+}

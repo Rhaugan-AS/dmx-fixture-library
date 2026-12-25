@@ -1,0 +1,39 @@
+{
+  "name": "Firefly RGY II",
+  "brand": "Microh",
+  "category": "Laser",
+  "modes": [
+    {
+      "name": "Generic",
+      "channels": 12,
+      "channelNames": [
+        "Control mode",
+        "Color select",
+        "Pattern Select",
+        "Vertical Move",
+        "Horizontal Move",
+        "Vertical Rotate",
+        "Horizontal Rotate",
+        "Rotate",
+        "Zoom",
+        "Pattern Size",
+        "Spot and Line",
+        "Twinkle Speed"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      240,
+      163,
+      365
+    ],
+    "weight": 3.5,
+    "power": 30,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    }
+  },
+  "source": "qlcplus"
+}

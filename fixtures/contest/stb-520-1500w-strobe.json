@@ -1,0 +1,26 @@
+{
+  "name": "STB-520 1500W Strobe",
+  "brand": "Contest",
+  "category": "Strobe",
+  "modes": [
+    {
+      "name": "2-Channel",
+      "channels": 2,
+      "channelNames": [
+        "Speed",
+        "Dimmer"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      453,
+      207,
+      136
+    ],
+    "weight": 5.6,
+    "power": 15,
+    "dmxConnector": "3-pin"
+  },
+  "source": "qlcplus"
+}

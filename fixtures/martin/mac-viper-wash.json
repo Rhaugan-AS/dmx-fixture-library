@@ -1,0 +1,95 @@
+{
+  "name": "MAC Viper Wash (DX)",
+  "brand": "Martin",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "basic",
+      "channels": 18,
+      "channelNames": [
+        "Strobe / Shutter",
+        "Dimmer",
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "CTO",
+        "Color Wheel",
+        "Iris",
+        "Internal barndoor 1",
+        "Internal barndoor 2",
+        "Internal barndoors rotation",
+        "Zoom",
+        "Focus",
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Fixture control / settings"
+      ]
+    },
+    {
+      "name": "ext",
+      "channels": 24,
+      "channelNames": [
+        "Strobe / Shutter",
+        "Dimmer",
+        "Dimmer fine",
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "CTO",
+        "Color Wheel",
+        "Iris",
+        "Internal barndoor 1",
+        "Internal barndoor 2",
+        "Internal barndoors rotation",
+        "Zoom",
+        "Focus",
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Fixture control / settings",
+        "Reserved for future use 1",
+        "Reserved for future use 2",
+        "Reserved for future use 3",
+        "Reserved for future use 4",
+        "Reserved for future use 5"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      473,
+      749,
+      566
+    ],
+    "weight": 33,
+    "power": 1225,
+    "dmxConnector": "5-pin",
+    "bulb": {
+      "type": "1000 W short-arc discharge",
+      "colorTemperature": 6000,
+      "lumens": 33000
+    },
+    "lens": {
+      "degrees": [
+        13.5,
+        59
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://www.martin.com/files/files/productdocuments/11_MANUALS/999/UM_MACViperWash_EN_B.pdf"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=K5KV7ngATCU"
+    ]
+  },
+  "rdm": {
+    "manufacturerId": 19792,
+    "modelId": 43
+  },
+  "source": "ofl"
+}

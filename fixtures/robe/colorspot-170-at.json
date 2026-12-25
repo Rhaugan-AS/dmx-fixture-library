@@ -1,0 +1,103 @@
+{
+  "name": "ColorSpot 170 AT",
+  "brand": "Robe",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Mode 1 (16bit)",
+      "channels": 12,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Pan fine",
+        "Tilt fine",
+        "Pan/Tilt Speed",
+        "Lamp on/off, reset",
+        "Colours",
+        "Gobo",
+        "Gobo Rotation",
+        "Focus",
+        "Shutter, strobe",
+        "Dimmer"
+      ]
+    },
+    {
+      "name": "Mode 2 (16bit)",
+      "channels": 12,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt Speed",
+        "Lamp on/off, reset",
+        "Colours",
+        "Gobo",
+        "Gobo Rotation",
+        "Focus",
+        "Shutter, strobe",
+        "Dimmer"
+      ]
+    },
+    {
+      "name": "Mode 3 (8bit)",
+      "channels": 10,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Pan/Tilt Speed",
+        "Lamp on/off, reset",
+        "Colours",
+        "Gobo",
+        "Gobo Rotation",
+        "Focus",
+        "Shutter, strobe",
+        "Dimmer"
+      ]
+    },
+    {
+      "name": "Mode 4 (16bit)",
+      "channels": 16,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Pan fine",
+        "Tilt fine",
+        "Pan/Tilt Speed",
+        "Lamp on/off, reset",
+        "Colours",
+        "No function 8",
+        "No function 9",
+        "No function 10",
+        "Gobo",
+        "Gobo Rotation",
+        "No function 13",
+        "Focus",
+        "Shutter, strobe",
+        "Dimmer"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      326,
+      416,
+      362
+    ],
+    "weight": 11,
+    "power": 300,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "CDM 150W"
+    },
+    "lens": {
+      "degrees": [
+        19,
+        19
+      ]
+    },
+    "panMax": 530,
+    "tiltMax": 280
+  },
+  "source": "qlcplus"
+}

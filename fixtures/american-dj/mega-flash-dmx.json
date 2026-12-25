@@ -1,0 +1,29 @@
+{
+  "name": "Mega Flash DMX",
+  "brand": "American DJ",
+  "category": "Strobe",
+  "modes": [
+    {
+      "name": "DMX",
+      "channels": 2,
+      "channelNames": [
+        "Strobe Speed",
+        "Dimmer"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      394,
+      216,
+      102
+    ],
+    "weight": 2.2,
+    "power": 800,
+    "dmxConnector": "5-pin",
+    "bulb": {
+      "type": "ZB-800"
+    }
+  },
+  "source": "qlcplus"
+}

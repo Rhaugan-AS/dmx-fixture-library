@@ -1,0 +1,64 @@
+{
+  "name": "LEDko FullSpectrum 6",
+  "brand": "Coemar",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "16 Channel",
+      "channels": 16,
+      "channelNames": [
+        "Master Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Lime",
+        "Amber",
+        "Strobe effect",
+        "Dimmer Fine",
+        "Special functions",
+        "Red Tone",
+        "Green tone",
+        "Blue Tone",
+        "White Tone",
+        "Green Saturation",
+        "Saturation"
+      ]
+    },
+    {
+      "name": "7 Channel",
+      "channels": 7,
+      "channelNames": [
+        "Master Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Lime",
+        "Amber"
+      ]
+    },
+    {
+      "name": "1 Channel",
+      "channels": 1,
+      "channelNames": [
+        "Master Dimmer"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      212,
+      189,
+      362
+    ],
+    "weight": 6,
+    "power": 220,
+    "dmxConnector": "5-pin",
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 6500
+    }
+  },
+  "source": "qlcplus"
+}

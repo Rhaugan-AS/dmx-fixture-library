@@ -1,0 +1,94 @@
+{
+  "name": "ClubWash 600 CT",
+  "brand": "Robe",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Mode 1",
+      "channels": 16,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Pan Fine",
+        "Tilt Fine",
+        "Pan/Tilt Speed",
+        "Lamp On/Off, Reset, Speed Control of Fan",
+        "Color Wheel",
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "Speed of CMY and Dimmer",
+        "Colours Macros-CMY and Colour Wheel",
+        "Effect Wheel",
+        "Zoom",
+        "Shutter, Strobe",
+        "Dimmer"
+      ]
+    },
+    {
+      "name": "Mode 2",
+      "channels": 16,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Pan/Tilt Speed",
+        "Lamp On/Off, Reset, Speed Control of Fan",
+        "Color Wheel",
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "Speed of CMY and Dimmer",
+        "Colours Macros-CMY and Colour Wheel",
+        "Effect Wheel",
+        "Zoom",
+        "Shutter, Strobe",
+        "Dimmer"
+      ]
+    },
+    {
+      "name": "8 Bit",
+      "channels": 14,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Pan/Tilt Speed",
+        "Lamp On/Off, Reset, Speed Control of Fan",
+        "Color Wheel",
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "Speed of CMY and Dimmer",
+        "Colours Macros-CMY and Colour Wheel",
+        "Effect Wheel",
+        "Zoom",
+        "Shutter, Strobe",
+        "Dimmer"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      362,
+      576,
+      465
+    ],
+    "weight": 32.6,
+    "power": 710,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "MSR 575W"
+    },
+    "lens": {
+      "name": "Fresnel",
+      "degrees": [
+        7,
+        28
+      ]
+    },
+    "panMax": 530,
+    "tiltMax": 280
+  },
+  "source": "qlcplus"
+}

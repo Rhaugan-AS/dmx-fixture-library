@@ -1,0 +1,51 @@
+{
+  "name": "TMH-X3",
+  "brand": "Eurolite",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "16 channel",
+      "channels": 16,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt speed",
+        "Strobe",
+        "Dimmer",
+        "Zoom",
+        "Prism",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Colour change",
+        "Internal programs",
+        "Reset"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      190,
+      370,
+      245
+    ],
+    "weight": 5.2,
+    "power": 90,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        5,
+        47
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 220
+  },
+  "source": "qlcplus"
+}

@@ -1,0 +1,68 @@
+{
+  "name": "Idea Spot 250",
+  "brand": "SGM",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "14 channels (16bit)",
+      "channels": 14,
+      "channelNames": [
+        "Pan movement",
+        "Pan fine",
+        "Tilt movement",
+        "Tilt fine",
+        "Speed Pan/Tilt movement",
+        "Color Wheel",
+        "Rotating gobos, cont. rotation",
+        "Shutter, strobe",
+        "Dimmer (intensity)",
+        "Rotating gobo index, rotating gobo rotat",
+        "3 facet rotating, Prism/Gobo macros",
+        "Fixed gobos",
+        "Focus",
+        "Lamp on/off, reset, internal programs"
+      ]
+    },
+    {
+      "name": "12 channels (8bit)",
+      "channels": 12,
+      "channelNames": [
+        "Pan movement",
+        "Tilt movement",
+        "Speed Pan/Tilt movement",
+        "Color Wheel",
+        "Rotating gobos, cont. rotation",
+        "Shutter, strobe",
+        "Dimmer (intensity)",
+        "Rotating gobo index, rotating gobo rotat",
+        "3 facet rotating, Prism/Gobo macros",
+        "Fixed gobos",
+        "Focus",
+        "Lamp on/off, reset, internal programs"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      600,
+      610,
+      470
+    ],
+    "weight": 27,
+    "power": 400,
+    "dmxConnector": "5-pin",
+    "bulb": {
+      "type": "MSD 250W",
+      "colorTemperature": 8000
+    },
+    "lens": {
+      "degrees": [
+        16,
+        35
+      ]
+    },
+    "panMax": 630,
+    "tiltMax": 265
+  },
+  "source": "qlcplus"
+}

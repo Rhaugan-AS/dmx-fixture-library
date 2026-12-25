@@ -1,0 +1,89 @@
+{
+  "name": "MAC 700 Wash",
+  "brand": "Martin",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "basic16ch",
+      "channels": 16,
+      "channelNames": [
+        "Shutter / Strobe",
+        "Dimmer",
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "CTO",
+        "Color Wheel",
+        "Beamshaper",
+        "Macros",
+        "Zoom",
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt Speed",
+        "Effects Speed"
+      ]
+    },
+    {
+      "name": "ext23ch",
+      "channels": 23,
+      "channelNames": [
+        "Shutter / Strobe",
+        "Dimmer",
+        "Dimmer fine",
+        "Cyan",
+        "Cyan fine",
+        "Magenta",
+        "Magenta fine",
+        "Yellow",
+        "Yellow fine",
+        "CTO",
+        "CTO fine",
+        "Color Wheel",
+        "Color Wheel fine",
+        "Beamshaper",
+        "Macros",
+        "Zoom",
+        "Zoom fine",
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt Speed",
+        "Effects Speed"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      365,
+      656,
+      450
+    ],
+    "weight": 32,
+    "power": 950,
+    "dmxConnector": "3-pin and 5-pin",
+    "bulb": {
+      "type": "OSRAMHTI700/D4/75",
+      "colorTemperature": 7500,
+      "lumens": 18700
+    },
+    "lens": {
+      "name": "Fresnel",
+      "degrees": [
+        12.5,
+        66
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://adn.harmanpro.com/site_elements/executables/5949_1526695117/UM_MAC700Wash_EN_D_original.pdf"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=FvGsX6qC348"
+    ]
+  },
+  "source": "ofl"
+}

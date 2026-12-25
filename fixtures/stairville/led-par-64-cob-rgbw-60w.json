@@ -1,0 +1,63 @@
+{
+  "name": "LED PAR 64 COB RGBW 60W",
+  "brand": "Stairville",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "8 Channel",
+      "channels": 8,
+      "channelNames": [
+        "Intensity Red",
+        "Intensity Green",
+        "Intensity Blue",
+        "Intensity White",
+        "Fixed colour pattern",
+        "Strobe effect",
+        "Operating mode selection",
+        "Dimmer"
+      ]
+    },
+    {
+      "name": "6 Channel",
+      "channels": 6,
+      "channelNames": [
+        "6Ch Operating mode selection",
+        "Intensity Red",
+        "Intensity Green",
+        "Intensity Blue",
+        "Intensity White",
+        "6Ch Effects speed"
+      ]
+    },
+    {
+      "name": "4 Channel",
+      "channels": 4,
+      "channelNames": [
+        "Intensity Red",
+        "Intensity Green",
+        "Intensity Blue",
+        "Intensity White"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      280,
+      200,
+      500
+    ],
+    "weight": 2.93,
+    "power": 60,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        60,
+        60
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

@@ -1,0 +1,110 @@
+{
+  "name": "TDC Triple Burst",
+  "brand": "Ayra",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "1ch",
+      "channels": 1,
+      "channelNames": [
+        "Show"
+      ]
+    },
+    {
+      "name": "3ch",
+      "channels": 3,
+      "channelNames": [
+        "Color chase",
+        "Dimmer",
+        "Strobe"
+      ]
+    },
+    {
+      "name": "9ch",
+      "channels": 9,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber",
+        "Dimmer",
+        "Strobe",
+        "Color chase",
+        "Speed"
+      ]
+    },
+    {
+      "name": "15ch",
+      "channels": 15,
+      "channelNames": [
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "White 1",
+        "Amber 1",
+        "Red 2",
+        "Green 2",
+        "Blue 2",
+        "White 2",
+        "Amber 2",
+        "Red 3",
+        "Green 3",
+        "Blue 3",
+        "White 3",
+        "Amber 3"
+      ]
+    },
+    {
+      "name": "19ch",
+      "channels": 19,
+      "channelNames": [
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "White 1",
+        "Amber 1",
+        "Red 2",
+        "Green 2",
+        "Blue 2",
+        "White 2",
+        "Amber 2",
+        "Red 3",
+        "Green 3",
+        "Blue 3",
+        "White 3",
+        "Amber 3",
+        "Dimmer",
+        "Strobe",
+        "Color chase",
+        "Speed"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      375,
+      260,
+      100
+    ],
+    "weight": 3,
+    "power": 60,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "15x 3W LED (R/G/B/W/A)"
+    }
+  },
+  "links": {
+    "manual": [
+      "https://www.bax-shop.nl/downloads/products/9000-0007-6647/ayra_tdc_triple_burst_manual.pdf"
+    ],
+    "productPage": [
+      "https://www.bax-shop.co.uk/led-light-effect/ayra-tdc-triple-burst-led-lichteffect"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=WKCW9-JtCfs",
+      "https://www.youtube.com/watch?v=Xt2d_Y9eGzs"
+    ]
+  },
+  "source": "ofl"
+}

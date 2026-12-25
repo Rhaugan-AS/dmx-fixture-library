@@ -1,0 +1,74 @@
+{
+  "name": "Studio Beam",
+  "brand": "High End Systems",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Flat Protocol",
+      "channels": 15,
+      "channelNames": [
+        "Pan Coarse",
+        "Pan Fine",
+        "Tilt Coarse",
+        "Tilt Fine",
+        "Dim",
+        "Shutter Flat",
+        "Lamp Control Flat",
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "Color Function Flat",
+        "Beam Shaping Flat",
+        "Zoom",
+        "Frost Flat",
+        "Control Flat"
+      ]
+    },
+    {
+      "name": "Standard Protocol",
+      "channels": 16,
+      "channelNames": [
+        "Pan Coarse",
+        "Pan Fine",
+        "Tilt Coarse",
+        "Tilt Fine",
+        "Color Function Standard",
+        "Cyan Color Wheel",
+        "Magenta Color Wheel",
+        "Yellow Color Wheel",
+        "Beam Shaping Standard (Default/Audio Mod",
+        "Zoom",
+        "Frost Standard (Default/Audio Modulation",
+        "Shutter (Normal/Lamp Assisted)",
+        "Dim",
+        "MSpeed",
+        "Macro",
+        "Control Standard"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      485,
+      600,
+      295
+    ],
+    "weight": 21,
+    "power": 1000,
+    "dmxConnector": "3-pin and 5-pin",
+    "bulb": {
+      "type": "MSR 700W",
+      "lumens": 18000
+    },
+    "lens": {
+      "name": "PC",
+      "degrees": [
+        15,
+        26
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 256
+  },
+  "source": "qlcplus"
+}

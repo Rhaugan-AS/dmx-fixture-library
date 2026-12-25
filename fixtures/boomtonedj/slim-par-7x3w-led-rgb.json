@@ -1,0 +1,54 @@
+{
+  "name": "Slim PAR 7x3W LED RGB",
+  "brand": "BoomToneDJ",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "3 Ch Mode",
+      "channels": 3,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue"
+      ]
+    },
+    {
+      "name": "5 Ch Mode",
+      "channels": 5,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Dimmer",
+        "Strobe"
+      ]
+    },
+    {
+      "name": "7 Ch Mode",
+      "channels": 7,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Dimmer",
+        "Strobe (7 Ch Mode)",
+        "Static Color Select (if Ch7 60-119) or S",
+        "Function Mode"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      241,
+      247,
+      92
+    ],
+    "weight": 2.2,
+    "power": 30,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    }
+  },
+  "source": "qlcplus"
+}

@@ -1,0 +1,40 @@
+{
+  "name": "LED SL-600",
+  "brand": "Eurolite",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "5 Channel",
+      "channels": 5,
+      "channelNames": [
+        "Master Dimmer",
+        "Strobe Effect",
+        "Iris",
+        "Color Presets",
+        "Color Temperature"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      230,
+      340,
+      1050
+    ],
+    "weight": 17,
+    "power": 640,
+    "dmxConnector": "3-pin and 5-pin",
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 7800,
+      "lumens": 263000
+    },
+    "lens": {
+      "degrees": [
+        7,
+        13
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

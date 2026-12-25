@@ -1,0 +1,74 @@
+{
+  "name": "Legend 230SR Beam",
+  "brand": "Chauvet Professional",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Mode 1",
+      "channels": 15,
+      "channelNames": [
+        "Pan",
+        "Fine Pan",
+        "Tilt",
+        "Fine Tilt",
+        "Pan/Tilt Speed",
+        "Dimmer",
+        "Shutter",
+        "Color Wheel",
+        "Gobo Wheel",
+        "Prism",
+        "Prism Rotation",
+        "Prism Zoom",
+        "Focus",
+        "Frost",
+        "Control"
+      ]
+    },
+    {
+      "name": "Mode 2",
+      "channels": 18,
+      "channelNames": [
+        "Pan",
+        "Fine Pan",
+        "Tilt",
+        "Fine Tilt",
+        "Pan/Tilt Speed",
+        "Dimmer",
+        "Fine Dimmer",
+        "Shutter",
+        "Color Wheel",
+        "Gobo Wheel",
+        "Prism",
+        "Prism Rotation",
+        "Prism Zoom",
+        "Focus",
+        "Frost",
+        "Pan/Tilt Macro",
+        "Pan/Tilt Macro Speed",
+        "Control"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      343,
+      415,
+      498
+    ],
+    "weight": 18.73,
+    "power": 415,
+    "dmxConnector": "3-pin and 5-pin",
+    "bulb": {
+      "type": "Osram Sirius 230W"
+    },
+    "lens": {
+      "degrees": [
+        2.3,
+        2.3
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 270
+  },
+  "source": "qlcplus"
+}

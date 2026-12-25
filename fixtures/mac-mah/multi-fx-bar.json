@@ -1,0 +1,62 @@
+{
+  "name": "Multi-FX Bar",
+  "brand": "Mac Mah",
+  "category": "Other",
+  "modes": [
+    {
+      "name": "3 Channel",
+      "channels": 3,
+      "channelNames": [
+        "Master dimmer",
+        "Program",
+        "Auto and Sound programme speed setting"
+      ]
+    },
+    {
+      "name": "26 Channel",
+      "channels": 26,
+      "channelNames": [
+        "Master dimmer",
+        "PAR - Strobe",
+        "PAR L - Red",
+        "PAR L - Green",
+        "PAR L - Blue",
+        "PAR L - UV",
+        "PAR R - Red",
+        "PAR R - Green",
+        "PAR R - Blue",
+        "PAR R - UV",
+        "Derby - Strobe",
+        "Derby L - Red",
+        "Derby L - Green",
+        "Derby L - Blue",
+        "Derby L - White",
+        "Derby R - Red",
+        "Derby R - Green",
+        "Derby R - Blue",
+        "Derby R - White",
+        "Derby - Motor Speed",
+        "Laser - Color",
+        "Laser - Rotation",
+        "Led Bar - Strobe",
+        "Led Bar - Effect",
+        "Program",
+        "Auto and Sound programme speed setting"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      1060,
+      389,
+      95
+    ],
+    "weight": 6.2,
+    "power": 72,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    }
+  },
+  "source": "qlcplus"
+}

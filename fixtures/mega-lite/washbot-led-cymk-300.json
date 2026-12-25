@@ -1,0 +1,96 @@
+{
+  "name": "Washbot LED CYMK 300",
+  "brand": "MegaLite",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "20ch",
+      "channels": 20,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Dimmer",
+        "Shutter",
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "Kelvin",
+        "Color Selection 1",
+        "Color Selection 2",
+        "Color Selection 3",
+        "Color Selection 4",
+        "Color Wheel",
+        "Prism",
+        "Prism Rotation",
+        "Focus",
+        "Zoom",
+        "Control"
+      ]
+    },
+    {
+      "name": "23ch",
+      "channels": 23,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "P/T Speed",
+        "Dimmer",
+        "Shutter",
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "Kelvin",
+        "Color Selection 1",
+        "Color Selection 2",
+        "Color Selection 3",
+        "Color Selection 4",
+        "Color Wheel",
+        "Prism",
+        "Prism Rotation",
+        "Focus",
+        "Focus fine",
+        "Zoom",
+        "Zoom fine",
+        "Control"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      431,
+      260,
+      685
+    ],
+    "weight": 23.2,
+    "power": 363,
+    "dmxConnector": "3-pin and 5-pin",
+    "powerConnectors": [
+      "powerCON in/out"
+    ],
+    "bulb": {
+      "type": "LumiEngin 300W LED"
+    },
+    "lens": {
+      "degrees": [
+        7,
+        31
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://mega.lighting/wp-content/uploads/2020/01/Washbot-Manual-V2.pdf"
+    ],
+    "productPage": [
+      "https://mega.lighting/product/washbot/"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=5fLSs0VkQ1c"
+    ]
+  },
+  "source": "ofl"
+}

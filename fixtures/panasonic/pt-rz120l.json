@@ -1,0 +1,76 @@
+{
+  "name": "PT-RZ120L",
+  "brand": "Panasonic",
+  "category": "Other",
+  "modes": [
+    {
+      "name": "1",
+      "channels": 11,
+      "channelNames": [
+        "Shutter",
+        "Input Select (1)",
+        "Lens Function Select",
+        "Lens Control",
+        "Power",
+        "Light Output",
+        "Enable/Disable",
+        "Fade in",
+        "Fade out",
+        "Custom Masking",
+        "Geometry"
+      ]
+    },
+    {
+      "name": "2",
+      "channels": 11,
+      "channelNames": [
+        "Light Output",
+        "Input Select (2 / User)",
+        "Lens Position",
+        "Lens H Shift",
+        "Lens V Shift",
+        "Lens Focus",
+        "Lens Zoom",
+        "Power",
+        "Geometry",
+        "Custom Masking",
+        "Enable/Disable"
+      ]
+    },
+    {
+      "name": "Additional user channels",
+      "channels": 4,
+      "channelNames": [
+        "Freeze",
+        "Color",
+        "Tint",
+        "Raster Pattern"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      498,
+      200,
+      538
+    ],
+    "weight": 22.8,
+    "power": 1100,
+    "bulb": {
+      "type": "Laser Diode",
+      "lumens": 12000
+    }
+  },
+  "links": {
+    "manual": [
+      "https://eww.pavc.panasonic.co.jp/projector/extranet/main/products/rz120/manual.html"
+    ],
+    "productPage": [
+      "https://panasonic.net/cns/projector/products/rz120/"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=2DrfjBJxjYA"
+    ]
+  },
+  "source": "ofl"
+}

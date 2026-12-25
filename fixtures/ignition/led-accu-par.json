@@ -1,0 +1,109 @@
+{
+  "name": "LED Accu PAR",
+  "brand": "Ignition",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "1-1ch",
+      "channels": 1,
+      "channelNames": [
+        "Color Presets"
+      ]
+    },
+    {
+      "name": "2-2ch",
+      "channels": 2,
+      "channelNames": [
+        "Color Presets",
+        "Dimmer"
+      ]
+    },
+    {
+      "name": "3-3ch",
+      "channels": 3,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue"
+      ]
+    },
+    {
+      "name": "4-4ch",
+      "channels": 4,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White"
+      ]
+    },
+    {
+      "name": "5-6ch",
+      "channels": 6,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Strobe",
+        "Dimmer"
+      ]
+    },
+    {
+      "name": "6-8ch1",
+      "channels": 8,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Strobe",
+        "Dimmer",
+        "Effects",
+        "Effect Speed"
+      ]
+    },
+    {
+      "name": "7-8ch2",
+      "channels": 8,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Strobe",
+        "Dimmer",
+        "Effects",
+        "Dimmer"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      285,
+      377.5,
+      274
+    ],
+    "weight": 7.1,
+    "power": 65,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "10× 3W RGB LEDs + 5× 3W Cool White LEDs"
+    },
+    "lens": {
+      "degrees": [
+        25,
+        40
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://bklumitec.com/out/media/87401_BA_E_Ignition_Accu_Par_RGB_W.pdf"
+    ],
+    "productPage": [
+      "https://bklumitec.com/en/LIGHT/Light-technics/Spotlights/Battery/LED-Accu-PAR-64-Floor-RGB-W-polish.html"
+    ]
+  },
+  "source": "ofl"
+}

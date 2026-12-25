@@ -1,0 +1,76 @@
+{
+  "name": "Stinger Spot",
+  "brand": "American DJ",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "9ch",
+      "channels": 9,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Color Wheel",
+        "Gobo Wheel",
+        "Shutter / Strobe",
+        "Dimmer",
+        "Movement Speed",
+        "Function",
+        "Dimmer Curves"
+      ]
+    },
+    {
+      "name": "11ch",
+      "channels": 11,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Color Wheel",
+        "Gobo Wheel",
+        "Shutter / Strobe",
+        "Dimmer",
+        "Movement Speed",
+        "Function",
+        "Dimmer Curves"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      174,
+      273,
+      145
+    ],
+    "weight": 3,
+    "power": 36,
+    "dmxConnector": "3-pin",
+    "powerConnectors": [
+      "IEC C13 in"
+    ],
+    "bulb": {
+      "type": "10W white LED"
+    },
+    "lens": {
+      "degrees": [
+        13,
+        13
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://cdb.s3.amazonaws.com/ItemRelatedFiles/11167/ADJ%20Stinger%20Spot%20-%20User%20Manual.pdf"
+    ],
+    "productPage": [
+      "https://www.adj.com/products/stinger-spot"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=nOYqH2oVWZg"
+    ]
+  },
+  "images": [
+    "https://www.adj.com/cdn/shop/files/26597e5acd4bb31ce7e94cfca94b45f4c531dd3e_STI680__IMG__001__e09f6c720237.jpg?crop=center&height=1200&v=1776715975&width=1200"
+  ],
+  "source": "ofl"
+}

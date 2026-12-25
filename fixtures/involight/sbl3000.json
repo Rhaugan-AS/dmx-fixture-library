@@ -1,0 +1,116 @@
+{
+  "name": "SBL3000",
+  "brand": "Involight",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "15 channel (d-P.6)",
+      "channels": 15,
+      "channelNames": [
+        "Mode",
+        "Dimmer",
+        "Strobe",
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "Red 2",
+        "Green 2",
+        "Blue 2",
+        "Red 3",
+        "Green 3",
+        "Blue 3",
+        "Red 4",
+        "Green 4",
+        "Blue 4"
+      ]
+    },
+    {
+      "name": "14 channel (d-P.4)",
+      "channels": 14,
+      "channelNames": [
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "Red 2",
+        "Green 2",
+        "Blue 2",
+        "Red 3",
+        "Green 3",
+        "Blue 3",
+        "Red 4",
+        "Green 4",
+        "Blue 4",
+        "Strobe Linear",
+        "Dimmer"
+      ]
+    },
+    {
+      "name": "8 channel (d-P.3)",
+      "channels": 8,
+      "channelNames": [
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "Red 2",
+        "Green 2",
+        "Blue 2",
+        "Strobe Linear",
+        "Dimmer"
+      ]
+    },
+    {
+      "name": "7 channel (d-P.7)",
+      "channels": 7,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Color",
+        "Program Speed",
+        "Strobe",
+        "Dimmer"
+      ]
+    },
+    {
+      "name": "4 channel (d-P.2)",
+      "channels": 4,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Dimmer"
+      ]
+    },
+    {
+      "name": "3 channel (d-P.1)",
+      "channels": 3,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue"
+      ]
+    },
+    {
+      "name": "2 channel (d-P.5)",
+      "channels": 2,
+      "channelNames": [
+        "Color",
+        "Program Speed"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      845,
+      335,
+      69
+    ],
+    "weight": 10,
+    "power": 156,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    }
+  },
+  "source": "qlcplus"
+}

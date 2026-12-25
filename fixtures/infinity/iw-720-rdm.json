@@ -1,0 +1,115 @@
+{
+  "name": "iW-720 RDM",
+  "brand": "Infinity",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "29ch",
+      "channels": 29,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Pan fine",
+        "Tilt fine",
+        "Pan/Tilt Speed",
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "White 1",
+        "Red 2",
+        "Green 2",
+        "Blue 2",
+        "White 2",
+        "Red 3",
+        "Green 3",
+        "Blue 3",
+        "White 3",
+        "Red 4",
+        "Green 4",
+        "Blue 4",
+        "White 4",
+        "Built-in Colors",
+        "Mobile Macros",
+        "Macro Speed",
+        "Dimmer",
+        "Shutter / Strobe",
+        "Zoom",
+        "Channel Functions",
+        "Built-in Programs"
+      ]
+    },
+    {
+      "name": "16ch",
+      "channels": 16,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Pan fine",
+        "Tilt fine",
+        "Pan/Tilt Speed",
+        "Red Master",
+        "Green Master",
+        "Blue Master",
+        "White Master",
+        "Mobile Macros",
+        "Macro Speed",
+        "Dimmer",
+        "Shutter / Strobe",
+        "Zoom",
+        "Channel Functions",
+        "Built-in Programs"
+      ]
+    },
+    {
+      "name": "14ch",
+      "channels": 14,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Pan/Tilt Speed",
+        "Red Master",
+        "Green Master",
+        "Blue Master",
+        "White Master",
+        "Mobile Macros",
+        "Macro Speed",
+        "Dimmer",
+        "Shutter / Strobe",
+        "Zoom",
+        "Channel Functions",
+        "Built-in Programs"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      285,
+      390,
+      197
+    ],
+    "weight": 8,
+    "power": 170,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "7× 20W Osram RGBW LEDs"
+    },
+    "lens": {
+      "degrees": [
+        7,
+        50
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://www.highlite.com/media/attachments/MANUAL/41524_MANUAL_GB_V1.pdf"
+    ],
+    "productPage": [
+      "https://www.highlite.com/en/41524-iw-720-rdm.html"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=HlHJ84QR5p4"
+    ]
+  },
+  "source": "ofl"
+}

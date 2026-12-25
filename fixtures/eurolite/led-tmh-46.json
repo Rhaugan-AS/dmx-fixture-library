@@ -1,0 +1,75 @@
+{
+  "name": "LED TMH-46",
+  "brand": "Eurolite",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "16 Channel",
+      "channels": 16,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Pan/Tilt speed",
+        "Dimmer",
+        "Strobe",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber",
+        "UV",
+        "Motion Macros",
+        "Motion Macro Speed",
+        "Color Macros",
+        "Color Macro Speed",
+        "Reset"
+      ]
+    },
+    {
+      "name": "18 Channel",
+      "channels": 18,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Pan/Tilt speed",
+        "Dimmer",
+        "Strobe",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber",
+        "UV",
+        "Motion Macros",
+        "Motion Macro Speed",
+        "Color Macros",
+        "Color Macro Speed",
+        "Reset"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      145,
+      180,
+      140
+    ],
+    "weight": 1.5,
+    "power": 45,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        24,
+        24
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 220
+  },
+  "source": "qlcplus"
+}

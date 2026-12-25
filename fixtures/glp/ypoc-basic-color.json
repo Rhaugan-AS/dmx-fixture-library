@@ -1,0 +1,48 @@
+{
+  "name": "YPOC Basic Color",
+  "brand": "GLP",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Mode 1",
+      "channels": 10,
+      "channelNames": [
+        "Pan coarse",
+        "Pan fine",
+        "Tilt coarse",
+        "Tilt fine",
+        "Colour",
+        "Shutter",
+        "Dimmer",
+        "Special",
+        "Movement",
+        "Movement speed"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      380,
+      510,
+      390
+    ],
+    "weight": 18,
+    "power": 500,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "MSD 250W",
+      "colorTemperature": 8500,
+      "lumens": 18000
+    },
+    "lens": {
+      "name": "Fresnel",
+      "degrees": [
+        8,
+        22
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 280
+  },
+  "source": "qlcplus"
+}

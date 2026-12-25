@@ -1,0 +1,110 @@
+{
+  "name": "MAC500",
+  "brand": "Martin",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "DMX1",
+      "channels": 12,
+      "channelNames": [
+        "Shutter",
+        "Intensity",
+        "Color1",
+        "Color2",
+        "Gobo Selection/Rotation",
+        "Gobo Index",
+        "Fixed Gobo (SCRL mode)",
+        "Focus",
+        "Iris",
+        "Prism",
+        "Pan [Coarse]",
+        "Tilt [Coarse]"
+      ]
+    },
+    {
+      "name": "DMX2",
+      "channels": 14,
+      "channelNames": [
+        "Shutter",
+        "Intensity",
+        "Color1",
+        "Color2",
+        "Gobo Selection/Rotation",
+        "Gobo Index",
+        "Fixed Gobo (SCRL mode)",
+        "Focus",
+        "Iris",
+        "Prism",
+        "Pan [Coarse]",
+        "Pan [Fine]",
+        "Tilt [Coarse]",
+        "Tilt [Fine]"
+      ]
+    },
+    {
+      "name": "DMX3",
+      "channels": 14,
+      "channelNames": [
+        "Shutter",
+        "Intensity",
+        "Color1",
+        "Color2",
+        "Gobo Selection/Rotation",
+        "Gobo Index",
+        "Fixed Gobo (SCRL mode)",
+        "Focus",
+        "Iris",
+        "Prism",
+        "Pan [Coarse]",
+        "Tilt [Coarse]",
+        "Pan/Tilt Speed",
+        "Effects Speed (gMOd = SCRL)"
+      ]
+    },
+    {
+      "name": "DMX4",
+      "channels": 16,
+      "channelNames": [
+        "Shutter",
+        "Intensity",
+        "Color1",
+        "Color2",
+        "Gobo Selection/Rotation",
+        "Gobo Index",
+        "Fixed Gobo (SCRL mode)",
+        "Focus",
+        "Iris",
+        "Prism",
+        "Pan [Coarse]",
+        "Pan [Fine]",
+        "Tilt [Coarse]",
+        "Tilt [Fine]",
+        "Pan/Tilt Speed",
+        "Effects Speed (gMOd = SCRL)"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      481,
+      673,
+      356
+    ],
+    "weight": 32.8,
+    "power": 780,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "HTI 575W",
+      "lumens": 9000
+    },
+    "lens": {
+      "degrees": [
+        17,
+        24
+      ]
+    },
+    "panMax": 440,
+    "tiltMax": 306
+  },
+  "source": "qlcplus"
+}

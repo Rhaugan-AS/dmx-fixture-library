@@ -1,0 +1,50 @@
+{
+  "name": "LED PARty Spot",
+  "brand": "Eurolite",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "6ch",
+      "channels": 6,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Dimmer",
+        "Effects"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      145,
+      155,
+      90
+    ],
+    "weight": 0.46,
+    "power": 15,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "12x 1W LEDs (3x red, 3x green, 3x blue,"
+    },
+    "lens": {
+      "degrees": [
+        13,
+        13
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://www.steinigke.de/download/42110192-Manual-126227-2.000-eurolite-led-party-spot-de_en.pdf"
+    ],
+    "productPage": [
+      "https://www.steinigke.de/en/mpn42110192-eurolite-led-party-spot.html"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=fJKxgmbVv4A"
+    ]
+  },
+  "source": "ofl"
+}

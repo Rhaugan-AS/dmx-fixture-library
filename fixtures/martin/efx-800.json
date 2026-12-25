@@ -1,0 +1,47 @@
+{
+  "name": "EFX-800",
+  "brand": "Martin",
+  "category": "Flower",
+  "modes": [
+    {
+      "name": "Normal",
+      "channels": 5,
+      "channelNames": [
+        "Strobe",
+        "Gobo",
+        "Gobo shake",
+        "Mirror dish rotation",
+        "Color paddlewheel position"
+      ]
+    },
+    {
+      "name": "Extended",
+      "channels": 7,
+      "channelNames": [
+        "Strobe",
+        "Gobo",
+        "Gobo shake",
+        "Mirror dish rotation",
+        "Color paddlewheel position",
+        "Macro",
+        "Effects speed"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      500,
+      230,
+      400
+    ],
+    "weight": 17,
+    "power": 204,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "HTI 150W",
+      "colorTemperature": 5000,
+      "lumens": 9500
+    }
+  },
+  "source": "qlcplus"
+}

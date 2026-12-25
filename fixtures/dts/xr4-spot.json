@@ -1,0 +1,79 @@
+{
+  "name": "XR4 Spot",
+  "brand": "DTS",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "13ch",
+      "channels": 13,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Movement Speed",
+        "Dimmer",
+        "Shutter",
+        "Color Wheel",
+        "Gobo Wheel",
+        "Gobo / Prism Rotation",
+        "Prism",
+        "Focus",
+        "Reset"
+      ]
+    },
+    {
+      "name": "17ch",
+      "channels": 17,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Movement Speed",
+        "Dimmer",
+        "Shutter",
+        "Color Wheel",
+        "Color Mode",
+        "Gobo Wheel",
+        "Gobo Mode",
+        "Gobo / Prism Rotation",
+        "Gobo / Prism Rotation Angle fine",
+        "Gobo Shake",
+        "Prism",
+        "Focus",
+        "Reset"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      426,
+      590,
+      415
+    ],
+    "weight": 20,
+    "power": 350,
+    "dmxConnector": "3-pin and 5-pin",
+    "bulb": {
+      "type": "MSD 250W",
+      "colorTemperature": 8500,
+      "lumens": 18000
+    },
+    "lens": {
+      "degrees": [
+        14,
+        14
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://dts-lighting.it/download/xr4-spot/"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=Vvi90cLiRmo"
+    ]
+  },
+  "source": "ofl"
+}

@@ -1,0 +1,122 @@
+{
+  "name": "Compact Power Lightset COB",
+  "brand": "Showtec",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "2 Channels",
+      "channels": 2,
+      "channelNames": [
+        "Built-in programs / Color",
+        "Speed / Sound Sensitivity"
+      ]
+    },
+    {
+      "name": "3 Channels",
+      "channels": 3,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue"
+      ]
+    },
+    {
+      "name": "4 Channels",
+      "channels": 4,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Dimmer"
+      ]
+    },
+    {
+      "name": "7 Channels",
+      "channels": 7,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Built-in programs / Color",
+        "Speed",
+        "Sound Sensitivity",
+        "Dimmer"
+      ]
+    },
+    {
+      "name": "8 Channels",
+      "channels": 8,
+      "channelNames": [
+        "Red 1 and 2",
+        "Green 1 and 2",
+        "Blue 1 and 2",
+        "Red 3 and 4",
+        "Green 3 and 4",
+        "Blue 3 and 4",
+        "Strobe",
+        "Dimmer"
+      ]
+    },
+    {
+      "name": "14 Channels",
+      "channels": 14,
+      "channelNames": [
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "Red 2",
+        "Green 2",
+        "Blue 2",
+        "Red 3",
+        "Green 3",
+        "Blue 3",
+        "Red 4",
+        "Green 4",
+        "Blue 4",
+        "Strobe",
+        "Dimmer"
+      ]
+    },
+    {
+      "name": "15 Channels",
+      "channels": 15,
+      "channelNames": [
+        "Control Modes",
+        "Dimmer",
+        "Strobe",
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "Red 2",
+        "Green 2",
+        "Blue 2",
+        "Red 3",
+        "Green 3",
+        "Blue 3",
+        "Red 4",
+        "Green 4",
+        "Blue 4"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      846,
+      280,
+      99
+    ],
+    "weight": 9,
+    "power": 95,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        30,
+        30
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

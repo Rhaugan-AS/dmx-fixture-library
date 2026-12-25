@@ -1,0 +1,46 @@
+{
+  "name": "Vizi Wash LED 108",
+  "brand": "American DJ",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "MODE1",
+      "channels": 11,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Red",
+        "Green",
+        "Blue",
+        "Shutter",
+        "Dimmer",
+        "Rainbow effect",
+        "Pan Tilt Speed"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      228,
+      369,
+      310
+    ],
+    "weight": 9,
+    "power": 120,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        25,
+        25
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 265
+  },
+  "source": "qlcplus"
+}

@@ -1,0 +1,54 @@
+{
+  "name": "COB Blinder 2x100W",
+  "brand": "Briteq",
+  "category": "Strobe",
+  "modes": [
+    {
+      "name": "1 Channel",
+      "channels": 1,
+      "channelNames": [
+        "Dim Left"
+      ]
+    },
+    {
+      "name": "2 Channel",
+      "channels": 2,
+      "channelNames": [
+        "Dimmer",
+        "Strobe"
+      ]
+    },
+    {
+      "name": "4 Channel",
+      "channels": 4,
+      "channelNames": [
+        "Dim Left",
+        "Dim Right",
+        "Strobe",
+        "Dimmer Curve"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      440,
+      253,
+      144
+    ],
+    "weight": 3.9,
+    "power": 235,
+    "dmxConnector": "3-pin and 5-pin",
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 3200,
+      "lumens": 4000
+    },
+    "lens": {
+      "degrees": [
+        60,
+        60
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

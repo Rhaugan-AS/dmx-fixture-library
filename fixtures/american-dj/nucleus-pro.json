@@ -1,0 +1,85 @@
+{
+  "name": "Nucleus PRO",
+  "brand": "American DJ",
+  "category": "Scanner",
+  "modes": [
+    {
+      "name": "4 Channel Mode",
+      "channels": 4,
+      "channelNames": [
+        "Pan & Tilt Movement",
+        "Pan & Tilt Speed",
+        "Color Macro",
+        "Color Macro Speed"
+      ]
+    },
+    {
+      "name": "18 Channel Mode",
+      "channels": 18,
+      "channelNames": [
+        "Mirror 1 Pan",
+        "Mirror 1 Tilt",
+        "Color Macros LED 1",
+        "Mirror 2 Pan",
+        "Mirror 2 Tilt",
+        "Color Macros LED 2",
+        "Mirror 3 Pan",
+        "Mirror 3 Tilt",
+        "Color Macros LED 3",
+        "Mirror 4 Pan",
+        "Mirror 4 Tilt",
+        "Color Macros LED 4",
+        "Mirror 5 Pan",
+        "Mirror 5 Tilt",
+        "Color Macros LED 5",
+        "Mirror 6 Pan",
+        "Mirror 6 Tilt",
+        "Color Macros LED 6"
+      ]
+    },
+    {
+      "name": "22 Channel Mode",
+      "channels": 22,
+      "channelNames": [
+        "Mirror 1 Pan",
+        "Mirror 1 Tilt",
+        "Color Macros LED 1",
+        "Mirror 2 Pan",
+        "Mirror 2 Tilt",
+        "Color Macros LED 2",
+        "Mirror 3 Pan",
+        "Mirror 3 Tilt",
+        "Color Macros LED 3",
+        "Mirror 4 Pan",
+        "Mirror 4 Tilt",
+        "Color Macros LED 4",
+        "Mirror 5 Pan",
+        "Mirror 5 Tilt",
+        "Color Macros LED 5",
+        "Mirror 6 Pan",
+        "Mirror 6 Tilt",
+        "Color Macros LED 6",
+        "Pan & Tilt Movement",
+        "Pan & Tilt Speed",
+        "Color Macro",
+        "Color Macro Speed"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      577,
+      670,
+      263
+    ],
+    "weight": 12.7,
+    "power": 155,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "panMax": 120,
+    "tiltMax": 60
+  },
+  "source": "qlcplus"
+}

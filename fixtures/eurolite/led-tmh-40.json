@@ -1,0 +1,105 @@
+{
+  "name": "LED TMH-40",
+  "brand": "Eurolite",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "9 Channel",
+      "channels": 9,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "PanTilt Speed",
+        "Red (all)",
+        "Green (all)",
+        "Blue (all)",
+        "Color Macro",
+        "Strobe",
+        "Master dimmer"
+      ]
+    },
+    {
+      "name": "11 Channel",
+      "channels": 11,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Pan fine",
+        "Tilt fine",
+        "PanTilt Speed",
+        "Red (all)",
+        "Green (all)",
+        "Blue (all)",
+        "Color Macro",
+        "Strobe",
+        "Master dimmer"
+      ]
+    },
+    {
+      "name": "18 Channel",
+      "channels": 18,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "PanTilt Speed",
+        "Red (all)",
+        "Green (all)",
+        "Blue (all)",
+        "Red (outer)",
+        "Green (outer)",
+        "Blue (outer)",
+        "Red (middle)",
+        "Green (middle)",
+        "Blue (middle)",
+        "Red (inner)",
+        "Green (inner)",
+        "Blue (inner)",
+        "Color Macro",
+        "Strobe",
+        "Master dimmer"
+      ]
+    },
+    {
+      "name": "20 Channel",
+      "channels": 20,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Pan fine",
+        "Tilt fine",
+        "PanTilt Speed",
+        "Red (all)",
+        "Green (all)",
+        "Blue (all)",
+        "Red (outer)",
+        "Green (outer)",
+        "Blue (outer)",
+        "Red (middle)",
+        "Green (middle)",
+        "Blue (middle)",
+        "Red (inner)",
+        "Green (inner)",
+        "Blue (inner)",
+        "Color Macro",
+        "Strobe",
+        "Master dimmer"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      245,
+      310,
+      245
+    ],
+    "weight": 6,
+    "power": 140,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "panMax": 540,
+    "tiltMax": 270
+  },
+  "source": "qlcplus"
+}

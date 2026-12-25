@@ -1,0 +1,130 @@
+{
+  "name": "RGB Power Batten",
+  "brand": "Equinox",
+  "category": "Pixel Bar",
+  "modes": [
+    {
+      "name": "2ch",
+      "channels": 2,
+      "channelNames": [
+        "Function",
+        "Effect Speed / Sound Sensitivity"
+      ]
+    },
+    {
+      "name": "3ch",
+      "channels": 3,
+      "channelNames": [
+        "Red Master",
+        "Green Master",
+        "Blue Master"
+      ]
+    },
+    {
+      "name": "4ch",
+      "channels": 4,
+      "channelNames": [
+        "Red Master",
+        "Green Master",
+        "Blue Master",
+        "Dimmer"
+      ]
+    },
+    {
+      "name": "7ch",
+      "channels": 7,
+      "channelNames": [
+        "Red Master",
+        "Green Master",
+        "Blue Master",
+        "Function",
+        "Effect Speed / Sound Sensitivity",
+        "Flash",
+        "Dimmer"
+      ]
+    },
+    {
+      "name": "14ch",
+      "channels": 14,
+      "channelNames": [
+        "Red Segments 1&2",
+        "Green Segments 1&2",
+        "Blue Segments 1&2",
+        "Red Segments 3&4",
+        "Green Segments 3&4",
+        "Blue Segments 3&4",
+        "Red Segments 5&6",
+        "Green Segments 5&6",
+        "Blue Segments 5&6",
+        "Red Segments 7&8",
+        "Green Segments 7&8",
+        "Blue Segments 7&8",
+        "Flash",
+        "Dimmer"
+      ]
+    },
+    {
+      "name": "26ch",
+      "channels": 26,
+      "channelNames": [
+        "Red Segment 1",
+        "Green Segment 1",
+        "Blue Segment 1",
+        "Red Segment 2",
+        "Green Segment 2",
+        "Blue Segment 2",
+        "Red Segment 3",
+        "Green Segment 3",
+        "Blue Segment 3",
+        "Red Segment 4",
+        "Green Segment 4",
+        "Blue Segment 4",
+        "Red Segment 5",
+        "Green Segment 5",
+        "Blue Segment 5",
+        "Red Segment 6",
+        "Green Segment 6",
+        "Blue Segment 6",
+        "Red Segment 7",
+        "Green Segment 7",
+        "Blue Segment 7",
+        "Red Segment 8",
+        "Green Segment 8",
+        "Blue Segment 8",
+        "Flash",
+        "Dimmer"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      1075,
+      85,
+      65
+    ],
+    "weight": 1.8,
+    "power": 30,
+    "dmxConnector": "3-pin",
+    "powerConnectors": [
+      "IEC C13 in/out"
+    ],
+    "bulb": {
+      "type": "240x 10mm LEDs (96x red, 72x green, 72x"
+    },
+    "lens": {
+      "degrees": [
+        30,
+        30
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://www.prolight.co.uk/ftp-in/EQLED032A_Manual.pdf"
+    ],
+    "productPage": [
+      "https://web.archive.org/web/20220118184538/https://prolight.co.uk/product/rgb-power-batten"
+    ]
+  },
+  "source": "ofl"
+}

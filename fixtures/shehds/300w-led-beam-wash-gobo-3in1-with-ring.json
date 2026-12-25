@@ -1,0 +1,141 @@
+{
+  "name": "300W LED Beam Wash & Gobo 3in1 with Ring",
+  "brand": "Shehds",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "20 Channel",
+      "channels": 20,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan tilt speed",
+        "Strobe",
+        "Dimmer",
+        "Color",
+        "Gobo1",
+        "Gobo2",
+        "Gobo 2 rotate slow to fast",
+        "Prism 1",
+        "Prism Rotate",
+        "Frost",
+        "Zoom",
+        "Focus",
+        "Reset",
+        "Ring Strobe",
+        "Ring Mode",
+        "Ring Speed"
+      ]
+    },
+    {
+      "name": "23 Channel",
+      "channels": 23,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan tilt speed",
+        "Strobe",
+        "Dimmer",
+        "Dim 16 bit",
+        "Color",
+        "Color 16 bit (fine)",
+        "Gobo1",
+        "Gobo2",
+        "Gobo 2 rotate slow to fast",
+        "Prism 1",
+        "Prism Rotate",
+        "Frost",
+        "Zoom",
+        "Focus",
+        "Focus 16 bit (fine)",
+        "Reset",
+        "Ring Strobe",
+        "Ring Mode",
+        "Ring Speed"
+      ]
+    },
+    {
+      "name": "20 Channel 2",
+      "channels": 20,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan tilt speed",
+        "Strobe",
+        "Dimmer",
+        "Color",
+        "Gobo1",
+        "Gobo2",
+        "Gobo 2 rotate slow to fast",
+        "Prism 1",
+        "Prism Rotate",
+        "Frost",
+        "Zoom",
+        "Focus",
+        "Reset",
+        "Ring Strobe",
+        "Ring Mode",
+        "Ring Speed"
+      ]
+    },
+    {
+      "name": "23 Channel 2",
+      "channels": 23,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan tilt speed",
+        "Strobe",
+        "Dimmer",
+        "Dim 16 bit",
+        "Color",
+        "Color 16 bit (fine)",
+        "Gobo1",
+        "Gobo2",
+        "Gobo 2 rotate slow to fast",
+        "Prism 1",
+        "Prism Rotate",
+        "Frost",
+        "Zoom",
+        "Focus",
+        "Focus 16 bit (fine)",
+        "Reset",
+        "Ring Strobe",
+        "Ring Mode",
+        "Ring Speed"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      300,
+      190,
+      580
+    ],
+    "weight": 14.6,
+    "power": 302,
+    "dmxConnector": "5-pin",
+    "bulb": {
+      "type": "LED 300W",
+      "colorTemperature": 9000,
+      "lumens": 55000
+    },
+    "lens": {
+      "degrees": [
+        2,
+        22
+      ]
+    },
+    "panMax": 453,
+    "tiltMax": 273
+  },
+  "source": "qlcplus"
+}

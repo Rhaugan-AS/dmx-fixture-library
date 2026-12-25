@@ -1,0 +1,53 @@
+{
+  "name": "YPOC Color 575",
+  "brand": "GLP",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Mode1",
+      "channels": 15,
+      "channelNames": [
+        "Pan coarse",
+        "Pan fine",
+        "Tilt coarse",
+        "Tilt fine",
+        "Colour",
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "Shutter",
+        "Dimmer",
+        "Beam shape",
+        "Zoom",
+        "Special",
+        "Movement",
+        "Movement speed"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      380,
+      520,
+      390
+    ],
+    "weight": 19,
+    "power": 780,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "HTI 575W",
+      "colorTemperature": 7500,
+      "lumens": 43000
+    },
+    "lens": {
+      "name": "Fresnel",
+      "degrees": [
+        8,
+        22
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 280
+  },
+  "source": "qlcplus"
+}

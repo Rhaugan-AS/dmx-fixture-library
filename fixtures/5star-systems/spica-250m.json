@@ -1,0 +1,78 @@
+{
+  "name": "Spica 250M",
+  "brand": "5Star Systems",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "16bit",
+      "channels": 16,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt Speed",
+        "Reset",
+        "Color Wheel",
+        "No function",
+        "Prism",
+        "Prism rotation",
+        "Gobo Wheel",
+        "Gobo rotation",
+        "No function",
+        "Focus",
+        "Shutter / Strobe",
+        "Dimmer"
+      ]
+    },
+    {
+      "name": "8bit",
+      "channels": 14,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Pan/Tilt Speed",
+        "Reset",
+        "Color Wheel",
+        "No function",
+        "Prism",
+        "Prism rotation",
+        "Gobo Wheel",
+        "Gobo rotation",
+        "No function",
+        "Focus",
+        "Shutter / Strobe",
+        "Dimmer"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      427,
+      459,
+      373
+    ],
+    "weight": 18,
+    "power": 500,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "Sylvania BA 250/2 GY-9.5",
+      "colorTemperature": 8900
+    },
+    "lens": {
+      "degrees": [
+        18,
+        18
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://www.ghl.be/?wpfb_dl=134"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=AY2xw4sXFQs"
+    ]
+  },
+  "source": "ofl"
+}

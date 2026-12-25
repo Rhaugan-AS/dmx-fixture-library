@@ -1,0 +1,43 @@
+{
+  "name": "Ultra Scan LED",
+  "brand": "Equinox",
+  "category": "Scanner",
+  "modes": [
+    {
+      "name": "Default",
+      "channels": 8,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Colour",
+        "Gobo",
+        "Shutter",
+        "Master Dimmer",
+        "Macros",
+        "Macro Speed"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      204,
+      465,
+      150
+    ],
+    "weight": 4.3,
+    "power": 50,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        11,
+        11
+      ]
+    },
+    "panMax": 180,
+    "tiltMax": 90
+  },
+  "source": "qlcplus"
+}

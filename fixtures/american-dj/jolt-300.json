@@ -1,0 +1,172 @@
+{
+  "name": "Jolt 300",
+  "brand": "American DJ",
+  "category": "Pixel Bar",
+  "modes": [
+    {
+      "name": "4 Channel",
+      "channels": 4,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White"
+      ]
+    },
+    {
+      "name": "8 Channel",
+      "channels": 8,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Color macro",
+        "Shutter & Strobe",
+        "Master dimmer",
+        "Dimmer : modes & delay times"
+      ]
+    },
+    {
+      "name": "A10 Channel",
+      "channels": 10,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Color macro",
+        "Auto Programs",
+        "Program speed / Sound Sensitivity",
+        "Shutter & Strobe",
+        "Master dimmer",
+        "Dimmer : modes & delay times"
+      ]
+    },
+    {
+      "name": "B10 Channel",
+      "channels": 10,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "RGB Shutter & Strobe",
+        "RGB Master dimmer",
+        "RGB Dimmer : modes & delay times",
+        "White",
+        "White Shutter & Strobe",
+        "White Master dimmer",
+        "White Dimmer : modes & delay times 1"
+      ]
+    },
+    {
+      "name": "12 Channel",
+      "channels": 12,
+      "channelNames": [
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "White 1",
+        "Red 2",
+        "Green 2",
+        "Blue 2",
+        "White 2",
+        "Red 3",
+        "Green 3",
+        "Blue 3",
+        "White 3"
+      ]
+    },
+    {
+      "name": "15 Channel",
+      "channels": 15,
+      "channelNames": [
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "White 1",
+        "Red 2",
+        "Green 2",
+        "Blue 2",
+        "White 2",
+        "Red 3",
+        "Green 3",
+        "Blue 3",
+        "White 3",
+        "Shutter & Strobe",
+        "Master dimmer",
+        "Dimmer : modes & delay times"
+      ]
+    },
+    {
+      "name": "A18 Channel",
+      "channels": 18,
+      "channelNames": [
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "White 1",
+        "Red 2",
+        "Green 2",
+        "Blue 2",
+        "White 2",
+        "Red 3",
+        "Green 3",
+        "Blue 3",
+        "White 3",
+        "Color macro",
+        "Auto Programs",
+        "Program speed / Sound Sensitivity",
+        "Shutter & Strobe",
+        "Master dimmer",
+        "Dimmer : modes & delay times"
+      ]
+    },
+    {
+      "name": "B18 Channel",
+      "channels": 18,
+      "channelNames": [
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "Red 2",
+        "Green 2",
+        "Blue 2",
+        "Red 3",
+        "Green 3",
+        "Blue 3",
+        "RGB Shutter & Strobe",
+        "RGB Master dimmer",
+        "RGB Dimmer : modes & delay times",
+        "White 1",
+        "White 2",
+        "White 3",
+        "White Shutter & Strobe",
+        "White Master dimmer",
+        "White Dimmer : modes & delay times 1"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      389,
+      143,
+      213
+    ],
+    "weight": 4.75,
+    "power": 226,
+    "dmxConnector": "3-pin and 5-pin",
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 6000,
+      "lumens": 12900
+    },
+    "lens": {
+      "degrees": [
+        120,
+        120
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

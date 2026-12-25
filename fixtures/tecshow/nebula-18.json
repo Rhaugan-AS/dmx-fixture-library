@@ -1,0 +1,64 @@
+{
+  "name": "Nebula 18",
+  "brand": "Tecshow",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "8ch",
+      "channels": 8,
+      "channelNames": [
+        "Dimmer",
+        "Strobe",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "UV",
+        "Amber"
+      ]
+    },
+    {
+      "name": "11ch",
+      "channels": 11,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "UV",
+        "Amber",
+        "Color",
+        "Strobe Effect",
+        "Color Walking",
+        "Effect Speed / Sound Sensitivity"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      310,
+      125,
+      310
+    ],
+    "weight": 6,
+    "power": 216,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "18 RGBAW+UV 12W LEDs",
+      "lumens": 4389
+    }
+  },
+  "links": {
+    "manual": [
+      "https://web.archive.org/web/20191221222054/http://amproweb.com:80/_admin/files/750646Tecshow%20Nebula%2018%20B.pdf"
+    ],
+    "productPage": [
+      "https://amproweb.com/producto/nebula-18/"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=i1yWs5f5GKQ"
+    ]
+  },
+  "source": "ofl"
+}

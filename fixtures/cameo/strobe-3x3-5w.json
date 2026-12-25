@@ -1,0 +1,35 @@
+{
+  "name": "Strobe 3x3.5W",
+  "brand": "cameo",
+  "category": "Strobe",
+  "modes": [
+    {
+      "name": "2-Channel Mode",
+      "channels": 2,
+      "channelNames": [
+        "Flash Frequency",
+        "Brightness"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      380,
+      95,
+      165
+    ],
+    "weight": 2.3,
+    "power": 30,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        80,
+        80
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

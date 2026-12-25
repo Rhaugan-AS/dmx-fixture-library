@@ -1,0 +1,53 @@
+{
+  "name": "Rush MH1 Profile",
+  "brand": "Martin",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Standard 16bit",
+      "channels": 17,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Pan/Tilt Speed",
+        "Dimmer",
+        "Strobe",
+        "Color wheel 1",
+        "Color wheel 2",
+        "Gobo wheel 1",
+        "Gobo Rotation (wheel 1)",
+        "Gobo wheel 2",
+        "Prism",
+        "Prism Rotation",
+        "Iris",
+        "Focus",
+        "Control"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      418,
+      588,
+      328
+    ],
+    "weight": 18,
+    "power": 300,
+    "dmxConnector": "3-pin and 5-pin",
+    "bulb": {
+      "type": "LED",
+      "lumens": 7100
+    },
+    "lens": {
+      "degrees": [
+        16,
+        16
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 270
+  },
+  "source": "qlcplus"
+}

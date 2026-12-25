@@ -1,0 +1,52 @@
+{
+  "name": "HY-G60",
+  "brand": "Hong Yi",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "11ch",
+      "channels": 11,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Color Wheel",
+        "Gobo Wheel",
+        "Shutter / Strobe",
+        "Dimmer",
+        "Pan/Tilt Speed",
+        "Internal Programs",
+        "Reset"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      170,
+      190,
+      150
+    ],
+    "weight": 4.5,
+    "power": 100,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "60W white LED"
+    },
+    "lens": {
+      "degrees": [
+        12,
+        12
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://github.com/user-attachments/files/23186632/HY-G60.Manual.pdf"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=M98TE_nUW9U"
+    ]
+  },
+  "source": "ofl"
+}

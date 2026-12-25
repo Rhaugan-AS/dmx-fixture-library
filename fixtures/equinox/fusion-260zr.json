@@ -1,0 +1,106 @@
+{
+  "name": "Fusion 260ZR",
+  "brand": "Equinox",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "2 Channel",
+      "channels": 2,
+      "channelNames": [
+        "Show selection",
+        "Sound sensitivity"
+      ]
+    },
+    {
+      "name": "8 Channel",
+      "channels": 8,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Zoom (narrow-wide)",
+        "Master dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "White"
+      ]
+    },
+    {
+      "name": "17 Channel",
+      "channels": 17,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/tilt speed",
+        "Zoom (narrow-wide)",
+        "Master dimmer",
+        "Strobe",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Show selection",
+        "Sound sensitivity",
+        "Colour macro programs",
+        "Colour program speed",
+        "Reset"
+      ]
+    },
+    {
+      "name": "25 Channel",
+      "channels": 25,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/tilt speed",
+        "Zoom (narrow-wide)",
+        "Master dimmer",
+        "Strobe",
+        "Red circle 1",
+        "Green circle 1",
+        "Blue circle 1",
+        "White circle 1",
+        "Red circle 2",
+        "Green circle 2",
+        "Blue circle 2",
+        "White circle 2",
+        "Red circle 3",
+        "Green circle 3",
+        "Blue circle 3",
+        "White circle 3",
+        "Show selection",
+        "Sound sensitivity",
+        "Colour macro programs",
+        "Colour program speed",
+        "Reset"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      414,
+      324,
+      221
+    ],
+    "weight": 9.7,
+    "power": 290,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "lumens": 14900
+    },
+    "lens": {
+      "degrees": [
+        6,
+        50
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 270
+  },
+  "source": "qlcplus"
+}

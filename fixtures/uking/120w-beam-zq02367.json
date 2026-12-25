@@ -1,0 +1,49 @@
+{
+  "name": "120W Beam ZQ02367",
+  "brand": "U`King",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "14 Channel",
+      "channels": 14,
+      "channelNames": [
+        "Colour",
+        "Strobe",
+        "Dimmer",
+        "Gobo",
+        "Prism",
+        "Rainbow Effect",
+        "Focus",
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Pan/Tilt Speed",
+        "Auto / Sound",
+        "Reset"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      250,
+      370,
+      190
+    ],
+    "weight": 6.2,
+    "power": 150,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        4,
+        4
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 200
+  },
+  "source": "qlcplus"
+}

@@ -1,0 +1,33 @@
+{
+  "name": "LED PAR64",
+  "brand": "Venue",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "Venue LED PAR64",
+      "channels": 6,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Color Macro",
+        "Strobe Speed",
+        "Presets/Sound"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      400,
+      300,
+      210
+    ],
+    "weight": 3,
+    "power": 15,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    }
+  },
+  "source": "qlcplus"
+}

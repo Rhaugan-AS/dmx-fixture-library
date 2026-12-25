@@ -1,0 +1,40 @@
+{
+  "name": "TS-2 DMX-Scanner",
+  "brand": "Eurolite",
+  "category": "Scanner",
+  "modes": [
+    {
+      "name": "5ch",
+      "channels": 5,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Color Wheel",
+        "Gobo Wheel",
+        "Lamp"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      195,
+      290,
+      295
+    ],
+    "weight": 4,
+    "power": 115,
+    "dmxConnector": "3-pin"
+  },
+  "links": {
+    "manual": [
+      "https://www.steinigke.fr/download/51785765-Manual-9543-1.400-eurolite-ts-2-scan-de_en_es_fr.pdf"
+    ],
+    "productPage": [
+      "https://www.steinigke.fr/en/mpn51785765-eurolite-ts-2-scan.html"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=w5T1t7J5q_o"
+    ]
+  },
+  "source": "ofl"
+}

@@ -1,0 +1,38 @@
+{
+  "name": "Hazer ATMOSPHERE APS",
+  "brand": "MDG",
+  "category": "Hazer",
+  "modes": [
+    {
+      "name": "std",
+      "channels": 2,
+      "channelNames": [
+        "Fog",
+        "Fog Emission"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      180,
+      300,
+      68.5
+    ],
+    "weight": 23,
+    "power": 715,
+    "dmxConnector": "5-pin"
+  },
+  "links": {
+    "manual": [
+      "https://mdgfog.s3.amazonaws.com/uploads/docs/ATM-MAX-User-Guide-120815-Rev-Ad.pdf",
+      "https://mdgfog.s3.amazonaws.com/uploads/docs/DMX-M35A-X-2012.pdf"
+    ],
+    "productPage": [
+      "https://www.mdgfog.com/en/atmosphereaps"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=C9u31D-4icQ"
+    ]
+  },
+  "source": "ofl"
+}

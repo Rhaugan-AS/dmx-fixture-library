@@ -1,0 +1,66 @@
+{
+  "name": "Idea Spot 575",
+  "brand": "SGM",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "16 Channels",
+      "channels": 16,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Speed pan/tilt",
+        "Color Wheel",
+        "Rotating Gobos",
+        "Shutter, Strobe",
+        "Dimmer",
+        "Rotating gobo index, rotating gobo rotat",
+        "3 Facet rotating prism / Gobo macros",
+        "Fixed Gobos",
+        "Focus & Zoom",
+        "Iris",
+        "Lamp on/off, Reset, Internal programs",
+        "Frost"
+      ]
+    },
+    {
+      "name": "14 Channels",
+      "channels": 14,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Speed pan/tilt",
+        "Color Wheel",
+        "Rotating Gobos",
+        "Shutter, Strobe",
+        "Dimmer",
+        "Rotating gobo index, rotating gobo rotat",
+        "3 Facet rotating prism / Gobo macros",
+        "Fixed Gobos",
+        "Focus & Zoom",
+        "Iris",
+        "Lamp on/off, Reset, Internal programs",
+        "Frost"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      500,
+      390,
+      500
+    ],
+    "weight": 38.5,
+    "power": 780,
+    "dmxConnector": "5-pin",
+    "bulb": {
+      "type": "MSR 575W",
+      "colorTemperature": 7200
+    },
+    "panMax": 630,
+    "tiltMax": 265
+  },
+  "source": "qlcplus"
+}

@@ -1,0 +1,46 @@
+{
+  "name": "Light Deflector",
+  "brand": "Studio Due",
+  "category": "Scanner",
+  "modes": [
+    {
+      "name": "8bit",
+      "channels": 4,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Tilt Spin",
+        "Pan/Tilt Speed"
+      ]
+    },
+    {
+      "name": "16bit",
+      "channels": 7,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Tilt Spin",
+        "Pan/Tilt Speed",
+        "Reset"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      320,
+      460,
+      130
+    ],
+    "weight": 5,
+    "power": 69
+  },
+  "links": {
+    "other": [
+      "https://backstageworld.com/StudioDue/deflector.html",
+      "https://www.forum.licht-geluid.nl/forum/licht-fora/licht-forum-foto-s/3364-studio-due-light-deflector?t=3267"
+    ]
+  },
+  "source": "ofl"
+}

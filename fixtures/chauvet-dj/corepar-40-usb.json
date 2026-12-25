@@ -1,0 +1,51 @@
+{
+  "name": "COREpar 40 USB",
+  "brand": "Chauvet DJ",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "8-Channel",
+      "channels": 8,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Color Macros",
+        "Strobe/Speed/Sound Sensivity",
+        "Programs",
+        "Dimmer",
+        "Dimmer Speed"
+      ]
+    },
+    {
+      "name": "3-Channel",
+      "channels": 3,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      189,
+      242,
+      132
+    ],
+    "weight": 1.6,
+    "power": 47,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "lumens": 649
+    },
+    "lens": {
+      "degrees": [
+        20,
+        40
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

@@ -1,0 +1,53 @@
+{
+  "name": "YPOC 575",
+  "brand": "GLP",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Mode 1",
+      "channels": 16,
+      "channelNames": [
+        "Pan coarse",
+        "Pan fine",
+        "Tilt coarse",
+        "Tilt fine",
+        "Colour",
+        "Gobo 1",
+        "Gobo 1 rotation",
+        "Gobo 2",
+        "Shutter",
+        "Dimmer",
+        "Focus",
+        "Prism",
+        "Special",
+        "Movement",
+        "Movement speed",
+        "Laser"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      380,
+      510,
+      390
+    ],
+    "weight": 25,
+    "power": 700,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "HTI 575W",
+      "colorTemperature": 7200,
+      "lumens": 43000
+    },
+    "lens": {
+      "degrees": [
+        12,
+        18
+      ]
+    },
+    "panMax": 530,
+    "tiltMax": 280
+  },
+  "source": "qlcplus"
+}

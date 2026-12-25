@@ -1,0 +1,54 @@
+{
+  "name": "LED Flood Panel 7x3W",
+  "brand": "Stairville",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "3-channel",
+      "channels": 3,
+      "channelNames": [
+        "Red/Colour preset/Speed (slow to fast)/S",
+        "Green",
+        "Blue"
+      ]
+    },
+    {
+      "name": "4-channel",
+      "channels": 4,
+      "channelNames": [
+        "Master dimmer",
+        "Red/Colour preset/Speed (slow to fast)/S",
+        "Green",
+        "Blue"
+      ]
+    },
+    {
+      "name": "8-channel",
+      "channels": 8,
+      "channelNames": [
+        "Master dimmer",
+        "Red/Colour preset/Speed (slow to fast)/S",
+        "Green",
+        "Blue",
+        "Strobe",
+        "Mode",
+        "ID control",
+        "Fader response"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      300,
+      200,
+      60
+    ],
+    "weight": 2.6,
+    "power": 30,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    }
+  },
+  "source": "qlcplus"
+}

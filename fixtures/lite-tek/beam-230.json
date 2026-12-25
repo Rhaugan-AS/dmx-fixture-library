@@ -1,0 +1,57 @@
+{
+  "name": "Beam 230",
+  "brand": "Lite-Tek",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "16ch",
+      "channels": 16,
+      "channelNames": [
+        "Color Wheel",
+        "Strobe",
+        "Dimmer",
+        "Gobo Wheel",
+        "Prism",
+        "Prism Rotation",
+        "Color Macros",
+        "Frost",
+        "Focus",
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Macros",
+        "Reset",
+        "Lamp"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      350,
+      505,
+      320
+    ],
+    "weight": 20.1,
+    "power": 320,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "YODN 7R",
+      "colorTemperature": 8000,
+      "lumens": 8500
+    }
+  },
+  "links": {
+    "manual": [
+      "https://lite-tek.com.mx/manuales/BEAM-230.pdf"
+    ],
+    "productPage": [
+      "https://lite-tek.com.mx/producto/beam-230/"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=hXLsF72Pnk4",
+      "https://www.youtube.com/watch?v=dMQJ2XyHWTE"
+    ]
+  },
+  "source": "ofl"
+}

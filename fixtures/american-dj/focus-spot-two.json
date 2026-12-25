@@ -1,0 +1,76 @@
+{
+  "name": "Focus Spot Two",
+  "brand": "American DJ",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "16 Channel",
+      "channels": 16,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Color",
+        "Gobo",
+        "Gobo Rotation",
+        "Prism",
+        "Strobe/Shutter",
+        "Master dimmer",
+        "UV Strobe/Shutter",
+        "UV Master dimmer",
+        "Focus",
+        "Show",
+        "Show Speed",
+        "Dimmer Mode",
+        "Pan/Tilt speed",
+        "Function"
+      ]
+    },
+    {
+      "name": "18 Channel",
+      "channels": 18,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Color",
+        "Gobo",
+        "Gobo Rotation",
+        "Prism",
+        "Strobe/Shutter",
+        "Master dimmer",
+        "UV Strobe/Shutter",
+        "UV Master dimmer",
+        "Focus",
+        "Show",
+        "Show Speed",
+        "Dimmer Mode",
+        "Pan/Tilt speed",
+        "Function"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      237,
+      385,
+      173
+    ],
+    "weight": 7.3,
+    "power": 108,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "lumens": 1800
+    },
+    "lens": {
+      "degrees": [
+        15,
+        20
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 230
+  },
+  "source": "qlcplus"
+}

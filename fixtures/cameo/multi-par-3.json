@@ -1,0 +1,137 @@
+{
+  "name": "Multi Par 3",
+  "brand": "cameo",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "6-Channel",
+      "channels": 6,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Master Dimmer",
+        "Preset Colours/Music Control/Stroboscope"
+      ]
+    },
+    {
+      "name": "8-Channel",
+      "channels": 8,
+      "channelNames": [
+        "Red Lights 1 + 2",
+        "Green Lights 1 + 2",
+        "Blue Lights 1 + 2",
+        "White Lights 1 + 2",
+        "Red Lights 3 + 4",
+        "Green Lights 3 + 4",
+        "Blue Lights 3 + 4",
+        "White Lights 3 + 4"
+      ]
+    },
+    {
+      "name": "4*-Channel",
+      "channels": 4,
+      "channelNames": [
+        "Colour Macro (Light 1)",
+        "Colour Macro (Light 2)",
+        "Colour Macro (Light 3)",
+        "Colour Macro (Light 4)"
+      ]
+    },
+    {
+      "name": "4-Channel",
+      "channels": 4,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White"
+      ]
+    },
+    {
+      "name": "16-Channel",
+      "channels": 16,
+      "channelNames": [
+        "Red Light 1",
+        "Green Light 1",
+        "Blue Light 1",
+        "White Light 1",
+        "Red Light 2",
+        "Green Light 2",
+        "Blue Light 2",
+        "White Light 2",
+        "Red Light 3",
+        "Green Light 3",
+        "Blue Light 3",
+        "White Light 3",
+        "Red Light 4",
+        "Green Light 4",
+        "Blue Light 4",
+        "White Light 4"
+      ]
+    },
+    {
+      "name": "9-Channel",
+      "channels": 9,
+      "channelNames": [
+        "Colour Mixing/Colours/Programs/Music Con",
+        "Master Dimmer/Speed/Sensitivity",
+        "Stroboscope",
+        "Red/Colour Macro1 (Flow 8/9)",
+        "Green/Colour Macro 2 (flow 8/9)",
+        "Blue",
+        "White",
+        "Light 1",
+        "Light 2"
+      ]
+    },
+    {
+      "name": "21-Channel",
+      "channels": 21,
+      "channelNames": [
+        "Colour Mixing/Colours/Programs/Music Con",
+        "Master Dimmer/Speed/Sensitivity",
+        "Stroboscope",
+        "Red Light 1/Colour Macro1 (Flow 8/9)",
+        "Green Light 1/Colour Macro 2 (flow 8/9)",
+        "Blue Light 1",
+        "White Light 1",
+        "Red Light 2",
+        "Green Light 2",
+        "Blue Light 2",
+        "White Light 2",
+        "Red Light 3",
+        "Green Light 3",
+        "Blue Light 3",
+        "White Light 3",
+        "Red Light 4",
+        "Green Light 4",
+        "Blue Light 4",
+        "White Light 4",
+        "Light 1",
+        "Light 2"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      1030,
+      290,
+      100
+    ],
+    "weight": 9.7,
+    "power": 210,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        25,
+        25
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

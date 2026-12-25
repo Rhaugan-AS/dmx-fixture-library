@@ -1,0 +1,127 @@
+{
+  "name": "Zenit B200",
+  "brand": "cameo",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "15 Channel",
+      "channels": 15,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer fine",
+        "Strobe functions",
+        "Red",
+        "Red fine",
+        "Green",
+        "Green fine",
+        "Blue",
+        "Blue fine",
+        "White",
+        "White fine",
+        "Color Macros (override RGBW)",
+        "Color Temperature Correction (affects RG",
+        "Set dimmer curve",
+        "Device settings"
+      ]
+    },
+    {
+      "name": "10 Channel Full Access 8 Bit",
+      "channels": 10,
+      "channelNames": [
+        "Dimmer",
+        "Strobe functions",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Color Macros (override RGBW)",
+        "Color Temperature Correction (affects RG",
+        "Set dimmer curve",
+        "Device settings"
+      ]
+    },
+    {
+      "name": "8 Channel User-Calibrated 16 Bit",
+      "channels": 8,
+      "channelNames": [
+        "Red",
+        "Red fine",
+        "Green",
+        "Green fine",
+        "Blue",
+        "Blue fine",
+        "White",
+        "White fine"
+      ]
+    },
+    {
+      "name": "6 Channel Factory-Calibrated 16 Bit",
+      "channels": 6,
+      "channelNames": [
+        "Red",
+        "Red fine",
+        "Green",
+        "Green fine",
+        "Blue",
+        "Blue fine"
+      ]
+    },
+    {
+      "name": "4 Channel User-Calibrated 8 Bit",
+      "channels": 4,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White"
+      ]
+    },
+    {
+      "name": "3 Channel Factory-Calibrated 8 Bit",
+      "channels": 3,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue"
+      ]
+    },
+    {
+      "name": "3 Channel Color Macros",
+      "channels": 3,
+      "channelNames": [
+        "Dimmer",
+        "Strobe functions",
+        "Color Macros (override RGBW)"
+      ]
+    },
+    {
+      "name": "2 Channel CCT Factory-Calibrated",
+      "channels": 2,
+      "channelNames": [
+        "Dimmer",
+        "Color Temperature Correction (affects RG"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      377,
+      256,
+      140
+    ],
+    "weight": 9.2,
+    "power": 180,
+    "dmxConnector": "5-pin",
+    "bulb": {
+      "type": "LED",
+      "lumens": 6600
+    },
+    "lens": {
+      "degrees": [
+        21,
+        100
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

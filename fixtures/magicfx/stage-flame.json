@@ -1,0 +1,41 @@
+{
+  "name": "Stage Flame",
+  "brand": "MagicFX",
+  "category": "Effect",
+  "modes": [
+    {
+      "name": "Default",
+      "channels": 2,
+      "channelNames": [
+        "Safety",
+        "Flame"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      310,
+      210,
+      360
+    ],
+    "weight": 11.5,
+    "power": 100,
+    "dmxConnector": "3-pin",
+    "powerConnectors": [
+      "powerCON in/out"
+    ]
+  },
+  "links": {
+    "manual": [
+      "https://magicfx.com/cdn/shop/files/stage_flame_manual.pdf"
+    ],
+    "productPage": [
+      "https://magicfx.com/products/stage-flame"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=YLeYRexsTmc",
+      "https://www.youtube.com/watch?v=HvRzNTf07aY"
+    ]
+  },
+  "source": "ofl"
+}

@@ -1,0 +1,116 @@
+{
+  "name": "Platinum HFX",
+  "brand": "Elation",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "ext",
+      "channels": 26,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Color Wheel",
+        "Color Wheel fine",
+        "Rotating Gobo Wheel",
+        "Gobo Stencil Rotation",
+        "Gobo Stencil Rotation fine",
+        "Static Gobo Wheel",
+        "Static Gobo Wheel fine",
+        "Prism",
+        "Prism Index",
+        "Prism Index fine",
+        "Focus",
+        "Focus fine",
+        "Zoom",
+        "Zoom fine",
+        "Auto focus",
+        "Auto focus fine",
+        "Shutter / Strobe",
+        "Dimmer",
+        "Dimmer fine",
+        "Frost",
+        "Pan / Tilt speed",
+        "Special functions"
+      ]
+    },
+    {
+      "name": "std",
+      "channels": 19,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Color Wheel",
+        "Rotating Gobo Wheel",
+        "Gobo Stencil Rotation",
+        "Static Gobo Wheel",
+        "Prism",
+        "Prism Index",
+        "Focus",
+        "Zoom",
+        "Auto focus",
+        "Auto focus fine",
+        "Shutter / Strobe",
+        "Dimmer",
+        "Frost",
+        "Pan / Tilt speed",
+        "Special functions"
+      ]
+    },
+    {
+      "name": "basic",
+      "channels": 17,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Color Wheel",
+        "Rotating Gobo Wheel",
+        "Gobo Stencil Rotation",
+        "Static Gobo Wheel",
+        "Prism",
+        "Prism Index",
+        "Focus",
+        "Zoom",
+        "Auto focus",
+        "Auto focus fine",
+        "Shutter / Strobe",
+        "Dimmer",
+        "Frost",
+        "Pan / Tilt speed",
+        "Special functions"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      466,
+      675.5,
+      340
+    ],
+    "weight": 22.7,
+    "power": 450,
+    "dmxConnector": "5-pin",
+    "bulb": {
+      "type": "Philips MSD Platinum 14R 280W"
+    }
+  },
+  "links": {
+    "manual": [
+      "https://cdb.s3.amazonaws.com/ItemRelatedFiles/9814/Platinum%20HFX%20-%20User%20Manual%20.pdf"
+    ],
+    "productPage": [
+      "https://www.elationlighting.com/products/platinum-hfx"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=87bDvuq6o-s",
+      "https://www.youtube.com/watch?v=Fn4PbT3aV6I"
+    ]
+  },
+  "images": [
+    "https://www.elationlighting.com/cdn/shop/files/029531b0a392f880d12678a52d865a1b3ae9aa90_EPH201__IMG__001__86073c0e4337.jpg?crop=center&height=1200&v=1776816014&width=1200"
+  ],
+  "source": "ofl"
+}

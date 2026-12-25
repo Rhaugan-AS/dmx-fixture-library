@@ -1,0 +1,49 @@
+{
+  "name": "Kinta X",
+  "brand": "Chauvet DJ",
+  "category": "Flower",
+  "modes": [
+    {
+      "name": "2ch",
+      "channels": 2,
+      "channelNames": [
+        "Mode",
+        "Rotation"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      283,
+      297,
+      264
+    ],
+    "weight": 2.7,
+    "power": 24,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "3× 3W LEDs (1× red, green, blue each)"
+    },
+    "lens": {
+      "degrees": [
+        135,
+        135
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://m.jam.ua/files/files/KintaX_UM_Rev4_WO.pdf"
+    ],
+    "productPage": [
+      "https://www.chauvetdj.com/news/kinta-x-becomes-an-led-powerhouse/"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=yM4Mz510LHk"
+    ]
+  },
+  "images": [
+    "https://www.chauvetdj.com/wp-content/uploads/2016/05/kintaxweb-l.jpg"
+  ],
+  "source": "ofl"
+}

@@ -1,0 +1,116 @@
+{
+  "name": "Focus Spot 5Z",
+  "brand": "American DJ",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Basic",
+      "channels": 19,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Color Wheel 1",
+        "Color Wheel 2",
+        "Gobo Wheel",
+        "Gobo Rotation",
+        "Shutter",
+        "Master Dimmer",
+        "Prism 1 (6 Facet Circular)",
+        "Prism 1 Indexing & Rotation",
+        "Prism 2 (5 Facet Linear)",
+        "Prism 2 Indexing & Rotation",
+        "Focus",
+        "Zoom",
+        "Frost 1",
+        "Frost 2",
+        "Dimmer Modes",
+        "Pan/Tilt Speed",
+        "Special Functions"
+      ]
+    },
+    {
+      "name": "Standard",
+      "channels": 22,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Color Wheel 1",
+        "Color Wheel 2",
+        "Gobo Wheel",
+        "Gobo Rotation",
+        "Shutter",
+        "Master Dimmer",
+        "Prism 1 (6 Facet Circular)",
+        "Prism 1 Indexing & Rotation",
+        "Prism 2 (5 Facet Linear)",
+        "Prism 2 Indexing & Rotation",
+        "Focus",
+        "Zoom",
+        "Frost 1",
+        "Frost 2",
+        "Dimmer Modes",
+        "Dimmer Curves",
+        "Pan/Tilt Speed",
+        "Special Functions"
+      ]
+    },
+    {
+      "name": "Extended",
+      "channels": 26,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Color Wheel 1",
+        "Color Wheel 2",
+        "Gobo Wheel",
+        "Gobo Rotation",
+        "Shutter",
+        "Master Dimmer",
+        "Master Dimmer Fine",
+        "Prism 1 (6 Facet Circular)",
+        "Prism 1 Indexing & Rotation",
+        "Prism 1 Indexing Fine",
+        "Prism 2 (5 Facet Linear)",
+        "Prism 2 Indexing & Rotation",
+        "Prism 2 Indexing Fine",
+        "Focus",
+        "Zoom",
+        "Zoom Fine",
+        "Frost 1",
+        "Frost 2",
+        "Dimmer Modes",
+        "Dimmer Curves",
+        "Pan/Tilt Speed",
+        "Special Functions"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      279,
+      457,
+      182
+    ],
+    "weight": 10,
+    "power": 280,
+    "dmxConnector": "5-pin",
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 6700,
+      "lumens": 9000
+    },
+    "lens": {
+      "degrees": [
+        11,
+        22
+      ]
+    },
+    "panMax": 630,
+    "tiltMax": 270
+  },
+  "source": "qlcplus"
+}

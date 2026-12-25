@@ -1,0 +1,44 @@
+{
+  "name": "Color Spot 150",
+  "brand": "Elation",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Mode 1",
+      "channels": 9,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Pan fine",
+        "Tilt fine",
+        "Speed of pan/tilt movement",
+        "Colours",
+        "Rotating gobos; shaking gobos",
+        "Rotating gobo rotation",
+        "Shutter, strobe, reset"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      292,
+      415,
+      378
+    ],
+    "weight": 12.5,
+    "power": 300,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "CDM 150W"
+    },
+    "lens": {
+      "degrees": [
+        19,
+        19
+      ]
+    },
+    "panMax": 530,
+    "tiltMax": 280
+  },
+  "source": "qlcplus"
+}

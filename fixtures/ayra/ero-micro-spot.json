@@ -1,0 +1,67 @@
+{
+  "name": "ERO Micro Spot",
+  "brand": "Ayra",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "8 Channel",
+      "channels": 8,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Colour wheel",
+        "Gobo wheel",
+        "Shutter",
+        "Dimmer",
+        "Pan/Tilt speed",
+        "Various functions"
+      ]
+    },
+    {
+      "name": "1 Channel",
+      "channels": 1,
+      "channelNames": [
+        "Sound-controlled show modes"
+      ]
+    },
+    {
+      "name": "10 Channel",
+      "channels": 10,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Colour wheel",
+        "Gobo wheel",
+        "Shutter",
+        "Dimmer",
+        "Pan/Tilt speed",
+        "Various functions"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      170,
+      150,
+      270
+    ],
+    "weight": 3.1,
+    "power": 24,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "lumens": 6500
+    },
+    "lens": {
+      "degrees": [
+        45,
+        45
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 180
+  },
+  "source": "qlcplus"
+}

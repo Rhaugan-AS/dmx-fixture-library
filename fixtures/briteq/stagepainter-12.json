@@ -1,0 +1,114 @@
+{
+  "name": "Stagepainter 12",
+  "brand": "Briteq",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "3 Channel",
+      "channels": 3,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue"
+      ]
+    },
+    {
+      "name": "6 Channel 1",
+      "channels": 6,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Color",
+        "Dimmer",
+        "Strobe"
+      ]
+    },
+    {
+      "name": "6 Channel 2",
+      "channels": 6,
+      "channelNames": [
+        "Red (6chan L1+L2)",
+        "Green (6chan L1+L2)",
+        "Blue (6chan L1+L2)",
+        "Red (6chan L3+L4)",
+        "Green (6chan L3+L4)",
+        "Blue (6chan L3+L4)"
+      ]
+    },
+    {
+      "name": "9 Channel",
+      "channels": 9,
+      "channelNames": [
+        "Red (6chan L1+L2)",
+        "Green (6chan L1+L2)",
+        "Blue (6chan L1+L2)",
+        "Red (6chan L3+L4)",
+        "Green (6chan L3+L4)",
+        "Blue (6chan L3+L4)",
+        "Color",
+        "Dimmer",
+        "Strobe"
+      ]
+    },
+    {
+      "name": "12 Channel",
+      "channels": 12,
+      "channelNames": [
+        "Red L1",
+        "Green L1",
+        "Blue L1",
+        "Red L2",
+        "Green L2",
+        "Blue L2",
+        "Red L3",
+        "Green L3",
+        "Blue L3",
+        "Red L4",
+        "Green L4",
+        "Blue L4"
+      ]
+    },
+    {
+      "name": "15 Channel",
+      "channels": 15,
+      "channelNames": [
+        "Red L1",
+        "Green L1",
+        "Blue L1",
+        "Red L2",
+        "Green L2",
+        "Blue L2",
+        "Red L3",
+        "Green L3",
+        "Blue L3",
+        "Red L4",
+        "Green L4",
+        "Blue L4",
+        "Color",
+        "Dimmer",
+        "Strobe"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      387,
+      95,
+      207
+    ],
+    "weight": 3.9,
+    "power": 40,
+    "dmxConnector": "3-pin and 5-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        45,
+        45
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

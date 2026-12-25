@@ -1,0 +1,91 @@
+{
+  "name": "Inno Pocket Beam Q4",
+  "brand": "American DJ",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "10ch",
+      "channels": 10,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Shutter / Strobe",
+        "Dimmer",
+        "Pan/Tilt Speed",
+        "Maintenance"
+      ]
+    },
+    {
+      "name": "11ch",
+      "channels": 11,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Shutter / Strobe",
+        "Dimmer",
+        "Pan/Tilt Speed",
+        "Maintenance",
+        "Dimmer Curves"
+      ]
+    },
+    {
+      "name": "13ch",
+      "channels": 13,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Shutter / Strobe",
+        "Dimmer",
+        "Pan/Tilt Speed",
+        "Maintenance",
+        "Dimmer Curves"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      147,
+      265,
+      159
+    ],
+    "weight": 3,
+    "power": 45.6,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "15W RGBW LED"
+    },
+    "lens": {
+      "degrees": [
+        4,
+        4
+      ]
+    }
+  },
+  "links": {
+    "productPage": [
+      "https://www.adj.eu/inno-pocket-beam-q4"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=ldCt6rDwOQM",
+      "https://www.youtube.com/watch?v=zG4iWzimoqU"
+    ]
+  },
+  "images": [
+    "https://www.adj.eu/media/catalog/product/cache/6517c62f5899ad6aa0ba23ceb3eeff97/1/2/1237000106_1.jpg"
+  ],
+  "source": "ofl"
+}

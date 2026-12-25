@@ -1,0 +1,52 @@
+{
+  "name": "Phantom 250",
+  "brand": "Showtec",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Mode 1",
+      "channels": 14,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Pan 16bit",
+        "Tilt 16bit",
+        "Speed",
+        "Color",
+        "Gobo1",
+        "Gobo Rotation",
+        "Shutter",
+        "Dimmer",
+        "Function",
+        "Effect",
+        "Prism Rotation",
+        "Focus"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      400,
+      476,
+      400
+    ],
+    "weight": 25,
+    "power": 500,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "MSD 250W",
+      "colorTemperature": 5500,
+      "lumens": 8000
+    },
+    "lens": {
+      "name": "PC",
+      "degrees": [
+        8,
+        22
+      ]
+    },
+    "panMax": 530,
+    "tiltMax": 280
+  },
+  "source": "qlcplus"
+}

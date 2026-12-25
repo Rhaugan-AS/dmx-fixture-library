@@ -1,0 +1,134 @@
+{
+  "name": "MAC Encore Performance",
+  "brand": "Martin",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "CLD",
+      "channels": 38,
+      "channelNames": [
+        "Shutter / Strobe",
+        "Dimmer",
+        "Dimmer fine",
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "CTO",
+        "Color Wheel",
+        "Rotating Gobo Wheel",
+        "Gobo Indexing / Rotation",
+        "Gobo Indexing / Rotation fine",
+        "Animation Wheel Function",
+        "Animation Wheel Indexing / Rotation",
+        "Frost",
+        "Iris",
+        "Zoom",
+        "Zoom fine",
+        "Focus",
+        "Focus fine",
+        "Framing Blade 1 Insertion",
+        "Framing Blade 1 Rotation",
+        "Framing Blade 2 Insertion",
+        "Framing Blade 2 Rotation",
+        "Framing Blade 3 Insertion",
+        "Framing Blade 3 Rotation",
+        "Framing Blade 4 Insertion",
+        "Framing Blade 4 Rotation",
+        "Framing Blade System Rotation",
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Fixture Control",
+        "FX1 Selection",
+        "FX1 Speed",
+        "FX2 Selection",
+        "FX2 Speed",
+        "FX Synchronization"
+      ]
+    },
+    {
+      "name": "WRM",
+      "channels": 38,
+      "channelNames": [
+        "Shutter / Strobe",
+        "Dimmer",
+        "Dimmer fine",
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "CTB",
+        "Color Wheel",
+        "Rotating Gobo Wheel",
+        "Gobo Indexing / Rotation",
+        "Gobo Indexing / Rotation fine",
+        "Animation Wheel Function",
+        "Animation Wheel Indexing / Rotation",
+        "Frost",
+        "Iris",
+        "Zoom",
+        "Zoom fine",
+        "Focus",
+        "Focus fine",
+        "Framing Blade 1 Insertion",
+        "Framing Blade 1 Rotation",
+        "Framing Blade 2 Insertion",
+        "Framing Blade 2 Rotation",
+        "Framing Blade 3 Insertion",
+        "Framing Blade 3 Rotation",
+        "Framing Blade 4 Insertion",
+        "Framing Blade 4 Rotation",
+        "Framing Blade System Rotation",
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Fixture Control",
+        "FX1 Selection",
+        "FX1 Speed",
+        "FX2 Selection",
+        "FX2 Speed",
+        "FX Synchronization"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      480,
+      740,
+      452
+    ],
+    "weight": 31,
+    "power": 585,
+    "dmxConnector": "5-pin",
+    "powerConnectors": [
+      "powerCON TRUE1 in"
+    ],
+    "bulb": {
+      "type": "White LED"
+    },
+    "lens": {
+      "degrees": [
+        12,
+        48
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://adn.harmanpro.com/site_elements/executables/7477_1526701894/UM_MACEncorePerformance_EN_A_original.pdf"
+    ],
+    "productPage": [
+      "https://www.martin.com/en/products/mac-encore-performance-cld",
+      "https://www.martin.com/en/products/mac-encore-performance-wrm"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=o6oVoTM3SrM",
+      "https://www.youtube.com/watch?v=nXhyPJOewcg"
+    ]
+  },
+  "images": [
+    "https://adn.harmanpro.com/productattachment/5010/product_attachment/x_large-f0bf9bb5fd615e73cefc193df83b07cc.webp"
+  ],
+  "source": "ofl"
+}

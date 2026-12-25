@@ -1,0 +1,44 @@
+{
+  "name": "Junior-Scan 1",
+  "brand": "GLP",
+  "category": "Scanner",
+  "modes": [
+    {
+      "name": "Mode 1",
+      "channels": 9,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Color",
+        "Gobo",
+        "Shutter",
+        "Speed",
+        "Movement",
+        "Laser",
+        "Special"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      305,
+      535,
+      210
+    ],
+    "weight": 7.5,
+    "power": 350,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "ELC 250W"
+    },
+    "lens": {
+      "degrees": [
+        16,
+        16
+      ]
+    },
+    "panMax": 230,
+    "tiltMax": 110
+  },
+  "source": "qlcplus"
+}

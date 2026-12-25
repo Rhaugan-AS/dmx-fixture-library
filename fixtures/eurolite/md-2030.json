@@ -1,0 +1,33 @@
+{
+  "name": "MD-2030",
+  "brand": "Eurolite",
+  "category": "Other",
+  "modes": [
+    {
+      "name": "1ch",
+      "channels": 1,
+      "channelNames": [
+        "Rotation"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      230,
+      149,
+      130
+    ],
+    "weight": 3,
+    "power": 13,
+    "dmxConnector": "3-pin"
+  },
+  "links": {
+    "manual": [
+      "https://www.steinigke.de/download/50301503-Manual-99179-1.100-eurolite-md-2030-dmx-safety-rotary-motor-de_en.pdf"
+    ],
+    "productPage": [
+      "https://www.steinigke.de/en/mpn50301503-eurolite-md-2030-dmx-safety-rotary-motor.html"
+    ]
+  },
+  "source": "ofl"
+}

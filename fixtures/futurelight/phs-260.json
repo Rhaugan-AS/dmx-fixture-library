@@ -1,0 +1,51 @@
+{
+  "name": "PHS-260",
+  "brand": "Futurelight",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Default",
+      "channels": 15,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Pan/tilt speed",
+        "Colour",
+        "Static gobo",
+        "Rotating gobo",
+        "Rotating gobo index, rotation",
+        "Prism",
+        "Focus & zoom",
+        "Shutter, strobe",
+        "Dimmer intensity",
+        "Frost",
+        "Lamp switch, reset, programs",
+        "Pan fine",
+        "Tilt fine"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      420,
+      470,
+      370
+    ],
+    "weight": 24,
+    "power": 485,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "HSD 250W",
+      "colorTemperature": 8000
+    },
+    "lens": {
+      "degrees": [
+        14,
+        20
+      ]
+    },
+    "panMax": 630,
+    "tiltMax": 265
+  },
+  "source": "qlcplus"
+}

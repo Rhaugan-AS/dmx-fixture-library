@@ -1,0 +1,98 @@
+{
+  "name": "18P HEX IP",
+  "brand": "American DJ",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "6ch",
+      "channels": 6,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber",
+        "UV"
+      ]
+    },
+    {
+      "name": "7ch",
+      "channels": 7,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber",
+        "UV",
+        "Dimmer"
+      ]
+    },
+    {
+      "name": "8ch",
+      "channels": 8,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber",
+        "UV",
+        "Dimmer",
+        "Shutter / Strobe"
+      ]
+    },
+    {
+      "name": "13ch",
+      "channels": 13,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber",
+        "UV",
+        "Dimmer",
+        "Shutter / Strobe",
+        "Color Presets",
+        "Programs",
+        "Program Speed",
+        "Program Fade",
+        "Dimmer Modes"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      336,
+      233,
+      279
+    ],
+    "weight": 6.1,
+    "power": 155.5,
+    "dmxConnector": "5-pin XLR IP65",
+    "bulb": {
+      "type": "18× 12W RGBAW+UV LED"
+    },
+    "lens": {
+      "degrees": [
+        25,
+        25
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://d295jznhem2tn9.cloudfront.net/ItemRelatedFiles/11452/ADJ%2018P%20Hex%20IP%20-%20User%20Manual%20.pdf"
+    ],
+    "productPage": [
+      "https://www.adj.com/products/18p-hex-ip"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=NOuPRgtXDfg",
+      "https://www.youtube.com/watch?v=K5_n1dv_9Ps",
+      "https://www.youtube.com/watch?v=IHHHL4Xzoy8"
+    ]
+  },
+  "source": "ofl"
+}

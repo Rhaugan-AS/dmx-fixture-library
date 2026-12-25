@@ -1,0 +1,58 @@
+{
+  "name": "Domin8R II",
+  "brand": "Equinox",
+  "category": "Scanner",
+  "modes": [
+    {
+      "name": "8 Channel",
+      "channels": 8,
+      "channelNames": [
+        "On",
+        "Strobe speed",
+        "Static pattern selector",
+        "Moving pattern selector",
+        "Pattern",
+        "Moving pattern speed",
+        "Tilt (8ch)",
+        "Mirror tilt speed"
+      ]
+    },
+    {
+      "name": "16 Channel",
+      "channels": 16,
+      "channelNames": [
+        "On",
+        "Strobe speed",
+        "Static pattern selector",
+        "Moving pattern selector",
+        "Pattern",
+        "Moving pattern speed",
+        "Tilt 1",
+        "Tilt 2",
+        "Tilt 3",
+        "Tilt 4",
+        "Tilt 5",
+        "Tilt 6",
+        "Tilt 7",
+        "Tilt 8",
+        "Mirror tilt speed",
+        "Sound active"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      900,
+      320,
+      110
+    ],
+    "weight": 8.8,
+    "power": 90,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "tiltMax": 90
+  },
+  "source": "qlcplus"
+}

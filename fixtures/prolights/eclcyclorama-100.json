@@ -1,0 +1,290 @@
+{
+  "name": "EclCyclorama 100",
+  "brand": "Prolights",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "1 Channel Theatre",
+      "channels": 1,
+      "channelNames": [
+        "Dimmer"
+      ]
+    },
+    {
+      "name": "2 Channel Theatre",
+      "channels": 2,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer Speed Mode"
+      ]
+    },
+    {
+      "name": "4 Channel Theatre",
+      "channels": 4,
+      "channelNames": [
+        "Dimmer",
+        "CCT",
+        "Hue2",
+        "Dimmer Speed Mode"
+      ]
+    },
+    {
+      "name": "5 Channel Theatre",
+      "channels": 5,
+      "channelNames": [
+        "Dimmer",
+        "CCT",
+        "Hue2",
+        "Strobe2",
+        "Dimmer Speed Mode"
+      ]
+    },
+    {
+      "name": "6 Channel Theatre",
+      "channels": 6,
+      "channelNames": [
+        "Dimmer",
+        "CCT",
+        "Hue2",
+        "Strobe2",
+        "Color Macro",
+        "Dimmer Speed Mode"
+      ]
+    },
+    {
+      "name": "10 Channel Theatre",
+      "channels": 10,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "CCT2",
+        "Hue2",
+        "Strobe2",
+        "Color Macro",
+        "Dimmer Speed Mode"
+      ]
+    },
+    {
+      "name": "15 Channel Theatre",
+      "channels": 15,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer fine",
+        "Red",
+        "Red fine",
+        "Green",
+        "Green fine",
+        "Blue",
+        "Blue fine",
+        "White",
+        "White fine",
+        "CCT2",
+        "Hue2",
+        "Strobe2",
+        "Color Macro",
+        "Dimmer Speed Mode"
+      ]
+    },
+    {
+      "name": "17 Channel Theatre",
+      "channels": 17,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer fine",
+        "Strobe",
+        "CCT",
+        "Hue",
+        "Xfade from CCT to Color",
+        "Red",
+        "Red fine",
+        "Green",
+        "Green fine",
+        "Blue",
+        "Blue fine",
+        "White",
+        "White fine",
+        "Color Macro",
+        "CTO on Colors",
+        "Dimmer Speed Mode"
+      ]
+    },
+    {
+      "name": "21 Channel Theatre",
+      "channels": 21,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer fine",
+        "Strobe",
+        "CCT",
+        "Hue",
+        "Xfade from CCT to Color",
+        "Red",
+        "Red fine",
+        "Green",
+        "Green fine",
+        "Blue",
+        "Blue fine",
+        "White",
+        "White fine",
+        "Color Macro_",
+        "CTO on Colors",
+        "Dimmer Speed Mode",
+        "FX Selection",
+        "FX Speed",
+        "FX Fade",
+        "Control Channel"
+      ]
+    },
+    {
+      "name": "4 Channel Tour",
+      "channels": 4,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White"
+      ]
+    },
+    {
+      "name": "6 Channel Tour",
+      "channels": 6,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Strobe2"
+      ]
+    },
+    {
+      "name": "10 Channel Tour",
+      "channels": 10,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Strobe2",
+        "Color Temperature",
+        "Auto Programs",
+        "Auto Speed",
+        "Dimmer Speed Mode"
+      ]
+    },
+    {
+      "name": "15 Channel Tour",
+      "channels": 15,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer fine",
+        "Red",
+        "Red fine",
+        "Green",
+        "Green fine",
+        "Blue",
+        "Blue fine",
+        "White",
+        "White fine",
+        "Strobe2",
+        "Color Temperature",
+        "Auto Programs",
+        "Auto Speed",
+        "Dimmer Speed Mode"
+      ]
+    },
+    {
+      "name": "12 Channel Film",
+      "channels": 12,
+      "channelNames": [
+        "Dimmer",
+        "CCT Film",
+        "Hue Film",
+        "Xfade from CCT to Color",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Reserved",
+        "Color Macro_",
+        "Strobe Film",
+        "Control Channel"
+      ]
+    },
+    {
+      "name": "20 Channel Film",
+      "channels": 20,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer fine",
+        "CCT Film",
+        "CCT Fine Film",
+        "Hue Film",
+        "Hue fine Film",
+        "Xfade from CCT to Color",
+        "XFade from CCT to Color Fine",
+        "Red",
+        "Red fine",
+        "Green",
+        "Green fine",
+        "Blue",
+        "Blue fine",
+        "White",
+        "White fine",
+        "Reserved",
+        "Color Macro_",
+        "Strobe Film",
+        "Control Channel"
+      ]
+    },
+    {
+      "name": "XY Film",
+      "channels": 17,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer fine",
+        "Strobe",
+        "CCT Film",
+        "Hue Film",
+        "X1",
+        "X1 Fine",
+        "Y1",
+        "Y1 Fine",
+        "Crossfade frrm Layer 1 to Layer 2",
+        "X2",
+        "X2 Fine",
+        "Y2",
+        "Y2 Fine",
+        "Color Macro_",
+        "CTO on Colors",
+        "Control Channel"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      1000,
+      119,
+      148
+    ],
+    "weight": 9.6,
+    "power": 400,
+    "dmxConnector": "5-pin IP65",
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 5600,
+      "lumens": 27342
+    },
+    "lens": {
+      "degrees": [
+        40,
+        80
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

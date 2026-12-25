@@ -1,0 +1,61 @@
+{
+  "name": "COREpar UV USB",
+  "brand": "Chauvet DJ",
+  "category": "Other",
+  "modes": [
+    {
+      "name": "5ch",
+      "channels": 5,
+      "channelNames": [
+        "UV",
+        "Strobe / Program Speed / Sound Sensitivi",
+        "Programs",
+        "Dimmer",
+        "Dimmer Speed"
+      ]
+    },
+    {
+      "name": "1ch",
+      "channels": 1,
+      "channelNames": [
+        "UV"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      200,
+      253,
+      139
+    ],
+    "weight": 2.1,
+    "power": 65,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "70W COB LED"
+    },
+    "lens": {
+      "name": "Fresnel",
+      "degrees": [
+        50,
+        100
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://www.chauvetdj.com/wp-content/uploads/2015/12/COREpar_UV_USB_UM_Rev1_WO-1.pdf"
+    ],
+    "productPage": [
+      "https://www.chauvetdj.com/products/corepar-uv-usb/"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=WsZ6dOvZ3R4",
+      "https://www.youtube.com/watch?v=P6M8rFnImjs"
+    ]
+  },
+  "images": [
+    "https://www.chauvetdj.com/wp-content/uploads/2015/12/core-par-uv-usb-cat.jpg"
+  ],
+  "source": "ofl"
+}

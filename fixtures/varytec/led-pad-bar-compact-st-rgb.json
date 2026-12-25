@@ -1,0 +1,71 @@
+{
+  "name": "LED Pad Bar Compact ST RGB",
+  "brand": "Varytec",
+  "category": "Pixel Bar",
+  "modes": [
+    {
+      "name": "3 Channel",
+      "channels": 3,
+      "channelNames": [
+        "Program select",
+        "Sub program select",
+        "Program Speed (Slow to fast)"
+      ]
+    },
+    {
+      "name": "5 Channel",
+      "channels": 5,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Dimmer & Strobe",
+        "Strobe"
+      ]
+    },
+    {
+      "name": "24 Channel",
+      "channels": 24,
+      "channelNames": [
+        "Spot 1 - Red",
+        "Spot 1 - Green",
+        "Spot 1 - Blue",
+        "Spot 1 - Dimmer",
+        "Spot 1 - Strobe",
+        "Spot 2 - Red",
+        "Spot 2 -Green fine",
+        "Spot 2 -Blue",
+        "Spot 2 -Dimmer",
+        "Spot 2 - Strobe",
+        "Spot 3 - Red",
+        "Spot 3 - Green",
+        "Spot 3 - Blue",
+        "Spot 3 - Dimmer",
+        "Spot 3 - Strobe",
+        "Spot 4 - Red",
+        "Spot 4 - Green",
+        "Spot 4 - Blue",
+        "Spot 4 - Dimmer",
+        "Spot 4 - Strobe",
+        "LED 1 - Strobe",
+        "LED 2 - Strobe",
+        "LED 3 - Strobe",
+        "LED 4 - Strobe"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      1032,
+      235,
+      71
+    ],
+    "weight": 10,
+    "power": 70,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    }
+  },
+  "source": "qlcplus"
+}

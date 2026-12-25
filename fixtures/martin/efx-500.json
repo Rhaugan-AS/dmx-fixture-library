@@ -1,0 +1,52 @@
+{
+  "name": "EFX-500",
+  "brand": "Martin",
+  "category": "Scanner",
+  "modes": [
+    {
+      "name": "Normal",
+      "channels": 7,
+      "channelNames": [
+        "Strobe",
+        "Dimmer",
+        "Gobo",
+        "Gobo shake",
+        "Mirror dish rotation",
+        "Pan",
+        "Tilt"
+      ]
+    },
+    {
+      "name": "Extended",
+      "channels": 9,
+      "channelNames": [
+        "Strobe",
+        "Dimmer",
+        "Gobo",
+        "Gobo shake",
+        "Mirror dish rotation",
+        "Pan",
+        "Tilt",
+        "Macro",
+        "Effects speed"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      500,
+      230,
+      410
+    ],
+    "weight": 13,
+    "power": 265,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "ELC 250W",
+      "colorTemperature": 3200
+    },
+    "panMax": 180,
+    "tiltMax": 360
+  },
+  "source": "qlcplus"
+}

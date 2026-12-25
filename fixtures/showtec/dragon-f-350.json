@@ -1,0 +1,25 @@
+{
+  "name": "Dragon F-350",
+  "brand": "Showtec",
+  "category": "Hazer",
+  "modes": [
+    {
+      "name": "Normal",
+      "channels": 1,
+      "channelNames": [
+        "Intensity"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      300,
+      190,
+      490
+    ],
+    "weight": 7.9,
+    "power": 1000,
+    "dmxConnector": "3-pin"
+  },
+  "source": "qlcplus"
+}

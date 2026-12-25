@@ -1,0 +1,63 @@
+{
+  "name": "LED Par 64 Short V2",
+  "brand": "Showtec",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "d-P1",
+      "channels": 5,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Dimmer",
+        "Strobe with dead zone"
+      ]
+    },
+    {
+      "name": "d-P2",
+      "channels": 3,
+      "channelNames": [
+        "Built-in programs / Sound-controlled",
+        "Speed / Sensitivity",
+        "Strobe"
+      ]
+    },
+    {
+      "name": "d-P3",
+      "channels": 3,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue"
+      ]
+    },
+    {
+      "name": "d-P4",
+      "channels": 1,
+      "channelNames": [
+        "Macro Colors"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      250,
+      250,
+      270
+    ],
+    "weight": 3.1,
+    "power": 65,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        45,
+        45
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

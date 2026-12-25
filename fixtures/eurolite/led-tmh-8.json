@@ -1,0 +1,69 @@
+{
+  "name": "LED TMH-8",
+  "brand": "Eurolite",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "5ch",
+      "channels": 5,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Dimmer / Strobe",
+        "Color Macros",
+        "Gobo Wheel"
+      ]
+    },
+    {
+      "name": "14ch",
+      "channels": 14,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt Speed",
+        "Dimmer / Strobe",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Color Macros",
+        "RGBW Speed",
+        "Motion Macros",
+        "Gobo Wheel"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      180,
+      175,
+      245
+    ],
+    "weight": 3,
+    "power": 35,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "10W QCL LED"
+    },
+    "lens": {
+      "degrees": [
+        13,
+        13
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://www.steinigke.de/download/51785963-Anleitung-66256-1.100-eurolite-led-tmh-8-moving-head-spot-de_en.pdf"
+    ],
+    "productPage": [
+      "https://www.steinigke.de/en/mpn51785963-eurolite-led-tmh-8-moving-head-spot.html"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=Nz6IOcL_Jtc"
+    ]
+  },
+  "source": "ofl"
+}

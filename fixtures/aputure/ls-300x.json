@@ -1,0 +1,50 @@
+{
+  "name": "LS 300x",
+  "brand": "Aputure",
+  "category": "Dimmer",
+  "modes": [
+    {
+      "name": "Default",
+      "channels": 6,
+      "channelNames": [
+        "Intensity",
+        "CCT Control",
+        "Frequency Control",
+        "Mode Selection",
+        "FX Control",
+        "Start Trigger"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      298,
+      216,
+      345
+    ],
+    "weight": 11.4,
+    "power": 300,
+    "dmxConnector": "5-pin",
+    "powerConnectors": [
+      "powerCON in"
+    ],
+    "bulb": {
+      "type": "LED"
+    }
+  },
+  "links": {
+    "manual": [
+      "https://docs.aputure.com/hubfs/Knowledge%20Base/Aputure/LS%20300x/All%20files/LS_300x-Product_Manual_EN.pdf"
+    ],
+    "productPage": [
+      "https://aputure.com/products/ls-300x/"
+    ],
+    "other": [
+      "https://aputure.com/wp-content/uploads/2021/02/LS-300x-DMX-Table.xlsx"
+    ]
+  },
+  "images": [
+    "https://cdn.shopify.com/s/files/1/1343/1935/files/LS300x-_1.png?v=1708329336"
+  ],
+  "source": "ofl"
+}

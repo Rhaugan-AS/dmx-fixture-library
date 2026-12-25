@@ -1,0 +1,58 @@
+{
+  "name": "ERA 300 Profile",
+  "brand": "Martin",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "21 Channel",
+      "channels": 21,
+      "channelNames": [
+        "Shutter",
+        "Dimmer",
+        "Dimmer Fine",
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "Colour",
+        "Gobo 1 (rotating)",
+        "Rotate Gobo 1",
+        "Gobo 2 (rotating)",
+        "Prism",
+        "Prism rotation",
+        "Iris",
+        "Zoom",
+        "Focus",
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/tilt speed",
+        "Special Function"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      375,
+      564,
+      217
+    ],
+    "weight": 17,
+    "power": 362,
+    "dmxConnector": "5-pin",
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 6500,
+      "lumens": 9500
+    },
+    "lens": {
+      "degrees": [
+        13,
+        28
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 260
+  },
+  "source": "qlcplus"
+}

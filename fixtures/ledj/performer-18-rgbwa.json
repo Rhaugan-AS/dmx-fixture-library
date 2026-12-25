@@ -1,0 +1,53 @@
+{
+  "name": "Performer 18 RGBWA",
+  "brand": "LEDJ",
+  "category": "Other",
+  "modes": [
+    {
+      "name": "9 channel",
+      "channels": 9,
+      "channelNames": [
+        "Master dimmer",
+        "Strobe speed",
+        "Programme",
+        "Chase/fade speed",
+        "Red intensity",
+        "Green intensity",
+        "Blue intensity",
+        "White intensity",
+        "Amber intensity"
+      ]
+    },
+    {
+      "name": "5 channel",
+      "channels": 5,
+      "channelNames": [
+        "Red intensity",
+        "Green intensity",
+        "Blue intensity",
+        "White intensity",
+        "Amber intensity"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      297,
+      255,
+      325
+    ],
+    "weight": 2.6,
+    "power": 190,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        40,
+        40
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

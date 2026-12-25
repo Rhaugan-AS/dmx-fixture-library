@@ -1,0 +1,26 @@
+{
+  "name": "HZ-3",
+  "brand": "QTX",
+  "category": "Hazer",
+  "modes": [
+    {
+      "name": "Default",
+      "channels": 2,
+      "channelNames": [
+        "Fan Speed",
+        "Haze Output"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      310,
+      263,
+      330
+    ],
+    "weight": 8,
+    "power": 700,
+    "dmxConnector": "3-pin"
+  },
+  "source": "qlcplus"
+}

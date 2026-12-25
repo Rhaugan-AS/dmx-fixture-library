@@ -1,0 +1,122 @@
+{
+  "name": "Flat Par QA12XS",
+  "brand": "American DJ",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "1ch",
+      "channels": 1,
+      "channelNames": [
+        "Color Macros"
+      ]
+    },
+    {
+      "name": "2ch",
+      "channels": 2,
+      "channelNames": [
+        "Color Macros",
+        "Dimmer"
+      ]
+    },
+    {
+      "name": "3ch",
+      "channels": 3,
+      "channelNames": [
+        "Color Macros",
+        "Dimmer",
+        "Strobe"
+      ]
+    },
+    {
+      "name": "4ch",
+      "channels": 4,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Amber"
+      ]
+    },
+    {
+      "name": "5ch",
+      "channels": 5,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "Dimmer"
+      ]
+    },
+    {
+      "name": "6ch",
+      "channels": 6,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "Dimmer",
+        "Color Macros"
+      ]
+    },
+    {
+      "name": "7ch",
+      "channels": 7,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "Dimmer",
+        "Strobe",
+        "Color Macros"
+      ]
+    },
+    {
+      "name": "8ch",
+      "channels": 8,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "Dimmer",
+        "Strobe / Speed / Sensitivity",
+        "Mode Select",
+        "Color Macros / Programs"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      280,
+      115,
+      328
+    ],
+    "weight": 3.2,
+    "power": 80,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "12× 5W RGBA LED"
+    },
+    "lens": {
+      "degrees": [
+        25,
+        25
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://cdb.s3-us-west-1.amazonaws.com/ItemRelatedFiles/8308/flat_par_qa12xs.pdf"
+    ],
+    "productPage": [
+      "https://www.adj.com/products/flat-par-qa12xs"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=JklRIKHLV3Y"
+    ]
+  },
+  "source": "ofl"
+}

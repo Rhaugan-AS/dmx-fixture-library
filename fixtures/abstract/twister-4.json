@@ -1,0 +1,50 @@
+{
+  "name": "Twister 4",
+  "brand": "Abstract",
+  "category": "Flower",
+  "modes": [
+    {
+      "name": "1CE-2ch",
+      "channels": 2,
+      "channelNames": [
+        "Rotation",
+        "Color / Gobo Wheel"
+      ]
+    },
+    {
+      "name": "HP-3ch",
+      "channels": 3,
+      "channelNames": [
+        "Rotation",
+        "Color / Gobo Wheel",
+        "Shutter"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      200,
+      200,
+      400
+    ],
+    "weight": 5,
+    "power": 250,
+    "dmxConnector": "3-pin",
+    "powerConnectors": [
+      "IEC C13 in"
+    ],
+    "bulb": {
+      "type": "A1/259"
+    }
+  },
+  "links": {
+    "manual": [
+      "https://www.sabretechnology.co.uk/pdfs/allman2.pdf",
+      "https://www.sabretechnology.co.uk/pdfs/hptwis.pdf"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=AAx21-IF_zQ"
+    ]
+  },
+  "source": "ofl"
+}

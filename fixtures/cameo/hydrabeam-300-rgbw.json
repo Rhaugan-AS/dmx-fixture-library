@@ -1,0 +1,169 @@
+{
+  "name": "Hydrabeam 300 RGBW",
+  "brand": "cameo",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "6ch",
+      "channels": 6,
+      "channelNames": [
+        "Master Dimmer",
+        "Strobe",
+        "Show mode",
+        "Show mode speed / Sound sensitivity",
+        "Light control",
+        "Auto color change speed"
+      ]
+    },
+    {
+      "name": "10ch",
+      "channels": 10,
+      "channelNames": [
+        "Master Pan",
+        "Master Tilt",
+        "Master Dimmer",
+        "Strobe",
+        "Show mode",
+        "Show mode speed / Sound sensitivity",
+        "Light control",
+        "Auto color change speed",
+        "Master Pan fine",
+        "Master Tilt fine"
+      ]
+    },
+    {
+      "name": "16ch",
+      "channels": 16,
+      "channelNames": [
+        "Master Dimmer",
+        "Strobe",
+        "Master Red",
+        "Master Green",
+        "Master Blue",
+        "Master White",
+        "Pan 1",
+        "Tilt 1",
+        "Dimmer 1",
+        "Pan 2",
+        "Tilt 2",
+        "Dimmer 2",
+        "Pan 3",
+        "Tilt 3",
+        "Dimmer 3",
+        "Head speed"
+      ]
+    },
+    {
+      "name": "26ch",
+      "channels": 26,
+      "channelNames": [
+        "Master Dimmer",
+        "Strobe",
+        "Pan 1",
+        "Pan 1 fine",
+        "Tilt 1",
+        "Tilt 1 fine",
+        "Head Speed 1",
+        "Color 1",
+        "Pan 2",
+        "Pan 2 fine",
+        "Tilt 2",
+        "Tilt 2 fine",
+        "Head Speed 2",
+        "Color 2",
+        "Pan 3",
+        "Pan 3 fine",
+        "Tilt 3",
+        "Tilt 3 fine",
+        "Head Speed 3",
+        "Color 3",
+        "Sound mode / Reset",
+        "Sound sensitivity",
+        "Master Red",
+        "Master Green",
+        "Master Blue",
+        "Master White"
+      ]
+    },
+    {
+      "name": "42ch",
+      "channels": 42,
+      "channelNames": [
+        "Pan 1",
+        "Pan 1 fine",
+        "Tilt 1",
+        "Tilt 1 fine",
+        "Head Speed 1",
+        "Dimmer 1",
+        "Strobe 1",
+        "Color 1",
+        "Mode 1",
+        "Show mode speed / Sound sensitivity 1",
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "White 1",
+        "Pan 2",
+        "Pan 2 fine",
+        "Tilt 2",
+        "Tilt 2 fine",
+        "Head Speed 2",
+        "Dimmer 2",
+        "Strobe 2",
+        "Color 2",
+        "Mode 2",
+        "Show mode speed / Sound sensitivity 2",
+        "Red 2",
+        "Green 2",
+        "Blue 2",
+        "White 2",
+        "Pan 3",
+        "Pan 3 fine",
+        "Tilt 3",
+        "Tilt 3 fine",
+        "Head Speed 3",
+        "Dimmer 3",
+        "Strobe 3",
+        "Color 3",
+        "Mode 3",
+        "Show mode speed / Sound sensitivity 3",
+        "Red 3",
+        "Green 3",
+        "Blue 3",
+        "White 3"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      380,
+      240,
+      380
+    ],
+    "weight": 5.5,
+    "power": 60,
+    "dmxConnector": "3-pin",
+    "powerConnectors": [
+      "IEC C13 in"
+    ],
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        4.5,
+        4.5
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://adamhall.s3.amazonaws.com/media/MARKEN/CAMEO/CLHB300W/CLHB300_CAMEO_Bedienungsanleitung_EN_DE_FR_ES_PL_IT.PDF"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=_tO2vB15ieE",
+      "https://www.youtube.com/watch?v=OY2TEMiPsCY"
+    ]
+  },
+  "source": "ofl"
+}

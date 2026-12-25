@@ -1,0 +1,70 @@
+{
+  "name": "LightCan",
+  "brand": "Ape Labs",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "3ch",
+      "channels": 3,
+      "channelNames": [
+        "Dimmer",
+        "Programs",
+        "Program Speed"
+      ]
+    },
+    {
+      "name": "4ch",
+      "channels": 4,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White"
+      ]
+    },
+    {
+      "name": "8ch",
+      "channels": 8,
+      "channelNames": [
+        "Red",
+        "Red fine",
+        "Green",
+        "Green fine",
+        "Blue",
+        "Blue fine",
+        "White",
+        "White fine"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      55,
+      136,
+      55
+    ],
+    "weight": 0.39,
+    "bulb": {
+      "type": "15W RGBW LED"
+    },
+    "lens": {
+      "name": "Effect lens",
+      "degrees": [
+        65,
+        65
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://bklumitec.com/out/media/106619_BA_D_E_Light_Can.pdf"
+    ],
+    "productPage": [
+      "https://apelabs.com/produkt/lightcan-roadbag/"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=323kJeW-KT0"
+    ]
+  },
+  "source": "ofl"
+}

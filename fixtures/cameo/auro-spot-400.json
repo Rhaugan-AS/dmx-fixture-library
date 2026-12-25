@@ -1,0 +1,116 @@
+{
+  "name": "Auro Spot 400",
+  "brand": "cameo",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "5ch",
+      "channels": 5,
+      "channelNames": [
+        "Dimmer",
+        "Strobe",
+        "Auto Programs",
+        "Auto Program Speed",
+        "Reset"
+      ]
+    },
+    {
+      "name": "19ch",
+      "channels": 19,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Dimmer",
+        "Strobe Functions",
+        "Color Wheel 1",
+        "Color Wheel 2",
+        "Gobo Wheel 1",
+        "Gobo 1 Rotation",
+        "Gobo 1 Shake",
+        "Gobo Wheel 2",
+        "Gobo 2 Shake",
+        "Prism Wheel",
+        "Prism Wheel Rotation",
+        "Focus",
+        "Frost",
+        "Pan/Tilt Speed",
+        "Reset"
+      ]
+    },
+    {
+      "name": "27ch",
+      "channels": 27,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Dimmer",
+        "Dimmer fine",
+        "Strobe Functions",
+        "Color Wheel 1",
+        "Color Wheel 2",
+        "Gobo Wheel 1",
+        "Gobo 1 Rotation",
+        "Gobo 1 Shake",
+        "Gobo Wheel 2",
+        "Gobo 2 Shake",
+        "Prism Wheel",
+        "Prism Wheel Rotation",
+        "Focus",
+        "Focus fine",
+        "Frost",
+        "Auto Programs",
+        "Auto Program Speed",
+        "Pan/Tilt Macro",
+        "Pan/Tilt Macro Speed",
+        "Dimmer Curve",
+        "Pan/Tilt Speed",
+        "Device Settings",
+        "Reset"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      405,
+      565,
+      285
+    ],
+    "weight": 15.6,
+    "power": 290,
+    "dmxConnector": "3-pin and 5-pin",
+    "powerConnectors": [
+      "powerCON in/out"
+    ],
+    "bulb": {
+      "type": "180W white LED",
+      "colorTemperature": 9300,
+      "lumens": 4470
+    },
+    "lens": {
+      "degrees": [
+        12,
+        12
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://adamhall.s3.amazonaws.com/media/MARKEN/CAMEO/CLAS400/CLAS400_Bedienungsanleitung_EN_DE_FR_ES_PL_IT.pdf"
+    ],
+    "productPage": [
+      "https://www.adamhall.com/shop/tt-en/archiv/2075/auro-spot-400",
+      "https://www.simplysoundandlighting.co.uk/products/cameo-auroa-spot-400-led-moving-head"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=dgaex6QQBOI&t=141"
+    ]
+  },
+  "images": [
+    "https://cdn.adamhall.com/media/1200x1200/article/productbrand_cameo/CLAS400/CLAS400_1.jpg"
+  ],
+  "source": "ofl"
+}

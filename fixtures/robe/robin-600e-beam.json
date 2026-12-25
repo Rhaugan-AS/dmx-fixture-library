@@ -1,0 +1,113 @@
+{
+  "name": "Robin 600E Beam",
+  "brand": "Robe",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Mode 1",
+      "channels": 26,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "P/T Speed - P/T Time",
+        "Control",
+        "Colour Wheel",
+        "Colour Wheel Fine",
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "CMY Macros",
+        "Effect Speed",
+        "Static Gobos",
+        "Static Gobo Fine",
+        "Rotating Gobos",
+        "Gobo Rotation",
+        "Gobo Rotation Fine",
+        "Frost",
+        "Iris",
+        "Iris Fine",
+        "Focus",
+        "Focus Fine",
+        "Shutter",
+        "Dimmer",
+        "Dimmer Fine"
+      ]
+    },
+    {
+      "name": "Mode 2",
+      "channels": 20,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "P/T Speed - P/T Time",
+        "Control",
+        "Colour Wheel",
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "CMY Macros",
+        "Effect Speed",
+        "Static Gobos",
+        "Rotating Gobos",
+        "Gobo Rotation",
+        "Frost",
+        "Iris",
+        "Focus",
+        "Shutter",
+        "Dimmer"
+      ]
+    },
+    {
+      "name": "Mode 3",
+      "channels": 18,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "P/T Speed - P/T Time",
+        "Control",
+        "Colour Wheel",
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "CMY Macros",
+        "Effect Speed",
+        "Static Gobos",
+        "Rotating Gobos",
+        "Gobo Rotation",
+        "Frost",
+        "Iris",
+        "Focus",
+        "Shutter",
+        "Dimmer"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      433,
+      648,
+      458
+    ],
+    "weight": 21.5,
+    "power": 750,
+    "dmxConnector": "3-pin and 5-pin",
+    "bulb": {
+      "type": "MSR 575W/2",
+      "colorTemperature": 7500,
+      "lumens": 37000
+    },
+    "lens": {
+      "degrees": [
+        1,
+        6.5
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 260
+  },
+  "source": "qlcplus"
+}

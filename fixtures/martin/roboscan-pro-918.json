@@ -1,0 +1,110 @@
+{
+  "name": "Roboscan Pro 918",
+  "brand": "Martin",
+  "category": "Scanner",
+  "modes": [
+    {
+      "name": "DMX4",
+      "channels": 16,
+      "channelNames": [
+        "Shutter, Strobe, Reset, Lamp On/Off 1",
+        "Dimmer 1",
+        "Color 1",
+        "Color 2",
+        "Gobos",
+        "Rotating Gobo",
+        "Fixed Gobos",
+        "Focus",
+        "Iris",
+        "Prism",
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Pan/Tilt Speed",
+        "Effects Speed"
+      ]
+    },
+    {
+      "name": "DMX3",
+      "channels": 14,
+      "channelNames": [
+        "Shutter, Strobe, Reset, Lamp On/Off 1",
+        "Dimmer 1",
+        "Color 1",
+        "Color 2",
+        "Gobos",
+        "Rotating Gobo",
+        "Fixed Gobos",
+        "Focus",
+        "Iris",
+        "Prism",
+        "Pan",
+        "Tilt",
+        "Pan/Tilt Speed",
+        "Effects Speed"
+      ]
+    },
+    {
+      "name": "DMX2",
+      "channels": 14,
+      "channelNames": [
+        "Shutter, Strobe, Reset, Lamp On/Off 1",
+        "Dimmer 1",
+        "Color 1",
+        "Color 2",
+        "Gobos",
+        "Rotating Gobo",
+        "Fixed Gobos",
+        "Focus",
+        "Iris",
+        "Prism",
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine"
+      ]
+    },
+    {
+      "name": "DMX1",
+      "channels": 12,
+      "channelNames": [
+        "Shutter, Strobe, Reset, Lamp On/Off 1",
+        "Dimmer 1",
+        "Color 1",
+        "Color 2",
+        "Gobos",
+        "Rotating Gobo",
+        "Fixed Gobos",
+        "Focus",
+        "Iris",
+        "Prism",
+        "Pan",
+        "Tilt"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      795,
+      330,
+      308
+    ],
+    "weight": 33,
+    "power": 800,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "MSD 575W",
+      "lumens": 8500
+    },
+    "lens": {
+      "degrees": [
+        7,
+        15
+      ]
+    },
+    "panMax": 180,
+    "tiltMax": 72
+  },
+  "source": "qlcplus"
+}

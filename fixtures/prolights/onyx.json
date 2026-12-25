@@ -1,0 +1,106 @@
+{
+  "name": "Onyx",
+  "brand": "Prolights",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "10 Channels - Basic 8 Bit",
+      "channels": 10,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Movement Speed",
+        "Shutter",
+        "Dimmer",
+        "Color",
+        "Gobo",
+        "Prism & Prism Rotation",
+        "Frost",
+        "Control"
+      ]
+    },
+    {
+      "name": "12 Channels - Basic 16 Bit",
+      "channels": 12,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Movement Speed",
+        "Shutter",
+        "Dimmer",
+        "Color",
+        "Gobo",
+        "Prism & Prism Rotation",
+        "Frost",
+        "Control"
+      ]
+    },
+    {
+      "name": "13 Channels - Standard",
+      "channels": 13,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Movement Speed",
+        "Shutter Function",
+        "Shutter Rate",
+        "Dimmer",
+        "Color function",
+        "Color Wheel",
+        "Gobo Function",
+        "Gobo Wheel",
+        "Prism & Prism Rotation",
+        "Frost",
+        "Control"
+      ]
+    },
+    {
+      "name": "16 Channels - Extended",
+      "channels": 16,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Movement Speed",
+        "Movement Function",
+        "Shutter Function",
+        "Shutter Rate",
+        "Dimmer",
+        "Color function",
+        "Color Wheel",
+        "Gobo Function",
+        "Gobo Wheel",
+        "Prism & Prism Rotation",
+        "Frost",
+        "Control"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      294,
+      460,
+      200
+    ],
+    "weight": 8.5,
+    "power": 150,
+    "dmxConnector": "3-pin and 5-pin",
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 6500,
+      "lumens": 1600
+    },
+    "lens": {
+      "degrees": [
+        2,
+        2
+      ]
+    },
+    "panMax": 630,
+    "tiltMax": 265
+  },
+  "source": "qlcplus"
+}

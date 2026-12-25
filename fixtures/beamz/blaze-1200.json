@@ -1,0 +1,35 @@
+{
+  "name": "Blaze 1200",
+  "brand": "BeamZ",
+  "category": "Hazer",
+  "modes": [
+    {
+      "name": "8 ch",
+      "channels": 8,
+      "channelNames": [
+        "Fog",
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "Shutter",
+        "Macro mode"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      410,
+      210,
+      270
+    ],
+    "weight": 6.7,
+    "power": 1200,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    }
+  },
+  "source": "qlcplus"
+}

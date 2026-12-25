@@ -1,0 +1,49 @@
+{
+  "name": "BB5 Pix",
+  "brand": "Prolights",
+  "category": "Pixel Bar",
+  "modes": [
+    {
+      "name": "4 Channel",
+      "channels": 4,
+      "channelNames": [
+        "Dimmer",
+        "Shutter",
+        "Chase",
+        "Speed"
+      ]
+    },
+    {
+      "name": "5 Channel",
+      "channels": 5,
+      "channelNames": [
+        "Dimmer 1",
+        "Dimmer 2",
+        "Dimmer 3",
+        "Dimmer 4",
+        "Dimmer 5"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      500,
+      98,
+      217
+    ],
+    "weight": 3.2,
+    "power": 45,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "name": "Fresnel",
+      "degrees": [
+        2,
+        2
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

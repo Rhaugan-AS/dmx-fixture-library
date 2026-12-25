@@ -1,0 +1,83 @@
+{
+  "name": "Diapro Spot LED 300",
+  "brand": "Dia Lighting",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "22 Channel",
+      "channels": 22,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Pan/Tilt Speed",
+        "Pan/Tilt Macro",
+        "Pan/Tilt Macro Speed",
+        "Color wheel 1",
+        "Color wheel 2",
+        "Gobo 1",
+        "Gobo 2",
+        "Rotation Gobo",
+        "Frost",
+        "Iris",
+        "Prism",
+        "Prism Rotation",
+        "Zoom",
+        "Focus",
+        "Shutter",
+        "Dimmer",
+        "Dimmer Fine",
+        "Function"
+      ]
+    },
+    {
+      "name": "19 Channel",
+      "channels": 19,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Pan/Tilt Speed",
+        "Pan/Tilt Macro",
+        "Pan/Tilt Macro Speed",
+        "Color wheel 1",
+        "Color wheel 2",
+        "Gobo 1",
+        "Gobo 2",
+        "Rotation Gobo",
+        "Frost",
+        "Iris",
+        "Prism",
+        "Prism Rotation",
+        "Zoom",
+        "Focus",
+        "Shutter",
+        "Dimmer",
+        "Function"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      430,
+      674,
+      254
+    ],
+    "weight": 22,
+    "power": 400,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 8300
+    },
+    "lens": {
+      "degrees": [
+        7,
+        31
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 270
+  },
+  "source": "qlcplus"
+}

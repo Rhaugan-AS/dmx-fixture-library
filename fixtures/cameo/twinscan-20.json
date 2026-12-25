@@ -1,0 +1,68 @@
+{
+  "name": "Twinscan 20",
+  "brand": "cameo",
+  "category": "Scanner",
+  "modes": [
+    {
+      "name": "1 Channel",
+      "channels": 1,
+      "channelNames": [
+        "Auto"
+      ]
+    },
+    {
+      "name": "3 Channel",
+      "channels": 3,
+      "channelNames": [
+        "Dimmer",
+        "Strobe",
+        "Auto"
+      ]
+    },
+    {
+      "name": "4 Channel",
+      "channels": 4,
+      "channelNames": [
+        "Dimmer",
+        "Strobe",
+        "Tilt-both",
+        "Gobo-both"
+      ]
+    },
+    {
+      "name": "8 Channel",
+      "channels": 8,
+      "channelNames": [
+        "Dimmer",
+        "Strobe",
+        "Tilt 1",
+        "White 1",
+        "Gobo 1",
+        "Tilt 2",
+        "White 2",
+        "Gobo 2"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      545,
+      151,
+      180
+    ],
+    "weight": 5,
+    "power": 35,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        55,
+        55
+      ]
+    },
+    "tiltMax": 55
+  },
+  "source": "qlcplus"
+}

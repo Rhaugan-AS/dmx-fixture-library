@@ -1,0 +1,60 @@
+{
+  "name": "Moving Wash 5X15 Speed",
+  "brand": "BoomToneDJ",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "5 Channel",
+      "channels": 5,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Motor speed fast to slow",
+        "Strobe slow to fast",
+        "255 kinds of static colors"
+      ]
+    },
+    {
+      "name": "14 Channel",
+      "channels": 14,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Motor speed fast to slow",
+        "Strobe slow to fast",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber",
+        "255 kinds of static colors",
+        "Auto program",
+        "Reset"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      240,
+      300,
+      230
+    ],
+    "weight": 4,
+    "power": 80,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        25,
+        25
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 180
+  },
+  "source": "qlcplus"
+}

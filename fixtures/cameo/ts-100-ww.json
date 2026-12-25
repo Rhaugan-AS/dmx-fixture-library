@@ -1,0 +1,68 @@
+{
+  "name": "TS 100 WW",
+  "brand": "cameo",
+  "category": "Dimmer",
+  "modes": [
+    {
+      "name": "1ch",
+      "channels": 1,
+      "channelNames": [
+        "Dimmer"
+      ]
+    },
+    {
+      "name": "3ch",
+      "channels": 3,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer fine",
+        "Shutter / Strobe"
+      ]
+    },
+    {
+      "name": "5ch",
+      "channels": 5,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer fine",
+        "Shutter / Strobe",
+        "Dimmer Curve",
+        "Device Settings"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      320,
+      370,
+      310
+    ],
+    "weight": 7.4,
+    "power": 120,
+    "dmxConnector": "3-pin and 5-pin",
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 3100,
+      "lumens": 4100
+    },
+    "lens": {
+      "name": "Fresnel",
+      "degrees": [
+        14,
+        38
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://www.cameolight.com/en/downloads/file/id/-2008593426"
+    ],
+    "productPage": [
+      "https://www.cameolight.com/en/solutions/dj-musicians/static-lighting/theater-lights/19235/ts-100-ww"
+    ]
+  },
+  "images": [
+    "https://cdn.adamhall.com/media/article/productbrand_cameo/CLTS100WW/CLTS100WW_1.jpg"
+  ],
+  "source": "ofl"
+}

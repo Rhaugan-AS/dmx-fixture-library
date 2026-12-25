@@ -1,0 +1,131 @@
+{
+  "name": "Chameleon QBar Pro",
+  "brand": "American DJ",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "4-Channel",
+      "channels": 4,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Amber"
+      ]
+    },
+    {
+      "name": "5-Channel",
+      "channels": 5,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "Master Dimmer"
+      ]
+    },
+    {
+      "name": "7-Channel",
+      "channels": 7,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "Color Macros",
+        "Master Dimmer",
+        "Strobing"
+      ]
+    },
+    {
+      "name": "9-Channel",
+      "channels": 9,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "Color Macros",
+        "Master Dimmer",
+        "Strobing",
+        "Programs",
+        "Program Speed/Sound Sensitive"
+      ]
+    },
+    {
+      "name": "10-Channel",
+      "channels": 10,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "Master Dimmer",
+        "Color Macros",
+        "Strobing",
+        "Programs",
+        "Program Speed/Sound Sensitive",
+        "Dimmer Mode"
+      ]
+    },
+    {
+      "name": "12-Channel",
+      "channels": 12,
+      "channelNames": [
+        "Red Pixel 1",
+        "Green Pixel 1",
+        "Blue Pixel 1",
+        "Amber Pixel 1",
+        "Red Pixel 2",
+        "Green Pixel 2",
+        "Blue Pixel 2",
+        "Amber Pixel 2",
+        "Red Pixel 3",
+        "Green Pixel 3",
+        "Blue Pixel 3",
+        "Amber Pixel 3"
+      ]
+    },
+    {
+      "name": "14-Channel",
+      "channels": 14,
+      "channelNames": [
+        "Red Pixel 1",
+        "Green Pixel 1",
+        "Blue Pixel 1",
+        "Amber Pixel 1",
+        "Red Pixel 2",
+        "Green Pixel 2",
+        "Blue Pixel 2",
+        "Amber Pixel 2",
+        "Red Pixel 3",
+        "Green Pixel 3",
+        "Blue Pixel 3",
+        "Amber Pixel 3",
+        "Master Dimmer",
+        "Dimmer Mode"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      100,
+      260,
+      270
+    ],
+    "weight": 3.7,
+    "power": 100,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "lumens": 129
+    },
+    "lens": {
+      "degrees": [
+        15,
+        15
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

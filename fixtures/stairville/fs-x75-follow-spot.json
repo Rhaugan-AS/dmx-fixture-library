@@ -1,0 +1,32 @@
+{
+  "name": "FS-x75 Follow Spot",
+  "brand": "Stairville",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "3 Channel",
+      "channels": 3,
+      "channelNames": [
+        "Master dimmer",
+        "Colour Selection",
+        "Shutter"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      200,
+      565,
+      190
+    ],
+    "weight": 7.6,
+    "power": 120,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "panMax": 360,
+    "tiltMax": 90
+  },
+  "source": "qlcplus"
+}

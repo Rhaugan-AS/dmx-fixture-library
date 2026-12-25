@@ -1,0 +1,55 @@
+{
+  "name": "Evora DUO B2R",
+  "brand": "Contest",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Standard",
+      "channels": 24,
+      "channelNames": [
+        "PAN movement",
+        "16bit - PAN movement",
+        "Left head TILT movement",
+        "Left head 16-bit TILT movement",
+        "Right head TILT movement",
+        "Right head 16-bit TILT movement",
+        "Left head Shutter and Strobe",
+        "Left head dimmer",
+        "Right head Shutter and Strobe",
+        "Right head dimmer",
+        "Left head colour wheel",
+        "Right head colour wheel",
+        "Left head fixed gobos",
+        "Right head fixed gobos",
+        "Left head 3 and 8-facet prisms, gobo and",
+        "Left head prism rotation",
+        "Right head 3 and 8-facet prisms, gobo an",
+        "Right head prism rotation",
+        "PAN and TILT movement speed",
+        "Right and Left TILT movements behaviour",
+        "Non-stop PAN movement",
+        "Non-stop left TILT movement",
+        "Non-stop right TILT movement",
+        "Lamp management, built-in programs and r"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      300,
+      428,
+      302
+    ],
+    "weight": 13,
+    "power": 210,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "MSD 2R",
+      "colorTemperature": 8000,
+      "lumens": 5150
+    },
+    "panMax": 540,
+    "tiltMax": 265
+  },
+  "source": "qlcplus"
+}

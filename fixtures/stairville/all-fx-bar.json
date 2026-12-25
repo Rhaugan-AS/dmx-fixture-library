@@ -1,0 +1,70 @@
+{
+  "name": "All FX Bar",
+  "brand": "Stairville",
+  "category": "Effect",
+  "modes": [
+    {
+      "name": "2 Channel",
+      "channels": 2,
+      "channelNames": [
+        "Automatic show for all components",
+        "Show speed/Microphone sensitivity"
+      ]
+    },
+    {
+      "name": "5 Channel",
+      "channels": 5,
+      "channelNames": [
+        "Automatic show for UV LEDs",
+        "Automatic show for beam LEDs",
+        "Automatic show for laser",
+        "Automatic show for strobe LEDs",
+        "Show speed/Microphone sensitivity"
+      ]
+    },
+    {
+      "name": "8 Channel",
+      "channels": 8,
+      "channelNames": [
+        "Dimmer/Strobe",
+        "Automatic show for beam LEDs",
+        "Beam LEDs show run speed",
+        "Laser selection",
+        "Laser rotation",
+        "Automatic show for strobe LEDs",
+        "Strobe LEDs show run speed",
+        "Sound control selection"
+      ]
+    },
+    {
+      "name": "10 Channel",
+      "channels": 10,
+      "channelNames": [
+        "UV LED 1",
+        "UV LED 2",
+        "UV LEDs strobe/sound control",
+        "Automatic show for beam LEDs",
+        "Beam LEDs show run speed",
+        "Laser selection",
+        "Laser strobe/sound control",
+        "Laser rotation",
+        "Automatic show for strobe LEDs",
+        "Strobe LEDs show run speed"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      760,
+      245,
+      180
+    ],
+    "weight": 5.2,
+    "power": 35,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    }
+  },
+  "source": "qlcplus"
+}

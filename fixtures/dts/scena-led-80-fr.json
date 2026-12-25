@@ -1,0 +1,54 @@
+{
+  "name": "Scena LED 80 FR",
+  "brand": "DTS",
+  "category": "Dimmer",
+  "modes": [
+    {
+      "name": "2 Channel",
+      "channels": 2,
+      "channelNames": [
+        "Shutter/Strobe",
+        "Dimmer"
+      ]
+    },
+    {
+      "name": "1 Channel",
+      "channels": 1,
+      "channelNames": [
+        "Dimmer"
+      ]
+    },
+    {
+      "name": "3 Channel",
+      "channels": 3,
+      "channelNames": [
+        "Shutter/Strobe",
+        "Dimmer",
+        "Dimmer Fine"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      191,
+      252,
+      304
+    ],
+    "weight": 4.2,
+    "power": 100,
+    "dmxConnector": "5-pin",
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 3000,
+      "lumens": 6923
+    },
+    "lens": {
+      "name": "Fresnel",
+      "degrees": [
+        14,
+        77
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

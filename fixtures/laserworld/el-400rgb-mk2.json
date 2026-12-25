@@ -1,0 +1,44 @@
+{
+  "name": "EL-400RGB MK2",
+  "brand": "Laserworld",
+  "category": "Laser",
+  "modes": [
+    {
+      "name": "9ch",
+      "channels": 9,
+      "channelNames": [
+        "Mode",
+        "Pattern Selection",
+        "Horizontal Angle",
+        "Vertical Angle",
+        "Scanning Speed",
+        "Dynamic Pattern Speed",
+        "Zoom",
+        "Color",
+        "Color Segment"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      255,
+      245,
+      100
+    ],
+    "weight": 3.1,
+    "power": 30,
+    "dmxConnector": "3-pin"
+  },
+  "links": {
+    "manual": [
+      "https://www.laserworld.com/en/download-file-1780-EL_400RGB_MK2_web.html"
+    ],
+    "productPage": [
+      "https://web.archive.org/web/20240914165044/https://www.laserworld.com/en/laserworld-el/laserworld-el-400rgb"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=GKitAO4Y21o"
+    ]
+  },
+  "source": "ofl"
+}

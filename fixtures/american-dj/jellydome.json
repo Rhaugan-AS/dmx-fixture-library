@@ -1,0 +1,36 @@
+{
+  "name": "Jellydome",
+  "brand": "American DJ",
+  "category": "Flower",
+  "modes": [
+    {
+      "name": "Standard",
+      "channels": 3,
+      "channelNames": [
+        "Dimmer/Strobe",
+        "Color",
+        "Rotation"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      210,
+      179,
+      210
+    ],
+    "weight": 2,
+    "power": 13,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        138,
+        138
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

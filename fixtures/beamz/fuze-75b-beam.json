@@ -1,0 +1,65 @@
+{
+  "name": "Fuze 75B Beam",
+  "brand": "BeamZ",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "10 Channel",
+      "channels": 10,
+      "channelNames": [
+        "Pan Mode",
+        "Tilt Mode",
+        "Colour",
+        "Gobo wheel",
+        "Shutter",
+        "Dimmer",
+        "Prism rotation",
+        "Frost",
+        "Pan/Tilt speed",
+        "Specials"
+      ]
+    },
+    {
+      "name": "12 Channel",
+      "channels": 12,
+      "channelNames": [
+        "Pan Mode",
+        "Pan fine",
+        "Tilt Mode",
+        "Tilt fine",
+        "Colour",
+        "Gobo wheel",
+        "Shutter",
+        "Dimmer",
+        "Prism rotation",
+        "Frost",
+        "Pan/Tilt speed",
+        "Specials"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      250,
+      350,
+      150
+    ],
+    "weight": 6,
+    "power": 75,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 8000,
+      "lumens": 2
+    },
+    "lens": {
+      "degrees": [
+        4,
+        4
+      ]
+    },
+    "panMax": 630,
+    "tiltMax": 270
+  },
+  "source": "qlcplus"
+}

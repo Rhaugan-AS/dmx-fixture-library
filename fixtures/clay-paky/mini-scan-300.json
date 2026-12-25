@@ -1,0 +1,42 @@
+{
+  "name": "Mini Scan 300",
+  "brand": "Clay Paky",
+  "category": "Scanner",
+  "modes": [
+    {
+      "name": "Normal",
+      "channels": 4,
+      "channelNames": [
+        "Color wheel",
+        "Gobo change / dimmer / stopper / strobe",
+        "Pan",
+        "Tilt"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      238,
+      582,
+      280
+    ],
+    "weight": 10.5,
+    "power": 300,
+    "dmxConnector": "5-pin",
+    "bulb": {
+      "type": "HTI 300W",
+      "colorTemperature": 6500,
+      "lumens": 22000
+    },
+    "lens": {
+      "name": "PC",
+      "degrees": [
+        9,
+        15
+      ]
+    },
+    "panMax": 150,
+    "tiltMax": 110
+  },
+  "source": "qlcplus"
+}

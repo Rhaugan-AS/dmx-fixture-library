@@ -1,0 +1,39 @@
+{
+  "name": "LED RGB PAR56 9x3W",
+  "brand": "cameo",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "6-Channel Mode",
+      "channels": 6,
+      "channelNames": [
+        "Master Dimmer",
+        "RED",
+        "GREEN",
+        "BLUE",
+        "Color Change",
+        "Strobe"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      250,
+      230,
+      250
+    ],
+    "weight": 2.1,
+    "power": 40,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        25,
+        25
+      ]
+    }
+  },
+  "source": "qlcplus"
+}

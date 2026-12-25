@@ -1,0 +1,61 @@
+{
+  "name": "Vega Zoom Wash",
+  "brand": "lightmaXX",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "16ch",
+      "channels": 16,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan / Tilt Speed",
+        "Dimmer",
+        "Shutter",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Color Temperature",
+        "Color Macro",
+        "Macro Speed",
+        "Program",
+        "Zoom"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      260,
+      280,
+      340
+    ],
+    "weight": 4.5,
+    "power": 95,
+    "dmxConnector": "3-pin",
+    "powerConnectors": [
+      "IEC C13 in"
+    ],
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        6,
+        45
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://www.musicstore.de/INTERSHOP/web/WFS/MusicStore-MusicStoreShop-Site/de_DE/-/EUR/ViewProductAttachment-ResolveManualURL?File=DE_LIG0013617-000.pdf"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=tJM8ScD-bLE",
+      "https://www.youtube.com/watch?v=RGQ9Nuvg3Xk"
+    ]
+  },
+  "source": "ofl"
+}

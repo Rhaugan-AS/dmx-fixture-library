@@ -1,0 +1,78 @@
+{
+  "name": "Octagon Theater 20x6W CW/WW/A",
+  "brand": "Stairville",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "4ch",
+      "channels": 4,
+      "channelNames": [
+        "Cold White",
+        "Warm White",
+        "Amber",
+        "Dimmer"
+      ]
+    },
+    {
+      "name": "6ch",
+      "channels": 6,
+      "channelNames": [
+        "Cold White",
+        "Warm White",
+        "Amber",
+        "Speed",
+        "Sound Control Mode 1 / Hue",
+        "Programs"
+      ]
+    },
+    {
+      "name": "9ch",
+      "channels": 9,
+      "channelNames": [
+        "Cold White Intensity / Sound Control",
+        "Cold White Fade Speed / Strobe Intensity",
+        "Programs Cold White",
+        "Warm White Intensity / Sound Control",
+        "Warm White Fade Speed / Strobe Intensity",
+        "Programs Warm White",
+        "Amber Intensity / Sound Control",
+        "Amber Fade Speed / Strobe Intensity",
+        "Programs Amber"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      295,
+      340,
+      200
+    ],
+    "weight": 6.9,
+    "power": 120,
+    "dmxConnector": "3-pin",
+    "powerConnectors": [
+      "powerCON in/out"
+    ],
+    "bulb": {
+      "type": "20x 6W CW/WW/A LEDs"
+    },
+    "lens": {
+      "degrees": [
+        36,
+        36
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://images.static-thomann.de/pics/atg/atgdata/document/manual/367135_c_367135_v3_en_online.pdf"
+    ],
+    "productPage": [
+      "https://www.thomann.de/intl/stairville_octagon_theater_20x6w_cw_ww_a.htm"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=c_UDU4X6i6c"
+    ]
+  },
+  "source": "ofl"
+}

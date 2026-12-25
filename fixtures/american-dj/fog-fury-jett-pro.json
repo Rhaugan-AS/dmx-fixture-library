@@ -1,0 +1,85 @@
+{
+  "name": "Fog Fury Jett Pro",
+  "brand": "American DJ",
+  "category": "Smoke",
+  "modes": [
+    {
+      "name": "1ch",
+      "channels": 1,
+      "channelNames": [
+        "Fog & Color Change"
+      ]
+    },
+    {
+      "name": "2ch",
+      "channels": 2,
+      "channelNames": [
+        "Fog",
+        "Color Macros"
+      ]
+    },
+    {
+      "name": "3ch",
+      "channels": 3,
+      "channelNames": [
+        "Fog",
+        "Color Macros",
+        "Strobe"
+      ]
+    },
+    {
+      "name": "7ch",
+      "channels": 7,
+      "channelNames": [
+        "Fog",
+        "Red",
+        "Green (Outer LEDs)",
+        "Blue",
+        "Amber",
+        "Green (Inner LEDs)",
+        "UV"
+      ]
+    },
+    {
+      "name": "9ch",
+      "channels": 9,
+      "channelNames": [
+        "Fog",
+        "Red",
+        "Green (Outer LEDs)",
+        "Blue",
+        "Amber",
+        "Green (Inner LEDs)",
+        "UV",
+        "Strobe",
+        "Dimmer"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      419,
+      206,
+      315
+    ],
+    "weight": 9.5,
+    "power": 1550,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "3W LEDs (6x Red, 7x Green, 6x Blue, 3x A"
+    }
+  },
+  "links": {
+    "manual": [
+      "https://d295jznhem2tn9.cloudfront.net/ItemRelatedFiles/10687/Fog%20Fury%20Jett%20Pro%20-%20User%20Manual%20(08-10-2022).pdf"
+    ],
+    "productPage": [
+      "https://www.adj.com/products/fog-fury-jett-pro"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=dN6IbP1x5Fo",
+      "https://www.youtube.com/watch?v=0mFX-qgHLbo"
+    ]
+  },
+  "source": "ofl"
+}

@@ -1,0 +1,93 @@
+{
+  "name": "Tornado 7",
+  "brand": "Briteq",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Standard",
+      "channels": 17,
+      "channelNames": [
+        "Strobe",
+        "Dimmer",
+        "Color Temperature",
+        "Animation",
+        "Color Macro",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Pan",
+        "Pan 16 Bit",
+        "Pan Rotation",
+        "Tilt",
+        "Tilt 16 Bit",
+        "Tilt Rotation",
+        "Pan/Tilt Speed",
+        "Control Function"
+      ]
+    },
+    {
+      "name": "Extended",
+      "channels": 34,
+      "channelNames": [
+        "Strobe",
+        "Dimmer",
+        "16 Bit Dimmer",
+        "Color Temperature",
+        "Animation",
+        "Color Macro",
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "White 1",
+        "Zone Master 1",
+        "Red 2",
+        "Green 2",
+        "Blue 2",
+        "White 2",
+        "Zone Master 2",
+        "Red 3",
+        "Green 3",
+        "Blue 3",
+        "White 3",
+        "Zone Master 3",
+        "Red 4",
+        "Green 4",
+        "Blue 4",
+        "White 4",
+        "Zone Master 4",
+        "Pan",
+        "Pan 16 Bit",
+        "Pan Rotation",
+        "Tilt",
+        "Tilt 16 Bit",
+        "Tilt Rotation",
+        "Pan/Tilt Speed",
+        "Control Function"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      224,
+      296,
+      224
+    ],
+    "weight": 4.36,
+    "power": 170,
+    "dmxConnector": "3-pin",
+    "bulb": {
+      "type": "LED",
+      "lumens": 5029
+    },
+    "lens": {
+      "degrees": [
+        12,
+        12
+      ]
+    },
+    "panMax": 720,
+    "tiltMax": 270
+  },
+  "source": "qlcplus"
+}

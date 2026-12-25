@@ -1,0 +1,142 @@
+{
+  "name": "MagicBlade FX",
+  "brand": "Ayrton",
+  "category": "Pixel Bar",
+  "modes": [
+    {
+      "name": "std",
+      "channels": 22,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt Speed",
+        "Pan Continuous",
+        "Tilt Continuous",
+        "Red Master",
+        "Green Master",
+        "Blue Master",
+        "White Master",
+        "Shutter / Strobe",
+        "Dimmer",
+        "Color Macro",
+        "Color Presets",
+        "Color Presets Dimmer",
+        "Chase Patterns",
+        "Chase Speed",
+        "Chase Fade",
+        "Zoom",
+        "Zoom fine",
+        "Reset / Internal Programs"
+      ]
+    },
+    {
+      "name": "bas",
+      "channels": 19,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Pan/Tilt Speed",
+        "Pan Continuous",
+        "Tilt Continuous",
+        "Red Master",
+        "Green Master",
+        "Blue Master",
+        "White Master",
+        "Shutter / Strobe",
+        "Dimmer",
+        "Color Macro",
+        "Color Presets",
+        "Color Presets Dimmer",
+        "Chase Patterns",
+        "Chase Speed",
+        "Chase Fade",
+        "Zoom",
+        "Reset / Internal Programs"
+      ]
+    },
+    {
+      "name": "ext",
+      "channels": 46,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt Speed",
+        "Pan Continuous",
+        "Tilt Continuous",
+        "Shutter / Strobe",
+        "Dimmer",
+        "Color Macro",
+        "Color Presets",
+        "Color Presets Dimmer",
+        "Chase Patterns",
+        "Chase Speed",
+        "Chase Fade",
+        "Zoom",
+        "Zoom fine",
+        "Reset / Internal Programs",
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "White 1",
+        "Red 2",
+        "Green 2",
+        "Blue 2",
+        "White 2",
+        "Red 3",
+        "Green 3",
+        "Blue 3",
+        "White 3",
+        "Red 4",
+        "Green 4",
+        "Blue 4",
+        "White 4",
+        "Red 5",
+        "Green 5",
+        "Blue 5",
+        "White 5",
+        "Red 6",
+        "Green 6",
+        "Blue 6",
+        "White 6",
+        "Red 7",
+        "Green 7",
+        "Blue 7",
+        "White 7"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      612,
+      312,
+      191
+    ],
+    "weight": 13,
+    "power": 400,
+    "dmxConnector": "5-pin",
+    "bulb": {
+      "type": "RGBW LEDs",
+      "lumens": 3800
+    },
+    "lens": {
+      "degrees": [
+        3.6,
+        53
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://www.ayrton.eu/wp-content/uploads/2015/10/MAGICBLADE-FX-Preliminary-Manual.pdf"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=2L0d_DaIdSY",
+      "https://www.youtube.com/watch?v=O0_XDlSOvMQ"
+    ]
+  },
+  "source": "ofl"
+}

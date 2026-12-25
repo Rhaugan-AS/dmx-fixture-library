@@ -1,0 +1,26 @@
+{
+  "name": "StadiumBlaster",
+  "brand": "MagicFX",
+  "category": "Effect",
+  "modes": [
+    {
+      "name": "DMX",
+      "channels": 2,
+      "channelNames": [
+        "Safety",
+        "Effect"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      600,
+      1100,
+      800
+    ],
+    "weight": 79,
+    "power": 20,
+    "dmxConnector": "5-pin"
+  },
+  "source": "qlcplus"
+}

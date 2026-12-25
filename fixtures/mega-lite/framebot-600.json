@@ -1,0 +1,86 @@
+{
+  "name": "Framebot 600",
+  "brand": "MegaLite",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "39ch",
+      "channels": 39,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Color Wheel",
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "Kelvin",
+        "Static Gobo Wheel",
+        "Rotating Gobo Wheel",
+        "Gobo Rotation",
+        "Dimmer",
+        "Dimmer fine",
+        "Shutter",
+        "Dimmer Refresh",
+        "Prism",
+        "Prism Rotation",
+        "Zoom",
+        "Zoom fine",
+        "Focus",
+        "Focus fine",
+        "Iris",
+        "Frost",
+        "Colormation",
+        "Colormation Rotation",
+        "Frame 1A",
+        "Frame 1B",
+        "Frame 2A",
+        "Frame 2B",
+        "Frame 3A",
+        "Frame 3B",
+        "Frame 4A",
+        "Frame 4B",
+        "Frame Rotation",
+        "Frame Rotation fine",
+        "Frame Macro",
+        "Pan/Tilt Speed",
+        "Control"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      389,
+      339,
+      635
+    ],
+    "weight": 25.4,
+    "power": 807,
+    "dmxConnector": "3-pin and 5-pin",
+    "powerConnectors": [
+      "powerCON TRUE1 in"
+    ],
+    "bulb": {
+      "type": "580W White LED"
+    },
+    "lens": {
+      "degrees": [
+        6.5,
+        42
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://www.mega.lighting/_files/ugd/21ff82_b4f803e84eb04f0f92f7a38066073ab8.pdf"
+    ],
+    "productPage": [
+      "https://www.mega.lighting/framebot600"
+    ],
+    "video": [
+      "https://www.youtube.com/watch?v=RWwEGS5yn6A"
+    ]
+  },
+  "source": "ofl"
+}

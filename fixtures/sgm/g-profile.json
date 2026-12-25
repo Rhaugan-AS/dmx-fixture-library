@@ -1,0 +1,119 @@
+{
+  "name": "G-Profile",
+  "brand": "SGM",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Standard (31 Channels)",
+      "channels": 31,
+      "channelNames": [
+        "Shutter",
+        "Intensity",
+        "Red",
+        "Green",
+        "Blue",
+        "CTC",
+        "Pan (Coarse)",
+        "Pan (Fine)",
+        "Tilt (Coarse)",
+        "Tilt (Fine)",
+        "Gobo Wheel 1",
+        "Gobo Wheel 1 Indexing/Rotation/Shake (Co",
+        "Gobo Wheel 1 Indexing/Rotation/Shake (Fi",
+        "Blade 1 In",
+        "Blade 1 Angle",
+        "Blade 2 In",
+        "Blade 2 Angle",
+        "Blade 3 In",
+        "Blade 3 Angle",
+        "Blade 4 In",
+        "Blade 4 Angle",
+        "Blade Assembly Rotate",
+        "Effect Wheel (Coarse)",
+        "Effect Wheel (Fine)",
+        "Iris",
+        "Prism",
+        "Frost",
+        "Zoom",
+        "Focus",
+        "Effect Channel",
+        "Control Channel"
+      ]
+    },
+    {
+      "name": "Extended (46 Channels)",
+      "channels": 46,
+      "channelNames": [
+        "Shutter",
+        "Intensity (Coarse)",
+        "Intensity (Fine)",
+        "Red (Coarse)",
+        "Red (Fine)",
+        "Green (Coarse)",
+        "Green (Fine)",
+        "Blue (Coarse)",
+        "Blue (Fine)",
+        "CTC",
+        "Pan (Coarse)",
+        "Pan (Fine)",
+        "Tilt (Coarse)",
+        "Tilt (Fine)",
+        "Gobo Wheel 1",
+        "Gobo Wheel 1 Indexing/Rotation/Shake (Co",
+        "Gobo Wheel 1 Indexing/Rotation/Shake (Fi",
+        "Blade 1 In (Coarse)",
+        "Blade 1 In (Fine)",
+        "Blade 1 Angle (Coarse)",
+        "Blade 1 Angle (Fine)",
+        "Blade 2 In (Coarse)",
+        "Blade 2 In (Fine)",
+        "Blade 2 Angle (Coarse)",
+        "Blade 2 Angle (Fine)",
+        "Blade 3 In (Coarse)",
+        "Blade 3 In (Fine)",
+        "Blade 3 Angle (Coarse)",
+        "Blade 3 Angle (Fine)",
+        "Blade 4 In (Coarse)",
+        "Blade 4 In (Fine)",
+        "Blade 4 Angle (Coarse)",
+        "Blade 4 Angle (Fine)",
+        "Blade Assembly Rotate (Coarse)",
+        "Blade Assembly Rotate (Fine)",
+        "Effect Wheel (Coarse)",
+        "Effect Wheel (Fine)",
+        "Iris",
+        "Prism",
+        "Frost",
+        "Zoom (Coarse)",
+        "Zoom (Fine)",
+        "Focus (Coarse)",
+        "Focus (Fine)",
+        "Effect Channel",
+        "Control Channel"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      492,
+      821,
+      585
+    ],
+    "weight": 52,
+    "power": 11000,
+    "dmxConnector": "5-pin",
+    "bulb": {
+      "type": "LED",
+      "lumens": 170000
+    },
+    "lens": {
+      "degrees": [
+        8,
+        43
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 240
+  },
+  "source": "qlcplus"
+}
