@@ -3,8 +3,7 @@ Copyright (c) 2026 Rhaugan AS and contributors
 
 This repository contains data derived from the following projects, reduced to
 the fields this repository's format holds (names, modes and channel names,
-physical specs, links and RDM IDs) and converted to its JSON format. Picture
-links point to the manufacturers' own websites; no pictures are stored here.
+physical specs, links and RDM IDs) and converted to its JSON format.
 
 Files with "source": "ofl"
   Derived from Open Fixture Library, https://open-fixture-library.org

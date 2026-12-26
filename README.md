@@ -3,7 +3,7 @@
 An open library of DMX fixtures: each fixture's name, manufacturer, category and modes
 with their channel counts, and where known the DMX chart of every mode, physical specs
 (weight, power, size, connectors, light source, lens), links to the manual and product
-page, RDM IDs and links to the manufacturer's pictures.
+page, and RDM IDs. No pictures: the product page link shows what a fixture looks like.
 
 It is the fixture library of the **DMX Dip Calculator** app for iPhone, which downloads
 it from this repository's `main` branch. Anyone else is welcome to use it too.
@@ -60,7 +60,6 @@ that the app shows on the fixture's page when it is there.
     "productPage": ["https://..."],
     "video": ["https://..."]
   },
-  "images": ["https://www.manufacturer.example/images/product.jpg"],
   "rdm": { "manufacturerId": 21075, "modelId": 1 },
   "source": "ofl"
 }
@@ -81,7 +80,6 @@ that the app shows on the fixture's page when it is there.
 | `physical.lens` | `name` and `degrees` `[min, max]` (the same number twice for a fixed beam) |
 | `physical.panMax`, `tiltMax` | Degrees |
 | `links` | `manual`, `productPage`, `video`, `other`: lists of `https://` links, at most 10 each |
-| `images` | Up to 5 `https://` links to pictures **on the manufacturer's own website**. Never add image files to this repository |
 | `rdm` | `manufacturerId` and `modelId`, as whole numbers (0 to 65535) |
 | `source` | `ofl`, `qlcplus` or `community`. Use `community` for your own additions |
 
