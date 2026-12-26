@@ -54,8 +54,8 @@ One pull request may hold many fixtures.
 - **Category**, if you set one, is one of: `Barrel Scanner`, `Blinder`, `Color Changer`,
   `Dimmer`, `Effect`, `Fan`, `Flower`, `Hazer`, `Laser`, `Matrix`, `Moving Head`,
   `Other`, `Pixel Bar`, `Scanner`, `Smoke`, `Stand`, `Strobe`.
-- **Pictures:** only links to pictures on the manufacturer's own website, in `images`.
-  Never add image files, and never link to shops, forums or image hosts.
+- **No pictures.** The library holds no pictures and no links to pictures. Add the
+  product page under `links.productPage` instead.
 - **channelNames** must have exactly as many names as `channels`, in the manual's
   order. Use the manual's wording, short (`Pan fine`, `Dimmer`, `Color wheel`).
 - Keep `"source": "community"`. Imports from Open Fixture Library and QLC+ never
