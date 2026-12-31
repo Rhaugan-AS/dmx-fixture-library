@@ -1,0 +1,25 @@
+{
+  "name": "Panify",
+  "brand": "Clay Paky",
+  "category": "Stand",
+  "modes": [
+    {
+      "name": "Standard",
+      "channels": 5,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Continuous pan",
+        "Pan direction",
+        "Function"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://service.claypaky.it/servlet/checkDocumentsFile?Id=3563",
+      "https://service.claypaky.it/servlet/checkDocumentsFile?Id=3748"
+    ]
+  },
+  "source": "community"
+}

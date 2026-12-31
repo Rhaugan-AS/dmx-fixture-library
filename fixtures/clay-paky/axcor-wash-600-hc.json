@@ -1,0 +1,82 @@
+{
+  "name": "Axcor Wash 600 HC",
+  "brand": "Clay Paky",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Standard",
+      "channels": 26,
+      "channelNames": [
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "CTO",
+        "Color wheel 1",
+        "Color wheel 2",
+        "Macrocolor",
+        "Stopper / strobe",
+        "Dimmer",
+        "Dimmer fine",
+        "Blade up&down",
+        "Blade right 1",
+        "Blade right 2",
+        "Blade left 1",
+        "Blade left 2",
+        "Frame rotation",
+        "Zoom",
+        "Focus adjustment",
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Function",
+        "Reset",
+        "Function 2",
+        "Frequency"
+      ]
+    },
+    {
+      "name": "Vector",
+      "channels": 30,
+      "channelNames": [
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "CTO",
+        "Color wheel 1",
+        "Color wheel 2",
+        "Macrocolor",
+        "Stopper / strobe",
+        "Dimmer",
+        "Dimmer fine",
+        "Blade up&down",
+        "Blade right 1",
+        "Blade right 2",
+        "Blade left 1",
+        "Blade left 2",
+        "Frame rotation",
+        "Zoom",
+        "Focus adjustment",
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Function",
+        "Reset",
+        "Pan - tilt time",
+        "Colour time",
+        "Beam time",
+        "Dummy",
+        "Function 2",
+        "Frequency"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://service.claypaky.it/servlet/checkDocumentsFile?Id=2708",
+      "https://service.claypaky.it/servlet/checkDocumentsFile?Id=2606"
+    ]
+  },
+  "source": "community"
+}

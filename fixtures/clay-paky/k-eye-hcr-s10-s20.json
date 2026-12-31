@@ -1,0 +1,124 @@
+{
+  "name": "K-EYE HCR S10/S20",
+  "brand": "Clay Paky",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "Basic RGB",
+      "channels": 15,
+      "channelNames": [
+        "Red/Cyan",
+        "Green/Magenta",
+        "Blue/Yellow",
+        "CTO",
+        "Macro color",
+        "Strobe",
+        "Dimmer",
+        "Dimmer fine",
+        "Crossfade",
+        "Fan",
+        "Tint",
+        "Zoom",
+        "Function",
+        "Reset",
+        "Frequency"
+      ]
+    },
+    {
+      "name": "Basic HSV",
+      "channels": 15,
+      "channelNames": [
+        "Hue",
+        "Hue fine",
+        "Saturation",
+        "CTO",
+        "Macro color",
+        "Strobe",
+        "Dimmer",
+        "Dimmer fine",
+        "Crossfade",
+        "Fan",
+        "Tint",
+        "Zoom",
+        "Function",
+        "Reset",
+        "Frequency"
+      ]
+    },
+    {
+      "name": "Extended RGB",
+      "channels": 28,
+      "channelNames": [
+        "Red",
+        "Red fine",
+        "PC Amber",
+        "PC Amber fine",
+        "PC Green",
+        "PC Green fine",
+        "Green",
+        "Green fine",
+        "Cyan",
+        "Cyan fine",
+        "Blu",
+        "Blu fine",
+        "CTO",
+        "Macro color",
+        "Strobe",
+        "Dimmer",
+        "Dimmer fine",
+        "Red/Cyan",
+        "Green/Magenta",
+        "Blue/Yellow",
+        "Crossfade",
+        "Path",
+        "Fan",
+        "Tint",
+        "Function",
+        "Zoom",
+        "Reset",
+        "Frequency"
+      ]
+    },
+    {
+      "name": "Extended HSV",
+      "channels": 28,
+      "channelNames": [
+        "Red",
+        "Red fine",
+        "PC Amber",
+        "PC Amber fine",
+        "PC Green",
+        "PC Green fine",
+        "Green",
+        "Green fine",
+        "Cyan",
+        "Cyan fine",
+        "Blu",
+        "Blu fine",
+        "CTO",
+        "Macro color",
+        "Strobe",
+        "Dimmer",
+        "Dimmer fine",
+        "Hue",
+        "Hue fine",
+        "Saturation",
+        "Crossfade",
+        "Path",
+        "Fan",
+        "Tint",
+        "Function",
+        "Zoom",
+        "Reset",
+        "Frequency"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://service.claypaky.it/servlet/checkDocumentsFile?Id=1955",
+      "https://service.claypaky.it/servlet/checkDocumentsFile?Id=1897"
+    ]
+  },
+  "source": "community"
+}

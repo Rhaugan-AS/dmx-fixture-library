@@ -1,0 +1,69 @@
+{
+  "name": "Alpha Wash 1500",
+  "brand": "Clay Paky",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Standard",
+      "channels": 20,
+      "channelNames": [
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "CTO",
+        "Colour wheel 1",
+        "Colour wheel 2",
+        "Macro colours",
+        "Stop / strobe",
+        "Dimmer",
+        "Dimmer fine",
+        "Beam shaper change",
+        "Beam shaper rotation",
+        "Zoom",
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Function",
+        "Reset",
+        "Lamp control"
+      ]
+    },
+    {
+      "name": "Vector",
+      "channels": 23,
+      "channelNames": [
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "CTO",
+        "Colour wheel 1",
+        "Colour wheel 2",
+        "Macro colours",
+        "Stop / strobe",
+        "Dimmer",
+        "Dimmer fine",
+        "Beam shaper change",
+        "Beam shaper rotation",
+        "Zoom",
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Function",
+        "Reset",
+        "Lamp control",
+        "Pan - tilt time",
+        "Colour time",
+        "Beam time"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://service.claypaky.it/servlet/checkDocumentsFile?Id=657",
+      "https://service.claypaky.it/servlet/checkDocumentsFile?Id=658"
+    ]
+  },
+  "source": "community"
+}

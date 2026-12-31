@@ -1,0 +1,57 @@
+{
+  "name": "Alpha Wash 300",
+  "brand": "Clay Paky",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Standard",
+      "channels": 14,
+      "channelNames": [
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "Colour wheel",
+        "Stop/strobe",
+        "Dimmer",
+        "Light frost",
+        "Heavy frost",
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Reset",
+        "Lamp control"
+      ]
+    },
+    {
+      "name": "Vector",
+      "channels": 17,
+      "channelNames": [
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "Colour wheel",
+        "Stop/strobe",
+        "Dimmer",
+        "Light frost",
+        "Heavy frost",
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Reset",
+        "Lamp control",
+        "Pan - tilt time",
+        "Colour time",
+        "Beam time"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://service.claypaky.it/servlet/checkDocumentsFile?Id=688",
+      "https://service.claypaky.it/servlet/checkDocumentsFile?Id=691"
+    ]
+  },
+  "source": "community"
+}

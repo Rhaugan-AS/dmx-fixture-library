@@ -1,0 +1,54 @@
+{
+  "name": "Xtylos Aqua",
+  "brand": "Clay Paky",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Standard",
+      "channels": 31,
+      "channelNames": [
+        "Red",
+        "Red fine",
+        "Green",
+        "Green fine",
+        "Blue",
+        "Blue fine",
+        "CTO",
+        "Show-setup",
+        "Dimmer",
+        "Dimmer fine",
+        "Stopper / strobe",
+        "Static gobo change",
+        "Rotating gobo change",
+        "Gobo rotation",
+        "Fine gobo rotation",
+        "Prisms wheel change",
+        "Prisms wheel rotation",
+        "Prism insertion",
+        "Prism rotation",
+        "Smart fading",
+        "Focus",
+        "Focus fine",
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Function",
+        "Reset",
+        "Function 2",
+        "Frequency",
+        "BAZ fading"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://service.claypaky.it/servlet/checkDocumentsFile?Id=3453",
+      "https://service.claypaky.it/servlet/checkDocumentsFile?Id=3219"
+    ],
+    "productPage": [
+      "https://www.claypaky.it/en/products/xtylos-aqua/"
+    ]
+  },
+  "source": "community"
+}

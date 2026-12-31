@@ -1,0 +1,67 @@
+{
+  "name": "SharpyWash 330 PC",
+  "brand": "Clay Paky",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Standard",
+      "channels": 19,
+      "channelNames": [
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "Colour wheel",
+        "Stop / strobe",
+        "Dimmer",
+        "Dimmer fine",
+        "Beam shaper insertion",
+        "Beam shaper rotation",
+        "Heavy frost",
+        "Light frost",
+        "Zoom",
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Function",
+        "Reset",
+        "Lamp on/off"
+      ]
+    },
+    {
+      "name": "Vector",
+      "channels": 22,
+      "channelNames": [
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "Colour wheel",
+        "Stop / strobe",
+        "Dimmer",
+        "Dimmer fine",
+        "Beam shaper insertion",
+        "Beam shaper rotation",
+        "Heavy frost",
+        "Light frost",
+        "Zoom",
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Function",
+        "Reset",
+        "Lamp on/off",
+        "Pan - tilt time",
+        "Colour time",
+        "Beam time"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://service.claypaky.it/servlet/checkDocumentsFile?Id=1346",
+      "https://service.claypaky.it/servlet/checkDocumentsFile?Id=303"
+    ]
+  },
+  "source": "community"
+}

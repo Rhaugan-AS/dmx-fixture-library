@@ -1,0 +1,65 @@
+{
+  "name": "Alpha Spot 300",
+  "brand": "Clay Paky",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Standard",
+      "channels": 17,
+      "channelNames": [
+        "Colour wheel 1",
+        "Colour wheel 2",
+        "Stopper/strobe",
+        "Dimmer",
+        "Fixed gobo change",
+        "Rotating gobo change",
+        "Gobo rotation",
+        "Gobo fine",
+        "Prism insertion",
+        "Prism rotation",
+        "Focus",
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Reset",
+        "Lamp control"
+      ]
+    },
+    {
+      "name": "Vector",
+      "channels": 21,
+      "channelNames": [
+        "Colour wheel 1",
+        "Colour wheel 2",
+        "Stopper/strobe",
+        "Dimmer",
+        "Fixed gobo change",
+        "Rotating gobo change",
+        "Gobo rotation",
+        "Gobo fine",
+        "Prism insertion",
+        "Prism rotation",
+        "Focus",
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Reset",
+        "Lamp control",
+        "Pan-tilt time",
+        "Colour time",
+        "Beam time",
+        "Gobo time"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://service.claypaky.it/servlet/checkDocumentsFile?Id=702",
+      "https://service.claypaky.it/servlet/checkDocumentsFile?Id=704",
+      "https://service.claypaky.it/servlet/checkDocumentsFile?Id=705"
+    ]
+  },
+  "source": "community"
+}

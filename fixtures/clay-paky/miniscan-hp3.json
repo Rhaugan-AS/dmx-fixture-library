@@ -1,0 +1,47 @@
+{
+  "name": "MiniScan HP3",
+  "brand": "Clay Paky",
+  "category": "Scanner",
+  "modes": [
+    {
+      "name": "Standard",
+      "channels": 10,
+      "channelNames": [
+        "Colour change",
+        "Gobo rotation",
+        "Gobo change",
+        "Dimmer / stopper / strobe",
+        "Pan",
+        "Tilt",
+        "Effects",
+        "Focus",
+        "Iris",
+        "Reset"
+      ]
+    },
+    {
+      "name": "16 bit",
+      "channels": 12,
+      "channelNames": [
+        "Colour change",
+        "Gobo rotation",
+        "Gobo change",
+        "Dimmer / stopper / strobe",
+        "Pan",
+        "Tilt",
+        "Effects",
+        "Focus",
+        "Iris",
+        "Reset",
+        "Pan fine",
+        "Tilt fine"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://service.claypaky.it/servlet/checkDocumentsFile?Id=811"
+    ]
+  },
+  "source": "community"
+}

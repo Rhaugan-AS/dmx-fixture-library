@@ -1,0 +1,118 @@
+{
+  "name": "Mini-B Aqua PX",
+  "brand": "Clay Paky",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Basic",
+      "channels": 15,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "CTO",
+        "Strobe",
+        "Dimmer",
+        "Dimmer fine",
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Zoom",
+        "Color crossfade",
+        "Function"
+      ]
+    },
+    {
+      "name": "Standard",
+      "channels": 37,
+      "channelNames": [
+        "Red",
+        "Red fine",
+        "Green",
+        "Green fine",
+        "Blue",
+        "Blue fine",
+        "White",
+        "White fine",
+        "CTO",
+        "Strobe",
+        "Dimmer",
+        "Dimmer fine",
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Zoom",
+        "Function",
+        "Reset",
+        "Shape Selection",
+        "Shape Effect",
+        "Indexing Speed",
+        "Shape Fade",
+        "Shape Strobe",
+        "Shape Dimmer",
+        "Shape Transition",
+        "Background Red",
+        "Background Red Fine",
+        "Background Green",
+        "Background Green Fine",
+        "Background Blue",
+        "Background Blue Fine",
+        "Background White",
+        "Background White Fine",
+        "Background CTO",
+        "Background Strobe",
+        "Background Dimmer"
+      ]
+    },
+    {
+      "name": "Advanced",
+      "channels": 31,
+      "channelNames": [
+        "Layer 1 Red",
+        "Layer 1 Green",
+        "Layer 1 Blue",
+        "Layer 1 White",
+        "Layer 1 CTO",
+        "Layer 1 Strobe",
+        "Layer 1 Dimmer",
+        "Strobe",
+        "Dimmer",
+        "Dimmer Fine",
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Zoom",
+        "Function",
+        "Reset",
+        "Layer 2 Selection",
+        "Layer 2 Effect",
+        "Indexing/Speed",
+        "Layer 2 Fade",
+        "Layer 2 Strobe",
+        "Layer 2 Dimmer",
+        "Layer 2 Transition",
+        "Layer 2 Red",
+        "Layer 2 Green",
+        "Layer 2 Blue",
+        "Layer 2 White",
+        "Layer 2 CTO",
+        "Layer 3 Strobe",
+        "Layer 3 Dimmer"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://service.claypaky.it/servlet/checkDocumentsFile?Id=4349",
+      "https://service.claypaky.it/servlet/checkDocumentsFile?Id=4290"
+    ],
+    "productPage": [
+      "https://www.claypaky.it/en/products/mini-b-aqua-px/"
+    ]
+  },
+  "source": "community"
+}

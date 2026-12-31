@@ -1,0 +1,131 @@
+{
+  "name": "Klemantis AS500/AS1000",
+  "brand": "Clay Paky",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "Basic RGB",
+      "channels": 14,
+      "channelNames": [
+        "Red / Cyan",
+        "Green / Magenta",
+        "Blue / Yellow",
+        "CTO",
+        "Macro colours",
+        "Strobe",
+        "Dimmer",
+        "Dimmer fine",
+        "Crossfade",
+        "Fan",
+        "Tint",
+        "Function",
+        "Reset",
+        "Frequency"
+      ]
+    },
+    {
+      "name": "Basic HSV",
+      "channels": 14,
+      "channelNames": [
+        "Hue",
+        "Hue fine",
+        "Saturation",
+        "CTO",
+        "Macro colours",
+        "Strobe",
+        "Dimmer",
+        "Dimmer fine",
+        "Crossfade",
+        "Fan",
+        "Tint",
+        "Function",
+        "Reset",
+        "Frequency"
+      ]
+    },
+    {
+      "name": "Extended RGB",
+      "channels": 27,
+      "channelNames": [
+        "Red",
+        "Red fine",
+        "PC Amber",
+        "PC Amber fine",
+        "PC Green",
+        "PC Green fine",
+        "Green",
+        "Green fine",
+        "Cyan",
+        "Cyan fine",
+        "Blu",
+        "Blu fine",
+        "CTO",
+        "Macro Colours",
+        "Strobe",
+        "Dimmer",
+        "Dimmer fine",
+        "Red/Cyan",
+        "Green/Magenta",
+        "Blue/Yellow",
+        "Crossfade",
+        "Path",
+        "Fan",
+        "Tint",
+        "Function",
+        "Reset",
+        "Frequency"
+      ]
+    },
+    {
+      "name": "Extended HSV",
+      "channels": 27,
+      "channelNames": [
+        "Red",
+        "Red fine",
+        "PC Amber",
+        "PC Amber fine",
+        "PC Green",
+        "PC Green fine",
+        "Green",
+        "Green fine",
+        "Cyan",
+        "Cyan fine",
+        "Blu",
+        "Blu fine",
+        "CTO",
+        "Macro Colours",
+        "Strobe",
+        "Dimmer",
+        "Dimmer fine",
+        "Hue",
+        "Hue fine",
+        "Saturation",
+        "Crossfade",
+        "Path",
+        "Fan",
+        "Tint",
+        "Function",
+        "Reset",
+        "Frequency"
+      ]
+    },
+    {
+      "name": "Extended DF RGB",
+      "channels": 29
+    },
+    {
+      "name": "Extended DF HSV",
+      "channels": 29
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://service.claypaky.it/servlet/checkDocumentsFile?Id=2373",
+      "https://service.claypaky.it/servlet/checkDocumentsFile?Id=2101"
+    ],
+    "productPage": [
+      "https://www.claypaky.it/en/products/klemantis-1000/"
+    ]
+  },
+  "source": "community"
+}

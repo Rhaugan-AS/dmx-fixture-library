@@ -1,0 +1,54 @@
+{
+  "name": "Sharpy Plus Aqua",
+  "brand": "Clay Paky",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Standard",
+      "channels": 31,
+      "channelNames": [
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "Colour wheel 1",
+        "Colour wheel 2",
+        "Colour wheel 3",
+        "Stopper / strobe",
+        "Dimmer",
+        "Dimmer fine",
+        "Static gobo wheel",
+        "Animation wheel insertion",
+        "Animation wheel rotation",
+        "Rotating gobo select",
+        "Gobo rotation",
+        "Gobo rotation fine",
+        "4 facet prisms insertion",
+        "Prisms rotation",
+        "8 facet prisms insertion",
+        "Prisms rotation",
+        "Frost",
+        "Zoom",
+        "Focus",
+        "Focus fine",
+        "Beam mode",
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Function",
+        "Reset",
+        "Lamp control"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://service.claypaky.it/servlet/checkDocumentsFile?Id=3045",
+      "https://service.claypaky.it/servlet/checkDocumentsFile?Id=2900"
+    ],
+    "productPage": [
+      "https://www.claypaky.it/en/products/sharpy-plus-aqua/"
+    ]
+  },
+  "source": "community"
+}

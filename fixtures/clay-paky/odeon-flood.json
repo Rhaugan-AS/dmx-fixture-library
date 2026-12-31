@@ -1,0 +1,37 @@
+{
+  "name": "Odeon Flood",
+  "brand": "Clay Paky",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "4 channels",
+      "channels": 4,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White"
+      ]
+    },
+    {
+      "name": "7 channels",
+      "channels": 7,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Random strobe",
+        "Dimmer",
+        "CTO"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://service.claypaky.it/servlet/checkDocumentsFile?Id=1157",
+      "https://service.claypaky.it/servlet/checkDocumentsFile?Id=1498"
+    ]
+  },
+  "source": "community"
+}

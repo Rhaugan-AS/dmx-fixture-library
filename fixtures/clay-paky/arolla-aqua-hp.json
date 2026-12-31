@@ -1,0 +1,66 @@
+{
+  "name": "Arolla Aqua HP",
+  "brand": "Clay Paky",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Standard",
+      "channels": 43,
+      "channelNames": [
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "CTO",
+        "Colour wheel 1",
+        "Colour wheel 2",
+        "Strobe",
+        "Dimmer",
+        "Dimmer fine",
+        "Iris",
+        "Rotating gobo 1 insertion",
+        "Gobo 1 rotation",
+        "Gobo 1 rotation fine",
+        "Rotating gobo 2 insertion",
+        "Gobo 2 rotation",
+        "Gobo 2 rotation fine",
+        "Prism insertion",
+        "Prism rotation",
+        "Animation wheel insertion",
+        "Animation wheel rotation",
+        "Frost",
+        "Focus",
+        "Focus fine",
+        "Zoom",
+        "Zoom fine",
+        "Framing blade 1 movement",
+        "Framing blade 1 swivelling",
+        "Framing blade 2 movement",
+        "Framing blade 2 swivelling",
+        "Framing blade 3 movement",
+        "Framing blade 3 swivelling",
+        "Framing blade 4 movement",
+        "Framing blade 4 swivelling",
+        "Framing rotation",
+        "Framing macro",
+        "Framing macro speed",
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Reset",
+        "Function",
+        "Tint"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://service.claypaky.it/servlet/checkDocumentsFile?Id=4752",
+      "https://service.claypaky.it/servlet/checkDocumentsFile?Id=4778"
+    ],
+    "productPage": [
+      "https://www.claypaky.it/en/products/arolla-aqua-hp/"
+    ]
+  },
+  "source": "community"
+}
