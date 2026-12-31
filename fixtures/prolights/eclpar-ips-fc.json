@@ -1,0 +1,112 @@
+{
+  "name": "EclPar IPS FC",
+  "brand": "Prolights",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "UNO",
+      "channels": 1,
+      "channelNames": [
+        "Dimmer"
+      ]
+    },
+    {
+      "name": "DUO",
+      "channels": 2,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer Fine"
+      ]
+    },
+    {
+      "name": "BASIC",
+      "channels": 5,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "White"
+      ]
+    },
+    {
+      "name": "BASIC 16BIT",
+      "channels": 10,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer Fine",
+        "Red",
+        "Red Fine",
+        "Green",
+        "Green Fine",
+        "Blue",
+        "Blue Fine",
+        "White",
+        "White Fine"
+      ]
+    },
+    {
+      "name": "STANDARD",
+      "channels": 9,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer Fine",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Color Macro",
+        "Strobe",
+        "Control"
+      ]
+    },
+    {
+      "name": "EXTENDED",
+      "channels": 12,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer Fine",
+        "CCT",
+        "Tint",
+        "Crossfade",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Color Macro",
+        "Strobe",
+        "Control"
+      ]
+    },
+    {
+      "name": "ADVANCED",
+      "channels": 18,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer Fine",
+        "CCT",
+        "CCT Fine",
+        "Tint",
+        "Crossfade",
+        "Red",
+        "Red Fine",
+        "Green",
+        "Green Fine",
+        "Blue",
+        "Blue Fine",
+        "White",
+        "White Fine",
+        "Color Macro",
+        "CTO On Colors",
+        "Strobe",
+        "Control"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://prostage.no/media/multicase/documents/pdf%20auto/184448_eclparipsfc_dmx%20kart.pdf"
+    ]
+  },
+  "source": "community"
+}

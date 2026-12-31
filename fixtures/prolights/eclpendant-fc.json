@@ -1,0 +1,38 @@
+{
+  "name": "EclPendant FC",
+  "brand": "Prolights",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "UNO",
+      "channels": 1,
+      "channelNames": [
+        "Dimmer"
+      ]
+    },
+    {
+      "name": "DUO",
+      "channels": 2,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer Fine"
+      ]
+    },
+    {
+      "name": "STANDARD",
+      "channels": 4,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer Fine",
+        "Strobe",
+        "Control"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://prostage.no/media/multicase/documents/pdf%20auto/169328_dmx%20kart.pdf"
+    ]
+  },
+  "source": "community"
+}

@@ -1,0 +1,92 @@
+{
+  "name": "Ruby",
+  "brand": "Prolights",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Standard 14 Ch",
+      "channels": 14,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Movement Speed",
+        "Shutter Function",
+        "Shutter",
+        "Dimmer",
+        "Color Function",
+        "Color",
+        "Gobo Function",
+        "Gobo",
+        "Prism",
+        "Prism Rot",
+        "Focus",
+        "Control"
+      ]
+    },
+    {
+      "name": "Extended 17 Ch",
+      "channels": 17,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Movement Speed",
+        "Movement Function",
+        "Shutter Function",
+        "Shutter",
+        "Dimmer",
+        "Color Function",
+        "Color",
+        "Gobo Function",
+        "Gobo",
+        "Prism",
+        "Prism Rot",
+        "Focus",
+        "Control"
+      ]
+    },
+    {
+      "name": "Basic 8-bit 11 Ch",
+      "channels": 11,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Movement Speed",
+        "Shutter",
+        "Dimmer",
+        "Color",
+        "Gobo",
+        "Prism",
+        "Prism Rot",
+        "Focus",
+        "Control"
+      ]
+    },
+    {
+      "name": "Basic 16-bit 13 Ch",
+      "channels": 13,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Movement Speed",
+        "Shutter",
+        "Dimmer",
+        "Color",
+        "Gobo",
+        "Prism",
+        "Prism Rot",
+        "Focus",
+        "Control"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://prostage.no/media/multicase/documents/pdf%20music%20and%20lights/ruby_manuale.pdf"
+    ]
+  },
+  "source": "community"
+}

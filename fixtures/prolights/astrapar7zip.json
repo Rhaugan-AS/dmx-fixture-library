@@ -1,0 +1,192 @@
+{
+  "name": "AstraPar7Zip",
+  "brand": "Prolights",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "Uno",
+      "channels": 1,
+      "channelNames": [
+        "Dimmer"
+      ]
+    },
+    {
+      "name": "Duo",
+      "channels": 2,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer Fine"
+      ]
+    },
+    {
+      "name": "Basic",
+      "channels": 6,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Zoom"
+      ]
+    },
+    {
+      "name": "Basic 16Bit",
+      "channels": 12,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer Fine",
+        "Red",
+        "Red Fine",
+        "Green",
+        "Green Fine",
+        "Blue",
+        "Blue Fine",
+        "White",
+        "White Fine",
+        "Zoom",
+        "Zoom Fine"
+      ]
+    },
+    {
+      "name": "Standard",
+      "channels": 14,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer Fine",
+        "CCT",
+        "G/M Point",
+        "Crossfade from CCT to Color",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Color Macro",
+        "Shutter / Strobe",
+        "Zoom",
+        "Zoom Fine",
+        "Control"
+      ]
+    },
+    {
+      "name": "Extended",
+      "channels": 21,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer Fine",
+        "CCT",
+        "CCT",
+        "G/M Point",
+        "Crossfade from CCT to Color",
+        "Red",
+        "Red Fine",
+        "Green",
+        "Green Fine",
+        "Blue",
+        "Blue Fine",
+        "White",
+        "White Fine",
+        "Color Macro",
+        "CTO",
+        "Shutter / Strobe",
+        "Zoom",
+        "Zoom Fine",
+        "Control",
+        "Crossfade for Pixel Engine"
+      ]
+    },
+    {
+      "name": "Advanced",
+      "channels": 33,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer Fine",
+        "CCT",
+        "CCT",
+        "G/M Point",
+        "Crossfade from CCT to Color",
+        "Red",
+        "Red Fine",
+        "Green",
+        "Green Fine",
+        "Blue",
+        "Blue Fine",
+        "White",
+        "White Fine",
+        "Color Macro",
+        "CTO",
+        "Shutter / Strobe",
+        "Zoom",
+        "Zoom Fine",
+        "Control",
+        "Crossfade for Pixel Engine",
+        "Pattern",
+        "Pattern Speed",
+        "Pattern Fade",
+        "Pattern Transition",
+        "Foreground Intensity",
+        "Foreground Strobe",
+        "Background Intensity",
+        "Background Strobe",
+        "Background Red",
+        "Background Green",
+        "Background Blue",
+        "Background White"
+      ]
+    },
+    {
+      "name": "Pixel engine Ring",
+      "channels": 8,
+      "channelNames": [
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "White 1",
+        "Red 2",
+        "Green 2",
+        "Blue 2",
+        "White 2"
+      ]
+    },
+    {
+      "name": "Pixel engine Pixel",
+      "channels": 28,
+      "channelNames": [
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "White 1",
+        "Red 2",
+        "Green 2",
+        "Blue 2",
+        "White 2",
+        "Red 3",
+        "Green 3",
+        "Blue 3",
+        "White 3",
+        "Red 4",
+        "Green 4",
+        "Blue 4",
+        "White 4",
+        "Red 5",
+        "Green 5",
+        "Blue 5",
+        "White 5",
+        "Red 6",
+        "Green 6",
+        "Blue 6",
+        "White 6",
+        "Red 7",
+        "Green 7",
+        "Blue 7",
+        "White 7"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://prostage.no/media/multicase/documents/pdf%20auto/170433_dmx%20kart.pdf"
+    ]
+  },
+  "source": "community"
+}

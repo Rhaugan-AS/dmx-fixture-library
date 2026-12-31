@@ -1,0 +1,99 @@
+{
+  "name": "EclProfile FW HP VW",
+  "brand": "Prolights",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "UNO",
+      "channels": 3,
+      "channelNames": [
+        "Dimmer",
+        "Accessory",
+        "Accessory fine"
+      ]
+    },
+    {
+      "name": "DUO",
+      "channels": 4,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer Fine",
+        "Accessory",
+        "Accessory fine"
+      ]
+    },
+    {
+      "name": "IRGB",
+      "channels": 8,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer Fine",
+        "Warm White",
+        "Cold White",
+        "Strobe",
+        "Control",
+        "Accessory",
+        "Accessory fine"
+      ]
+    },
+    {
+      "name": "STANDARD",
+      "channels": 8,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer Fine",
+        "CCT",
+        "CCT",
+        "Strobe",
+        "Control",
+        "Accessory",
+        "Accessory fine"
+      ]
+    },
+    {
+      "name": "EXTENDED",
+      "channels": 11,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer Fine",
+        "CCT",
+        "CCT",
+        "Control",
+        "Strobe",
+        "Preset",
+        "Fan Control",
+        "Reserved",
+        "Accessory",
+        "Accessory fine"
+      ]
+    },
+    {
+      "name": "ADVANCED",
+      "channels": 16,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer Fine",
+        "CCT",
+        "CCT",
+        "Crossfade",
+        "Warm White",
+        "Warm White Fine",
+        "Cold White",
+        "Cold White Fine",
+        "Control",
+        "Strobe",
+        "Preset",
+        "Fan Control",
+        "Reserved",
+        "Accessory",
+        "Accessory fine"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://prostage.no/media/multicase/documents/pdf%20auto/185455_eclfwhpvw_dmx%20kart.pdf"
+    ]
+  },
+  "source": "community"
+}

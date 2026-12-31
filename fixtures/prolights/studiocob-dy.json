@@ -1,0 +1,39 @@
+{
+  "name": "StudioCOBDY",
+  "brand": "Prolights",
+  "category": "Dimmer",
+  "modes": [
+    {
+      "name": "1 Ch",
+      "channels": 1,
+      "channelNames": [
+        "Dimmer"
+      ]
+    },
+    {
+      "name": "2 Ch",
+      "channels": 2,
+      "channelNames": [
+        "Dimmer",
+        "Strobe"
+      ]
+    },
+    {
+      "name": "5 Ch",
+      "channels": 5,
+      "channelNames": [
+        "Dimmer",
+        "Strobe",
+        "Auto Programs",
+        "Auto Speed",
+        "Dimmer Speed"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://prostage.no/media/multicase/documents/pdf%20music%20and%20lights/studiocobdy_manuale.pdf"
+    ]
+  },
+  "source": "community"
+}

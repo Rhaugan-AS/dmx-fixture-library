@@ -1,0 +1,127 @@
+{
+  "name": "SmartBatPlus NEO",
+  "brand": "Prolights",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "UNO",
+      "channels": 1,
+      "channelNames": [
+        "Dimmer"
+      ]
+    },
+    {
+      "name": "BASIC",
+      "channels": 5,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "Warm White"
+      ]
+    },
+    {
+      "name": "STANDARD",
+      "channels": 11,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer Fine",
+        "Strobe",
+        "CCT",
+        "Crossfade",
+        "Red",
+        "Green",
+        "Blue",
+        "Warm White",
+        "Color Macro",
+        "Control"
+      ]
+    },
+    {
+      "name": "EXTENDED",
+      "channels": 17,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer Fine",
+        "Strobe",
+        "CCT",
+        "GMP",
+        "Crossfade",
+        "Red",
+        "Red Fine",
+        "Green",
+        "Green Fine",
+        "Blue",
+        "Blue Fine",
+        "Warm White",
+        "Warm White Fine",
+        "Color Macro",
+        "CTO On Colors",
+        "Control"
+      ]
+    },
+    {
+      "name": "LEGACY 4CH",
+      "channels": 4,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Warm White"
+      ]
+    },
+    {
+      "name": "LEGACY 6CH",
+      "channels": 6,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "Warm White",
+        "Strobe"
+      ]
+    },
+    {
+      "name": "LEGACY 10CH",
+      "channels": 10,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "Warm White",
+        "Strobe",
+        "Color Macro",
+        "Auto Program",
+        "Auto Speed",
+        "Dimmer Curve"
+      ]
+    },
+    {
+      "name": "LEGACY HSV",
+      "channels": 3,
+      "channelNames": [
+        "HUE",
+        "Saturation",
+        "Brightness"
+      ]
+    },
+    {
+      "name": "LEGACY HSI",
+      "channels": 3,
+      "channelNames": [
+        "HUE",
+        "Saturation",
+        "Intensity"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://prostage.no/media/multicase/documents/pdf%20auto/182597_smartbatplusne_dmx%20kart.pdf"
+    ]
+  },
+  "source": "community"
+}

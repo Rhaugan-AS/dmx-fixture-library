@@ -1,0 +1,54 @@
+{
+  "name": "EclDisplay CRMX VW",
+  "brand": "Prolights",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "UNO",
+      "channels": 1,
+      "channelNames": [
+        "Dimmer"
+      ]
+    },
+    {
+      "name": "BASIC",
+      "channels": 2,
+      "channelNames": [
+        "Dimmer",
+        "CCT"
+      ]
+    },
+    {
+      "name": "STANDARD",
+      "channels": 4,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer Fine",
+        "Strobe",
+        "CCT"
+      ]
+    },
+    {
+      "name": "EXTENDED",
+      "channels": 10,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer Fine",
+        "Strobe",
+        "CCT",
+        "Crossfade",
+        "WW",
+        "WW Fine",
+        "CW",
+        "CW Fine",
+        "Control"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://prostage.no/media/multicase/documents/pdf%20auto/179711_ecldisplaycrmxvw_brukermanual.pdf"
+    ]
+  },
+  "source": "community"
+}

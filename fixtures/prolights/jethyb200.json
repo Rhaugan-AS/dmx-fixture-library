@@ -1,0 +1,39 @@
+{
+  "name": "JetHyb200",
+  "brand": "Prolights",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "STANDARD",
+      "channels": 20,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Dimmer",
+        "Dimmer Fine",
+        "Shutter",
+        "Color Wheel",
+        "Rot Gobo",
+        "Gobo Rot",
+        "Gobo Rot Fine",
+        "Fixed Gobo",
+        "Prism",
+        "Prism Rotation",
+        "Frost",
+        "Zoom",
+        "Zoom Fine",
+        "Focus",
+        "Focus Fine",
+        "Control"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://prostage.no/media/multicase/documents/pdf%20auto/173075_jethyb200_dmx%20kart.pdf"
+    ]
+  },
+  "source": "community"
+}

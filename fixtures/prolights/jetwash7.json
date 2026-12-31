@@ -1,0 +1,42 @@
+{
+  "name": "JetWash7",
+  "brand": "Prolights",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Standard",
+      "channels": 23,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Dimmer",
+        "Dimmer Fine",
+        "Shutter / Strobe",
+        "CCT",
+        "Tint",
+        "Crossfade from CCT to Color",
+        "Red",
+        "Red Fine",
+        "Green",
+        "Green Fine",
+        "Blue",
+        "Blue Fine",
+        "White",
+        "White Fine",
+        "Color Macro",
+        "CTO",
+        "Zoom",
+        "Zoom Fine",
+        "Control"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://prostage.no/media/multicase/documents/pdf%20music%20and%20lights/jetwash7_dmx_charts.pdf"
+    ]
+  },
+  "source": "community"
+}

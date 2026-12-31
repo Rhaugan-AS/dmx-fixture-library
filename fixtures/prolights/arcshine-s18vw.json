@@ -1,0 +1,62 @@
+{
+  "name": "ArcShine S18VW",
+  "brand": "Prolights",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "1CH",
+      "channels": 1,
+      "channelNames": [
+        "Dimmer"
+      ]
+    },
+    {
+      "name": "2CH",
+      "channels": 2,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer Fine"
+      ]
+    },
+    {
+      "name": "3CH",
+      "channels": 3,
+      "channelNames": [
+        "Warm White",
+        "Cold White",
+        "Dimmer Fade"
+      ]
+    },
+    {
+      "name": "4CH",
+      "channels": 4,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer Fine",
+        "CCT",
+        "Dimmer Fade"
+      ]
+    },
+    {
+      "name": "9CH",
+      "channels": 9,
+      "channelNames": [
+        "Dimmer",
+        "Strobe 1",
+        "Strobe 2",
+        "Warm White 1",
+        "Cold White 1",
+        "Warm White 2",
+        "Cold White 2",
+        "Dimmer Fade",
+        "Control"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://prostage.no/media/multicase/documents/pdf%20auto/167986_brukermanual.pdf"
+    ]
+  },
+  "source": "community"
+}

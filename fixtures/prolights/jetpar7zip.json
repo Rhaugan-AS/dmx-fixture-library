@@ -1,0 +1,104 @@
+{
+  "name": "JetPar7Zip",
+  "brand": "Prolights",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "Uno",
+      "channels": 1,
+      "channelNames": [
+        "Dimmer"
+      ]
+    },
+    {
+      "name": "Duo",
+      "channels": 2,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer Fine"
+      ]
+    },
+    {
+      "name": "Basic",
+      "channels": 6,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Zoom"
+      ]
+    },
+    {
+      "name": "Basic 16Bit",
+      "channels": 12,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer Fine",
+        "Red",
+        "Red Fine",
+        "Green",
+        "Green Fine",
+        "Blue",
+        "Blue Fine",
+        "White",
+        "White Fine",
+        "Zoom",
+        "Zoom Fine"
+      ]
+    },
+    {
+      "name": "Standard",
+      "channels": 14,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer Fine",
+        "CCT",
+        "G/M Point",
+        "Crossfade from CCT to Color",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Color Macro",
+        "Shutter / Strobe",
+        "Zoom",
+        "Zoom Fine",
+        "Control"
+      ]
+    },
+    {
+      "name": "Extended",
+      "channels": 20,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer Fine",
+        "CCT",
+        "CCT",
+        "G/M Point",
+        "Crossfade from CCT to Color",
+        "Red",
+        "Red Fine",
+        "Green",
+        "Green Fine",
+        "Blue",
+        "Blue Fine",
+        "White",
+        "White Fine",
+        "Color Macro",
+        "CTO",
+        "Shutter / Strobe",
+        "Zoom",
+        "Zoom Fine",
+        "Control"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://prostage.no/media/multicase/documents/pdf%20auto/170434_dmx%20kart.pdf"
+    ]
+  },
+  "source": "community"
+}

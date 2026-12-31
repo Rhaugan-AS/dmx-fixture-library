@@ -1,0 +1,65 @@
+{
+  "name": "ArcSpot S VW",
+  "brand": "Prolights",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "2CH",
+      "channels": 2,
+      "channelNames": [
+        "Dimmer",
+        "CCT"
+      ]
+    },
+    {
+      "name": "3CH",
+      "channels": 3,
+      "channelNames": [
+        "Warm White",
+        "Cold White",
+        "Reserved"
+      ]
+    },
+    {
+      "name": "4CH1",
+      "channels": 4,
+      "channelNames": [
+        "Dimmer",
+        "Warm White",
+        "Cold White",
+        "Reserved"
+      ]
+    },
+    {
+      "name": "4CH2",
+      "channels": 4,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer Fine",
+        "CCT",
+        "Reserved"
+      ]
+    },
+    {
+      "name": "9CH",
+      "channels": 9,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer Fine",
+        "Strobe",
+        "CCT",
+        "Crossfade",
+        "Warm White",
+        "Cold White",
+        "Reserved",
+        "Control"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://prostage.no/media/multicase/documents/pdf%20auto/173394_arcspotdotvw_dmx%20kart.pdf"
+    ]
+  },
+  "source": "community"
+}

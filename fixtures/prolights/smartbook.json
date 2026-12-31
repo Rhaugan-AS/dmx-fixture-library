@@ -1,0 +1,51 @@
+{
+  "name": "SmartBook",
+  "brand": "Prolights",
+  "category": "Other",
+  "modes": [
+    {
+      "name": "4 Ch",
+      "channels": 4,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White"
+      ]
+    },
+    {
+      "name": "6 Ch",
+      "channels": 6,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Strobe"
+      ]
+    },
+    {
+      "name": "10 Ch",
+      "channels": 10,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Strobe",
+        "Color Macro",
+        "Auto Programs",
+        "Auto Speed",
+        "Dimmer Speed Mode"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://www.showtech.com.au/webdata/MUSSMA112/downloads/manual/MUSSMA112%20Smartbook%20USER%20MANUAL.pdf"
+    ]
+  },
+  "source": "community"
+}

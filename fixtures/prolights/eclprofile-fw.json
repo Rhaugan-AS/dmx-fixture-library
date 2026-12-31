@@ -1,0 +1,47 @@
+{
+  "name": "EclProfile FW",
+  "brand": "Prolights",
+  "category": "Dimmer",
+  "modes": [
+    {
+      "name": "Uno",
+      "channels": 1,
+      "channelNames": [
+        "Dimmer Coarse"
+      ]
+    },
+    {
+      "name": "Basic",
+      "channels": 2,
+      "channelNames": [
+        "Dimmer Coarse",
+        "Dimmer Fine"
+      ]
+    },
+    {
+      "name": "Standard",
+      "channels": 3,
+      "channelNames": [
+        "Dimmer Coarse",
+        "Dimmer Fine",
+        "Strobe"
+      ]
+    },
+    {
+      "name": "Extended",
+      "channels": 4,
+      "channelNames": [
+        "Dimmer Coarse",
+        "Dimmer Fine",
+        "Strobe",
+        "Control"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://prostage.no/media/multicase/documents/pdf%20music%20and%20lights/eclfwtubk_user_manual.pdf"
+    ]
+  },
+  "source": "community"
+}

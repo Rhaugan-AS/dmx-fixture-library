@@ -1,0 +1,70 @@
+{
+  "name": "TableD-C",
+  "brand": "Prolights",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "BASIC",
+      "channels": 4,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White"
+      ]
+    },
+    {
+      "name": "STD",
+      "channels": 7,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Dimmer",
+        "Strobe",
+        "Dimmer fade"
+      ]
+    },
+    {
+      "name": "EXT",
+      "channels": 10,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Dimmer",
+        "Strobe",
+        "Color presets",
+        "Effects",
+        "Effect speed",
+        "Dimmer fade"
+      ]
+    },
+    {
+      "name": "ADV",
+      "channels": 12,
+      "channelNames": [
+        "Dimmer",
+        "Strobe",
+        "Dimmer fade",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Color presets",
+        "Effects",
+        "Effect speed",
+        "Crossfade",
+        "CTO"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://prostage.no/media/multicase/documents/pdf%20music%20and%20lights/tabledc_manuale.pdf"
+    ]
+  },
+  "source": "community"
+}

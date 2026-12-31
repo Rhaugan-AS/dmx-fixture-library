@@ -1,0 +1,66 @@
+{
+  "name": "LumiPar12HPro",
+  "brand": "Prolights",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "3 Ch",
+      "channels": 3,
+      "channelNames": [
+        "HUE",
+        "Saturation",
+        "Value (Brightness)"
+      ]
+    },
+    {
+      "name": "6 Ch",
+      "channels": 6,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "White",
+        "Purple"
+      ]
+    },
+    {
+      "name": "8 Ch",
+      "channels": 8,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "White",
+        "Purple",
+        "Strobe"
+      ]
+    },
+    {
+      "name": "12 Ch",
+      "channels": 12,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "White",
+        "Purple",
+        "Strobe",
+        "Color Macro + White Balance",
+        "Auto Programs",
+        "Auto Speed",
+        "Dimmer Speed"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://prostage.no/media/multicase/documents/pdf%20music%20and%20lights/lumipar12hpro_manuale.pdf"
+    ]
+  },
+  "source": "community"
+}

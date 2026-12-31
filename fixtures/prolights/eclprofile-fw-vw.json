@@ -1,0 +1,65 @@
+{
+  "name": "EclProfile FW VW",
+  "brand": "Prolights",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "Uno",
+      "channels": 1,
+      "channelNames": [
+        "Dimmer"
+      ]
+    },
+    {
+      "name": "Duo",
+      "channels": 2,
+      "channelNames": [
+        "Dimmer",
+        "CCT"
+      ]
+    },
+    {
+      "name": "Basic",
+      "channels": 3,
+      "channelNames": [
+        "Dimmer",
+        "Warm White",
+        "Cold White"
+      ]
+    },
+    {
+      "name": "Standard",
+      "channels": 5,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer Fine",
+        "Strobe",
+        "CCT",
+        "CCT Fine"
+      ]
+    },
+    {
+      "name": "Extended",
+      "channels": 11,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer Fine",
+        "Strobe",
+        "CCT",
+        "CCT Fine",
+        "Crossfade",
+        "Warm White",
+        "Warm White Fine",
+        "Cold White",
+        "Cold White Fine",
+        "Control"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://prostage.no/media/multicase/documents/pdf%20music%20and%20lights/eclfwvwbk_user_manual.pdf"
+    ]
+  },
+  "source": "community"
+}

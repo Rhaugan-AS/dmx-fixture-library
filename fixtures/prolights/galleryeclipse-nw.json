@@ -1,0 +1,29 @@
+{
+  "name": "GalleryEclipse NW",
+  "brand": "Prolights",
+  "category": "Dimmer",
+  "modes": [
+    {
+      "name": "1 Ch",
+      "channels": 1,
+      "channelNames": [
+        "Dimmer"
+      ]
+    },
+    {
+      "name": "3 Ch",
+      "channels": 3,
+      "channelNames": [
+        "Dimmer",
+        "Shutter",
+        "Dimmer Fade"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://prostage.no/media/multicase/documents/pdf%20music%20and%20lights/galleryeclipse_manuale.pdf"
+    ]
+  },
+  "source": "community"
+}

@@ -1,0 +1,336 @@
+{
+  "name": "Sunrise 2FLX FC",
+  "brand": "Prolights",
+  "category": "Blinder",
+  "modes": [
+    {
+      "name": "DWE 1",
+      "channels": 1,
+      "channelNames": [
+        "Dimmer"
+      ]
+    },
+    {
+      "name": "DWE 2",
+      "channels": 2,
+      "channelNames": [
+        "Dimmer 1",
+        "Dimmer 2"
+      ]
+    },
+    {
+      "name": "DWE 1+",
+      "channels": 4,
+      "channelNames": [
+        "Dimmer",
+        "Dim. Curve",
+        "Dim. Speed",
+        "Tungsten Em."
+      ]
+    },
+    {
+      "name": "CCT",
+      "channels": 4,
+      "channelNames": [
+        "Dimmer",
+        "Strobe",
+        "CCT",
+        "Control"
+      ]
+    },
+    {
+      "name": "RAW",
+      "channels": 9,
+      "channelNames": [
+        "Dimmer",
+        "Strobe",
+        "Red",
+        "Green",
+        "Blue",
+        "Warm White",
+        "Amber",
+        "Control",
+        "Xfade To Pixel"
+      ]
+    },
+    {
+      "name": "STROBE",
+      "channels": 9,
+      "channelNames": [
+        "Master Dim.",
+        "Dimmer 1",
+        "Dimmer 2",
+        "Strobe",
+        "Str. Duration",
+        "Str. Rate",
+        "CCT",
+        "Control",
+        "Xfade To Pixel"
+      ]
+    },
+    {
+      "name": "BASIC",
+      "channels": 9,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Strobe",
+        "Effects",
+        "Effects Speed",
+        "Control"
+      ]
+    },
+    {
+      "name": "STANDARD 8 bit",
+      "channels": 20,
+      "channelNames": [
+        "Master Dim.",
+        "Dimmer 1",
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "White 1",
+        "Dimmer 2",
+        "Red 2",
+        "Green 2",
+        "Blue 2",
+        "White 2",
+        "Color Macro",
+        "Strobe",
+        "CCT",
+        "Xfade To Color",
+        "Dim. Curve",
+        "Dim. Speed",
+        "Tungsten Em.",
+        "Control",
+        "Xfade To Pixel"
+      ]
+    },
+    {
+      "name": "STANDARD 16 bit",
+      "channels": 31,
+      "channelNames": [
+        "Master Dim.",
+        "Master Dim.Fine",
+        "Dimmer 1",
+        "Dimmer Fine 1",
+        "Red 1",
+        "Red Fine 1",
+        "Green 1",
+        "Green Fine 1",
+        "Blue 1",
+        "Blue Fine 1",
+        "White 1",
+        "White Fine 1",
+        "Dimmer 2",
+        "Dimmer Fine 2",
+        "Red 2",
+        "Red Fine 2",
+        "Green 2",
+        "Green Fine 2",
+        "Blue 2",
+        "Blue Fine 2",
+        "White 2",
+        "White Fine 2",
+        "Color Macro",
+        "Strobe",
+        "CCT",
+        "Xfade To Color",
+        "Dim. Curve",
+        "Dim. Speed",
+        "Tungsten Em.",
+        "Control",
+        "Xfade To Pixel"
+      ]
+    },
+    {
+      "name": "DUAL 8 bit",
+      "channels": 22,
+      "channelNames": [
+        "Master Dim.",
+        "Master Dim.Fine",
+        "Dimmer 1",
+        "CCT 1",
+        "Xfade To Color 1",
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "White 1",
+        "Dimmer 2",
+        "CCT 2",
+        "Xfade To Color 2",
+        "Red 2",
+        "Green 2",
+        "Blue 2",
+        "White 2",
+        "Strobe",
+        "Dim. Curve",
+        "Dim. Speed",
+        "Tungsten Em.",
+        "Control",
+        "Xfade To Pixel"
+      ]
+    },
+    {
+      "name": "DUAL 16 bit",
+      "channels": 32,
+      "channelNames": [
+        "Master Dim.",
+        "Master Dim.Fine",
+        "Dimmer 1",
+        "Dimmer Fine 1",
+        "CCT 1",
+        "Xfade To Color 1",
+        "Red 1",
+        "Red Fine 1",
+        "Green 1",
+        "Green Fine 1",
+        "Blue 1",
+        "Blue Fine 1",
+        "White 1",
+        "White Fine 1",
+        "Dimmer 2",
+        "Dimmer Fine 2",
+        "CCT 2",
+        "Xfade To Color 2",
+        "Red 2",
+        "Red Fine 2",
+        "Green 2",
+        "Green Fine 2",
+        "Blue 2",
+        "Blue Fine 2",
+        "White 2",
+        "White Fine 2",
+        "Strobe",
+        "Dim. Curve",
+        "Dim. Speed",
+        "Tungsten Em.",
+        "Control",
+        "Xfade To Pixel"
+      ]
+    },
+    {
+      "name": "EXTENDED",
+      "channels": 25,
+      "channelNames": [
+        "Master Dim.",
+        "Master Dim.Fine",
+        "Dimmer 1",
+        "Dimmer Fine",
+        "Red 1",
+        "Green 2",
+        "Blue 2",
+        "White 2",
+        "Dimmer 2",
+        "Dimmer Fine",
+        "Red 2",
+        "Green 2",
+        "Blue 2",
+        "White 2",
+        "Strobe",
+        "Duration",
+        "Rate",
+        "CCT",
+        "Gmp",
+        "Xfade To Color",
+        "Dim. Curve",
+        "Dim. Speed",
+        "Tungsten Em.",
+        "Control",
+        "Xfade To Pixel"
+      ]
+    },
+    {
+      "name": "ADVANCED",
+      "channels": 35,
+      "channelNames": [
+        "Master Dim.",
+        "Master Dim.Fine",
+        "Dimmer 1",
+        "Dimmer Fine",
+        "Red 1",
+        "Red Fine 1",
+        "Green 1",
+        "Green Fine 1",
+        "Blue 1",
+        "Blue Fine 1",
+        "White 1",
+        "White Fine 1",
+        "Dimmer 2",
+        "Dimmer Fine",
+        "Red 2",
+        "Red Fine 2",
+        "Green 2",
+        "Green Fine 2",
+        "Blue 2",
+        "Blue Fine 2",
+        "White 2",
+        "White Fine 2",
+        "Strobe",
+        "Duration",
+        "Rate",
+        "CCT",
+        "Gmp",
+        "Xfade To Color",
+        "Effects",
+        "Effects Speed",
+        "Dim. Curve",
+        "Dim. Speed",
+        "Tungsten Em.",
+        "Control",
+        "Xfade To Pixel"
+      ]
+    },
+    {
+      "name": "Pixel engine DIRECT 8",
+      "channels": 10,
+      "channelNames": [
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "White 1",
+        "Amber 1",
+        "Red 2",
+        "Green 2",
+        "Blue 2",
+        "White 2",
+        "Amber 2"
+      ]
+    },
+    {
+      "name": "Pixel engine DIRECT 16",
+      "channels": 20,
+      "channelNames": [
+        "Red 1",
+        "Red Fine 1",
+        "Green 1",
+        "Green Fine 1",
+        "Blue 1",
+        "Blue Fine 1",
+        "White 1",
+        "White Fine 1",
+        "Amber 1",
+        "Amber Fine 1",
+        "Red 2",
+        "Red Fine 2",
+        "Green 2",
+        "Green Fine 2",
+        "Blue 2",
+        "Blue Fine 2",
+        "White 2",
+        "White Fine 2",
+        "Amber 2",
+        "Amber Fine 2"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://prostage.no/media/multicase/documents/pdf%20auto/184660_sunrise2flxfc_dmx%20kart.pdf"
+    ]
+  },
+  "source": "community"
+}

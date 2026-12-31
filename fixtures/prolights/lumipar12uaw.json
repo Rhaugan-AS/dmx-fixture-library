@@ -1,0 +1,35 @@
+{
+  "name": "LumiPar12UAW",
+  "brand": "Prolights",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "3 Ch",
+      "channels": 3,
+      "channelNames": [
+        "Amber",
+        "Cold White",
+        "Warm White"
+      ]
+    },
+    {
+      "name": "7 Ch",
+      "channels": 7,
+      "channelNames": [
+        "Amber",
+        "Cold White",
+        "Warm White",
+        "Strobe",
+        "Programs",
+        "Dimmer",
+        "Dimmer Speed Mode"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://prostage.no/media/multicase/documents/pdf%20music%20and%20lights/lumipar12uaw_manuale.pdf"
+    ]
+  },
+  "source": "community"
+}

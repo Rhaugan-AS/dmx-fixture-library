@@ -1,0 +1,209 @@
+{
+  "name": "Poet F6",
+  "brand": "Prolights",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "UNO",
+      "channels": 1,
+      "channelNames": [
+        "Dimmer"
+      ]
+    },
+    {
+      "name": "DUO",
+      "channels": 2,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer Fine"
+      ]
+    },
+    {
+      "name": "IRGB",
+      "channels": 4,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue"
+      ]
+    },
+    {
+      "name": "STANDARD 8",
+      "channels": 11,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer Fine",
+        "CCT",
+        "CCT",
+        "GMP",
+        "XFade CCT to RGB",
+        "Red",
+        "Green",
+        "Blue",
+        "Strobe",
+        "Control"
+      ]
+    },
+    {
+      "name": "STANDARD 16",
+      "channels": 14,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer Fine",
+        "CCT",
+        "CCT",
+        "GMP",
+        "XFade CCT to RGB",
+        "Red",
+        "Red Fine",
+        "Green",
+        "Green Fine",
+        "Blue",
+        "Blue Fine",
+        "Strobe",
+        "Control"
+      ]
+    },
+    {
+      "name": "M8 XY 16 bit",
+      "channels": 17,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer Fine",
+        "X1",
+        "X1 fine",
+        "Y1",
+        "Y1 fine",
+        "XFade XY1 to XY2",
+        "X2",
+        "X2 fine",
+        "Y2",
+        "Y2 fine",
+        "Transition Type",
+        "Strobe",
+        "Control",
+        "Preset",
+        "Fan Control",
+        "Reserved"
+      ]
+    },
+    {
+      "name": "M16 CCT + RGB 16 bit",
+      "channels": 21,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer Fine",
+        "CCT",
+        "CCT",
+        "GMP",
+        "XFade from CCT to RGB",
+        "Red",
+        "Red Fine",
+        "Green",
+        "Green Fine",
+        "Blue",
+        "Blue Fine",
+        "CCT",
+        "White Point",
+        "White Point Fine",
+        "Transition Type",
+        "Strobe",
+        "Control",
+        "Preset",
+        "Fan Control",
+        "Reserved"
+      ]
+    },
+    {
+      "name": "M18 CCT + RGB + GEL 16 bit",
+      "channels": 25,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer Fine",
+        "CCT",
+        "CCT",
+        "GMP",
+        "XFade from CCT to RGB",
+        "Red",
+        "Red Fine",
+        "Green",
+        "Green Fine",
+        "Blue",
+        "Blue Fine",
+        "XFade from RGB to GEL",
+        "Source Lamp",
+        "Brand / Category",
+        "Gel Selector",
+        "CCT",
+        "White Point",
+        "White Point Fine",
+        "Transition Type",
+        "Strobe",
+        "Control",
+        "Preset",
+        "Fan Control",
+        "Reserved"
+      ]
+    },
+    {
+      "name": "M28 CCT + XY 16 bit",
+      "channels": 17,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer Fine",
+        "CCT",
+        "CCT",
+        "GMP",
+        "XFade from CCT to XY",
+        "X",
+        "X Fine",
+        "Y",
+        "Y Fine",
+        "CCT",
+        "Transition Type",
+        "Strobe",
+        "Control",
+        "Preset",
+        "Fan Control",
+        "Reserved"
+      ]
+    },
+    {
+      "name": "M37 CCT + RAW 16 bit",
+      "channels": 24,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer Fine",
+        "CCT",
+        "CCT",
+        "GMP",
+        "XFade from CCT to RAW",
+        "Red",
+        "Red Fine",
+        "Green",
+        "Green Fine",
+        "Blue",
+        "Blue Fine",
+        "Cyan",
+        "Cyan fine",
+        "Lime",
+        "Lime fine",
+        "Amber",
+        "Amber fine",
+        "CCT",
+        "Strobe",
+        "Control",
+        "Preset",
+        "Fan Control",
+        "Reserved"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://www.showtech.com.au/webdata/MUSFRE310/downloads/manual/MUSFRE310%20POET%20F6%20FRESNEL%20Manual.pdf"
+    ]
+  },
+  "source": "community"
+}

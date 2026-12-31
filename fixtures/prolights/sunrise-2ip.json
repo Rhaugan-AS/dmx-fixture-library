@@ -1,0 +1,58 @@
+{
+  "name": "Sunrise 2IP",
+  "brand": "Prolights",
+  "category": "Blinder",
+  "modes": [
+    {
+      "name": "UNO",
+      "channels": 1,
+      "channelNames": [
+        "Dimmer"
+      ]
+    },
+    {
+      "name": "BASIC",
+      "channels": 2,
+      "channelNames": [
+        "Dimmer 1",
+        "Dimmer 2"
+      ]
+    },
+    {
+      "name": "STANDARD",
+      "channels": 6,
+      "channelNames": [
+        "Master Dimmer",
+        "Strobe",
+        "Dimmer Speed",
+        "Tungsten Emulation",
+        "Dimmer 1",
+        "Dimmer 2"
+      ]
+    },
+    {
+      "name": "EXTENDED",
+      "channels": 12,
+      "channelNames": [
+        "Master Dimmer",
+        "Master Dimmer Fine",
+        "Strobe",
+        "Dimmer Speed",
+        "Tungsten Emulation",
+        "Dimmer 1",
+        "Dimmer 1 Fine",
+        "Dimmer 2",
+        "Dimmer 2 Fine",
+        "Effect",
+        "Effect Speed",
+        "Function"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://prostage.no/media/multicase/documents/pdf%20music%20and%20lights/sunrise2ip_dmx_charts.pdf"
+    ]
+  },
+  "source": "community"
+}
