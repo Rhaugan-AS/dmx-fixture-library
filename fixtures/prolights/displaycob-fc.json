@@ -1,0 +1,47 @@
+{
+  "name": "DisplayCOB FC",
+  "brand": "Prolights",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "3 Ch",
+      "channels": 3,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue"
+      ]
+    },
+    {
+      "name": "5 Ch",
+      "channels": 5,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "Strobe"
+      ]
+    },
+    {
+      "name": "8 Ch",
+      "channels": 8,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "Strobe/auto Speed",
+        "Color",
+        "Auto Mode RGB",
+        "Dimmer Speed Mode"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://prostage.no/media/multicase/documents/pdf%20music%20and%20lights/displaycobfc_manuale.pdf"
+    ]
+  },
+  "source": "community"
+}

@@ -1,0 +1,98 @@
+{
+  "name": "Mosaico",
+  "brand": "Prolights",
+  "category": "Other",
+  "modes": [
+    {
+      "name": "12CH",
+      "channels": 12,
+      "channelNames": [
+        "Shutter",
+        "Dimmer",
+        "Color 1",
+        "Color 2",
+        "Rotating gobo wheel",
+        "Gobo rotation",
+        "Prism rotation",
+        "Frost",
+        "Focus",
+        "Zoom",
+        "Animation wheel",
+        "Control"
+      ]
+    },
+    {
+      "name": "14CH",
+      "channels": 14,
+      "channelNames": [
+        "Shutter",
+        "Dimmer",
+        "Color 1",
+        "Color 2",
+        "Rotating gobo wheel",
+        "Gobo rotation",
+        "Prism",
+        "RPrism",
+        "Frost",
+        "Focus",
+        "Zoom",
+        "Animation",
+        "Animation rotation",
+        "Control"
+      ]
+    },
+    {
+      "name": "16CH",
+      "channels": 16,
+      "channelNames": [
+        "Shutter",
+        "Dimmer",
+        "Color 1",
+        "Color 2",
+        "Rotating gobo wheel",
+        "Gobo rotation",
+        "Prism rotation",
+        "Frost",
+        "Focus",
+        "Zoom",
+        "Animation",
+        "Animation rotation",
+        "Show",
+        "Chase",
+        "Scene",
+        "Record scenes"
+      ]
+    },
+    {
+      "name": "19CH",
+      "channels": 19,
+      "channelNames": [
+        "Shutter",
+        "Dimmer",
+        "Dimmer fine",
+        "Color 1",
+        "Color 2",
+        "Rotating gobo wheel",
+        "Gobo rotation",
+        "Gobo fine",
+        "Prism",
+        "RPrism",
+        "RPrism fine",
+        "Frost",
+        "Focus",
+        "Focus fine",
+        "Zoom",
+        "Zoom fine",
+        "Animation",
+        "Animation rotation",
+        "Control"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://prostage.no/media/multicase/documents/pdf%20auto/183945_mosaico_brukermanual.pdf"
+    ]
+  },
+  "source": "community"
+}

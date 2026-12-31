@@ -1,0 +1,74 @@
+{
+  "name": "Smart BatWash",
+  "brand": "Prolights",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "UNO",
+      "channels": 1,
+      "channelNames": [
+        "Dimmer"
+      ]
+    },
+    {
+      "name": "DUO",
+      "channels": 2,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer Fine"
+      ]
+    },
+    {
+      "name": "BASIC",
+      "channels": 5,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "Warm White"
+      ]
+    },
+    {
+      "name": "STANDARD",
+      "channels": 6,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer Fine",
+        "Strobe",
+        "CCT",
+        "Crossfade",
+        "Color Macro"
+      ]
+    },
+    {
+      "name": "EXTENDED",
+      "channels": 17,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer Fine",
+        "Strobe",
+        "CCT",
+        "Tint",
+        "Crossfade",
+        "Red",
+        "Red Fine",
+        "Green",
+        "Green Fine",
+        "Blue",
+        "Blue Fine",
+        "Warm White",
+        "Warm White Fine",
+        "Color Macro",
+        "CTO On Colors",
+        "Control"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://prostage.no/media/multicase/documents/pdf%20auto/168578_dmx%20kart.pdf"
+    ]
+  },
+  "source": "community"
+}

@@ -1,0 +1,71 @@
+{
+  "name": "EclProfile CT+",
+  "brand": "Prolights",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "UNO",
+      "channels": 1,
+      "channelNames": [
+        "Dimmer Coarse"
+      ]
+    },
+    {
+      "name": "DUO",
+      "channels": 2,
+      "channelNames": [
+        "Dimmer Coarse",
+        "Dimmer Fine"
+      ]
+    },
+    {
+      "name": "Basic",
+      "channels": 4,
+      "channelNames": [
+        "Ddimmer Coarse",
+        "Colour Mix 1",
+        "Colour Mix 2",
+        "Colour Mix 3"
+      ]
+    },
+    {
+      "name": "Standard",
+      "channels": 9,
+      "channelNames": [
+        "Dimmer Coarse",
+        "Dimmer Fine",
+        "Strobe",
+        "CCT",
+        "Colour Mix 1",
+        "Colour Mix 2",
+        "Colour Mix 3",
+        "Colour",
+        "Control"
+      ]
+    },
+    {
+      "name": "Extended",
+      "channels": 12,
+      "channelNames": [
+        "Dimmer Coarse",
+        "Dimmer Fine",
+        "Strobe",
+        "CCT",
+        "Tint",
+        "Colour Mix 1",
+        "Colour Mix 2",
+        "Colour Mix 3",
+        "Colour",
+        "Colour Saturation",
+        "CTO",
+        "Control"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://prostage.no/media/multicase/documents/pdf%20music%20and%20lights/eclctplusbk_dmx_charts.pdf"
+    ]
+  },
+  "source": "community"
+}

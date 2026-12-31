@@ -1,0 +1,92 @@
+{
+  "name": "LumiPix12UQPro",
+  "brand": "Prolights",
+  "category": "Pixel Bar",
+  "modes": [
+    {
+      "name": "4 Ch",
+      "channels": 4,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White"
+      ]
+    },
+    {
+      "name": "7 Ch",
+      "channels": 7,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Dimmer",
+        "Strobe",
+        "Dimmer Speed Mode"
+      ]
+    },
+    {
+      "name": "9 Ch",
+      "channels": 9,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Color Macros",
+        "Rgb/auto Speed",
+        "Rgb/auto Program",
+        "Dimmer",
+        "Dimmer Speed Mode"
+      ]
+    },
+    {
+      "name": "12 Ch",
+      "channels": 12,
+      "channelNames": [
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "White 1",
+        "Red 2",
+        "Green 2",
+        "Blue 2",
+        "White 2",
+        "Red 3",
+        "Green 3",
+        "Blue 3",
+        "White 3"
+      ]
+    },
+    {
+      "name": "17 Ch",
+      "channels": 17,
+      "channelNames": [
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "White 1",
+        "Red 2",
+        "Green 2",
+        "Blue 2",
+        "White 2",
+        "Red 3",
+        "Green 3",
+        "Blue 3",
+        "White 3",
+        "Color Macros",
+        "Rgb/auto Speed",
+        "Rgb/auto Program",
+        "Dimmer",
+        "Dimmer Speed Mode"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://prostage.no/media/multicase/documents/pdf%20music%20and%20lights/lumipix12uqpro_manuale.pdf"
+    ]
+  },
+  "source": "community"
+}

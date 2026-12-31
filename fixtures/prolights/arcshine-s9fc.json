@@ -1,0 +1,72 @@
+{
+  "name": "ArcShine S9FC",
+  "brand": "Prolights",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "1CH",
+      "channels": 1,
+      "channelNames": [
+        "Dimmer"
+      ]
+    },
+    {
+      "name": "2CH",
+      "channels": 2,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer Fine"
+      ]
+    },
+    {
+      "name": "5CH",
+      "channels": 5,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Dimmer Fade"
+      ]
+    },
+    {
+      "name": "9CH",
+      "channels": 9,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer Fine",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Strobe",
+        "Dimmer Fade",
+        "Control"
+      ]
+    },
+    {
+      "name": "12CH",
+      "channels": 12,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer Fine",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Strobe",
+        "Color Macro",
+        "Effects",
+        "Effects Speed",
+        "Control",
+        "Dimmer Fade"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://prostage.no/media/multicase/documents/pdf%20auto/167985_dmx%20kart.pdf"
+    ]
+  },
+  "source": "community"
+}

@@ -1,0 +1,112 @@
+{
+  "name": "Jade",
+  "brand": "Prolights",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "STD",
+      "channels": 22,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Movement Speed",
+        "Shutter Function",
+        "Shutter",
+        "Dimmer",
+        "Color Function",
+        "Color",
+        "Rot Gobo Function",
+        "Rot Gobo",
+        "Gobo Rot Function",
+        "Gobo Rot",
+        "Gobo Function",
+        "Fixed Gobo",
+        "Prism",
+        "Prism Rot",
+        "Focus Function",
+        "Focus",
+        "Zoom",
+        "Control"
+      ]
+    },
+    {
+      "name": "EXT",
+      "channels": 23,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Movement Speed",
+        "Movement Function",
+        "Shutter Function",
+        "Shutter",
+        "Dimmer",
+        "Color Function",
+        "Color",
+        "Rot Gobo Function",
+        "Rot Gobo",
+        "Gobo Rot Function",
+        "Gobo Rot",
+        "Gobo Function",
+        "Fixed Gobo",
+        "Prism",
+        "Prism Rot",
+        "Focus Function",
+        "Focus",
+        "Zoom",
+        "Control"
+      ]
+    },
+    {
+      "name": "BAS1",
+      "channels": 14,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Movement Speed",
+        "Shutter",
+        "Dimmer",
+        "Color",
+        "Rot Gobo",
+        "Gobo Rot",
+        "Fixed Gobo",
+        "Prism",
+        "Prism Rot",
+        "Focus",
+        "Zoom",
+        "Control"
+      ]
+    },
+    {
+      "name": "BAS2",
+      "channels": 16,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Movement Speed",
+        "Shutter",
+        "Dimmer",
+        "Color",
+        "Rot Gobo",
+        "Gobo Rot",
+        "Fixed Gobo",
+        "Prism",
+        "Prism Rot",
+        "Focus",
+        "Zoom",
+        "Control"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://prostage.no/media/multicase/documents/pdf%20music%20and%20lights/jade_manuale.pdf"
+    ]
+  },
+  "source": "community"
+}

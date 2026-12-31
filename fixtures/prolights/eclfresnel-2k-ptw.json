@@ -1,0 +1,216 @@
+{
+  "name": "EclFresnel 2K PTW",
+  "brand": "Prolights",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "1 Ch",
+      "channels": 1,
+      "channelNames": [
+        "Dimmer"
+      ]
+    },
+    {
+      "name": "2 Ch",
+      "channels": 2,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer Speed Mode"
+      ]
+    },
+    {
+      "name": "5 Ch (1)",
+      "channels": 5,
+      "channelNames": [
+        "Dimmer",
+        "CTO",
+        "HUE 0",
+        "Color Macro",
+        "Dimmer Speed Mode"
+      ]
+    },
+    {
+      "name": "5 Ch (2)",
+      "channels": 5,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer Fine",
+        "CTO",
+        "Color Macro",
+        "Dimmer Speed Mode"
+      ]
+    },
+    {
+      "name": "7 Ch (1)",
+      "channels": 7,
+      "channelNames": [
+        "Red",
+        "Orange",
+        "Green",
+        "Royal Blue",
+        "Blue",
+        "Lime",
+        "Dimmer Speed Mode"
+      ]
+    },
+    {
+      "name": "7 Ch (2)",
+      "channels": 7,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Orange",
+        "Green",
+        "Royal Blue",
+        "Blue",
+        "Lime"
+      ]
+    },
+    {
+      "name": "8 Ch",
+      "channels": 8,
+      "channelNames": [
+        "Color Picker",
+        "Dimmer",
+        "Red",
+        "Orange",
+        "Green",
+        "Royal Blue",
+        "Blue",
+        "Lime"
+      ]
+    },
+    {
+      "name": "9 Ch",
+      "channels": 9,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Orange",
+        "Green",
+        "Royal Blue",
+        "Blue",
+        "Lime",
+        "Strobe",
+        "Dimmer Speed Mode"
+      ]
+    },
+    {
+      "name": "12 Ch",
+      "channels": 12,
+      "channelNames": [
+        "Dimmer",
+        "Strobe",
+        "Red",
+        "Orange",
+        "Green",
+        "Royal Blue",
+        "Blue",
+        "Lime",
+        "CTO",
+        "HUE 0",
+        "Color Macro",
+        "Dimmer Speed Mode"
+      ]
+    },
+    {
+      "name": "13 Ch",
+      "channels": 13,
+      "channelNames": [
+        "Red",
+        "Red Fine",
+        "Orange",
+        "Orange Fine",
+        "Green",
+        "Green Fine",
+        "Royal Blue",
+        "Royal Blue Fine",
+        "Blue",
+        "Blue Fine",
+        "Lime",
+        "Lime Fine",
+        "Dimmer Speed Mode"
+      ]
+    },
+    {
+      "name": "16 Ch",
+      "channels": 16,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer Fine",
+        "Red",
+        "Red Fine",
+        "Orange",
+        "Orange Fine",
+        "Green",
+        "Green Fine",
+        "Royal Blue",
+        "Royal Blue Fine",
+        "Blue",
+        "Blue Fine",
+        "Lime",
+        "Lime Fine",
+        "Strobe",
+        "Dimmer Speed Mode"
+      ]
+    },
+    {
+      "name": "19 Ch",
+      "channels": 19,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer Fine",
+        "Red",
+        "Red Fine",
+        "Orange",
+        "Orange Fine",
+        "Green",
+        "Green Fine",
+        "Royal Blue",
+        "Royal Blue Fine",
+        "Blue",
+        "Blue Fine",
+        "Lime",
+        "Lime Fine",
+        "Strobe",
+        "CTO",
+        "HUE 0",
+        "Color Macro",
+        "Dimmer Speed Mode"
+      ]
+    },
+    {
+      "name": "21 Ch",
+      "channels": 21,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer Fine",
+        "Strobe",
+        "CTO",
+        "HUE",
+        "Crossfade",
+        "Red",
+        "Red Fine",
+        "Orange",
+        "Orange Fine",
+        "Green",
+        "Green Fine",
+        "Royal Blue",
+        "Royal Blue Fine",
+        "Blue",
+        "Blue Fine",
+        "Lime",
+        "Lime Fine",
+        "Color Macro",
+        "CTO On Colors",
+        "Dimmer Speed Mode"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://prostage.no/media/multicase/documents/pdf%20music%20and%20lights/eclfr2kptw_dmx_charts.pdf"
+    ]
+  },
+  "source": "community"
+}

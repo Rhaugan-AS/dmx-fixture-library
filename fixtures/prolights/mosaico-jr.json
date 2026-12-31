@@ -1,0 +1,47 @@
+{
+  "name": "MosaicoJr",
+  "brand": "Prolights",
+  "category": "Other",
+  "modes": [
+    {
+      "name": "8CH",
+      "channels": 8,
+      "channelNames": [
+        "Shutter",
+        "Dimmer",
+        "Color",
+        "Rotating Gobo Wheel",
+        "Rotating Gobo",
+        "Focus",
+        "Zoom",
+        "Control"
+      ]
+    },
+    {
+      "name": "14CH",
+      "channels": 14,
+      "channelNames": [
+        "Shutter",
+        "Dimmer",
+        "Dimmer Fine",
+        "Color",
+        "Rotating Gobo Wheel",
+        "Rotating Gobo",
+        "Focus",
+        "Focus Fine",
+        "Zoom",
+        "Zoom Fine",
+        "Show",
+        "Chase",
+        "Scene",
+        "Scene Record"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://prostage.no/media/multicase/documents/pdf%20music%20and%20lights/mosaicojr_manuale.pdf"
+    ]
+  },
+  "source": "community"
+}

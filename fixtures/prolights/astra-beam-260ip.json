@@ -1,0 +1,36 @@
+{
+  "name": "Astra Beam260IP",
+  "brand": "Prolights",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Standard",
+      "channels": 17,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Dimmer",
+        "Dimmer Fine",
+        "Shutter",
+        "Color Wheel",
+        "Fixed Color",
+        "8f Circular Prism",
+        "8f Circular Prism Rot",
+        "6f Linear Prism",
+        "6f Linear Prism Rot",
+        "Frost",
+        "Focus",
+        "Focus Fine",
+        "Control"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://prostage.no/media/multicase/documents/pdf%20music%20and%20lights/astrabeam260ip_dmx_charts.pdf"
+    ]
+  },
+  "source": "community"
+}

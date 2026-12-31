@@ -1,0 +1,48 @@
+{
+  "name": "Astra Hybrid330IP",
+  "brand": "Prolights",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "STANDARD",
+      "channels": 29,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Dimmer",
+        "Dimmer Fine",
+        "Shutter",
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "Color Wheel 1",
+        "Color Wheel 2",
+        "Color Wheel 3",
+        "Rot Gobo",
+        "Gobo Rot",
+        "Gobo Rot Fine",
+        "Fixed Gobo",
+        "Prism 1",
+        "Prism 1 Rotation",
+        "Prism 2",
+        "Prism 2 Rotation",
+        "Frost",
+        "Zoom",
+        "Zoom Fine",
+        "Focus",
+        "Focus Fine",
+        "Animation Insertion",
+        "Animation Rotation",
+        "Control"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://prostage.no/media/multicase/documents/pdf%20auto/173001_astrahyb330ip_dmx%20kart.pdf"
+    ]
+  },
+  "source": "community"
+}

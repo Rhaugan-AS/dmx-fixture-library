@@ -1,0 +1,87 @@
+{
+  "name": "EclProfile FW HP VW",
+  "brand": "Prolights",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "UNO",
+      "channels": 1,
+      "channelNames": [
+        "Dimmer"
+      ]
+    },
+    {
+      "name": "DUO",
+      "channels": 2,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer Fine"
+      ]
+    },
+    {
+      "name": "BASIC",
+      "channels": 6,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer Fine",
+        "Warm White",
+        "Cold White",
+        "Strobe",
+        "Control"
+      ]
+    },
+    {
+      "name": "STANDARD",
+      "channels": 6,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer Fine",
+        "CCT",
+        "CCT",
+        "Strobe",
+        "Control"
+      ]
+    },
+    {
+      "name": "EXTENDED",
+      "channels": 9,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer Fine",
+        "CCT",
+        "CCT",
+        "Control",
+        "Strobe",
+        "Preset",
+        "Fan Control",
+        "Reserved"
+      ]
+    },
+    {
+      "name": "ADVANCED",
+      "channels": 14,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer Fine",
+        "CCT",
+        "CCT",
+        "Crossfade",
+        "Warm White",
+        "Warm White Fine",
+        "Cold White",
+        "Cold White Fine",
+        "Control",
+        "Strobe",
+        "Preset",
+        "Fan Control",
+        "Reserved"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://prostage.no/media/multicase/documents/pdf%20auto/185455_eclfwhpvw_dmx%20kart.pdf"
+    ]
+  },
+  "source": "community"
+}

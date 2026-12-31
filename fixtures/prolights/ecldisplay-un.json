@@ -1,0 +1,47 @@
+{
+  "name": "EclDisplay UN",
+  "brand": "Prolights",
+  "category": "Dimmer",
+  "modes": [
+    {
+      "name": "UNO",
+      "channels": 1,
+      "channelNames": [
+        "Dimmer"
+      ]
+    },
+    {
+      "name": "BASIC",
+      "channels": 2,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer Fine"
+      ]
+    },
+    {
+      "name": "STANDARD",
+      "channels": 3,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer Fine",
+        "Strobe"
+      ]
+    },
+    {
+      "name": "EXTENDED",
+      "channels": 4,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer Fine",
+        "Strobe",
+        "Control"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://prostage.no/media/multicase/documents/pdf%20music%20and%20lights/ecldisplayun27kb_dmx_charts.pdf"
+    ]
+  },
+  "source": "community"
+}

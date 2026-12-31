@@ -1,0 +1,100 @@
+{
+  "name": "Panorama IP AB",
+  "brand": "Prolights",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "BAS 19CH",
+      "channels": 19,
+      "channelNames": [
+        "Pan",
+        "Pan",
+        "Tilt",
+        "Tilt",
+        "Movement Speed",
+        "Shutter",
+        "Dimmer",
+        "Color 1 & Cyan Cyan",
+        "Color 2 & Magenta",
+        "Color 3 & Yellow Yellow",
+        "Rotating Gobo",
+        "Gobo Rotation",
+        "Fixed Gobo",
+        "Circular Prism",
+        "Linear Prism",
+        "Frost",
+        "Focus Function",
+        "Focus",
+        "Control"
+      ]
+    },
+    {
+      "name": "STD 22CH",
+      "channels": 22,
+      "channelNames": [
+        "Pan",
+        "Pan",
+        "Tilt",
+        "Tilt",
+        "Movement Speed",
+        "Shutter",
+        "Dimmer",
+        "Color 1",
+        "Color 2",
+        "Color 3",
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "Rotating Gobo",
+        "Gobo Rotation",
+        "Fixed Gobo",
+        "Circular Prism",
+        "Linear Prism",
+        "Frost",
+        "Focus Function",
+        "Focus",
+        "Control"
+      ]
+    },
+    {
+      "name": "EXT 28CH",
+      "channels": 28,
+      "channelNames": [
+        "Pan",
+        "Pan",
+        "Tilt",
+        "Tilt",
+        "Movement Speed",
+        "Shutter",
+        "Dimmer",
+        "Color 1",
+        "Color 2",
+        "Color 3",
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "Rotating Gobo Function",
+        "Rotating Gobo",
+        "Gobo Rotation",
+        "Gobo Rotation Fine",
+        "Gobo Function",
+        "Fixed Gobo",
+        "Circular Prism",
+        "Prism Rotation 6",
+        "Linear Prism",
+        "Prism Rotation 6",
+        "Frost",
+        "Focus Function",
+        "Focus",
+        "Focus",
+        "Control"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://prostage.no/media/multicase/documents/pdf%20music%20and%20lights/panoramaipab_manual.pdf"
+    ]
+  },
+  "source": "community"
+}

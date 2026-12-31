@@ -1,0 +1,79 @@
+{
+  "name": "PixieBeam",
+  "brand": "Prolights",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "STD",
+      "channels": 16,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Movement Speed",
+        "Movement Function",
+        "Shutter",
+        "Dimmer",
+        "Virtual Color Function",
+        "Virtual Color1",
+        "Virtual Color2",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Control"
+      ]
+    },
+    {
+      "name": "BA1",
+      "channels": 14,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Movement Speed",
+        "Movement Function",
+        "Shutter",
+        "Dimmer",
+        "Virtual Color Function",
+        "Virtual Color1",
+        "Virtual Color2",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Control"
+      ]
+    },
+    {
+      "name": "Ext",
+      "channels": 18,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt Fine",
+        "Pan",
+        "Tilt",
+        "Movement Speed",
+        "Shutter",
+        "Dimmer",
+        "Dimmer",
+        "Virtual Color Function",
+        "Virtual Color1",
+        "Virtual Color2",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Control"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://prostage.no/media/multicase/documents/pdf%20music%20and%20lights/pixiebeam_manuale.pdf"
+    ]
+  },
+  "source": "community"
+}

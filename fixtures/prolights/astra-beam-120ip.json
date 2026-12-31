@@ -1,0 +1,51 @@
+{
+  "name": "Astra Beam120IP",
+  "brand": "Prolights",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "STANDARD",
+      "channels": 32,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan rotation",
+        "Tilt rotation",
+        "Dimmer",
+        "Dimmer Fine",
+        "Shutter",
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "Color Wheel",
+        "Color Wheel Fine",
+        "Rot Gobo Wheel",
+        "Gobo Rot",
+        "Gobo Rot Fine",
+        "Fixed Gobo",
+        "Animation Rotation",
+        "FX Wheel A",
+        "Prism Wheel A Rotation",
+        "FX Wheel B",
+        "Prism Wheel B Rotation",
+        "Focus",
+        "Focus Fine",
+        "PSZ",
+        "PSZ",
+        "PSZ",
+        "TSZ",
+        "TSZ",
+        "TSZ",
+        "Control"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://prostage.no/media/multicase/documents/pdf%20auto/183760_astrabeam120ip_brukermanual.pdf"
+    ]
+  },
+  "source": "community"
+}

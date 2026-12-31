@@ -1,0 +1,65 @@
+{
+  "name": "EclExpo Flood 300VW",
+  "brand": "Prolights",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "UNO",
+      "channels": 1,
+      "channelNames": [
+        "Dimmer"
+      ]
+    },
+    {
+      "name": "DUO",
+      "channels": 2,
+      "channelNames": [
+        "Dimmer",
+        "CCT"
+      ]
+    },
+    {
+      "name": "BASIC",
+      "channels": 3,
+      "channelNames": [
+        "Dimmer",
+        "Warm White",
+        "Cold White"
+      ]
+    },
+    {
+      "name": "STANDARD",
+      "channels": 5,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer Fine",
+        "Strobe",
+        "CCT",
+        "CCT Fine"
+      ]
+    },
+    {
+      "name": "EXTENDED",
+      "channels": 11,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer Fine",
+        "Strobe",
+        "CCT",
+        "CCT Fine",
+        "Crossfade",
+        "Warm White",
+        "Warm White Fine",
+        "Cold White",
+        "Cold White Fine",
+        "Function"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://prostage.no/media/multicase/documents/pdf%20music%20and%20lights/eclexpofl300vwbk_dmx_charts.pdf"
+    ]
+  },
+  "source": "community"
+}

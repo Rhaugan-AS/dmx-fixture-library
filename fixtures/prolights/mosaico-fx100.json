@@ -1,0 +1,27 @@
+{
+  "name": "Mosaico FX100",
+  "brand": "Prolights",
+  "category": "Other",
+  "modes": [
+    {
+      "name": "STANDARD",
+      "channels": 8,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer Fine",
+        "Strobe",
+        "Motor 1 Rot",
+        "Motor 1 Rot Fine",
+        "Motor 2 Rot",
+        "Motor 2 Rot Fine",
+        "Control"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://prostage.no/media/multicase/documents/pdf%20auto/170561_dmx%20kart.pdf"
+    ]
+  },
+  "source": "community"
+}

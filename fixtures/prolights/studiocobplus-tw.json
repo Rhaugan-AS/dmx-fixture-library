@@ -1,0 +1,44 @@
+{
+  "name": "StudioCOBPlus TW",
+  "brand": "Prolights",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "2 Ch",
+      "channels": 2,
+      "channelNames": [
+        "Warm White",
+        "Cold White"
+      ]
+    },
+    {
+      "name": "4 Ch",
+      "channels": 4,
+      "channelNames": [
+        "Dimmer",
+        "Warm White",
+        "Cold White",
+        "Strobe"
+      ]
+    },
+    {
+      "name": "7 Ch",
+      "channels": 7,
+      "channelNames": [
+        "Dimmer",
+        "Warm White",
+        "Cold White",
+        "Strobe",
+        "Auto Programm",
+        "Auto Programm Speed",
+        "Dimmer Speed"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://prostage.no/media/multicase/documents/pdf%20music%20and%20lights/studiocobplustw_manuale.pdf"
+    ]
+  },
+  "source": "community"
+}
