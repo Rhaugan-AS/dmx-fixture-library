@@ -1,0 +1,407 @@
+{
+  "name": "QuikSpot",
+  "brand": "Astera",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "1: RGB",
+      "channels": 3,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue"
+      ]
+    },
+    {
+      "name": "2: RGBW",
+      "channels": 4,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Emulated White"
+      ]
+    },
+    {
+      "name": "3: RGBAW",
+      "channels": 5,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "Emulated White"
+      ]
+    },
+    {
+      "name": "4: DIM RGB",
+      "channels": 4,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue"
+      ]
+    },
+    {
+      "name": "5: DIM RGBW",
+      "channels": 5,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "Emulated White"
+      ]
+    },
+    {
+      "name": "6: DIM RGBAW",
+      "channels": 6,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "Emulated White"
+      ]
+    },
+    {
+      "name": "7: RGB CCT DIM IND",
+      "channels": 6,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Color temperature",
+        "Dimmer",
+        "Index colors"
+      ]
+    },
+    {
+      "name": "8: RGBS",
+      "channels": 4,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Strobe"
+      ]
+    },
+    {
+      "name": "9: RGBWS",
+      "channels": 5,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Emulated White",
+        "Strobe"
+      ]
+    },
+    {
+      "name": "10: RGBAWS",
+      "channels": 6,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "Emulated White",
+        "Strobe"
+      ]
+    },
+    {
+      "name": "11: DIM RGBS",
+      "channels": 5,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "Strobe"
+      ]
+    },
+    {
+      "name": "12: DIM RGBWS",
+      "channels": 6,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "Emulated White",
+        "Strobe"
+      ]
+    },
+    {
+      "name": "13: DIM RGBAWS",
+      "channels": 7,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "Emulated White",
+        "Strobe"
+      ]
+    },
+    {
+      "name": "14: RGB CCT DIM IND S",
+      "channels": 7,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Color temperature",
+        "Dimmer",
+        "Index colors",
+        "Strobe"
+      ]
+    },
+    {
+      "name": "15: EFFECT MODE FIX",
+      "channels": 13,
+      "channelNames": [
+        "Dimmer pixel 1",
+        "Strobe",
+        "Program",
+        "Speed",
+        "Crossfade",
+        "Direction",
+        "Size",
+        "Offset",
+        "Restart program",
+        "Index colors 1",
+        "Index colors 2",
+        "Index colors 3",
+        "Index colors 4"
+      ]
+    },
+    {
+      "name": "16: EFFECT MODE RGB",
+      "channels": 21,
+      "channelNames": [
+        "Dimmer pixel 1",
+        "Strobe",
+        "Program",
+        "Speed",
+        "Crossfade",
+        "Direction",
+        "Size",
+        "Offset",
+        "Restart program",
+        "Red color 1",
+        "Green color 1",
+        "Blue color 1",
+        "Red color 2",
+        "Green color 2",
+        "Blue color 2",
+        "Red color 3",
+        "Green color 3",
+        "Blue color 3",
+        "Red color 4",
+        "Green color 4",
+        "Blue color 4"
+      ]
+    },
+    {
+      "name": "89: D CCT GM CRO RGB",
+      "channels": 7,
+      "channelNames": [
+        "Dimmer",
+        "Color temperature",
+        "Green/magenta point",
+        "Crossfade CCT/RGB",
+        "Red",
+        "Green",
+        "Blue"
+      ]
+    },
+    {
+      "name": "90: D CCT GM HUE SAT",
+      "channels": 5,
+      "channelNames": [
+        "Dimmer",
+        "Color temperature",
+        "Green/magenta point",
+        "Hue",
+        "Saturation"
+      ]
+    },
+    {
+      "name": "91: D16 CCT GM C RGB",
+      "channels": 8,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer fine",
+        "Color temperature",
+        "Green/magenta point",
+        "Crossfade CCT/RGB",
+        "Red",
+        "Green",
+        "Blue"
+      ]
+    },
+    {
+      "name": "92: D16 CCT GM H SAT",
+      "channels": 7,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer fine",
+        "Color temperature",
+        "Green/magenta point",
+        "Hue",
+        "Hue fine",
+        "Saturation"
+      ]
+    },
+    {
+      "name": "93: D16 X Y",
+      "channels": 6,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer fine",
+        "X",
+        "X fine",
+        "Y",
+        "Y fine"
+      ]
+    },
+    {
+      "name": "94: D CCT GM CRO RGB S",
+      "channels": 8,
+      "channelNames": [
+        "Dimmer",
+        "Color temperature",
+        "Green/magenta point",
+        "Crossfade CCT/RGB",
+        "Red",
+        "Green",
+        "Blue",
+        "Strobe"
+      ]
+    },
+    {
+      "name": "95: D CCT GM HUE SAT S",
+      "channels": 6,
+      "channelNames": [
+        "Dimmer",
+        "Color temperature",
+        "Green/magenta point",
+        "Hue",
+        "Saturation",
+        "Strobe"
+      ]
+    },
+    {
+      "name": "96: D16 CCT GM H SAT S",
+      "channels": 8,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer fine",
+        "Color temperature",
+        "Green/magenta point",
+        "Hue",
+        "Hue fine",
+        "Saturation",
+        "Strobe"
+      ]
+    },
+    {
+      "name": "97: D16 X Y S",
+      "channels": 7,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer fine",
+        "X",
+        "X fine",
+        "Y",
+        "Y fine",
+        "Strobe"
+      ]
+    },
+    {
+      "name": "137: D16 CCT GM C RGB S",
+      "channels": 9,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer fine",
+        "Color temperature",
+        "Green/magenta point",
+        "Crossfade CCT/RGB",
+        "Red",
+        "Green",
+        "Blue",
+        "Strobe"
+      ]
+    },
+    {
+      "name": "168: D CCT GM CRO XY",
+      "channels": 8,
+      "channelNames": [
+        "Dimmer",
+        "Color temperature",
+        "Green/magenta point",
+        "Crossfade CCT/RGB",
+        "X",
+        "X fine",
+        "Y",
+        "Y fine"
+      ]
+    },
+    {
+      "name": "169: D16 CCT GM C XY",
+      "channels": 9,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer fine",
+        "Color temperature",
+        "Green/magenta point",
+        "Crossfade CCT/RGB",
+        "X",
+        "X fine",
+        "Y",
+        "Y fine"
+      ]
+    },
+    {
+      "name": "170: D CCT GM CRO XY S",
+      "channels": 9,
+      "channelNames": [
+        "Dimmer",
+        "Color temperature",
+        "Green/magenta point",
+        "Crossfade CCT/RGB",
+        "X",
+        "X fine",
+        "Y",
+        "Y fine",
+        "Strobe"
+      ]
+    },
+    {
+      "name": "171: D16 CCT GM C XY S",
+      "channels": 10,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer fine",
+        "Color temperature",
+        "Green/magenta point",
+        "Crossfade CCT/RGB",
+        "X",
+        "X fine",
+        "Y",
+        "Y fine",
+        "Strobe"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://astera-led.com/wp-content/uploads/AX9_AX9_PowerPAR_DMX_Profiles_V5.pdf"
+    ]
+  },
+  "source": "community"
+}
