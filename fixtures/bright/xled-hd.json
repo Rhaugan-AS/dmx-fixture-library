@@ -1,0 +1,69 @@
+{
+  "name": "XLED HD",
+  "brand": "Bright",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "2 Channel",
+      "channels": 2,
+      "channelNames": [
+        "Dimmer",
+        "Color"
+      ]
+    },
+    {
+      "name": "3 Channel",
+      "channels": 3,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue"
+      ]
+    },
+    {
+      "name": "10 Channel",
+      "channels": 10,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber",
+        "UV",
+        "Dimmer",
+        "Dimmer fine",
+        "Strobe",
+        "Rise time"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      263,
+      287,
+      102
+    ],
+    "weight": 3.4,
+    "power": 120,
+    "dmxConnector": "5-pin",
+    "powerConnectors": [
+      "Neutrik Powercon in",
+      "Neutrik Powercon out"
+    ],
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        30,
+        30
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://www.brightxline.com/support/XLED_HD/Bright_XLED_HD_manual_v2x1.pdf"
+    ]
+  },
+  "source": "community"
+}

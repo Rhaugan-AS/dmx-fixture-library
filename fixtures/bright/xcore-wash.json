@@ -1,0 +1,94 @@
+{
+  "name": "XCORE Wash",
+  "brand": "Bright",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "2 Channel",
+      "channels": 2,
+      "channelNames": [
+        "Dimmer",
+        "Color"
+      ]
+    },
+    {
+      "name": "3 Channel",
+      "channels": 3,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue"
+      ]
+    },
+    {
+      "name": "10 Channel",
+      "channels": 10,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Dimmer",
+        "Dimmer fine",
+        "Strobe",
+        "Rise time",
+        "Zone color",
+        "Zone select"
+      ]
+    },
+    {
+      "name": "24 Channel",
+      "channels": 24,
+      "channelNames": [
+        "Center red",
+        "Center green",
+        "Center blue",
+        "Center white",
+        "Center dimmer",
+        "Center dimmer fine",
+        "Center strobe",
+        "Center rise time",
+        "Inner red",
+        "Inner green",
+        "Inner blue",
+        "Inner white",
+        "Inner dimmer",
+        "Inner dimmer fine",
+        "Inner strobe",
+        "Inner rise time",
+        "Outer red",
+        "Outer green",
+        "Outer blue",
+        "Outer white",
+        "Outer dimmer",
+        "Outer dimmer fine",
+        "Outer strobe",
+        "Outer rise time"
+      ]
+    }
+  ],
+  "physical": {
+    "weight": 9.6,
+    "power": 250,
+    "dmxConnector": "5-pin",
+    "powerConnectors": [
+      "Seetronic PowerKon IP65 in",
+      "Seetronic PowerKon IP65 out"
+    ],
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        25,
+        25
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://www.brightxline.com/support/XCORE_WASH/Bright_XCORE_WASH_manual_v2x1.pdf"
+    ]
+  },
+  "source": "community"
+}

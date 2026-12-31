@@ -1,0 +1,72 @@
+{
+  "name": "XBABY TW",
+  "brand": "Bright",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "1 Channel",
+      "channels": 1,
+      "channelNames": [
+        "Dimmer"
+      ]
+    },
+    {
+      "name": "2 Channel",
+      "channels": 2,
+      "channelNames": [
+        "Dimmer",
+        "Color temperature"
+      ]
+    },
+    {
+      "name": "3 Channel",
+      "channels": 3,
+      "channelNames": [
+        "Warm White",
+        "Cool White",
+        "Dimmer"
+      ]
+    },
+    {
+      "name": "5 Channel",
+      "channels": 5,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer fine",
+        "Color temperature",
+        "Strobe",
+        "Rise time"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      202,
+      193,
+      139
+    ],
+    "weight": 2.3,
+    "power": 75,
+    "dmxConnector": "5-pin",
+    "powerConnectors": [
+      "Neutrik Powercon in",
+      "Neutrik Powercon out"
+    ],
+    "bulb": {
+      "type": "LED",
+      "lumens": 1500
+    },
+    "lens": {
+      "degrees": [
+        20,
+        55
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://www.brightxline.com/support/XBABY_TW/Bright_XBABY_TW_manual_v2x2.pdf"
+    ]
+  },
+  "source": "community"
+}

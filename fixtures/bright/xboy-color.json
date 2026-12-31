@@ -1,0 +1,80 @@
+{
+  "name": "XBOY Color",
+  "brand": "Bright",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "2 Channel",
+      "channels": 2,
+      "channelNames": [
+        "Dimmer",
+        "Color"
+      ]
+    },
+    {
+      "name": "3 Channel",
+      "channels": 3,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue"
+      ]
+    },
+    {
+      "name": "6 Channel",
+      "channels": 6,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Dimmer",
+        "Strobe"
+      ]
+    },
+    {
+      "name": "9 Channel",
+      "channels": 9,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Dimmer",
+        "Dimmer fine",
+        "Strobe",
+        "Color temperature",
+        "Rise time"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      200,
+      218,
+      191
+    ],
+    "weight": 3.4,
+    "power": 150,
+    "dmxConnector": "5-pin",
+    "powerConnectors": [
+      "Neutrik Powercon True1 in",
+      "Neutrik Powercon True1 out"
+    ],
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        10,
+        45
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://www.brightxline.com/support/XBOY_COLOR/Bright_XBOY_COLOR_manual_v1x2.pdf"
+    ]
+  },
+  "source": "community"
+}

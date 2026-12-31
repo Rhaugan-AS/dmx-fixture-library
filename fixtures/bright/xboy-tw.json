@@ -1,0 +1,72 @@
+{
+  "name": "XBOY TW",
+  "brand": "Bright",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "1 Channel",
+      "channels": 1,
+      "channelNames": [
+        "Dimmer"
+      ]
+    },
+    {
+      "name": "2 Channel",
+      "channels": 2,
+      "channelNames": [
+        "Dimmer",
+        "Color temperature"
+      ]
+    },
+    {
+      "name": "3 Channel",
+      "channels": 3,
+      "channelNames": [
+        "Warm White",
+        "Cool White",
+        "Dimmer"
+      ]
+    },
+    {
+      "name": "5 Channel",
+      "channels": 5,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer fine",
+        "Color temperature",
+        "Strobe",
+        "Rise time"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      200,
+      218,
+      167
+    ],
+    "weight": 3.2,
+    "power": 120,
+    "dmxConnector": "5-pin",
+    "powerConnectors": [
+      "Neutrik Powercon True1 in",
+      "Neutrik Powercon True1 out"
+    ],
+    "bulb": {
+      "type": "LED",
+      "lumens": 3400
+    },
+    "lens": {
+      "degrees": [
+        20,
+        52
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://www.brightxline.com/support/XBOY_TW/Bright_XBOY_TW_manual_v1x2.pdf"
+    ]
+  },
+  "source": "community"
+}

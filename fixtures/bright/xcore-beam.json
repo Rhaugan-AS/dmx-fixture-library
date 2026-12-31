@@ -1,0 +1,162 @@
+{
+  "name": "XCORE Beam",
+  "brand": "Bright",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "2 Channel",
+      "channels": 2,
+      "channelNames": [
+        "Dimmer",
+        "Color"
+      ]
+    },
+    {
+      "name": "3 Channel",
+      "channels": 3,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue"
+      ]
+    },
+    {
+      "name": "10 Channel",
+      "channels": 10,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Dimmer",
+        "Dimmer fine",
+        "Strobe",
+        "Rise time",
+        "Zone color",
+        "Zone select"
+      ]
+    },
+    {
+      "name": "22 Channel",
+      "channels": 22,
+      "channelNames": [
+        "Aura red",
+        "Aura green",
+        "Aura blue",
+        "Aura white",
+        "Aura dimmer",
+        "Aura dimmer fine",
+        "Aura strobe",
+        "Rise time",
+        "Beam red",
+        "Beam green",
+        "Beam blue",
+        "Beam white",
+        "Beam dimmer",
+        "Beam dimmer fine",
+        "Beam strobe",
+        "Beam 1 dimmer",
+        "Beam 2 dimmer",
+        "Beam 3 dimmer",
+        "Beam 4 dimmer",
+        "Beam 5 dimmer",
+        "Beam 6 dimmer",
+        "Beam 7 dimmer"
+      ]
+    },
+    {
+      "name": "64 Channel",
+      "channels": 64,
+      "channelNames": [
+        "Beam 1 red",
+        "Beam 1 green",
+        "Beam 1 blue",
+        "Beam 1 white",
+        "Beam 1 dimmer",
+        "Beam 1 dimmer fine",
+        "Beam 1 strobe",
+        "Beam 1 rise time",
+        "Beam 2 red",
+        "Beam 2 green",
+        "Beam 2 blue",
+        "Beam 2 white",
+        "Beam 2 dimmer",
+        "Beam 2 dimmer fine",
+        "Beam 2 strobe",
+        "Beam 2 rise time",
+        "Beam 3 red",
+        "Beam 3 green",
+        "Beam 3 blue",
+        "Beam 3 white",
+        "Beam 3 dimmer",
+        "Beam 3 dimmer fine",
+        "Beam 3 strobe",
+        "Beam 3 rise time",
+        "Beam 4 red",
+        "Beam 4 green",
+        "Beam 4 blue",
+        "Beam 4 white",
+        "Beam 4 dimmer",
+        "Beam 4 dimmer fine",
+        "Beam 4 strobe",
+        "Beam 4 rise time",
+        "Beam 5 red",
+        "Beam 5 green",
+        "Beam 5 blue",
+        "Beam 5 white",
+        "Beam 5 dimmer",
+        "Beam 5 dimmer fine",
+        "Beam 5 strobe",
+        "Beam 5 rise time",
+        "Beam 6 red",
+        "Beam 6 green",
+        "Beam 6 blue",
+        "Beam 6 white",
+        "Beam 6 dimmer",
+        "Beam 6 dimmer fine",
+        "Beam 6 strobe",
+        "Beam 6 rise time",
+        "Beam 7 red",
+        "Beam 7 green",
+        "Beam 7 blue",
+        "Beam 7 white",
+        "Beam 7 dimmer",
+        "Beam 7 dimmer fine",
+        "Beam 7 strobe",
+        "Beam 7 rise time",
+        "Aura red",
+        "Aura green",
+        "Aura blue",
+        "Aura white",
+        "Aura dimmer",
+        "Aura dimmer fine",
+        "Aura strobe",
+        "Aura rise time"
+      ]
+    }
+  ],
+  "physical": {
+    "weight": 9.6,
+    "power": 125,
+    "dmxConnector": "5-pin",
+    "powerConnectors": [
+      "Seetronic PowerKon IP65 in",
+      "Seetronic PowerKon IP65 out"
+    ],
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        5,
+        5
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://www.brightxline.com/support/XCORE_BEAM/Bright_XCORE_BEAM_manual_v2x1.pdf"
+    ]
+  },
+  "source": "community"
+}

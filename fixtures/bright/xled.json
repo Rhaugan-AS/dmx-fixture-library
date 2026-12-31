@@ -1,0 +1,82 @@
+{
+  "name": "XLED",
+  "brand": "Bright",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "3 Channel",
+      "channels": 3,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue"
+      ]
+    },
+    {
+      "name": "4 Channel",
+      "channels": 4,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White"
+      ]
+    },
+    {
+      "name": "6 Channel",
+      "channels": 6,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Dimmer",
+        "Strobe"
+      ]
+    },
+    {
+      "name": "9 Channel",
+      "channels": 9,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Dimmer",
+        "Strobe",
+        "Color",
+        "Auto program",
+        "Program speed"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      263,
+      287,
+      102
+    ],
+    "weight": 3.4,
+    "power": 98,
+    "dmxConnector": "5-pin",
+    "powerConnectors": [
+      "Neutrik Powercon in",
+      "Neutrik Powercon out"
+    ],
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        22,
+        22
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://www.brightxline.com/support/XLED/Bright_XLED_manual_v1x4.pdf"
+    ]
+  },
+  "source": "community"
+}

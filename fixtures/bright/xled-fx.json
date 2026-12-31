@@ -1,0 +1,75 @@
+{
+  "name": "XLED FX",
+  "brand": "Bright",
+  "category": "Strobe",
+  "modes": [
+    {
+      "name": "2 Channel",
+      "channels": 2,
+      "channelNames": [
+        "Dimmer",
+        "Strobe"
+      ]
+    },
+    {
+      "name": "4 Channel",
+      "channels": 4,
+      "channelNames": [
+        "Dimmer",
+        "Flash duration",
+        "Strobe speed",
+        "Effect mode"
+      ]
+    },
+    {
+      "name": "14 Channel",
+      "channels": 14,
+      "channelNames": [
+        "Ring 1 dimmer",
+        "Ring 2 dimmer",
+        "Ring 3 dimmer",
+        "Ring 4 dimmer",
+        "Ring 5 dimmer",
+        "Ring 6 dimmer",
+        "Ring 7 dimmer",
+        "Ring 8 dimmer",
+        "Ring 9 dimmer",
+        "Dimmer",
+        "Strobe",
+        "Effect select",
+        "Effect speed",
+        "Rise time"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      263,
+      287,
+      102
+    ],
+    "weight": 3.4,
+    "power": 150,
+    "dmxConnector": "5-pin",
+    "powerConnectors": [
+      "Neutrik Powercon in",
+      "Neutrik Powercon out"
+    ],
+    "bulb": {
+      "type": "LED",
+      "colorTemperature": 5600
+    },
+    "lens": {
+      "degrees": [
+        100,
+        100
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://www.brightxline.com/support/XLED_FX/Bright_XLED_FX_manual_v2x0.pdf"
+    ]
+  },
+  "source": "community"
+}
