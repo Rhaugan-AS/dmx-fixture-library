@@ -1,0 +1,78 @@
+{
+  "name": "X5 Dot Wash",
+  "brand": "GLP",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "Compressed",
+      "channels": 6,
+      "channelNames": [
+        "Red Coarse",
+        "Red Fine",
+        "Green Coarse",
+        "Green Fine",
+        "Blue Coarse",
+        "Blue Fine"
+      ]
+    },
+    {
+      "name": "Simple",
+      "channels": 9,
+      "channelNames": [
+        "Intensity Coarse",
+        "Intensity Fine",
+        "Shutter",
+        "Red Coarse",
+        "Red Fine",
+        "Green Coarse",
+        "Green Fine",
+        "Blue Coarse",
+        "Blue Fine"
+      ]
+    },
+    {
+      "name": "Normal",
+      "channels": 12,
+      "channelNames": [
+        "Intensity Coarse",
+        "Intensity Fine",
+        "Shutter",
+        "Red Coarse",
+        "Red Fine",
+        "Green Coarse",
+        "Green Fine",
+        "Blue Coarse",
+        "Blue Fine",
+        "CTC",
+        "M/G-Shift",
+        "CQC - Color Quality Control"
+      ]
+    },
+    {
+      "name": "Direct Emitter Control",
+      "channels": 11,
+      "channelNames": [
+        "Intensity Coarse",
+        "Intensity Fine",
+        "Shutter",
+        "Red Coarse",
+        "Red Fine",
+        "Green Coarse",
+        "Green Fine",
+        "Blue Coarse",
+        "Blue Fine",
+        "Lime Coarse",
+        "Lime Fine"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://glp.de/files/products/x5-dot-technical-data/GLP-X5-Dot-Wash_DMXIndex_20261111-01.pdf"
+    ],
+    "productPage": [
+      "https://glp.de/en/products/static-lights/x5-dot-wash"
+    ]
+  },
+  "source": "community"
+}

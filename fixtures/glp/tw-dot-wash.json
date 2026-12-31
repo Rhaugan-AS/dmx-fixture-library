@@ -1,0 +1,39 @@
+{
+  "name": "TW Dot Wash",
+  "brand": "GLP",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "Normal",
+      "channels": 4,
+      "channelNames": [
+        "Intensity Coarse",
+        "Intensity Fine",
+        "Shutter",
+        "CTC"
+      ]
+    },
+    {
+      "name": "Direct",
+      "channels": 7,
+      "channelNames": [
+        "Intensity Coarse",
+        "Intensity Fine",
+        "Shutter",
+        "CW Coarse",
+        "CW Fine",
+        "WW Coarse",
+        "WW Fine"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://glp.de/files/products/x5-dot-wash-tw-product-data/GLP-TW-Dot-Wash_DMXIndex_20261111-01.pdf"
+    ],
+    "productPage": [
+      "https://glp.de/en/products/static-lights/tw-dot-wash"
+    ]
+  },
+  "source": "community"
+}
