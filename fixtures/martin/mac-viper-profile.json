@@ -1,0 +1,88 @@
+{
+  "name": "MAC Viper Profile",
+  "brand": "Martin",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "16-bit Basic",
+      "channels": 26,
+      "channelNames": [
+        "Strobe/shutter",
+        "Dimmer fade",
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "CTO",
+        "Color Wheel",
+        "Breakup wheel: gobo select",
+        "Breakup wheel: indexing / rotation fine",
+        "Breakup wheel: indexing / rotation fine",
+        "Aerial wheel: gobo select",
+        "Aerial wheel: indexing / rotation fine",
+        "Aerial wheel: indexing / rotation fine",
+        "FX wheel static gobos and animation",
+        "Animation speed",
+        "Frost",
+        "Prism",
+        "Prism indexing / rotation",
+        "Iris",
+        "Zoom",
+        "Focus",
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Fixture control / settings"
+      ]
+    },
+    {
+      "name": "16-bit Extended",
+      "channels": 34,
+      "channelNames": [
+        "Strobe/shutter",
+        "Dimmer fade",
+        "Dimmer fade, fine",
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "CTO",
+        "Color Wheel",
+        "Breakup wheel: gobo select",
+        "Breakup wheel: indexing / rotation fine",
+        "Breakup wheel: indexing / rotation fine",
+        "Aerial wheel: gobo select",
+        "Aerial wheel: indexing / rotation fine",
+        "Aerial wheel: indexing / rotation fine",
+        "FX wheel static gobos and animation",
+        "Animation speed",
+        "Frost",
+        "Prism",
+        "Prism indexing / rotation",
+        "Iris",
+        "Zoom",
+        "Zoom fine",
+        "Focus",
+        "Focus fine",
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Fixture control / settings",
+        "Reserved for future use",
+        "Reserved for future use fine",
+        "Reserved for future use fine",
+        "Reserved for future use fine",
+        "Reserved for future use fine"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://www.martin.com/en/site_elements/martin-user-guide-safety-and-installation-manual"
+    ],
+    "productPage": [
+      "https://www.martin.com/en/products/mac-viper-profile"
+    ]
+  },
+  "source": "community"
+}
