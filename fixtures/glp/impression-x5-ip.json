@@ -34,7 +34,7 @@
       ]
     },
     {
-      "name": "Normal (default) Mode 2",
+      "name": "Normal (default)",
       "channels": 35,
       "channelNames": [
         "Pan coarse",
@@ -75,7 +75,7 @@
       ]
     },
     {
-      "name": "Segments Mode 3",
+      "name": "Segments",
       "channels": 41,
       "channelNames": [
         "Pan coarse",
@@ -217,7 +217,7 @@
       ]
     },
     {
-      "name": "Multipix compressed",
+      "name": "Multipix compressed RGB",
       "channels": 70,
       "channelNames": [
         "Pan coarse",
@@ -293,7 +293,7 @@
       ]
     },
     {
-      "name": "Multipix compressed",
+      "name": "Multipix compressed RGBL",
       "channels": 89,
       "channelNames": [
         "Pan coarse",
