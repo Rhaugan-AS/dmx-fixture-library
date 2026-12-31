@@ -1,0 +1,133 @@
+{
+  "name": "600 LED Wash Smart White plus",
+  "brand": "Robe",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Mode 1",
+      "channels": 25,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt speed, Pan/Tilt time",
+        "Special functions",
+        "Warm White - zone 1",
+        "Warm white fine - zone 1",
+        "Cool white - zone 1",
+        "Cool white fine - zone 1",
+        "Warm White - zone 2",
+        "Warm white fine - zone 2",
+        "Cool white - zone 2",
+        "Cool white fine - zone 2",
+        "Warm White - zone 3",
+        "Warm white fine - zone 3",
+        "Cool white - zone 3",
+        "Cool white fine - zone 3",
+        "Virtual colour wheel & zone effects",
+        "Zoom",
+        "Zoom fine",
+        "Shutter/Strobe",
+        "Random strobe effect from slow--> fast",
+        "Dimmer",
+        "Dimmer fine"
+      ]
+    },
+    {
+      "name": "Mode 2",
+      "channels": 17,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt speed, Pan/Tilt time",
+        "Special functions",
+        "Warm White - all zones",
+        "Warm White fine - all zones",
+        "Cool White - all zones",
+        "Cool white fine - all zones",
+        "Virtual colour wheel & zone effects",
+        "Zoom",
+        "Zoom fine",
+        "Shutter/Strobe",
+        "Random strobe effect from slow--> fast",
+        "Dimmer",
+        "Dimmer fine"
+      ]
+    },
+    {
+      "name": "Mode 3",
+      "channels": 13,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt speed, Pan/Tilt time",
+        "Special functions",
+        "Warm White - all zones",
+        "Cool White - all zones",
+        "Virtual colour wheel & zone effects",
+        "Zoom",
+        "Shutter/Strobe",
+        "Random strobe effect from slow--> fast",
+        "Dimmer"
+      ]
+    },
+    {
+      "name": "Mode 4",
+      "channels": 11,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt speed, Pan/Tilt time",
+        "Special functions",
+        "Virtual colour wheel & zone effects",
+        "Zoom",
+        "Shutter/Strobe",
+        "Random strobe effect from slow--> fast",
+        "Dimmer"
+      ]
+    },
+    {
+      "name": "Mode 5",
+      "channels": 24,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt speed, Pan/Tilt time",
+        "Special functions",
+        "Zoom",
+        "Zoom fine",
+        "Shutter/Strobe",
+        "Random strobe effect from slow--> fast",
+        "Dimmer",
+        "Virtual colour wheel & zone effects",
+        "Warm White - zone 1",
+        "Warm white fine - zone 1",
+        "Cool white - zone 1",
+        "Cool white fine - zone 1",
+        "Warm White - zone 2",
+        "Warm white fine - zone 2",
+        "Cool white - zone 2",
+        "Cool white fine - zone 2",
+        "Warm White - zone 3",
+        "Warm white fine - zone 3",
+        "Cool white - zone 3",
+        "Cool white fine - zone 3"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://www.robe.cz/res/downloads/dmx_charts/Robin_600_LED_Wash_Smart_White_plus_DMX_charts.pdf"
+    ]
+  },
+  "source": "community"
+}
