@@ -1,0 +1,32 @@
+{
+  "name": "Mosaico FX100FC",
+  "brand": "Prolights",
+  "category": "Other",
+  "modes": [
+    {
+      "name": "STANDARD",
+      "channels": 13,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer Fine",
+        "Strobe",
+        "Red",
+        "Green",
+        "Blue",
+        "Warm White",
+        "Color Macro",
+        "Motor 1 Rot",
+        "Motor 1 Rot Fine",
+        "Motor 2 Rot",
+        "Motor 2 Rot Fine",
+        "Control"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://www.showtech.com.au/webdata/MUSMOS210/downloads/manual/MUSMOS210%20Mosaico_FX100FC%20Manual.pdf"
+    ]
+  },
+  "source": "community"
+}

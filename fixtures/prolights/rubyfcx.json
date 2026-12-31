@@ -1,0 +1,120 @@
+{
+  "name": "RubyFCX",
+  "brand": "Prolights",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Standard",
+      "channels": 22,
+      "channelNames": [
+        "Pan Coarse",
+        "Pan Fine",
+        "Tilt Coarse",
+        "Tilt Fine",
+        "Movement Speed",
+        "Pan Continuos",
+        "Tilt Continuos",
+        "Shutter Function",
+        "Shutter",
+        "Dimmer",
+        "Virtual Color Function",
+        "Virtual Color 1",
+        "Virtual Color 2",
+        "Red-all",
+        "Green-all",
+        "Blue-all",
+        "Gobo Function",
+        "Gobo",
+        "Prism",
+        "Prism Rot",
+        "Focus",
+        "Control"
+      ]
+    },
+    {
+      "name": "Extended",
+      "channels": 23,
+      "channelNames": [
+        "Pan Coarse",
+        "Pan Fine",
+        "Tilt Coarse",
+        "Tilt Fine",
+        "Movement Speed",
+        "Movement Function",
+        "Pan Continuos",
+        "Tilt Continuos",
+        "Shutter Function",
+        "Shutter",
+        "Dimmer",
+        "Virtual Color Function",
+        "Virtual Color 1",
+        "Virtual Color 2",
+        "Red-all",
+        "Green-all",
+        "Blue-all",
+        "Gobo Function",
+        "Gobo",
+        "Prism",
+        "Prism Rot",
+        "Focus",
+        "Control"
+      ]
+    },
+    {
+      "name": "Basic",
+      "channels": 18,
+      "channelNames": [
+        "Pan Coarse",
+        "Tilt Coarse",
+        "Movement Speed",
+        "Pan Continuos",
+        "Tilt Continuos",
+        "Shutter Function",
+        "Dimmer",
+        "Virtual Color Function",
+        "Virtual Color 1",
+        "Virtual Color 2",
+        "Red-all",
+        "Green-all",
+        "Blue-all",
+        "Gobo",
+        "Prism",
+        "Prism Rot",
+        "Focus",
+        "Control"
+      ]
+    },
+    {
+      "name": "Basic 16bit",
+      "channels": 20,
+      "channelNames": [
+        "Pan Coarse",
+        "Pan Fine",
+        "Tilt Coarse",
+        "Tilt Fine",
+        "Movement Speed",
+        "Pan Continuos",
+        "Tilt Continuos",
+        "Shutter Function",
+        "Dimmer",
+        "Virtual Color Function",
+        "Virtual Color 1",
+        "Virtual Color 2",
+        "Red-all",
+        "Green-all",
+        "Blue-all",
+        "Gobo",
+        "Prism",
+        "Prism Rot",
+        "Focus",
+        "Control"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://www.showtech.com.au/webdata/MUSMOV201/downloads/manual/MUSMOV201%20RUBYFCX%20manual.pdf"
+    ]
+  },
+  "source": "community"
+}

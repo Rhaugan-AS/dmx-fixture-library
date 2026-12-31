@@ -1,0 +1,287 @@
+{
+  "name": "EclPanel TWC",
+  "brand": "Prolights",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "1 Ch",
+      "channels": 1,
+      "channelNames": [
+        "Dimmer"
+      ]
+    },
+    {
+      "name": "2 Ch",
+      "channels": 2,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer Fade"
+      ]
+    },
+    {
+      "name": "4 Ch",
+      "channels": 4,
+      "channelNames": [
+        "Dimmer",
+        "CCT",
+        "HUE 0",
+        "Dimmer Fade"
+      ]
+    },
+    {
+      "name": "5 Ch (1)",
+      "channels": 5,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer Fine",
+        "CCT",
+        "HUE 0",
+        "Dimmer Fade"
+      ]
+    },
+    {
+      "name": "5 Ch (2)",
+      "channels": 5,
+      "channelNames": [
+        "Dimmer",
+        "CCT",
+        "HUE 0",
+        "Strobe",
+        "Dimmer Fade"
+      ]
+    },
+    {
+      "name": "6 Ch",
+      "channels": 6,
+      "channelNames": [
+        "Dimmer",
+        "CCT",
+        "HUE 0",
+        "Strobe",
+        "Color Macro",
+        "Dimmer Fade"
+      ]
+    },
+    {
+      "name": "10 Ch",
+      "channels": 10,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "CCT",
+        "HUE 0",
+        "Strobe",
+        "Color Macro",
+        "Dimmer Fade"
+      ]
+    },
+    {
+      "name": "11 Ch",
+      "channels": 11,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer Fine",
+        "Red",
+        "Red Fine",
+        "Green",
+        "Green Fine",
+        "Blue",
+        "Blue Fine",
+        "White",
+        "White Fine",
+        "Strobe"
+      ]
+    },
+    {
+      "name": "15 Ch",
+      "channels": 15,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer Fine",
+        "Red",
+        "Red Fine",
+        "Green",
+        "Green Fine",
+        "Blue",
+        "Blue Fine",
+        "White",
+        "White Fine",
+        "CCT",
+        "HUE 0",
+        "Strobe",
+        "Color Macro",
+        "Dimmer Fade"
+      ]
+    },
+    {
+      "name": "17 Ch",
+      "channels": 17,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer Fine",
+        "Strobe",
+        "CCT",
+        "HUE",
+        "Crossfade",
+        "Red",
+        "Red Fine",
+        "Green",
+        "Green Fine",
+        "Blue",
+        "Blue Fine",
+        "White",
+        "White Fine",
+        "Color Macro",
+        "CTO On Colors",
+        "Dimmer Fade"
+      ]
+    },
+    {
+      "name": "1 pixel",
+      "channels": 7,
+      "channelNames": [
+        "Dimmer",
+        "Strobe",
+        "Dimmer Fade",
+        "Red",
+        "Green",
+        "Blue",
+        "White"
+      ]
+    },
+    {
+      "name": "2H pixels",
+      "channels": 11,
+      "channelNames": [
+        "Dimmer",
+        "Strobe",
+        "Dimmer Fade",
+        "Red1",
+        "Green1",
+        "Blue1",
+        "White1",
+        "Red2",
+        "Green2",
+        "Blue2",
+        "White2"
+      ]
+    },
+    {
+      "name": "2V pixels",
+      "channels": 11,
+      "channelNames": [
+        "Dimmer",
+        "Strobe",
+        "Dimmer Fade",
+        "Red1",
+        "Green1",
+        "Blue1",
+        "White1",
+        "Red2",
+        "Green2",
+        "Blue2",
+        "White2"
+      ]
+    },
+    {
+      "name": "4H pixels",
+      "channels": 19,
+      "channelNames": [
+        "Dimmer",
+        "Strobe",
+        "Dimmer Fade",
+        "Red1",
+        "Green1",
+        "Blue1",
+        "White1",
+        "Red2",
+        "Green2",
+        "Blue2",
+        "White2",
+        "Red3",
+        "Green3",
+        "Blue3",
+        "White3",
+        "Red4",
+        "Green4",
+        "Blue4",
+        "White4"
+      ]
+    },
+    {
+      "name": "4V pixels",
+      "channels": 19,
+      "channelNames": [
+        "Dimmer",
+        "Strobe",
+        "Dimmer Fade",
+        "Red1",
+        "Green1",
+        "Blue1",
+        "White1",
+        "Red2",
+        "Green2",
+        "Blue2",
+        "White2",
+        "Red3",
+        "Green3",
+        "Blue3",
+        "White3",
+        "Red4",
+        "Green4",
+        "Blue4",
+        "White4"
+      ]
+    },
+    {
+      "name": "8 pixels",
+      "channels": 35,
+      "channelNames": [
+        "Dimmer",
+        "Strobe",
+        "Dimmer Fade",
+        "Red1",
+        "Green1",
+        "Blue1",
+        "White1",
+        "Red2",
+        "Green2",
+        "Blue2",
+        "White2",
+        "Red3",
+        "Green3",
+        "Blue3",
+        "White3",
+        "Red4",
+        "Green4",
+        "Blue4",
+        "White4",
+        "Red5",
+        "Green5",
+        "Blue5",
+        "White5",
+        "Red6",
+        "Green6",
+        "Blue6",
+        "White6",
+        "Red7",
+        "Green7",
+        "Blue7",
+        "White7",
+        "Red8",
+        "Green8",
+        "Blue8",
+        "White8"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://prostage.no/media/multicase/documents/pdf%20music%20and%20lights/eclpaneltwc_manuale.pdf"
+    ]
+  },
+  "source": "community"
+}
