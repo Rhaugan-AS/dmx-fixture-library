@@ -1,0 +1,99 @@
+{
+  "name": "Footsie1 MC Slim",
+  "brand": "Robe",
+  "category": "Pixel Bar",
+  "modes": [
+    {
+      "name": "Simple mode",
+      "channels": 5,
+      "channelNames": [
+        "Red/Cyan - all zones",
+        "Green/Magenta - all zones",
+        "Blue/Yellow- all zones",
+        "Amber (White) -8 bit - all zones",
+        "Dimmer intensity - all zones"
+      ]
+    },
+    {
+      "name": "Standard 16-bit",
+      "channels": 28,
+      "channelNames": [
+        "Power/Special functions",
+        "LED frequency selection",
+        "LED frequency fine adjusting",
+        "Virtual colour wheel -all zones",
+        "Red/Cyan - all zones",
+        "Red/Cyan fine - all zones",
+        "Green/Magenta - all zones",
+        "Green/Magenta fine- all zones",
+        "Blue/Yellow- all zones",
+        "Blue/ Yellow fine - all zones",
+        "Amber (White) -8 bit - all zones",
+        "Amber (White) -16 bit - all zones",
+        "CTO -all zones",
+        "Green correction - all zones",
+        "Colour Mix control",
+        "Colour Mix control zones",
+        "Blue positional light intensity",
+        "Shutter/ strobe -all zones",
+        "Dimmer intensity - all zones",
+        "Dimmer intensity - fine - all zones",
+        "Red zone 1",
+        "Green zone 1",
+        "Blue zone 1",
+        "Amber (White) zone 1",
+        "Red zone 2",
+        "Green zone 2",
+        "Blue zone 2",
+        "Amber (White) zone 2"
+      ]
+    },
+    {
+      "name": "Mode 3",
+      "channels": 35,
+      "channelNames": [
+        "Power/Special functions",
+        "LED frequency selection",
+        "LED frequency fine adjusting",
+        "Virtual colour wheel -all zones",
+        "Red/Cyan - all zones",
+        "Red/Cyan fine - all zones",
+        "Green/Magenta - all zones",
+        "Green/Magenta fine- all zones",
+        "Blue/Yellow- all zones",
+        "Blue/ Yellow fine - all zones",
+        "Amber (White) -8 bit - all zones",
+        "Amber (White) -16 bit - all zones",
+        "CTO -all zones",
+        "Green correction - all zones",
+        "Colour Mix control",
+        "Colour Mix control zones",
+        "Blue positional light intensity",
+        "Shutter/ strobe -all zones",
+        "Dimmer intensity - all zones",
+        "Dimmer intensity - fine - all zones",
+        "Red zone 1",
+        "Green zone 1",
+        "Blue zone 1",
+        "Amber (White) zone 1",
+        "Red zone 2",
+        "Green zone 2",
+        "Blue zone 2",
+        "Amber (White) zone 2",
+        "PIP 1 - Virtual colour",
+        "PIP 2 - Virtual colour",
+        "PIP 3 - Virtual colour",
+        "PIP 4 - Virtual colour",
+        "PIP 5 - Virtual colour",
+        "PIP 6 - Virtual colour",
+        "PIP dimmer intensity - all PIPs"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://www.robe.cz/res/downloads/dmx_charts/Robin_Footsie1_MC_Robin_Footsie1_MC_Slim_DMX_charts.pdf"
+    ]
+  },
+  "source": "community"
+}

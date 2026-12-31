@@ -1,0 +1,97 @@
+{
+  "name": "MiniPointe",
+  "brand": "Robe",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Mode 1",
+      "channels": 22,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt speed , Pan/Tilt time",
+        "Power/Special functions",
+        "Colour wheel",
+        "Colour wheel - fine positioning",
+        "Static gobo wheel",
+        "Prism 14.6°",
+        "Prism 14.6° rotation and indexing",
+        "Prism 16°",
+        "Prism 16° rotation and indexing",
+        "DFE - Shape/Effect selection",
+        "DFE & Beam shaper Indexing and rotation",
+        "Beam shaper selection",
+        "Frost",
+        "Focus",
+        "Focus - fine",
+        "Shutter/ strobe",
+        "Dimmer intensity",
+        "Dimmer intensity - fine"
+      ]
+    },
+    {
+      "name": "Mode 2",
+      "channels": 17,
+      "channelNames": [
+        "Pan",
+        "Tilt",
+        "Pan/Tilt speed , Pan/Tilt time",
+        "Power/Special functions",
+        "Colour wheel",
+        "Static gobo wheel",
+        "Prism 14.6°",
+        "Prism 14.6° rotation and indexing",
+        "Prism 16°",
+        "Prism 16° rotation and indexing",
+        "DFE - Shape/Effect selection",
+        "DFE & Beam shaper Indexing and rotation",
+        "Beam shaper selection",
+        "Frost",
+        "Focus",
+        "Shutter/ strobe",
+        "Dimmer intensity"
+      ]
+    },
+    {
+      "name": "Mode 3",
+      "channels": 27,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt speed , Pan/Tilt time",
+        "Power/Special functions",
+        "Colour wheel",
+        "Colour wheel - fine positioning",
+        "Frost time",
+        "Color time",
+        "Static gobo time",
+        "Prism 14.6°and Prism 16° time",
+        "Focus time",
+        "Static gobo wheel",
+        "Prism 14.6°",
+        "Prism 14.6° rotation and indexing",
+        "Prism 16°",
+        "Prism 16° rotation and indexing",
+        "DFE - Shape/Effect selection",
+        "DFE & Beam shaper Indexing and rotation",
+        "Beam shaper selection",
+        "Frost",
+        "Focus",
+        "Focus - fine",
+        "Shutter/ strobe",
+        "Dimmer intensity",
+        "Dimmer intensity - fine"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://www.robe.cz/res/downloads/dmx_charts/Robin_MiniPointe_DMX_charts.pdf"
+    ]
+  },
+  "source": "community"
+}

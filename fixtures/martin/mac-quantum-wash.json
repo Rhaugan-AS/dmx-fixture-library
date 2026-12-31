@@ -1,0 +1,78 @@
+{
+  "name": "MAC Quantum Wash",
+  "brand": "Martin",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Basic",
+      "channels": 17,
+      "channelNames": [
+        "Strobe/shutter effect",
+        "Dimmer fade",
+        "Dimmer fade, fine",
+        "Red",
+        "Red, fine",
+        "Green",
+        "Green, fine",
+        "Blue",
+        "Blue, fine",
+        "CTC",
+        "Color wheel effect",
+        "Zoom",
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Fixture control / settings"
+      ]
+    },
+    {
+      "name": "Extended",
+      "channels": 33,
+      "channelNames": [
+        "Strobe/shutter",
+        "Dimmer",
+        "Dimmer fine",
+        "CTC",
+        "Color wheel effect",
+        "Zoom",
+        "Beam twister",
+        "Beam twister fine",
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Fixture control / settings",
+        "FX1 selection",
+        "FX1 adjustment",
+        "FX2 selection",
+        "FX2 adjustment",
+        "FX synchronization",
+        "Center red",
+        "Center green",
+        "Center blue",
+        "Middle red",
+        "Middle green",
+        "Middle blue",
+        "Outer red",
+        "Outer green",
+        "Outer blue",
+        "Aura strobe/shutter",
+        "Aura dimmer",
+        "Aura red",
+        "Aura green",
+        "Aura blue",
+        "Aura color wheel effect"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://www.martin.com/en/site_elements/martin-manuals-mac-quantum-wash-user-guide"
+    ],
+    "productPage": [
+      "https://www.martin.com/en/products/mac-quantum-wash"
+    ]
+  },
+  "source": "community"
+}

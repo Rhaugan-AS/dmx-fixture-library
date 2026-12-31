@@ -1,0 +1,101 @@
+{
+  "name": "ParFect 100 SW",
+  "brand": "Robe",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "Standard 16bit",
+      "channels": 9,
+      "channelNames": [
+        "Special functions",
+        "Warm White - all zones",
+        "Warm white fine - all zones",
+        "Cool white - all zones",
+        "Cool white fine - all zones",
+        "Virtual colour wheel & zone effects",
+        "Shutter/Strobe",
+        "Dimmer",
+        "Dimmer fine"
+      ]
+    },
+    {
+      "name": "Reduced 8bit",
+      "channels": 6,
+      "channelNames": [
+        "Special functions",
+        "Warm White - all zones",
+        "Cool white - all zones",
+        "Virtual colour wheel & zone effects",
+        "Shutter/Strobe",
+        "Dimmer"
+      ]
+    },
+    {
+      "name": "Basic",
+      "channels": 4,
+      "channelNames": [
+        "Special functions",
+        "Virtual colour wheel & zone effects",
+        "Shutter/Strobe",
+        "Dimmer"
+      ]
+    },
+    {
+      "name": "Extended 16bit",
+      "channels": 17,
+      "channelNames": [
+        "Special functions",
+        "Warm White - zone 1",
+        "Warm white fine - zone 1",
+        "Cool white - zone 1",
+        "Cool white fine - zone 1",
+        "Warm White - zone 2",
+        "Warm white fine - zone 2",
+        "Cool white - zone 2",
+        "Cool white fine - zone 2",
+        "Warm White - zone 3",
+        "Warm white fine - zone 3",
+        "Cool white - zone 3",
+        "Cool white fine - zone 3",
+        "Virtual colour wheel & zone effects",
+        "Shutter/Strobe",
+        "Dimmer",
+        "Dimmer fine"
+      ]
+    },
+    {
+      "name": "Robin 100 LedBeam SW compatible",
+      "channels": 22,
+      "channelNames": [
+        "No function",
+        "No function",
+        "No function",
+        "No function",
+        "No function",
+        "Special functions",
+        "Warm White - zone 1",
+        "Warm white fine - zone 1",
+        "Cool white - zone 1",
+        "Cool white fine - zone 1",
+        "Warm White - zone 2",
+        "Warm white fine - zone 2",
+        "Cool white - zone 2",
+        "Cool white fine - zone 2",
+        "Warm White - zone 3",
+        "Warm white fine - zone 3",
+        "Cool white - zone 3",
+        "Cool white fine - zone 3",
+        "Virtual colour wheel & zone effects",
+        "Shutter/Strobe",
+        "Dimmer",
+        "Dimmer fine"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://www.robe.cz/res/downloads/dmx_charts/Robin_ParFect_100_SW_DMX_charts.pdf"
+    ]
+  },
+  "source": "community"
+}

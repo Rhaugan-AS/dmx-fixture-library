@@ -1,0 +1,63 @@
+{
+  "name": "ERA 600 Performance",
+  "brand": "Martin",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Standard",
+      "channels": 41,
+      "channelNames": [
+        "Strobe/shutter effect",
+        "Dimmer fade",
+        "Dimmer fade, fine",
+        "Cyan",
+        "Cyan fine",
+        "Magenta",
+        "Magenta fine",
+        "Yellow",
+        "Yellow fine",
+        "CTO",
+        "CTO fine",
+        "Color wheel",
+        "Gobo wheel 1 (rotating gobos)",
+        "Gobo wheel 1 indexing / rotation",
+        "Gobo wheel 1 indexing / rotation fine",
+        "Gobo wheel 2 (static gobos)",
+        "Animation",
+        "Frost",
+        "Rotating Prism 1 deployment",
+        "Rotating Prism 1 movement",
+        "Rotating Prism 2 deployment",
+        "Rotating Prism 2 movement",
+        "Iris",
+        "Zoom",
+        "Zoom fine",
+        "Focus",
+        "Focus fine",
+        "Framing blade 1: position",
+        "Framing blade 1: angle",
+        "Framing blade 2: position",
+        "Framing blade 2: angle",
+        "Framing blade 3: position",
+        "Framing blade 3: angle",
+        "Framing blade 4: position",
+        "Framing blade 4: angle",
+        "Framing module angle",
+        "Pan",
+        "Pan, fine",
+        "Tilt",
+        "Tilt, fine",
+        "Fixture control / settings"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://www.martin.com/en/site_elements/martin-era-600-profile-user-guide"
+    ],
+    "productPage": [
+      "https://www.martin.com/en/products/era-600-performance"
+    ]
+  },
+  "source": "community"
+}

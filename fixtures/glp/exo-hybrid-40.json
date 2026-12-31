@@ -1,0 +1,49 @@
+{
+  "name": "EXO Hybrid 40",
+  "brand": "GLP",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Normal",
+      "channels": 27,
+      "channelNames": [
+        "Pan coarse",
+        "Pan fine",
+        "Tilt coarse",
+        "Tilt fine",
+        "Intensity coarse",
+        "Intensity fine",
+        "Shutter",
+        "Special / Control",
+        "Zoom",
+        "Focus coarse",
+        "Focus fine",
+        "Color wheel",
+        "CTO wheel",
+        "CMY mix: Cyan",
+        "CMY mix: Magenta",
+        "CMY mix: Yellow",
+        "Gobo wheel 1 select",
+        "Gobo wheel 1 index/rotation/swing coarse",
+        "Gobo wheel 1 index/rotation/swing fine",
+        "Gobo wheel 2 select",
+        "Effect wheel select",
+        "Effect wheel speed",
+        "Frost",
+        "Prism 01 select",
+        "Prism 01 index/rotation/swing",
+        "Prism 02 select",
+        "Prism 02 index/rotation/swing"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://glp.de/files/products/fusion-exo-hybrid-40-product-data/Fusion_Exo_Hybrid_DMX_Index_Rev_20241022-02.pdf"
+    ],
+    "productPage": [
+      "https://glp.de/en/products/single-source-moving-lights/exo-hybrid-40"
+    ]
+  },
+  "source": "community"
+}

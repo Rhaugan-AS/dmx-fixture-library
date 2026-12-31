@@ -1,0 +1,57 @@
+{
+  "name": "impression S500 Profile",
+  "brand": "GLP",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Normal",
+      "channels": 35,
+      "channelNames": [
+        "Pan coarse",
+        "Pan fine",
+        "Tilt coarse",
+        "Tilt Fine",
+        "Color Wheel",
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "CTC",
+        "Gobo Wheel 1 / Gobo Select",
+        "Gobo wheel 1 / Position coarse",
+        "Gobo wheel 1 / Position fine",
+        "Gobo wheel 2 (fixed gobos) / Gobo Select",
+        "Shutter",
+        "Intensity coarse",
+        "Intensity fine",
+        "Focus coarse",
+        "Focus fine",
+        "Zoom",
+        "Frost",
+        "Prism",
+        "Effect Wheel Position",
+        "Effect Wheel Rotation",
+        "Framing Module Position (Index)",
+        "Framing blade 1 position / left",
+        "Framing blade 1 index / right",
+        "Framing blade 2 position / left",
+        "Framing blade 2 index / right",
+        "Framing blade 3 position / left",
+        "Framing blade 3 index / right",
+        "Framing blade 4 position / left",
+        "Framing blade 4 index / right",
+        "Control / Special",
+        "FX1 selection",
+        "FX1 adjustment"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://glp.de/files/products/impression-s500-profile-product-data/GLP_impression_S500_Profile_DMX_Channel_Index_EN_Rev20250116-02.pdf"
+    ],
+    "productPage": [
+      "https://glp.de/en/products/single-source-moving-lights/impression-s500-profile"
+    ]
+  },
+  "source": "community"
+}

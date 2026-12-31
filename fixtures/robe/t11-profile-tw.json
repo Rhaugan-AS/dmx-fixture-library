@@ -1,0 +1,94 @@
+{
+  "name": "T11 Profile TW",
+  "brand": "Robe",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "16-bit Tunable White",
+      "channels": 12,
+      "channelNames": [
+        "Power/Special functions",
+        "LED frequency selection",
+        "LED frequency fine adjusting",
+        "Colour functions",
+        "CTC",
+        "Warm white",
+        "Warm white fine",
+        "Cool white",
+        "Cool white fine",
+        "Shutter/ strobe",
+        "Dimmer intensity",
+        "Dimmer intensity - fine"
+      ]
+    },
+    {
+      "name": "White light",
+      "channels": 7,
+      "channelNames": [
+        "Power/Special functions",
+        "LED frequency selection",
+        "LED frequency fine adjusting",
+        "Colour functions",
+        "Shutter/ strobe",
+        "Dimmer intensity",
+        "Dimmer intensity - fine"
+      ]
+    },
+    {
+      "name": "Only Dimmer",
+      "channels": 1,
+      "channelNames": [
+        "Dimmer intensity"
+      ]
+    },
+    {
+      "name": "16-bit TW* + gobos+iris (for optional drop-in module)",
+      "channels": 18,
+      "channelNames": [
+        "Power/Special functions",
+        "LED frequency selection",
+        "LED frequency fine adjusting",
+        "Colour functions",
+        "CTC",
+        "Warm white",
+        "Warm white fine",
+        "Cool white",
+        "Cool white fine",
+        "Static gobo wheel (optional module)",
+        "Rotating gobo wheel (optional module)",
+        "Rot. gobo indexing and rotation",
+        "Rot. gobo indexing/rotation - fine",
+        "Iris (optional module)",
+        "Iris - fine (optional module)",
+        "Shutter/ strobe",
+        "Dimmer intensity",
+        "Dimmer intensity - fine"
+      ]
+    },
+    {
+      "name": "White light+gobos+iris (for optional drop-in module)",
+      "channels": 13,
+      "channelNames": [
+        "Power/Special functions",
+        "LED frequency selection",
+        "LED frequency fine adjusting",
+        "Colour functions",
+        "Static gobo wheel (optional module)",
+        "Rotating gobo wheel (optional module)",
+        "Rot. gobo indexing and rotation",
+        "Rot. gobo indexing/rotation - fine",
+        "Iris (optional module)",
+        "Iris - fine (optional module)",
+        "Shutter/ strobe",
+        "Dimmer intensity",
+        "Dimmer intensity - fine"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://www.robe.cz/res/downloads/dmx_charts/Robin_T11_Profile_PC_Fresnel_DMX_charts_TW.pdf"
+    ]
+  },
+  "source": "community"
+}

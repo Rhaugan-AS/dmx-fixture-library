@@ -1,0 +1,33 @@
+{
+  "name": "EXO Beam 10",
+  "brand": "GLP",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Standard",
+      "channels": 11,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Color wheel",
+        "Gobo wheel",
+        "Gobo rotation",
+        "Shutter",
+        "Dimmer",
+        "Dimmer fine",
+        "Focus"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://glp.de/files/products/fusion-exo-beam-10-product-data/EXO_Beam_10_DMX_Channel_Index_EN_Rev_B.pdf"
+    ],
+    "productPage": [
+      "https://glp.de/en/products/single-source-moving-lights/exo-beam-10"
+    ]
+  },
+  "source": "community"
+}

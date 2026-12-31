@@ -1,0 +1,44 @@
+{
+  "name": "Spote",
+  "brand": "Robe",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Standard",
+      "channels": 25,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt speed , Pan/Tilt time",
+        "Power/Special functions",
+        "LED frequency selection",
+        "LED frequency fine adjusting",
+        "Max. light intensity indication",
+        "Colour wheel",
+        "Colour wheel - fine positioning",
+        "Effect speed",
+        "Colour wheel time",
+        "Focus/Frost/Prism time",
+        "Rotating gobo wheel",
+        "Rot. Gobo indexing/rotation",
+        "Rot. Gobo indexing/rotation - fine",
+        "Prism",
+        "Prism rotation",
+        "Frost",
+        "Focus",
+        "Focus - fine",
+        "Shutter/ strobe",
+        "Dimmer intensity",
+        "Dimmer intensity - fine"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://www.robe.cz/res/downloads/dmx_charts/Robin_Spote_DMX_charts.pdf"
+    ]
+  },
+  "source": "community"
+}

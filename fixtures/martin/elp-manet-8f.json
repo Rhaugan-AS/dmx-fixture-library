@@ -1,0 +1,105 @@
+{
+  "name": "ELP Manet 8F",
+  "brand": "Martin",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "Compact",
+      "channels": 11,
+      "channelNames": [
+        "Strobe/shutter",
+        "Dimmer",
+        "Dimmer fine",
+        "Red",
+        "Red fine",
+        "Green",
+        "Green fine",
+        "Blue",
+        "Blue fine",
+        "CTC",
+        "Tint (Green-Magenta shift)"
+      ]
+    },
+    {
+      "name": "Basic",
+      "channels": 17,
+      "channelNames": [
+        "Strobe/shutter",
+        "Dimmer",
+        "Dimmer fine",
+        "Red",
+        "Red fine",
+        "Green",
+        "Green fine",
+        "Blue",
+        "Blue fine",
+        "CTC",
+        "Tint (Green-Magenta shift)",
+        "Color presets",
+        "No function",
+        "No function",
+        "No function",
+        "Fixture control / settings",
+        "LED PWM frequency"
+      ]
+    },
+    {
+      "name": "Direct",
+      "channels": 17,
+      "channelNames": [
+        "Strobe/shutter",
+        "Dimmer",
+        "Dimmer fine",
+        "Red",
+        "Red fine",
+        "Green",
+        "Green fine",
+        "Blue",
+        "Blue fine",
+        "Amber",
+        "Amber fine",
+        "Lime",
+        "Lime fine",
+        "Cyan",
+        "Cyan fine",
+        "Fixture control / settings",
+        "LED PWM frequency"
+      ]
+    },
+    {
+      "name": "Keylight",
+      "channels": 2,
+      "channelNames": [
+        "Dimmer",
+        "CTC"
+      ]
+    },
+    {
+      "name": "Basic HS",
+      "channels": 12,
+      "channelNames": [
+        "Strobe/shutter",
+        "Dimmer",
+        "Dimmer fine",
+        "Hue",
+        "Hue fine",
+        "Saturation",
+        "Saturation fine",
+        "CTC",
+        "Tint (Green-Magenta shift)",
+        "Color presets",
+        "Fixture control / settings",
+        "LED PWM frequency"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://www.martin.com/en/site_elements/elp-manet-8f-user-safety-and-installation-manual-52a10c25-0bd0-4667-bcce-d74465297cba"
+    ],
+    "productPage": [
+      "https://www.martin.com/en/products/elp-manet-8f"
+    ]
+  },
+  "source": "community"
+}

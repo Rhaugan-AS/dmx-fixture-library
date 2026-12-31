@@ -1,0 +1,103 @@
+{
+  "name": "X-PAR 8Z",
+  "brand": "GLP",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "Basic",
+      "channels": 8,
+      "channelNames": [
+        "Master Dimmer",
+        "Shutter",
+        "Zoom",
+        "Control / Settings",
+        "Red",
+        "Green",
+        "Blue",
+        "Lime"
+      ]
+    },
+    {
+      "name": "Standard",
+      "channels": 11,
+      "channelNames": [
+        "Master Dimmer",
+        "Shutter",
+        "Zoom",
+        "Control / Settings",
+        "Red",
+        "Green",
+        "Blue",
+        "Lime",
+        "Color Wheel",
+        "CTC",
+        "M/G Shift"
+      ]
+    },
+    {
+      "name": "Advanced",
+      "channels": 16,
+      "channelNames": [
+        "Master Dimmer",
+        "Dimmer Fine",
+        "Shutter",
+        "Zoom",
+        "Control / Settings",
+        "Red",
+        "Red Fine",
+        "Green",
+        "Green fine",
+        "Blue",
+        "Blue fine",
+        "Lime",
+        "Lime fine",
+        "Color Wheel",
+        "CTC",
+        "M/G Shift"
+      ]
+    },
+    {
+      "name": "RGB(L)",
+      "channels": 6,
+      "channelNames": [
+        "Zoom",
+        "Control / Settings",
+        "Red",
+        "Green",
+        "Blue",
+        "Lime"
+      ]
+    },
+    {
+      "name": "White",
+      "channels": 6,
+      "channelNames": [
+        "Master Dimmer",
+        "Shutter",
+        "Zoom",
+        "Control / Settings",
+        "CTC",
+        "M/G Shift"
+      ]
+    },
+    {
+      "name": "Easy",
+      "channels": 4,
+      "channelNames": [
+        "Master Dimmer",
+        "Zoom",
+        "Control / Settings",
+        "Color Wheel"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://glp.de/files/products/fusion-x-par-8z-product-data/FUSION_X-PAR_8Z_DMX_Channel_Index_EN_Rev20240621-02.pdf"
+    ],
+    "productPage": [
+      "https://glp.de/en/products/static-lights/x-par-8z"
+    ]
+  },
+  "source": "community"
+}

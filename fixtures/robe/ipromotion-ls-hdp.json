@@ -1,0 +1,85 @@
+{
+  "name": "iPromotion LS HDP",
+  "brand": "Robe",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Mode 1",
+      "channels": 26,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt speed , Pan/Tilt time",
+        "Special functions",
+        "Digital zoom",
+        "Focus",
+        "Vertical keystoning",
+        "Horizontal keystoning",
+        "Keystoning orientation",
+        "Cyan (Red)",
+        "Magenta (Green)",
+        "Yellow (Blue)",
+        "Virtual colour wheel",
+        "Colour Effect wheel",
+        "Digital gobo wheel selection",
+        "Digital gobo wheel",
+        "Video speed control",
+        "Digital gobo indexing and rotation",
+        "Digital gobo gobo indexing and rotation",
+        "Effect wheel",
+        "Effect Speed/Time",
+        "Grey box correction",
+        "Shutter/ strobe",
+        "Dimmer"
+      ]
+    },
+    {
+      "name": "Mode 2",
+      "channels": 34,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt speed , Pan/Tilt time",
+        "Special functions",
+        "Digital zoom",
+        "Focus",
+        "Vertical keystoning",
+        "Horizontal keystoning",
+        "Keystoning orientation",
+        "KeyStone Top Left X",
+        "KeyStone Top Left Y",
+        "KeyStone Top Right X",
+        "KeyStone Top Right Y",
+        "KeyStoneBottom Right X",
+        "KeyStone Bottom Right Y",
+        "KeyStone Bottom Left X",
+        "KeyStone Bottom Left Y",
+        "Cyan (Red)",
+        "Magenta (Green)",
+        "Yellow (Blue)",
+        "Virtual colour wheel",
+        "Colour Effect wheel",
+        "Digital gobo wheel selection",
+        "Digital gobo wheel",
+        "Video speed control",
+        "Digital gobo indexing and rotation",
+        "Digital gobo gobo indexing and rotation",
+        "Effect wheel",
+        "Effect Speed/Time",
+        "Grey box correction",
+        "Shutter/ strobe",
+        "Dimmer"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://www.robe.cz/res/downloads/dmx_charts/Robin_iPromotion_LS_HDP_iPromotion_PT_HDP_DMX_charts.pdf"
+    ]
+  },
+  "source": "community"
+}

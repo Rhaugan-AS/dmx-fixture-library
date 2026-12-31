@@ -1,0 +1,51 @@
+{
+  "name": "ELP PAR IP",
+  "brand": "Martin",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "Basic",
+      "channels": 14,
+      "channelNames": [
+        "Strobe and shutter effects",
+        "Dimming",
+        "Dimming fine",
+        "Red",
+        "Red fine",
+        "Green",
+        "Green fine",
+        "Blue",
+        "Blue fine",
+        "CTC",
+        "Color wheel effect (color presets)",
+        "Zoom",
+        "Zoom fine",
+        "Control / Settings"
+      ]
+    },
+    {
+      "name": "Compact",
+      "channels": 9,
+      "channelNames": [
+        "Strobe and shutter effects",
+        "Dimming",
+        "Dimming fine",
+        "Red",
+        "Green",
+        "Blue",
+        "CTC",
+        "Zoom",
+        "Zoom fine"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://www.martin.com/en/site_elements/martin-elp-par-ip-user-guide"
+    ],
+    "productPage": [
+      "https://www.martin.com/en/products/elp-par-ip"
+    ]
+  },
+  "source": "community"
+}

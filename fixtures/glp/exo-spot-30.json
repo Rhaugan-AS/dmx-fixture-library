@@ -1,0 +1,45 @@
+{
+  "name": "EXO Spot 30",
+  "brand": "GLP",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Standard",
+      "channels": 23,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Color wheel 1 Cyan",
+        "Color wheel 2 Magenta",
+        "Color wheel 3 Yellow",
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "Gobo 1",
+        "Gobo 2",
+        "Gobo 2 index/rotate",
+        "Shutter",
+        "Dimmer coarse",
+        "Dimmer fine",
+        "Frost",
+        "Prism",
+        "Prism rotation",
+        "Focus coarse",
+        "Focus fine",
+        "Zoom",
+        "Control"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://glp.de/files/products/fusion-exo-spot-30-product-data/FUSION_EXO_Spot_30_DMX_Channel_Index_EN_Rev_20231107-01.pdf"
+    ],
+    "productPage": [
+      "https://glp.de/en/products/single-source-moving-lights/exo-spot-30"
+    ]
+  },
+  "source": "community"
+}

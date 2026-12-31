@@ -1,0 +1,73 @@
+{
+  "name": "iForte LTX FS",
+  "brand": "Robe",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Standard 16-bit",
+      "channels": 54,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt speed , Pan/Tilt time",
+        "Power/Special functions",
+        "LED frequency selection",
+        "LED frequency fine adjusting",
+        "Max. light intensity indication",
+        "Colour wheel 1",
+        "Colour wheel 1 - fine positioning",
+        "Colour wheel 2",
+        "Colour wheel 2 - fine positioning",
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "CTO",
+        "Green correction",
+        "Virtual colour wheel",
+        "Effects Speed",
+        "CMY+CTO+Colour wheels time",
+        "Framing",
+        "Effect wheel 1 positioning",
+        "Effect wheel 1 rotation",
+        "Effect wheel 2 positioning",
+        "Effect wheel 2 rotation",
+        "Effect wheels animations",
+        "Rotating gobo wheel",
+        "Rotating gobo wheel - fine positioning",
+        "Rot. Gobo indexing and rotation",
+        "Rot. Gobo indexing/rotation - fine",
+        "Prism 1 (6-facet linear)",
+        "Prism 1 indexing/rotation",
+        "Prism 2 (6-facet circular)",
+        "Prism 2 rotation",
+        "Frost",
+        "Iris",
+        "Iris - fine",
+        "Zoom",
+        "Zoom - fine",
+        "Focus",
+        "Focus - fine",
+        "Framing shutters module rotation",
+        "Framing shutter 1- movement",
+        "Framing shutter 1- swivelling",
+        "Framing shutter 2- movement",
+        "Framing shutter 2- swivelling",
+        "Framing shutter 3 movement",
+        "Framing shutter 3- swivelling",
+        "Framing shutter 4 movement",
+        "Framing shutter 4- swivelling",
+        "Shutter/ strobe",
+        "Dimmer intensity",
+        "Dimmer intensity - fine"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://www.robe.cz/res/downloads/dmx_charts/Robin_iForte_LTX_iForte_LTX_FS_DMX_charts.pdf"
+    ]
+  },
+  "source": "community"
+}

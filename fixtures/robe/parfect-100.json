@@ -1,0 +1,179 @@
+{
+  "name": "ParFect 100",
+  "brand": "Robe",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "Standard 16-bit",
+      "channels": 14,
+      "channelNames": [
+        "Special functions",
+        "Red/Cyan - all zones",
+        "Red/Cyan fine - all zones",
+        "Green/Magenta - all zones",
+        "Green/Magenta fine - all zones",
+        "Blue/Yellow - all zones",
+        "Blue/Yellow fine - all zones",
+        "White - all zones",
+        "White fine - all zones",
+        "CTC",
+        "Virtual Colour Wheel",
+        "Shutter/Strobe",
+        "Dimmer",
+        "Dimmer fine"
+      ]
+    },
+    {
+      "name": "Reduced 8-bit",
+      "channels": 9,
+      "channelNames": [
+        "Special functions",
+        "Red/Cyan - all zones",
+        "Green/Magenta - all zones",
+        "Blue/Yellow - all zones",
+        "White - all zones",
+        "CTC",
+        "Virtual Colour Wheel",
+        "Shutter/Strobe",
+        "Dimmer"
+      ]
+    },
+    {
+      "name": "Basic",
+      "channels": 4,
+      "channelNames": [
+        "Special functions",
+        "Virtual Colour Wheel",
+        "Shutter/Strobe",
+        "Dimmer"
+      ]
+    },
+    {
+      "name": "Extended 16-bit",
+      "channels": 30,
+      "channelNames": [
+        "Special functions",
+        "Red/Cyan - zone 1",
+        "Red/Cyan fine - zone 1",
+        "Green/Magenta - zone 1",
+        "Green/Magenta fine - zone 1",
+        "Blue/Yellow zone 1",
+        "Blue/Yellow fine zone 1",
+        "White - zone 1",
+        "White fine - zone 1",
+        "Red/Cyan - zone 2",
+        "Red/Cyan fine - zone 2",
+        "Green/Magenta - zone 2",
+        "Green/Magenta fine - zone 2",
+        "Blue/Yellow - zone 2",
+        "Blue/Yellow fine - zone 2",
+        "White - zone 2",
+        "White fine - zone 2",
+        "Red/Cyan - zone 3",
+        "Red/ Cyan fine - zone 3",
+        "Green/Magenta - zone 3",
+        "Green/Magenta fine - zone 3",
+        "Blue/Yellow zone 3",
+        "Blue/Yellow fine zone 3",
+        "White zone 3",
+        "White fine zone 3",
+        "CTC",
+        "Virtual Colour Wheel",
+        "Shutter/Strobe",
+        "Dimmer",
+        "Dimmer fine"
+      ]
+    },
+    {
+      "name": "LedBeam 100 compatible",
+      "channels": 35,
+      "channelNames": [
+        "No function",
+        "No function",
+        "No function",
+        "No function",
+        "No function",
+        "Special functions",
+        "Red/Cyan - zone 1",
+        "Red/Cyan fine - zone 1",
+        "Green/Magenta - zone 1",
+        "Green/Magenta fine - zone 1",
+        "Blue/Yellow zone 1",
+        "Blue/Yellow fine zone 1",
+        "White - zone 1",
+        "White fine - zone 1",
+        "Red/Cyan - zone 2",
+        "Red/Cyan fine - zone 2",
+        "Green/Magenta - zone 2",
+        "Green/Magenta fine - zone 2",
+        "Blue/Yellow - zone 2",
+        "Blue/Yellow fine - zone 2",
+        "White - zone 2",
+        "White fine - zone 2",
+        "Red/Cyan - zone 3",
+        "Red/ Cyan fine - zone 3",
+        "Green/Magenta - zone 3",
+        "Green/Magenta fine - zone 3",
+        "Blue/Yellow zone 3",
+        "Blue/Yellow fine zone 3",
+        "White zone 3",
+        "White fine zone 3",
+        "CTC",
+        "Virtual Colour Wheel",
+        "Shutter/Strobe",
+        "Dimmer",
+        "Dimmer fine"
+      ]
+    },
+    {
+      "name": "RGBW",
+      "channels": 4,
+      "channelNames": [
+        "Red/Cyan - all zones",
+        "Green/Magenta - all zones",
+        "Blue/Yellow - all zones",
+        "White - all zones"
+      ]
+    },
+    {
+      "name": "RGBWSD",
+      "channels": 6,
+      "channelNames": [
+        "Red/Cyan - all zones",
+        "Green/Magenta - all zones",
+        "Blue/Yellow - all zones",
+        "White - all zones",
+        "Shutter/Strobe",
+        "Dimmer"
+      ]
+    },
+    {
+      "name": "Reduced 8-bit (zones)",
+      "channels": 16,
+      "channelNames": [
+        "Special functions",
+        "Red/Cyan - zone 1",
+        "Green/Magenta - zone 1",
+        "Blue/Yellow zone 1",
+        "White - zone 1",
+        "Red/Cyan - zone 2",
+        "Green/Magenta - zone 2",
+        "Blue/Yellow - zone 2",
+        "White - zone 2",
+        "Red/Cyan - zone 3",
+        "Green/Magenta - zone 3",
+        "Blue/Yellow zone 3",
+        "White zone 3",
+        "Shutter/Strobe",
+        "Dimmer",
+        "Dimmer fine"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://www.robe.cz/res/downloads/dmx_charts/Robin_ParFect_100_DMX_charts.pdf"
+    ]
+  },
+  "source": "community"
+}

@@ -1,0 +1,28 @@
+{
+  "name": "ParFect H1",
+  "brand": "Robe",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "Basic 8 bit",
+      "channels": 1,
+      "channelNames": [
+        "Dimmer"
+      ]
+    },
+    {
+      "name": "Extended 16bit",
+      "channels": 2,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer fine"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://www.robe.cz/res/downloads/dmx_charts/Robin_ParFect_H1_DMX_chart.pdf"
+    ]
+  },
+  "source": "community"
+}

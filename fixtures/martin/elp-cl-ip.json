@@ -1,0 +1,62 @@
+{
+  "name": "ELP CL IP",
+  "brand": "Martin",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "1CH",
+      "channels": 1,
+      "channelNames": [
+        "Dimmer"
+      ]
+    },
+    {
+      "name": "10CH",
+      "channels": 10,
+      "channelNames": [
+        "Shutter",
+        "Dimmer",
+        "Dimmer fade time",
+        "CTC",
+        "Red",
+        "Green",
+        "Blue",
+        "Lime",
+        "Amber",
+        "Color Scene"
+      ]
+    },
+    {
+      "name": "17CH",
+      "channels": 17,
+      "channelNames": [
+        "Shutter",
+        "Dimmer",
+        "Dimmer fine",
+        "Dimmer fade time",
+        "CTC",
+        "CTC fine",
+        "Red",
+        "Red fine",
+        "Green",
+        "Green fine",
+        "Blue",
+        "Blue fine",
+        "Lime",
+        "Lime fine",
+        "Amber",
+        "Amber fine",
+        "Color Scene"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://www.martin.com/en/site_elements/elp-cl-ip-user-manual-74820acd-f8b6-42e2-985b-f9eae56d7c7b"
+    ],
+    "productPage": [
+      "https://www.martin.com/en/products/elp-cl-ip"
+    ]
+  },
+  "source": "community"
+}

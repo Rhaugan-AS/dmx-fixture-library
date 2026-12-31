@@ -1,0 +1,56 @@
+{
+  "name": "iBolt",
+  "brand": "Robe",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Standard",
+      "channels": 37,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan control",
+        "Pan/Tilt speed , Pan/Tilt time",
+        "Power/Special functions",
+        "Safety control",
+        "Colour wheel",
+        "Colour wheel - fine positioning",
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "Virtual colour wheel",
+        "CMY and Colour wheel time",
+        "Zoom/Focus/Prism time",
+        "Static gobo wheel",
+        "Rotating gobo wheel",
+        "Rotating gobo wheel - fine positioning",
+        "Rot. Gobo indexing/rotation",
+        "Rot. Gobo indexing/rotation - fine",
+        "Prism wheel 1",
+        "Prism wheel 1 indexing/rotation",
+        "Prism wheel 2",
+        "Prism wheel 2 indexing/rotation",
+        "Pattern sellection",
+        "Pattern rotation and indexing",
+        "SpektraBeam (Beam effects)",
+        "SpektraBeam rotation and indexing",
+        "Frost",
+        "Zoom",
+        "Zoom - fine",
+        "Focus",
+        "Focus - fine",
+        "Shutter/ strobe",
+        "Dimmer intensity",
+        "Dimmer intensity - fine"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://www.robe.cz/res/downloads/dmx_charts/Robin_iBolt_DMX_charts.pdf"
+    ]
+  },
+  "source": "community"
+}

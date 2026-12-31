@@ -1,0 +1,62 @@
+{
+  "name": "ParFect 100 DL",
+  "brand": "Robe",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "Extended 16bit",
+      "channels": 11,
+      "channelNames": [
+        "Special functions",
+        "White - LED zone 1",
+        "White fine - LED zone 1",
+        "White - LED zone 2",
+        "White fine - LED zone 2",
+        "White - LED zone 3",
+        "White fine - LED zone 3",
+        "LED zone effects",
+        "Shutter/Strobe",
+        "Dimmer - All LED zones",
+        "Dimmer fine - All LED zones"
+      ]
+    },
+    {
+      "name": "Basic",
+      "channels": 4,
+      "channelNames": [
+        "Special functions",
+        "LED zone effects",
+        "Shutter/Strobe",
+        "Dimmer - All LED zones"
+      ]
+    },
+    {
+      "name": "Robin 100 LedBeam DL compatible",
+      "channels": 16,
+      "channelNames": [
+        "No function",
+        "No function",
+        "No function",
+        "No function",
+        "No function",
+        "Special functions",
+        "White - LED zone 1",
+        "White fine - LED zone 1",
+        "White - LED zone 2",
+        "White fine - LED zone 2",
+        "White - LED zone 3",
+        "White fine - LED zone 3",
+        "LED zone effects",
+        "Shutter/Strobe",
+        "Dimmer - All LED zones",
+        "Dimmer fine - All LED zones"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://www.robe.cz/res/downloads/dmx_charts/Robin_ParFect_100_DL_DMX_charts.pdf"
+    ]
+  },
+  "source": "community"
+}

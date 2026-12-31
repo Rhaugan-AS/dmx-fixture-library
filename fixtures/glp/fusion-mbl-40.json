@@ -1,0 +1,35 @@
+{
+  "name": "Fusion MBL 40",
+  "brand": "GLP",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Standard",
+      "channels": 2,
+      "channelNames": [
+        "CCT",
+        "Master Dimmer"
+      ]
+    },
+    {
+      "name": "Advanced",
+      "channels": 5,
+      "channelNames": [
+        "CCT",
+        "Master Dimmer",
+        "Warm White",
+        "Cool White",
+        "Control Channel"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://glp.de/files/products/fusion-mbl-40-product-data/FUSION_MBL_40_User_Manual_EN_Rev_A_FINAL.pdf"
+    ],
+    "productPage": [
+      "https://glp.de/en/products/discontinued/fusion-mbl-40-en"
+    ]
+  },
+  "source": "community"
+}

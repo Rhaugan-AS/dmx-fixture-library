@@ -1,0 +1,71 @@
+{
+  "name": "Footsie 2 WW",
+  "brand": "Robe",
+  "category": "Pixel Bar",
+  "modes": [
+    {
+      "name": "Simple mode",
+      "channels": 1,
+      "channelNames": [
+        "Dimmer intensity - all zones"
+      ]
+    },
+    {
+      "name": "Standard 16-bit",
+      "channels": 13,
+      "channelNames": [
+        "Power/Special functions",
+        "LED frequency selection",
+        "LED frequency fine adjusting",
+        "Warm white - all zones",
+        "Warm white fine - all zones",
+        "Blue positional light",
+        "Shutter/ strobe -all zones",
+        "Dimmer intensity - all zones",
+        "Dimmer intensity - fine - all zones",
+        "Warm white zone 1",
+        "Warm white zone 2",
+        "Warm white zone 3",
+        "Warm white zone 4"
+      ]
+    },
+    {
+      "name": "Mode 3",
+      "channels": 26,
+      "channelNames": [
+        "Power/Special functions",
+        "LED frequency selection",
+        "LED frequency fine adjusting",
+        "Warm white - all zones",
+        "Warm white fine - all zones",
+        "Blue positional light",
+        "Shutter/ strobe -all zones",
+        "Dimmer intensity - all zones",
+        "Dimmer intensity - fine - all zones",
+        "Warm white zone 1",
+        "Warm white zone 2",
+        "Warm white zone 3",
+        "Warm white zone 4",
+        "PIP 1 - Virtual colour",
+        "PIP 2 - Virtual colour",
+        "PIP 3 - Virtual colour",
+        "PIP 4 - Virtual colour",
+        "PIP 5 - Virtual colour",
+        "PIP 6 - Virtual colour",
+        "PIP 7 - Virtual colour",
+        "PIP 8 - Virtual colour",
+        "PIP 9 - Virtual colour",
+        "PIP 10 - Virtual colour",
+        "PIP 11 - Virtual colour",
+        "PIP 12 - Virtual colour",
+        "PIP dimmer intensity - all PIPs"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://www.robe.cz/res/downloads/dmx_charts/Robin_Footsie_2_WW_DMX_charts.pdf"
+    ]
+  },
+  "source": "community"
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Painte Fresnel",
+  "brand": "Robe",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Standard 16 bit",
+      "channels": 33,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt speed , Pan/Tilt time",
+        "Power/Special functions",
+        "LED frequency selection",
+        "LED frequency fine adjusting",
+        "Max. light intensity indication",
+        "Colour wheel",
+        "Colour wheel - fine positioning",
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "Virtual CTO",
+        "Green correction",
+        "Virtual colour wheel",
+        "CMY and Colour wheel time",
+        "Barndoors/Zoom/Frost time",
+        "Scrim positioning",
+        "Scrim indexing",
+        "Frost",
+        "Zoom",
+        "Zoom - fine",
+        "Edge colour correction",
+        "Barndoors rotation",
+        "Barndoor 1 - movement",
+        "Barndoor 2 - movement",
+        "Barndoor 3 - movement",
+        "Barndoor 4 - movement",
+        "Shutter/ strobe",
+        "Dimmer intensity",
+        "Dimmer intensity - fine"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://www.robe.cz/res/downloads/dmx_charts/Robin_Painte_Fresnel_DMX_charts.pdf"
+    ]
+  },
+  "source": "community"
+}

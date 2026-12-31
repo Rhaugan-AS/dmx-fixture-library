@@ -1,0 +1,85 @@
+{
+  "name": "BMFL FollowSpot",
+  "brand": "Robe",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Standard 16 bit",
+      "channels": 33,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt speed , Pan/Tilt time",
+        "Power/Special functions",
+        "Colour wheel 1",
+        "Colour wheel 1 - fine positioning",
+        "Colour wheel 2",
+        "Colour wheel 2 - fine positioning",
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "CTO filter",
+        "CMY +CTO + CW1+CW2 macros",
+        "Effect Speed",
+        "CMY+CTO+Colour wheel time",
+        "Zoom+Focus+Frost+Iris time",
+        "Light frost",
+        "Medium frost",
+        "Heavy frost",
+        "Iris",
+        "Iris - fine",
+        "Zoom",
+        "Zoom - fine",
+        "Focus",
+        "Focus - fine",
+        "Reserved",
+        "Reserved",
+        "Reserved",
+        "Shutter/ strobe",
+        "Dimmer intensity",
+        "Dimmer intensity - fine"
+      ]
+    },
+    {
+      "name": "Reduced 8 bit",
+      "channels": 27,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt speed , Pan/Tilt time",
+        "Power/Special functions",
+        "Colour wheel 1",
+        "Colour wheel 2",
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "CTO filter",
+        "CMY +CTO + CW1+CW2 macros",
+        "Effect Speed",
+        "CMY+CTO+Colour wheel time",
+        "Zoom+Focus+Frost+Iris time",
+        "Light frost",
+        "Medium frost",
+        "Heavy frost",
+        "Iris",
+        "Zoom",
+        "Focus",
+        "Reserved",
+        "Reserved",
+        "Reserved",
+        "Shutter/ strobe",
+        "Dimmer intensity"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://www.robe.cz/res/downloads/dmx_charts/Robin_BMFL_FollowSpot_DMX_charts.pdf"
+    ]
+  },
+  "source": "community"
+}

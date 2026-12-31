@@ -1,0 +1,114 @@
+{
+  "name": "600 PureWhite WW DL",
+  "brand": "Robe",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Mode 1",
+      "channels": 18,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt speed, Pan/Tilt time",
+        "Special functions",
+        "White - LED zone 1",
+        "White fine - LED zone 1",
+        "White - LED zone 2",
+        "White fine - LED zone 2",
+        "White - LED zone 3",
+        "White fine - LED zone 3",
+        "LED zone effects",
+        "Zoom",
+        "Zoom fine",
+        "Shutter/Strobe",
+        "Dimmer - All LED zones",
+        "Dimmer fine - All LED zones"
+      ]
+    },
+    {
+      "name": "Mode 2",
+      "channels": 12,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt speed, Pan/Tilt time",
+        "Special functions",
+        "LED zone effects",
+        "Zoom",
+        "Zoom fine",
+        "Shutter/Strobe",
+        "Dimmer - All LED zones",
+        "Dimmer fine - All LED zones"
+      ]
+    },
+    {
+      "name": "Mode 3",
+      "channels": 13,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt speed, Pan/Tilt time",
+        "Special functions",
+        "White - LED zone 1",
+        "White - LED zone 2",
+        "White - LED zone 3",
+        "LED zone effects",
+        "Zoom",
+        "Shutter/Strobe",
+        "Dimmer - All LED zones"
+      ]
+    },
+    {
+      "name": "Mode 4",
+      "channels": 10,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt speed, Pan/Tilt time",
+        "Special functions",
+        "LED zone effects",
+        "Zoom",
+        "Shutter/Strobe",
+        "Dimmer - All LED zones"
+      ]
+    },
+    {
+      "name": "Mode 5",
+      "channels": 18,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt speed, Pan/Tilt time",
+        "Special functions",
+        "Zoom",
+        "Zoom fine",
+        "Shutter/Strobe",
+        "Dimmer - All LED zones",
+        "Dimmer fine - All LED zones",
+        "LED zone effects",
+        "White - LED zone 1",
+        "White fine - LED zone 1",
+        "White - LED zone 2",
+        "White fine - LED zone 2",
+        "White - LED zone 3",
+        "White fine - LED zone 3"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://www.robe.cz/res/downloads/dmx_charts/Robin_600_PureWhite_WW_DL_DMX_chart.pdf"
+    ]
+  },
+  "source": "community"
+}
