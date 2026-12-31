@@ -5,54 +5,46 @@
   "modes": [
     {
       "name": "UNO",
-      "channels": 3,
+      "channels": 1,
       "channelNames": [
-        "Dimmer",
-        "Accessory",
-        "Accessory fine"
+        "Dimmer"
       ]
     },
     {
       "name": "DUO",
-      "channels": 4,
+      "channels": 2,
       "channelNames": [
         "Dimmer",
-        "Dimmer Fine",
-        "Accessory",
-        "Accessory fine"
+        "Dimmer Fine"
       ]
     },
     {
-      "name": "IRGB",
-      "channels": 8,
+      "name": "BASIC",
+      "channels": 6,
       "channelNames": [
         "Dimmer",
         "Dimmer Fine",
         "Warm White",
         "Cold White",
         "Strobe",
-        "Control",
-        "Accessory",
-        "Accessory fine"
+        "Control"
       ]
     },
     {
       "name": "STANDARD",
-      "channels": 8,
+      "channels": 6,
       "channelNames": [
         "Dimmer",
         "Dimmer Fine",
         "CCT",
         "CCT",
         "Strobe",
-        "Control",
-        "Accessory",
-        "Accessory fine"
+        "Control"
       ]
     },
     {
       "name": "EXTENDED",
-      "channels": 11,
+      "channels": 9,
       "channelNames": [
         "Dimmer",
         "Dimmer Fine",
@@ -62,14 +54,12 @@
         "Strobe",
         "Preset",
         "Fan Control",
-        "Reserved",
-        "Accessory",
-        "Accessory fine"
+        "Reserved"
       ]
     },
     {
       "name": "ADVANCED",
-      "channels": 16,
+      "channels": 14,
       "channelNames": [
         "Dimmer",
         "Dimmer Fine",
@@ -84,9 +74,7 @@
         "Strobe",
         "Preset",
         "Fan Control",
-        "Reserved",
-        "Accessory",
-        "Accessory fine"
+        "Reserved"
       ]
     }
   ],
