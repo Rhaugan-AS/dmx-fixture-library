@@ -1,0 +1,57 @@
+{
+  "name": "Ovation E-260WW IP",
+  "brand": "Chauvet Professional",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "7 Ch",
+      "channels": 7,
+      "channelNames": [
+        "Dimmer",
+        "Fine Dimmer",
+        "Strobe",
+        "Auto Program",
+        "Auto Speed",
+        "Control (hold for 3 seconds)",
+        "Gobo Rotator"
+      ]
+    },
+    {
+      "name": "4 Ch",
+      "channels": 4,
+      "channelNames": [
+        "Dimmer",
+        "Fine Dimmer",
+        "Strobe",
+        "Gobo Rotator"
+      ]
+    },
+    {
+      "name": "3 Ch",
+      "channels": 3,
+      "channelNames": [
+        "Dimmer",
+        "Fine Dimmer",
+        "Gobo Rotator"
+      ]
+    },
+    {
+      "name": "2 Ch",
+      "channels": 2,
+      "channelNames": [
+        "Dimmer",
+        "Gobo Rotator"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://chauvetprofessional.com/wp-content/uploads/2016/08/Ovation_E-260WW_IP_UM_Rev12.pdf",
+      "https://chauvetprofessional.com/wp-content/uploads/2015/01/Ovation_E-260WW_IP_DMX_Chart_Rev5.pdf"
+    ],
+    "productPage": [
+      "https://chauvetprofessional.com/product/ovation-e-260ww-ip/"
+    ]
+  },
+  "source": "community"
+}

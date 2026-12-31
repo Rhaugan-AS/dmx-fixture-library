@@ -1,0 +1,84 @@
+{
+  "name": "STRIKE Array 2",
+  "brand": "Chauvet Professional",
+  "category": "Blinder",
+  "modes": [
+    {
+      "name": "9 Ch",
+      "channels": 9,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer Fine",
+        "White 1",
+        "Amber 1",
+        "White 2",
+        "Amber 2",
+        "Strobe",
+        "Auto Programs",
+        "Dimmer Speed Mode"
+      ]
+    },
+    {
+      "name": "8 Ch",
+      "channels": 8,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer Fine",
+        "Red Shift",
+        "Strobe",
+        "White 1",
+        "White 2",
+        "Auto Programs",
+        "Dimmer Speed Mode"
+      ]
+    },
+    {
+      "name": "5 Ch",
+      "channels": 5,
+      "channelNames": [
+        "Dimmer",
+        "Red Shift",
+        "Strobe",
+        "Auto Program",
+        "Dimmer Speed"
+      ]
+    },
+    {
+      "name": "4 Ch",
+      "channels": 4,
+      "channelNames": [
+        "White 1",
+        "White 2",
+        "Red Shift",
+        "Dimmer Speed"
+      ]
+    },
+    {
+      "name": "3 Ch",
+      "channels": 3,
+      "channelNames": [
+        "Dimmer",
+        "Red Shift",
+        "Dimmer Speed"
+      ]
+    },
+    {
+      "name": "2 Ch",
+      "channels": 2,
+      "channelNames": [
+        "White 1",
+        "White 2"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://chauvetprofessional.com/wp-content/uploads/2021/02/Strike_Array_2_UM_Rev7.pdf",
+      "https://chauvetprofessional.com/wp-content/uploads/2021/02/STRIKE_Array_2_DMX_Chart_Rev5.pdf"
+    ],
+    "productPage": [
+      "https://chauvetprofessional.com/product/strike-array-2/"
+    ]
+  },
+  "source": "community"
+}

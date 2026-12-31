@@ -1,0 +1,138 @@
+{
+  "name": "Ovation E-2 FC",
+  "brand": "Chauvet Professional",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "17 Ch",
+      "channels": 17,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer fine",
+        "Red",
+        "Red fine",
+        "Green",
+        "Green fine",
+        "Blue",
+        "Blue fine",
+        "Amber",
+        "Amber fine",
+        "Lime",
+        "Lime fine",
+        "Strobe",
+        "Virtual color wheel",
+        "Color temperature",
+        "Hue",
+        "Control"
+      ]
+    },
+    {
+      "name": "13 Ch2",
+      "channels": 13,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer fine",
+        "Red",
+        "Red fine",
+        "Green",
+        "Green fine",
+        "Blue",
+        "Blue fine",
+        "Amber",
+        "Amber fine",
+        "Lime",
+        "Lime fine",
+        "Strobe"
+      ]
+    },
+    {
+      "name": "13 Ch1",
+      "channels": 13,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "Lime",
+        "Strobe",
+        "Virtual color wheel",
+        "Color temperature",
+        "Hue",
+        "Auto programs",
+        "Auto speed",
+        "Control"
+      ]
+    },
+    {
+      "name": "11 Ch",
+      "channels": 11,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer fine",
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "Lime",
+        "Strobe",
+        "Virtual color wheel",
+        "Color temperature",
+        "Hue"
+      ]
+    },
+    {
+      "name": "7 Ch",
+      "channels": 7,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "Lime",
+        "Strobe"
+      ]
+    },
+    {
+      "name": "5 Ch",
+      "channels": 5,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "Lime"
+      ]
+    },
+    {
+      "name": "4 Ch",
+      "channels": 4,
+      "channelNames": [
+        "Dimmer",
+        "Virtual color wheel",
+        "Color temperature",
+        "Hue"
+      ]
+    },
+    {
+      "name": "HSV",
+      "channels": 3,
+      "channelNames": [
+        "Dimmer",
+        "Saturation",
+        "Value"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://chauvetprofessional.com/wp-content/uploads/2023/03/Ovation_E-2_FC_UM_Rev7.pdf",
+      "https://chauvetprofessional.com/wp-content/uploads/2023/01/Ovation-E-2FC_DMX_Chart_Rev3.pdf"
+    ],
+    "productPage": [
+      "https://chauvetprofessional.com/product/ovation-e-2-fc/"
+    ]
+  },
+  "source": "community"
+}

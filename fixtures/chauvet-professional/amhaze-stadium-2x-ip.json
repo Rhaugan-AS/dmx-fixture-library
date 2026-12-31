@@ -1,0 +1,24 @@
+{
+  "name": "Amhaze Stadium 2X IP",
+  "brand": "Chauvet Professional",
+  "category": "Hazer",
+  "modes": [
+    {
+      "name": "2CH",
+      "channels": 2,
+      "channelNames": [
+        "Fan Speed",
+        "Haze Volume"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://chauvetprofessional.com/wp-content/uploads/2025/06/Amhaze_Stadium_2X_IP_UM_Rev5.pdf"
+    ],
+    "productPage": [
+      "https://chauvetprofessional.com/product/amhaze-stadium-2x-ip/"
+    ]
+  },
+  "source": "community"
+}

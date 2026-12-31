@@ -1,0 +1,64 @@
+{
+  "name": "Rogue Outcast 2 Beam",
+  "brand": "Chauvet Professional",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "19CH",
+      "channels": 19,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/tilt speed",
+        "Dimmer",
+        "Dimmer fine",
+        "Strobe",
+        "Color wheel",
+        "Static gobo wheel",
+        "Prism 1",
+        "Rotating prism 1",
+        "Prism 2",
+        "Rotating prism 2",
+        "Frost",
+        "Focus",
+        "Movement macros",
+        "Movement macro speed",
+        "Control"
+      ]
+    },
+    {
+      "name": "16Ch",
+      "channels": 16,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/tilt speed",
+        "Dimmer",
+        "Strobe",
+        "Color wheel",
+        "Static gobo wheel",
+        "Prism 1",
+        "Rotating prism 1",
+        "Prism 2",
+        "Rotating prism 2",
+        "Frost",
+        "Focus",
+        "Control"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://chauvetprofessional.com/wp-content/uploads/2023/01/Rogue-Outcast-2-Beam_UM_Rev5.pdf",
+      "https://chauvetprofessional.com/wp-content/uploads/2023/01/Rogue-Outcast-2-Beam_DMX-Chart_Rev2.pdf"
+    ],
+    "productPage": [
+      "https://chauvetprofessional.com/product/rogue-outcast-2-beam/"
+    ]
+  },
+  "source": "community"
+}

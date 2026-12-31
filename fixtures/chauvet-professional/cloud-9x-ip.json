@@ -1,0 +1,24 @@
+{
+  "name": "Cloud 9X IP",
+  "brand": "Chauvet Professional",
+  "category": "Smoke",
+  "modes": [
+    {
+      "name": "2CH",
+      "channels": 2,
+      "channelNames": [
+        "Fan Speed",
+        "Fog Output"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://chauvetprofessional.com/wp-content/uploads/2025/02/Cloud_9X_IP_UM_Rev11-1.pdf"
+    ],
+    "productPage": [
+      "https://chauvetprofessional.com/product/cloud-9x-ip/"
+    ]
+  },
+  "source": "community"
+}

@@ -1,0 +1,60 @@
+{
+  "name": "WELL FIT X",
+  "brand": "Chauvet Professional",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "12 Ch",
+      "channels": 12,
+      "channelNames": [
+        "Dimmer",
+        "Fine dimmer",
+        "Strobe",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Color macro",
+        "Color temperature",
+        "Automatic program",
+        "Automatic program speed",
+        "Control"
+      ]
+    },
+    {
+      "name": "8 Ch",
+      "channels": 8,
+      "channelNames": [
+        "Dimmer",
+        "Fine dimmer",
+        "Strobe",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Control"
+      ]
+    },
+    {
+      "name": "5 Ch",
+      "channels": 5,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Control"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://chauvetprofessional.com/wp-content/uploads/2024/12/WELL_Fit_X_X6_UM_Rev5.pdf",
+      "https://chauvetprofessional.com/wp-content/uploads/2024/12/WELL_Fit_X_X6_DMX_Chart_Rev1.pdf"
+    ],
+    "productPage": [
+      "https://chauvetprofessional.com/product/well-fit-x/"
+    ]
+  },
+  "source": "community"
+}

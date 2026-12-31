@@ -1,0 +1,85 @@
+{
+  "name": "Maverick MK2 Spot",
+  "brand": "Chauvet Professional",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "32CH",
+      "channels": 32,
+      "channelNames": [
+        "Pan",
+        "Fine Pan",
+        "Tilt",
+        "Fine Tilt",
+        "Pan/Tilt Speed",
+        "Dimmer",
+        "Fine Dimmer",
+        "Shutter",
+        "Virtual Shutter",
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "CTO",
+        "Color Wheel",
+        "Gobo Wheel 1 [Gobo Designs]",
+        "Gobo Rotating 1",
+        "Gobo Wheel 1 Index Fine",
+        "Gobo Wheel 2 [Gobo Designs]",
+        "Gobo Rotating 2",
+        "Gobo Wheel 2 Index Fine",
+        "Focus",
+        "Fine Focus",
+        "Auto Focus",
+        "Zoom",
+        "Fine Zoom",
+        "Prism",
+        "Prism Rotate",
+        "Iris",
+        "Frost",
+        "CMY Macro",
+        "CMY Macro Speed",
+        "Control"
+      ]
+    },
+    {
+      "name": "24CH",
+      "channels": 24,
+      "channelNames": [
+        "Pan",
+        "Fine Pan",
+        "Tilt",
+        "Fine Tilt",
+        "Pan/Tilt Speed",
+        "Dimmer",
+        "Shutter",
+        "Virtual Shutter",
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "CTO",
+        "Color Wheel",
+        "Gobo Wheel 1 [Gobo Designs]",
+        "Gobo Rotating 1",
+        "Gobo Wheel 2 [Gobo Designs]",
+        "Gobo Rotating 2",
+        "Focus",
+        "Zoom",
+        "Prism",
+        "Prism Rotate",
+        "Iris",
+        "Frost",
+        "Control"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://chauvetprofessional.com/wp-content/uploads/2018/10/Maverick_MK2_Spot_UM_ML5_Rev11.pdf",
+      "https://chauvetprofessional.com/wp-content/uploads/2016/05/Maverick-MKII-Spot-DMX-Chart-Rev3.pdf"
+    ],
+    "productPage": [
+      "https://chauvetprofessional.com/product/maverick-mk2-spot/"
+    ]
+  },
+  "source": "community"
+}

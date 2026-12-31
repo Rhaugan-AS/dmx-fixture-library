@@ -1,0 +1,72 @@
+{
+  "name": "WELL FIT",
+  "brand": "Chauvet Professional",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "10Ch",
+      "channels": 10,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "Strobe",
+        "Color Macro + White Balance",
+        "Auto Programs",
+        "Auto Speed",
+        "Dimmer Speed"
+      ]
+    },
+    {
+      "name": "6 Ch",
+      "channels": 6,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "Strobe"
+      ]
+    },
+    {
+      "name": "4 Ch",
+      "channels": 4,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Amber"
+      ]
+    },
+    {
+      "name": "HSV",
+      "channels": 3,
+      "channelNames": [
+        "Hue",
+        "Saturation",
+        "Value"
+      ]
+    },
+    {
+      "name": "HSI",
+      "channels": 2,
+      "channelNames": [
+        "Hue",
+        "Saturation"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://chauvetprofessional.com/wp-content/uploads/2018/01/WELL_Fit_UM_Rev7.pdf",
+      "https://chauvetprofessional.com/wp-content/uploads/2014/10/Well-Fit_DMX_EN_Rev1_WO.pdf"
+    ],
+    "productPage": [
+      "https://chauvetprofessional.com/product/well-fit/"
+    ]
+  },
+  "source": "community"
+}

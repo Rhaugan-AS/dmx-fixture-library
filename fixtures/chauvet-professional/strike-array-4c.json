@@ -1,0 +1,243 @@
+{
+  "name": "STRIKE Array 4C",
+  "brand": "Chauvet Professional",
+  "category": "Blinder",
+  "modes": [
+    {
+      "name": "49 Ch",
+      "channels": 49,
+      "channelNames": [
+        "Dimmer 1",
+        "Fine dimmer 1",
+        "Red 1",
+        "Fine red 1",
+        "Green 1",
+        "Fine green 1",
+        "Blue 1",
+        "Fine blue 1",
+        "Amber 1",
+        "Fine amber 1",
+        "White 1",
+        "Fine white 1",
+        "Dimmer 2",
+        "Fine dimmer 2",
+        "Red 2",
+        "Fine red 2",
+        "Green 2",
+        "Fine green 2",
+        "Blue 2",
+        "Fine blue 2",
+        "Amber 2",
+        "Fine amber 2",
+        "White 2",
+        "Fine white 2",
+        "Dimmer 3",
+        "Fine dimmer 3",
+        "Red 3",
+        "Fine red 3",
+        "Green 3",
+        "Fine green 3",
+        "Blue 3",
+        "Fine blue 3",
+        "Amber 3",
+        "Fine amber 3",
+        "White 3",
+        "Fine white 3",
+        "Dimmer 4",
+        "Fine dimmer 4",
+        "Red 4",
+        "Fine red 4",
+        "Green 4",
+        "Fine green 4",
+        "Blue 4",
+        "Fine blue 4",
+        "Amber 4",
+        "Fine amber 4",
+        "White 4",
+        "Fine white 4",
+        "Control"
+      ]
+    },
+    {
+      "name": "22 Ch",
+      "channels": 22,
+      "channelNames": [
+        "Dimmer",
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "Amber 1",
+        "White 1",
+        "Red 2",
+        "Green 2",
+        "Blue 2",
+        "Amber 2",
+        "White 2",
+        "Red 3",
+        "Green 3",
+        "Blue 3",
+        "Amber 3",
+        "White 3",
+        "Red 4",
+        "Green 4",
+        "Blue 4",
+        "Amber 4",
+        "White 4",
+        "Control"
+      ]
+    },
+    {
+      "name": "16 Ch",
+      "channels": 16,
+      "channelNames": [
+        "Dimmer",
+        "Fine dimmer",
+        "Red",
+        "Fine red",
+        "Green",
+        "Fine green",
+        "Blue",
+        "Fine blue",
+        "Amber",
+        "Fine amber",
+        "White",
+        "Fine white",
+        "Strobe",
+        "Virtual Color Wheel",
+        "Color temperature",
+        "Control"
+      ]
+    },
+    {
+      "name": "13 Ch",
+      "channels": 13,
+      "channelNames": [
+        "Dimmer",
+        "Fine dimmer",
+        "Red",
+        "Fine red",
+        "Green",
+        "Fine green",
+        "Blue",
+        "Fine blue",
+        "Amber",
+        "Fine amber",
+        "White",
+        "Fine white",
+        "Strobe"
+      ]
+    },
+    {
+      "name": "12 Ch",
+      "channels": 12,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "White",
+        "Strobe",
+        "Virtual Color Wheel",
+        "Color temperature",
+        "Automatic program",
+        "Program speed",
+        "Control"
+      ]
+    },
+    {
+      "name": "10 Ch1",
+      "channels": 10,
+      "channelNames": [
+        "Dimmer",
+        "Fine dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "White",
+        "Strobe",
+        "Virtual Color Wheel",
+        "Color temperature"
+      ]
+    },
+    {
+      "name": "10 Ch2",
+      "channels": 10,
+      "channelNames": [
+        "Dimmer",
+        "Fine dimmer",
+        "Red shift",
+        "Strobe",
+        "White 1",
+        "White 2",
+        "White 3",
+        "White 4",
+        "Automatic program",
+        "Dimmer speed mode"
+      ]
+    },
+    {
+      "name": "7 Ch",
+      "channels": 7,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "White",
+        "Strobe"
+      ]
+    },
+    {
+      "name": "5 Ch",
+      "channels": 5,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "White"
+      ]
+    },
+    {
+      "name": "4 Ch",
+      "channels": 4,
+      "channelNames": [
+        "White 1",
+        "White 2",
+        "White 3",
+        "White 4"
+      ]
+    },
+    {
+      "name": "3 Ch",
+      "channels": 3,
+      "channelNames": [
+        "Dimmer",
+        "Virtual Color Wheel",
+        "Color temperature"
+      ]
+    },
+    {
+      "name": "HSV",
+      "channels": 3,
+      "channelNames": [
+        "Hue",
+        "Saturation",
+        "Value"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://chauvetprofessional.com/wp-content/uploads/2023/11/STRIKE_Array_4C_UM_Rev5.pdf",
+      "https://chauvetprofessional.com/wp-content/uploads/2023/11/STRIKE_Array_4C_DMX_Chart_Rev3.pdf"
+    ],
+    "productPage": [
+      "https://chauvetprofessional.com/product/strike-array-4c/"
+    ]
+  },
+  "source": "community"
+}

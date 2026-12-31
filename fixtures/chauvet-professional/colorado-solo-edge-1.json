@@ -1,0 +1,427 @@
+{
+  "name": "COLORado Solo Edge 1",
+  "brand": "Chauvet Professional",
+  "category": "Pixel Bar",
+  "modes": [
+    {
+      "name": "RGB 8ch",
+      "channels": 8,
+      "channelNames": [
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "Red 2",
+        "Green 2",
+        "Blue 2",
+        "Indicator dimmer",
+        "Indicator color"
+      ]
+    },
+    {
+      "name": "RGBW 10ch",
+      "channels": 10,
+      "channelNames": [
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "Warm white 1",
+        "Red 2",
+        "Green 2",
+        "Blue 2",
+        "Warm white 2",
+        "Indicator dimmer",
+        "Indicator color"
+      ]
+    },
+    {
+      "name": "RGBWL 12ch",
+      "channels": 12,
+      "channelNames": [
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "Warm white 1",
+        "Lime 1",
+        "Red 2",
+        "Green 2",
+        "Blue 2",
+        "Warm white 2",
+        "Lime 2",
+        "Indicator dimmer",
+        "Indicator color"
+      ]
+    },
+    {
+      "name": "RGBWL 16-bit 22ch",
+      "channels": 22,
+      "channelNames": [
+        "Red 1",
+        "Fine red 1",
+        "Green 1",
+        "Fine green 1",
+        "Blue 1",
+        "Fine blue 1",
+        "Warm white 1",
+        "Fine Warm white 1",
+        "Lime 1",
+        "Fine lime 1",
+        "Red 2",
+        "Fine red 2",
+        "Green 2",
+        "Fine green 2",
+        "Blue 2",
+        "Fine blue 2",
+        "Warm white 2",
+        "Fine warm white 2",
+        "Lime 2",
+        "Fine lime 2",
+        "Indicator dimmer",
+        "Indicator color"
+      ]
+    },
+    {
+      "name": "RGB Ext. 19ch",
+      "channels": 19,
+      "channelNames": [
+        "Dimmer 1",
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "Color temperature 1",
+        "Tint 1",
+        "RGBWwL mix 1",
+        "Dimmer 2",
+        "Red 2",
+        "Green 2",
+        "Blue 2",
+        "Color temperature 2",
+        "Tint 2",
+        "RGBWwL mix 2",
+        "Strobe",
+        "Virtual Color Wheel",
+        "Control",
+        "Indicator dimmer",
+        "Indicator color"
+      ]
+    },
+    {
+      "name": "RGBW Ext. 21ch",
+      "channels": 21,
+      "channelNames": [
+        "Dimmer 1",
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "Warm white 1",
+        "Color temperature 1",
+        "Tint 1",
+        "RGBWwL mix 1",
+        "Dimmer 2",
+        "Red 2",
+        "Green 2",
+        "Blue 2",
+        "Warm white 2",
+        "Color temperature 2",
+        "Tint 2",
+        "RGBWwL mix 2",
+        "Strobe",
+        "Virtual Color Wheel",
+        "Control",
+        "Indicator dimmer",
+        "Indicator color"
+      ]
+    },
+    {
+      "name": "RGBWL Ext. 23ch",
+      "channels": 23,
+      "channelNames": [
+        "Dimmer 1",
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "Warm white 1",
+        "Lime 1",
+        "Color temperature 1",
+        "Tint 1",
+        "RGBWwL mix 1",
+        "Dimmer 2",
+        "Red 2",
+        "Green 2",
+        "Blue 2",
+        "Warm white 2",
+        "Lime 2",
+        "Color temperature 2",
+        "Tint 2",
+        "RGBWwL mix 2",
+        "Strobe",
+        "Virtual Color Wheel",
+        "Control",
+        "Indicator dimmer",
+        "Indicator color"
+      ]
+    },
+    {
+      "name": "RGBWL Full 37ch",
+      "channels": 37,
+      "channelNames": [
+        "Dimmer 1",
+        "Fine dimmer 1",
+        "Red 1",
+        "Fine red 1",
+        "Green 1",
+        "Fine green 1",
+        "Blue 1",
+        "Fine blue 1",
+        "Warm white 1",
+        "Fine Warm white 1",
+        "Lime 1",
+        "Fine lime 1",
+        "Color temperature 1",
+        "Fine color temp. 1",
+        "Tint 1",
+        "RGBWwL mix 1",
+        "Dimmer 2",
+        "Fine dimmer 2",
+        "Red 2",
+        "Fine red 2",
+        "Green 2",
+        "Fine green 2",
+        "Blue 2",
+        "Fine blue 2",
+        "Warm white 2",
+        "Fine warm white 2",
+        "Lime 2",
+        "Fine lime 2",
+        "Color temperature 2",
+        "Fine color temp. 2",
+        "Tint 2",
+        "RGBWwL mix 2",
+        "Strobe",
+        "Virtual Color Wheel",
+        "Control",
+        "Indicator dimmer",
+        "Indicator color"
+      ]
+    },
+    {
+      "name": "XY 6ch",
+      "channels": 6,
+      "channelNames": [
+        "Dimmer",
+        "X coordinate",
+        "Y coordinate",
+        "Control",
+        "Indicator dimmer",
+        "Indicator color"
+      ]
+    },
+    {
+      "name": "XY Ext. 11ch",
+      "channels": 11,
+      "channelNames": [
+        "Dimmer",
+        "Fine dimmer",
+        "X coordinate",
+        "Fine X coordinate",
+        "Y coordinate",
+        "Fine Y coordinate",
+        "Strobe",
+        "Virtual Color Wheel",
+        "Control",
+        "Indicator dimmer",
+        "Indicator color"
+      ]
+    },
+    {
+      "name": "RGB 5ch",
+      "channels": 5,
+      "channelNames": [
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "Indicator dimmer",
+        "Indicator color"
+      ]
+    },
+    {
+      "name": "RGBW 6ch",
+      "channels": 6,
+      "channelNames": [
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "Warm white 1",
+        "Indicator dimmer",
+        "Indicator color"
+      ]
+    },
+    {
+      "name": "RGBWL 7ch",
+      "channels": 7,
+      "channelNames": [
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "Warm white 1",
+        "Lime 1",
+        "Indicator dimmer",
+        "Indicator color"
+      ]
+    },
+    {
+      "name": "RGBWL 16-bit 12ch",
+      "channels": 12,
+      "channelNames": [
+        "Red 1",
+        "Fine red 1",
+        "Green 1",
+        "Fine green 1",
+        "Blue 1",
+        "Fine blue 1",
+        "Warm white 1",
+        "Fine warm white",
+        "Lime 1",
+        "Fine lime",
+        "Indicator dimmer",
+        "Indicator color"
+      ]
+    },
+    {
+      "name": "RGB Ext. 12ch",
+      "channels": 12,
+      "channelNames": [
+        "Dimmer",
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "Color temperature",
+        "Tint",
+        "RGBWwL mix",
+        "Strobe",
+        "Virtual Color Wheel",
+        "Control",
+        "Indicator dimmer",
+        "Indicator color"
+      ]
+    },
+    {
+      "name": "RGBW Ext. 13ch",
+      "channels": 13,
+      "channelNames": [
+        "Dimmer",
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "Warm white 1",
+        "Color temperature",
+        "Tint",
+        "RGBWwL mix",
+        "Strobe",
+        "Virtual Color Wheel",
+        "Control",
+        "Indicator dimmer",
+        "Indicator color"
+      ]
+    },
+    {
+      "name": "RGBWL Ext. 14ch",
+      "channels": 14,
+      "channelNames": [
+        "Dimmer",
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "Warm white 1",
+        "Lime 1",
+        "Color temperature",
+        "Tint",
+        "RGBWwL mix",
+        "Strobe",
+        "Virtual Color Wheel",
+        "Control",
+        "Indicator dimmer",
+        "Indicator color"
+      ]
+    },
+    {
+      "name": "RGBWL Full 21ch",
+      "channels": 21,
+      "channelNames": [
+        "Dimmer",
+        "Fine dimmer",
+        "Red 1",
+        "Fine red 1",
+        "Green 1",
+        "Fine green 1",
+        "Blue 1",
+        "Fine blue 1",
+        "Warm white 1",
+        "Fine warm white",
+        "Lime 1",
+        "Fine lime",
+        "Color temperature",
+        "Fine color temp.",
+        "Tint",
+        "RGBWwL mix",
+        "Strobe",
+        "Virtual Color Wheel",
+        "Control",
+        "Indicator dimmer",
+        "Indicator color"
+      ]
+    },
+    {
+      "name": "HSV 9ch",
+      "channels": 9,
+      "channelNames": [
+        "Hue 1",
+        "Saturation 1",
+        "Value 1",
+        "Hue 2",
+        "Saturation 2",
+        "Value 2",
+        "Control",
+        "Indicator dimmer",
+        "Indicator color"
+      ]
+    },
+    {
+      "name": "CCT 9ch",
+      "channels": 9
+    },
+    {
+      "name": "HSV 6ch",
+      "channels": 6,
+      "channelNames": [
+        "Hue 1",
+        "Saturation 1",
+        "Value 1",
+        "Control",
+        "Indicator dimmer",
+        "Indicator color"
+      ]
+    },
+    {
+      "name": "CCT 6ch",
+      "channels": 6,
+      "channelNames": [
+        "Dimmer 1",
+        "Color temperature 1",
+        "Tint 1",
+        "Control",
+        "Indicator dimmer",
+        "Indicator color"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://chauvetprofessional.com/wp-content/uploads/2025/11/COLORado_Solo_Edge_1_UM_Rev2.pdf",
+      "https://chauvetprofessional.com/wp-content/uploads/2025/11/COLORado_Solo_Edge_1_DMX_Chart_Rev1.pdf"
+    ],
+    "productPage": [
+      "https://chauvetprofessional.com/product/colorado-solo-edge-1/"
+    ]
+  },
+  "source": "community"
+}

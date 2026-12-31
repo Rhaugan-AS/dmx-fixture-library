@@ -1,0 +1,37 @@
+{
+  "name": "Rogue Outcast 3X Wash",
+  "brand": "Chauvet Professional",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "107CH",
+      "channels": 107
+    },
+    {
+      "name": "71CH",
+      "channels": 71
+    },
+    {
+      "name": "62CH",
+      "channels": 62
+    },
+    {
+      "name": "27CH",
+      "channels": 27
+    },
+    {
+      "name": "21CH",
+      "channels": 21
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://chauvetprofessional.com/wp-content/uploads/2025/02/Rogue_Outcast_3X_Wash_UM_Rev5.pdf",
+      "https://chauvetprofessional.com/wp-content/uploads/2025/02/Rogue-Outcast-3X-Wash_DMX_Chart_Rev2.pdf"
+    ],
+    "productPage": [
+      "https://chauvetprofessional.com/product/rogue-outcast-3x-wash/"
+    ]
+  },
+  "source": "community"
+}

@@ -1,0 +1,93 @@
+{
+  "name": "Nexus 4x4",
+  "brand": "Chauvet Professional",
+  "category": "Matrix",
+  "modes": [
+    {
+      "name": "53Ch",
+      "channels": 53
+    },
+    {
+      "name": "48Ch",
+      "channels": 48,
+      "channelNames": [
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "Red 2",
+        "Green 2",
+        "Blue 2",
+        "Red 3",
+        "Green 3",
+        "Blue 3",
+        "Red 4",
+        "Green 4",
+        "Blue 4",
+        "Red 5",
+        "Green 5",
+        "Blue 5",
+        "Red 6",
+        "Green 6",
+        "Blue 6",
+        "Red 7",
+        "Green 7",
+        "Blue 7",
+        "Red 8",
+        "Green 8",
+        "Blue 8",
+        "Red 9",
+        "Green 9",
+        "Blue 9",
+        "Red 10",
+        "Green 10",
+        "Blue 10",
+        "Red 11",
+        "Green 11",
+        "Blue 11",
+        "Red 12",
+        "Green 12",
+        "Blue 12",
+        "Red 13",
+        "Green 13",
+        "Blue 13",
+        "Red 14",
+        "Green 14",
+        "Blue 14",
+        "Red 15",
+        "Green 15",
+        "Blue 15",
+        "Red 16",
+        "Green 16",
+        "Blue 16"
+      ]
+    },
+    {
+      "name": "9Ch",
+      "channels": 9
+    },
+    {
+      "name": "5Ch",
+      "channels": 5,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "Strobe"
+      ]
+    },
+    {
+      "name": "3Ch",
+      "channels": 3
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://chauvetprofessional.com/wp-content/uploads/2015/06/Nexus_4x4_UM_Rev4_WO-1.pdf"
+    ],
+    "productPage": [
+      "https://chauvetprofessional.com/product/nexus-44/"
+    ]
+  },
+  "source": "community"
+}

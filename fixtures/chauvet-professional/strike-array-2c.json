@@ -1,0 +1,205 @@
+{
+  "name": "STRIKE Array 2C",
+  "brand": "Chauvet Professional",
+  "category": "Blinder",
+  "modes": [
+    {
+      "name": "25 Ch",
+      "channels": 25,
+      "channelNames": [
+        "Dimmer 1",
+        "Fine dimmer 1",
+        "Red 1",
+        "Fine red 1",
+        "Green 1",
+        "Fine green 1",
+        "Blue 1",
+        "Fine blue 1",
+        "Amber 1",
+        "Fine amber 1",
+        "White 1",
+        "Fine white 1",
+        "Dimmer 2",
+        "Fine dimmer 2",
+        "Red 2",
+        "Fine red 2",
+        "Green 2",
+        "Fine green 2",
+        "Blue 2",
+        "Fine blue 2",
+        "Amber 2",
+        "Fine amber 2",
+        "White 2",
+        "Fine white 2",
+        "Control"
+      ]
+    },
+    {
+      "name": "12 Ch2",
+      "channels": 12,
+      "channelNames": [
+        "Dimmer",
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "Amber 1",
+        "White 1",
+        "Red 2",
+        "Green 2",
+        "Blue 2",
+        "Amber 2",
+        "White 2",
+        "Control"
+      ]
+    },
+    {
+      "name": "16 Ch",
+      "channels": 16,
+      "channelNames": [
+        "Dimmer",
+        "Fine dimmer",
+        "Red",
+        "Fine red",
+        "Green",
+        "Fine green",
+        "Blue",
+        "Fine blue",
+        "Amber",
+        "Fine amber",
+        "White",
+        "Fine white",
+        "Strobe",
+        "Virtual Color Wheel",
+        "Color temperature",
+        "Control"
+      ]
+    },
+    {
+      "name": "13 Ch",
+      "channels": 13,
+      "channelNames": [
+        "Dimmer",
+        "Fine dimmer",
+        "Red",
+        "Fine red",
+        "Green",
+        "Fine green",
+        "Blue",
+        "Fine blue",
+        "Amber",
+        "Fine amber",
+        "White",
+        "Fine white",
+        "Strobe"
+      ]
+    },
+    {
+      "name": "12 Ch1",
+      "channels": 12,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "White",
+        "Strobe",
+        "Virtual Color Wheel",
+        "Color temperature",
+        "Automatic program",
+        "Program speed",
+        "Control"
+      ]
+    },
+    {
+      "name": "10 Ch",
+      "channels": 10,
+      "channelNames": [
+        "Dimmer",
+        "Fine dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "White",
+        "Strobe",
+        "Virtual Color Wheel",
+        "Color temperature"
+      ]
+    },
+    {
+      "name": "7 Ch",
+      "channels": 7,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "White",
+        "Strobe"
+      ]
+    },
+    {
+      "name": "5 Ch",
+      "channels": 5,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "White"
+      ]
+    },
+    {
+      "name": "3 Ch",
+      "channels": 3,
+      "channelNames": [
+        "Dimmer",
+        "Virtual Color Wheel",
+        "Color temperature"
+      ]
+    },
+    {
+      "name": "HSV",
+      "channels": 3,
+      "channelNames": [
+        "Hue",
+        "Saturation",
+        "Value"
+      ]
+    },
+    {
+      "name": "2 Ch",
+      "channels": 2,
+      "channelNames": [
+        "White 1",
+        "White 2"
+      ]
+    },
+    {
+      "name": "8 Ch",
+      "channels": 8,
+      "channelNames": [
+        "Dimmer",
+        "Fine dimmer",
+        "Red shift",
+        "Strobe",
+        "White 1",
+        "White 2",
+        "Automatic program",
+        "Dimmer speed mode"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://chauvetprofessional.com/wp-content/uploads/2023/11/STRIKE_Array_2C_UM_Rev4.pdf",
+      "https://chauvetprofessional.com/wp-content/uploads/2023/11/STRIKE_Array_2C_DMX_Chart_Rev3.pdf"
+    ],
+    "productPage": [
+      "https://chauvetprofessional.com/product/strike-array-2c/"
+    ]
+  },
+  "source": "community"
+}

@@ -1,0 +1,46 @@
+{
+  "name": "Ovation E-160WW",
+  "brand": "Chauvet Professional",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "6Ch",
+      "channels": 6,
+      "channelNames": [
+        "Dimmer",
+        "Fine Dimmer",
+        "Strobe",
+        "Auto Program",
+        "Auto Speed",
+        "Control"
+      ]
+    },
+    {
+      "name": "3Ch",
+      "channels": 3,
+      "channelNames": [
+        "Dimmer",
+        "Fine Dimmer",
+        "Strobe"
+      ]
+    },
+    {
+      "name": "2Ch",
+      "channels": 2,
+      "channelNames": [
+        "Dimmer",
+        "Fine Dimmer"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://chauvetprofessional.com/wp-content/uploads/2015/01/Ovation-E-160WW_UM_Rev8.pdf",
+      "https://chauvetprofessional.com/wp-content/uploads/2015/01/Ovation_E-160WW_DMX_Chart_Rev3.pdf"
+    ],
+    "productPage": [
+      "https://chauvetprofessional.com/product/ovation-e-160ww/"
+    ]
+  },
+  "source": "community"
+}

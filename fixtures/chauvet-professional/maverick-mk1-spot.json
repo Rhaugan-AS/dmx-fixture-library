@@ -1,0 +1,80 @@
+{
+  "name": "Maverick MK1 Spot",
+  "brand": "Chauvet Professional",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "29 Ch",
+      "channels": 29,
+      "channelNames": [
+        "Pan",
+        "Fine Pan",
+        "Tilt",
+        "Fine Tilt",
+        "Pan/Tilt Speed",
+        "Dimmer",
+        "Fine Dimmer",
+        "Shutter",
+        "Virtual Strobe",
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "Color Wheel",
+        "Gobo Wheel 1",
+        "Gobo 1 Rotate",
+        "Gobo Wheel 1",
+        "Gobo Wheel 2",
+        "Focus",
+        "Fine Focus",
+        "Auto Focus",
+        "Zoom",
+        "Fine Zoom",
+        "Prism",
+        "Prism Rotate",
+        "Iris",
+        "Frost",
+        "CMY Macro",
+        "CMY Macro",
+        "Control"
+      ]
+    },
+    {
+      "name": "22 Ch",
+      "channels": 22,
+      "channelNames": [
+        "Pan",
+        "Fine Pan",
+        "Tilt",
+        "Fine Tilt",
+        "Pan/Tilt Speed",
+        "Dimmer",
+        "Shutter",
+        "Virtual Strobe",
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "Color Wheel",
+        "Gobo Wheel 1",
+        "Gobo 1 Rotate",
+        "Gobo Wheel 2",
+        "Focus",
+        "Zoom",
+        "Prism",
+        "Prism Rotate",
+        "Iris",
+        "Frost",
+        "Control"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://chauvetprofessional.com/wp-content/uploads/2018/10/Maverick_MK1_Spot_UM_ML5_Rev9.pdf",
+      "https://chauvetprofessional.com/wp-content/uploads/2017/03/Maverick_MK1_Spot_DMX_Chart_Rev2_WO.pdf"
+    ],
+    "productPage": [
+      "https://chauvetprofessional.com/product/maverick-mk1-spot/"
+    ]
+  },
+  "source": "community"
+}

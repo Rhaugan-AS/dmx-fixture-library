@@ -1,0 +1,68 @@
+{
+  "name": "Rogue R2E Spot",
+  "brand": "Chauvet Professional",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "21CH",
+      "channels": 21,
+      "channelNames": [
+        "Pan",
+        "Fine pan",
+        "Tilt",
+        "Fine tilt",
+        "Pan/tilt speed",
+        "Dimmer",
+        "Fine dimmer",
+        "Strobe",
+        "Color wheel 1",
+        "Color wheel 2",
+        "Rotating gobo wheel",
+        "Gobo rotation",
+        "Static gobo wheel",
+        "Focus",
+        "Prism",
+        "Prism rotation",
+        "Iris",
+        "Frost",
+        "Movement macro",
+        "Movement macro speed",
+        "Control"
+      ]
+    },
+    {
+      "name": "18CH",
+      "channels": 18,
+      "channelNames": [
+        "Pan",
+        "Fine pan",
+        "Tilt",
+        "Fine tilt",
+        "Pan/tilt speed",
+        "Dimmer",
+        "Strobe",
+        "Color wheel 1",
+        "Color wheel 2",
+        "Rotating gobo wheel",
+        "Gobo rotation",
+        "Static gobo wheel",
+        "Focus",
+        "Prism",
+        "Prism rotation",
+        "Iris",
+        "Frost",
+        "Control"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://chauvetprofessional.com/wp-content/uploads/2024/03/Rogue_R2E_Spot_UM_Rev6.pdf",
+      "https://chauvetprofessional.com/wp-content/uploads/2024/01/Rogue-R2E-Spot_DMX_Chart_Rev3.pdf"
+    ],
+    "productPage": [
+      "https://chauvetprofessional.com/product/rogue-r2e-spot/"
+    ]
+  },
+  "source": "community"
+}

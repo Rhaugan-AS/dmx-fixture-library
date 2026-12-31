@@ -1,0 +1,20 @@
+{
+  "name": "Cloud 9",
+  "brand": "Chauvet Professional",
+  "category": "Smoke",
+  "modes": [
+    {
+      "name": "2CH",
+      "channels": 2
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://chauvetprofessional.com/wp-content/uploads/2018/01/Cloud_9_UM_Rev8.pdf"
+    ],
+    "productPage": [
+      "https://chauvetprofessional.com/product/cloud-9/"
+    ]
+  },
+  "source": "community"
+}

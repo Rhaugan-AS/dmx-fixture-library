@@ -1,0 +1,88 @@
+{
+  "name": "Maverick Storm 1 Flex",
+  "brand": "Chauvet Professional",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "33 CH",
+      "channels": 33,
+      "channelNames": [
+        "Pan",
+        "Fine pan",
+        "Tilt",
+        "Fine tilt",
+        "Pan/tilt speed",
+        "Dimmer",
+        "Fine dimmer",
+        "Strobe",
+        "Virtual strobe",
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "CTO",
+        "Color wheel",
+        "Rotating gobo wheel",
+        "Gobo rotation",
+        "Fine gobo rotation",
+        "Static gobo wheel",
+        "Animation",
+        "Animation rotation",
+        "Focus",
+        "Fine focus",
+        "Auto focus",
+        "Zoom",
+        "Fine zoom",
+        "Prism 1",
+        "Prism 1 rotation",
+        "Prism 2",
+        "Prism 2 rotation",
+        "Frost",
+        "CMY macro",
+        "CMY macro speed",
+        "Control"
+      ]
+    },
+    {
+      "name": "26CH",
+      "channels": 26,
+      "channelNames": [
+        "Pan",
+        "Fine pan",
+        "Tilt",
+        "Fine tilt",
+        "Pan/tilt speed",
+        "Dimmer",
+        "Strobe",
+        "Virtual strobe",
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "CTO",
+        "Color wheel",
+        "Rotating gobo wheel",
+        "Gobo rotation",
+        "Static gobo wheel",
+        "Animation",
+        "Animation rotation",
+        "Focus",
+        "Zoom",
+        "Prism 1",
+        "Prism 1 rotation",
+        "Prism 2",
+        "Prism 2 rotation",
+        "Frost",
+        "Control"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://chauvetprofessional.com/wp-content/uploads/2025/03/Maverick_Storm_1_Flex_UM_Rev8.pdf",
+      "https://chauvetprofessional.com/wp-content/uploads/2025/03/Maverick_Storm_1_Flex_DMX_Chart_Rev2.pdf"
+    ],
+    "productPage": [
+      "https://chauvetprofessional.com/product/maverick-storm-1-flex/"
+    ]
+  },
+  "source": "community"
+}

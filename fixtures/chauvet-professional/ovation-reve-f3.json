@@ -1,0 +1,146 @@
+{
+  "name": "Ovation Rêve F3",
+  "brand": "Chauvet Professional",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "18 Ch",
+      "channels": 18,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer fine",
+        "Red",
+        "Red fine",
+        "Green",
+        "Green fine",
+        "Blue",
+        "Blue fine",
+        "Amber",
+        "Amber fine",
+        "Mint",
+        "Mint fine",
+        "Strobe",
+        "Virtual color wheel",
+        "Color temperature",
+        "Hue",
+        "Control (hold for 3 seconds)",
+        "Zoom"
+      ]
+    },
+    {
+      "name": "14 Ch2",
+      "channels": 14,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer fine",
+        "Red",
+        "Red fine",
+        "Green",
+        "Green fine",
+        "Blue",
+        "Blue fine",
+        "Amber",
+        "Amber fine",
+        "Mint",
+        "Mint fine",
+        "Strobe",
+        "Zoom"
+      ]
+    },
+    {
+      "name": "14 Ch1",
+      "channels": 14,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "Mint",
+        "Strobe",
+        "Virtual color wheel",
+        "Color temperature",
+        "Hue",
+        "Auto programs",
+        "Auto speed",
+        "Control (hold for 3 seconds)",
+        "Zoom"
+      ]
+    },
+    {
+      "name": "12 Ch",
+      "channels": 12,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer fine",
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "Mint",
+        "Strobe",
+        "Virtual color wheel",
+        "Color temperature",
+        "Hue",
+        "Zoom"
+      ]
+    },
+    {
+      "name": "8 Ch",
+      "channels": 8,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "Mint",
+        "Strobe",
+        "Zoom"
+      ]
+    },
+    {
+      "name": "6 Ch",
+      "channels": 6,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "Mint",
+        "Zoom"
+      ]
+    },
+    {
+      "name": "5 Ch",
+      "channels": 5,
+      "channelNames": [
+        "Dimmer",
+        "Virtual color wheel",
+        "Color temperature",
+        "Hue",
+        "Zoom"
+      ]
+    },
+    {
+      "name": "HSV",
+      "channels": 4,
+      "channelNames": [
+        "Hue",
+        "Saturation",
+        "Value",
+        "Zoom"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://chauvetprofessional.com/wp-content/uploads/2023/09/Ovation_Reve_F-3_UM_Rev6.pdf",
+      "https://chauvetprofessional.com/wp-content/uploads/2023/09/Ovation_Reve_F-3_DMX_Chart_Rev3.pdf"
+    ],
+    "productPage": [
+      "https://chauvetprofessional.com/product/ovation-reve-f3/"
+    ]
+  },
+  "source": "community"
+}

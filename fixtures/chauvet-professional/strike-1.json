@@ -1,0 +1,72 @@
+{
+  "name": "STRIKE 1",
+  "brand": "Chauvet Professional",
+  "category": "Blinder",
+  "modes": [
+    {
+      "name": "7CH",
+      "channels": 7,
+      "channelNames": [
+        "White",
+        "White fine",
+        "Amber",
+        "Amber fine",
+        "Strobe",
+        "Auto Program",
+        "Dimmer Speed"
+      ]
+    },
+    {
+      "name": "6CH",
+      "channels": 6,
+      "channelNames": [
+        "Dimmer",
+        "Fine dimmer",
+        "Red shift",
+        "Strobe",
+        "Auto program",
+        "Dimmer speed"
+      ]
+    },
+    {
+      "name": "5CH",
+      "channels": 5,
+      "channelNames": [
+        "Dimmer",
+        "Red shift",
+        "Strobe",
+        "Auto program",
+        "Dimmer speed"
+      ]
+    },
+    {
+      "name": "4CH",
+      "channels": 4,
+      "channelNames": [
+        "Dimmer",
+        "Fine dimmer",
+        "Red shift",
+        "Dimmer speed"
+      ]
+    },
+    {
+      "name": "3Ch",
+      "channels": 3,
+      "channelNames": [
+        "Dimmer",
+        "Red shift",
+        "Dimmer speed"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://chauvetprofessional.com/wp-content/uploads/2018/10/Strike_1_UM_Rev8.pdf",
+      "https://chauvetprofessional.com/wp-content/uploads/2018/10/Strike_1_DMX_Chart_Rev4.pdf"
+    ],
+    "productPage": [
+      "https://chauvetprofessional.com/product/strike-1/"
+    ]
+  },
+  "source": "community"
+}

@@ -1,0 +1,33 @@
+{
+  "name": "Rogue R3 Wash",
+  "brand": "Chauvet Professional",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "107 Ch",
+      "channels": 107
+    },
+    {
+      "name": "71 Ch",
+      "channels": 71
+    },
+    {
+      "name": "62 Ch",
+      "channels": 62
+    },
+    {
+      "name": "21 Ch",
+      "channels": 21
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://chauvetprofessional.com/wp-content/uploads/2018/10/Rogue_R3_Wash_UM_Rev4.pdf",
+      "https://chauvetprofessional.com/wp-content/uploads/2016/10/Rogue_R3_Wash_DMX_Chart_Rev4.pdf"
+    ],
+    "productPage": [
+      "https://chauvetprofessional.com/product/rogue-r3-wash/"
+    ]
+  },
+  "source": "community"
+}

@@ -1,0 +1,138 @@
+{
+  "name": "COLORado Solo Pod E",
+  "brand": "Chauvet Professional",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "16 Ch",
+      "channels": 16,
+      "channelNames": [
+        "Dimmer",
+        "Fine dimmer",
+        "Red",
+        "Fine red",
+        "Green",
+        "Fine green",
+        "Blue",
+        "Fine blue",
+        "Lime",
+        "Fine Lime",
+        "Strobe",
+        "Color macro",
+        "Color temperature",
+        "Hue",
+        "Control",
+        "Frost"
+      ]
+    },
+    {
+      "name": "13 Ch",
+      "channels": 13,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "Lime",
+        "Strobe",
+        "Color macro",
+        "Color temperature",
+        "Hue",
+        "Auto programs",
+        "Auto speed",
+        "Control",
+        "Frost"
+      ]
+    },
+    {
+      "name": "12 Ch",
+      "channels": 12,
+      "channelNames": [
+        "Dimmer",
+        "Fine dimmer",
+        "Red",
+        "Fine red",
+        "Green",
+        "Fine green",
+        "Blue",
+        "Fine blue",
+        "Lime",
+        "Fine Lime",
+        "Strobe",
+        "Frost"
+      ]
+    },
+    {
+      "name": "11 Ch",
+      "channels": 11,
+      "channelNames": [
+        "Dimmer",
+        "Fine dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "Lime",
+        "Strobe",
+        "Color macro",
+        "Color temperature",
+        "Hue",
+        "Frost"
+      ]
+    },
+    {
+      "name": "7 Ch",
+      "channels": 7,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "Lime",
+        "Strobe",
+        "Frost"
+      ]
+    },
+    {
+      "name": "5 Ch2",
+      "channels": 5,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Lime",
+        "Frost"
+      ]
+    },
+    {
+      "name": "5 Ch1",
+      "channels": 5,
+      "channelNames": [
+        "Dimmer",
+        "Color macro",
+        "Color temperature",
+        "Hue",
+        "Frost"
+      ]
+    },
+    {
+      "name": "Hue",
+      "channels": 4,
+      "channelNames": [
+        "Hue",
+        "Saturation",
+        "Value",
+        "Frost"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://chauvetprofessional.com/wp-content/uploads/2026/10/COLORado_Solo_Pod_E_UM_Rev4.pdf",
+      "https://chauvetprofessional.com/wp-content/uploads/2025/11/COLORado_Solo_Pod_E_DMX_Chart_Rev2.pdf"
+    ],
+    "productPage": [
+      "https://chauvetprofessional.com/product/colorado-solo-pod-e/"
+    ]
+  },
+  "source": "community"
+}

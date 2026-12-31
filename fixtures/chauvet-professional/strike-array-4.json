@@ -1,0 +1,94 @@
+{
+  "name": "STRIKE Array 4",
+  "brand": "Chauvet Professional",
+  "category": "Blinder",
+  "modes": [
+    {
+      "name": "13 Ch",
+      "channels": 13,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer Fine",
+        "White 1",
+        "Amber 1",
+        "White 2",
+        "Amber 2",
+        "White 3",
+        "Amber 3",
+        "White 4",
+        "Amber 4",
+        "Strobe",
+        "Auto Programs",
+        "Dimmer Speed Mode"
+      ]
+    },
+    {
+      "name": "10 Ch",
+      "channels": 10,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer Fine",
+        "Red Shift",
+        "Strobe",
+        "White 1",
+        "White 2",
+        "White 3",
+        "White 4",
+        "Auto Programs",
+        "Dimmer Speed Mode"
+      ]
+    },
+    {
+      "name": "6 Ch",
+      "channels": 6,
+      "channelNames": [
+        "White 1",
+        "White 2",
+        "White 3",
+        "White 4",
+        "Red Shift",
+        "Dimmer Speed Mode"
+      ]
+    },
+    {
+      "name": "5 Ch",
+      "channels": 5,
+      "channelNames": [
+        "Dimmer",
+        "Red Shift",
+        "Strobe",
+        "Auto Programs",
+        "Dimmer Speed Mode"
+      ]
+    },
+    {
+      "name": "4 Ch",
+      "channels": 4,
+      "channelNames": [
+        "White 1",
+        "White 2",
+        "White 3",
+        "White 4"
+      ]
+    },
+    {
+      "name": "3 Ch",
+      "channels": 3,
+      "channelNames": [
+        "Dimmer",
+        "Red Shift",
+        "Dimmer Speed Mode"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://chauvetprofessional.com/wp-content/uploads/2021/02/Strike_Array_4_UM_Rev7.pdf",
+      "https://chauvetprofessional.com/wp-content/uploads/2021/02/STRIKE_Array_4_DMX_Chart_Rev3.pdf"
+    ],
+    "productPage": [
+      "https://chauvetprofessional.com/product/strike-array-4/"
+    ]
+  },
+  "source": "community"
+}

@@ -1,0 +1,138 @@
+{
+  "name": "Ovation Rêve P3 IP",
+  "brand": "Chauvet Professional",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "17 Ch",
+      "channels": 17,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer fine",
+        "Red",
+        "Red fine",
+        "Green",
+        "Green fine",
+        "Blue",
+        "Blue fine",
+        "Amber",
+        "Amber fine",
+        "Mint",
+        "Mint fine",
+        "Strobe",
+        "Virtual color wheel",
+        "Color temperature",
+        "Hue",
+        "Control"
+      ]
+    },
+    {
+      "name": "13 Ch2",
+      "channels": 13,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer fine",
+        "Red",
+        "Red fine",
+        "Green",
+        "Green fine",
+        "Blue",
+        "Blue fine",
+        "Amber",
+        "Amber fine",
+        "Mint",
+        "Mint fine",
+        "Strobe"
+      ]
+    },
+    {
+      "name": "13 Ch1",
+      "channels": 13,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "Mint",
+        "Strobe",
+        "Virtual color wheel",
+        "Color temperature",
+        "Hue",
+        "Auto programs",
+        "Auto speed",
+        "Control"
+      ]
+    },
+    {
+      "name": "11 Ch",
+      "channels": 11,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer fine",
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "Mint",
+        "Strobe",
+        "Virtual color wheel",
+        "Color temperature",
+        "Hue"
+      ]
+    },
+    {
+      "name": "7 Ch",
+      "channels": 7,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "Mint",
+        "Strobe"
+      ]
+    },
+    {
+      "name": "5 Ch",
+      "channels": 5,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "Mint"
+      ]
+    },
+    {
+      "name": "4 Ch",
+      "channels": 4,
+      "channelNames": [
+        "Dimmer",
+        "Virtual color wheel",
+        "Color temperature",
+        "Hue"
+      ]
+    },
+    {
+      "name": "HSV",
+      "channels": 3,
+      "channelNames": [
+        "Dimmer",
+        "Saturation",
+        "Value"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://chauvetprofessional.com/wp-content/uploads/2023/09/Ovation_Reve_P-3_IP_UM_Rev7.pdf",
+      "https://chauvetprofessional.com/wp-content/uploads/2023/06/Ovation_Reve_P-3_IP_DMX_Chart_Rev1.pdf"
+    ],
+    "productPage": [
+      "https://chauvetprofessional.com/product/ovation-reve-p3-ip/"
+    ]
+  },
+  "source": "community"
+}

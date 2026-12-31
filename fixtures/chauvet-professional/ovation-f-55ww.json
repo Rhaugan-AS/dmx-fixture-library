@@ -1,0 +1,36 @@
+{
+  "name": "Ovation F-55WW",
+  "brand": "Chauvet Professional",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "5 Ch",
+      "channels": 5,
+      "channelNames": [
+        "Dimmer",
+        "Strobe",
+        "Auto Programs",
+        "Auto Speed",
+        "Control"
+      ]
+    },
+    {
+      "name": "2 Ch",
+      "channels": 2,
+      "channelNames": [
+        "Dimmer",
+        "Strobe"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://chauvetprofessional.com/wp-content/uploads/2015/01/Ovation_F-55WW_UM_Rev4.pdf",
+      "https://chauvetprofessional.com/wp-content/uploads/2015/01/Ovation_F-55WW_DMX_Chart_Rev3.pdf"
+    ],
+    "productPage": [
+      "https://chauvetprofessional.com/product/ovation-f-55ww/"
+    ]
+  },
+  "source": "community"
+}

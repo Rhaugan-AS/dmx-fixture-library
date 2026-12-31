@@ -1,0 +1,73 @@
+{
+  "name": "Rogue R3E Spot",
+  "brand": "Chauvet Professional",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "25CH",
+      "channels": 25,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/tilt speed",
+        "Dimmer",
+        "Dimmer fine",
+        "Strobe",
+        "Color 1",
+        "Color 2",
+        "Rotating gobo wheel",
+        "Gobo rotation",
+        "Static gobo wheel",
+        "Focus",
+        "Focus fine",
+        "Auto focus",
+        "Zoom",
+        "Zoom fine",
+        "Prism",
+        "Rotating prism",
+        "Iris",
+        "Frost",
+        "Movement macro",
+        "Movement macro speed",
+        "Control"
+      ]
+    },
+    {
+      "name": "19CH",
+      "channels": 19,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/tilt speed",
+        "Dimmer",
+        "Strobe",
+        "Color 1",
+        "Color 2",
+        "Rotating gobo wheel",
+        "Gobo rotation",
+        "Static gobo wheel",
+        "Focus",
+        "Zoom",
+        "Prism",
+        "Rotating prism",
+        "Iris",
+        "Frost",
+        "Control"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://chauvetprofessional.com/wp-content/uploads/2024/03/Rogue_R3E_Spot_UM_Rev6.pdf",
+      "https://chauvetprofessional.com/wp-content/uploads/2024/01/Rogue_R3E_Spot_DMX_Chart_Rev3.pdf"
+    ],
+    "productPage": [
+      "https://chauvetprofessional.com/product/rogue-r3e-spot/"
+    ]
+  },
+  "source": "community"
+}

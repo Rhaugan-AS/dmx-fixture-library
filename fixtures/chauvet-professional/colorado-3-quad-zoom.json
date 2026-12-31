@@ -1,0 +1,25 @@
+{
+  "name": "COLORado 3 Quad Zoom",
+  "brand": "Chauvet Professional",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "HSV",
+      "channels": 3,
+      "channelNames": [
+        "Hue",
+        "Saturation",
+        "Value"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://chauvetprofessional.com/wp-content/uploads/2024/12/COLORado_3_Quad_Zoom_UM_Rev3.pdf"
+    ],
+    "productPage": [
+      "https://chauvetprofessional.com/product/colorado-3-quad-zoom/"
+    ]
+  },
+  "source": "community"
+}

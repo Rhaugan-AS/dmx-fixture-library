@@ -1,0 +1,180 @@
+{
+  "name": "Ovation C-640FC",
+  "brand": "Chauvet Professional",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "PX16",
+      "channels": 24,
+      "channelNames": [
+        "Dimmer",
+        "Fine Dimmer",
+        "Pixel 1 Red",
+        "Pixel 1 Fine Red",
+        "Pixel 1 Green",
+        "Pixel 1 Fine Green",
+        "Pixel 1 Blue",
+        "Pixel 1 Fine Blue",
+        "Pixel 1 White",
+        "Pixel 1 Fine White",
+        "Pixel 1 Amber",
+        "Pixel 1 Fine Amber",
+        "Pixel 1 Virtual Color Wheel",
+        "Pixel 2 Red",
+        "Pixel 2 Fine Red",
+        "Pixel 2 Green",
+        "Pixel 2 Fine Green",
+        "Pixel 2 Blue",
+        "Pixel 2 Fine Blue",
+        "Pixel 2 White",
+        "Pixel 2 Fine White",
+        "Pixel 2 Amber",
+        "Pixel 2 Fine Amber",
+        "Pixel 2 Virtual Color Wheel"
+      ]
+    },
+    {
+      "name": "TR16",
+      "channels": 18
+    },
+    {
+      "name": "TOUR",
+      "channels": 12,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber",
+        "Virtual Color Wheel",
+        "Color Macro +",
+        "Classic Strobe",
+        "Programs",
+        "Auto Speed",
+        "Dimmer Speed"
+      ]
+    },
+    {
+      "name": "PIX3",
+      "channels": 12,
+      "channelNames": [
+        "Pixel 1 Red",
+        "Pixel 1 Green",
+        "Pixel 1 Blue",
+        "Pixel 1 White",
+        "Pixel 1 Amber",
+        "Pixel 1 Virtual Color Wheel",
+        "Pixel 2 Red",
+        "Pixel 2 Green",
+        "Pixel 2 Blue",
+        "Pixel 2 White",
+        "Pixel 2 Amber",
+        "Pixel 2 Virtual Color Wheel"
+      ]
+    },
+    {
+      "name": "PIX1",
+      "channels": 8,
+      "channelNames": [
+        "Pixel 1 Red",
+        "Pixel 1 Green",
+        "Pixel 1 Blue",
+        "Pixel 1 Virtual Color Wheel",
+        "Pixel 2 Red",
+        "Pixel 2 Green",
+        "Pixel 2 Blue",
+        "Pixel 2 Virtual Color Wheel"
+      ]
+    },
+    {
+      "name": "AR3.S",
+      "channels": 7,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber",
+        "Virtual Color Wheel"
+      ]
+    },
+    {
+      "name": "AR3.D",
+      "channels": 7,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber",
+        "Virtual Color Wheel"
+      ]
+    },
+    {
+      "name": "ARC.3",
+      "channels": 6,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Amber",
+        "Virtual Color Wheel"
+      ]
+    },
+    {
+      "name": "ARC.2",
+      "channels": 5,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Virtual Color Wheel"
+      ]
+    },
+    {
+      "name": "AR1.D",
+      "channels": 5,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "Virtual Color Wheel"
+      ]
+    },
+    {
+      "name": "ARC.1",
+      "channels": 4,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Virtual Color Wheel"
+      ]
+    },
+    {
+      "name": "HSV",
+      "channels": 3,
+      "channelNames": [
+        "Hue",
+        "Saturation",
+        "Value"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://chauvetprofessional.com/wp-content/uploads/2015/06/Ovation_C-640FC_UM_Rev6_WO-1.pdf",
+      "https://chauvetprofessional.com/wp-content/uploads/2015/07/Ovation_C-640FC_DMX_EN_Rev1_WO.pdf"
+    ],
+    "productPage": [
+      "https://chauvetprofessional.com/product/ovation-c-640fc/"
+    ]
+  },
+  "source": "community"
+}

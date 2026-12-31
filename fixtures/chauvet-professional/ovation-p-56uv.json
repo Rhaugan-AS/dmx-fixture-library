@@ -1,0 +1,46 @@
+{
+  "name": "Ovation P-56UV",
+  "brand": "Chauvet Professional",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "6 Ch",
+      "channels": 6,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer fine",
+        "Strobe",
+        "Auto programs",
+        "Auto speed",
+        "Control"
+      ]
+    },
+    {
+      "name": "3 Ch",
+      "channels": 3,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer fine",
+        "Strobe"
+      ]
+    },
+    {
+      "name": "2 Ch",
+      "channels": 2,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer Fine"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://chauvetprofessional.com/wp-content/uploads/2015/01/Ovation_P-56UV_UM_Rev6.pdf",
+      "https://chauvetprofessional.com/wp-content/uploads/2015/01/Ovation_P-56UV_DMX_Chart_Rev4.pdf"
+    ],
+    "productPage": [
+      "https://chauvetprofessional.com/product/ovation-p-56uv/"
+    ]
+  },
+  "source": "community"
+}

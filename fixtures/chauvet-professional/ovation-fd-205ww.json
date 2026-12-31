@@ -1,0 +1,36 @@
+{
+  "name": "Ovation FD-205WW",
+  "brand": "Chauvet Professional",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "STD.P",
+      "channels": 5,
+      "channelNames": [
+        "Dimmer",
+        "Fine Dimmer",
+        "Shutter",
+        "Zoom",
+        "Zoom Motor Reset"
+      ]
+    },
+    {
+      "name": "DOS",
+      "channels": 2,
+      "channelNames": [
+        "Dimmer",
+        "Fine Dimmer"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://chauvetprofessional.com/wp-content/uploads/2015/01/Ovation_FD-205WW_UM_Rev2.pdf",
+      "https://chauvetprofessional.com/wp-content/uploads/2018/04/Ovation_FD-205WW_DMX_Chart_Rev1.pdf"
+    ],
+    "productPage": [
+      "https://chauvetprofessional.com/product/ovation-fd-205ww/"
+    ]
+  },
+  "source": "community"
+}

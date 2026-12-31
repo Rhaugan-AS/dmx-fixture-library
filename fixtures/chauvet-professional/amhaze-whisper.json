@@ -1,0 +1,24 @@
+{
+  "name": "Amhaze Whisper",
+  "brand": "Chauvet Professional",
+  "category": "Hazer",
+  "modes": [
+    {
+      "name": "2CH",
+      "channels": 2,
+      "channelNames": [
+        "Fan speed",
+        "Haze volume"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://chauvetprofessional.com/wp-content/uploads/2018/01/Amhaze_Whisper_UM_Rev8.pdf"
+    ],
+    "productPage": [
+      "https://chauvetprofessional.com/product/amhaze-whisper/"
+    ]
+  },
+  "source": "community"
+}

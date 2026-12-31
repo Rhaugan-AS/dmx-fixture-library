@@ -1,0 +1,142 @@
+{
+  "name": "Ovation F-415VW",
+  "brand": "Chauvet Professional",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "19Ch",
+      "channels": 19,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer fine",
+        "Red",
+        "Red fine",
+        "Orange",
+        "Orange fine",
+        "Green",
+        "Green fine",
+        "Royal blue",
+        "Royal blue fine",
+        "Blue",
+        "Blue fine",
+        "Lime",
+        "Lime fine",
+        "Strobe",
+        "Color temperature",
+        "Hue",
+        "Zoom",
+        "Red shift"
+      ]
+    },
+    {
+      "name": "17Ch",
+      "channels": 17,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer fine",
+        "Red",
+        "Red fine",
+        "Orange",
+        "Orange fine",
+        "Green",
+        "Green fine",
+        "Royal blue",
+        "Royal blue fine",
+        "Blue",
+        "Blue fine",
+        "Lime",
+        "Lime fine",
+        "Strobe",
+        "Zoom",
+        "Red shift"
+      ]
+    },
+    {
+      "name": "14Ch",
+      "channels": 14,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Orange",
+        "Green",
+        "Royal blue",
+        "Blue",
+        "Lime",
+        "Strobe",
+        "Color temperature",
+        "Hue",
+        "Dimmer speed mode",
+        "Zoom",
+        "Motor reset",
+        "Red shift"
+      ]
+    },
+    {
+      "name": "10Ch",
+      "channels": 10,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Orange",
+        "Green",
+        "Royal blue",
+        "Blue",
+        "Lime",
+        "Strobe",
+        "Zoom",
+        "Red shift"
+      ]
+    },
+    {
+      "name": "7Ch",
+      "channels": 7,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer fine",
+        "Color temperature",
+        "Hue",
+        "Zoom",
+        "Strobe",
+        "Red shift"
+      ]
+    },
+    {
+      "name": "7Ch2",
+      "channels": 7,
+      "channelNames": [
+        "Red",
+        "Orange",
+        "Green",
+        "Royal blue",
+        "Blue",
+        "Lime",
+        "Zoom"
+      ]
+    },
+    {
+      "name": "5Ch",
+      "channels": 5,
+      "channelNames": [
+        "Dimmer",
+        "Color temperature",
+        "Hue",
+        "Zoom",
+        "Red shift"
+      ]
+    },
+    {
+      "name": "2Ch",
+      "channels": 2
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://chauvetprofessional.com/wp-content/uploads/2015/01/Ovation_F-415VW-2_UM_Rev1.pdf",
+      "https://chauvetprofessional.com/wp-content/uploads/2015/01/Ovation_F-415VW_DMX_Chart_Rev2-1.pdf"
+    ],
+    "productPage": [
+      "https://chauvetprofessional.com/product/ovation-f-415vw/"
+    ]
+  },
+  "source": "community"
+}

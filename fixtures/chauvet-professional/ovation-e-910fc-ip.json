@@ -1,0 +1,142 @@
+{
+  "name": "Ovation E-910FC IP",
+  "brand": "Chauvet Professional",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "17Ch",
+      "channels": 17,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer fine",
+        "Red",
+        "Red fine",
+        "Green",
+        "Green fine",
+        "Blue",
+        "Blue fine",
+        "Amber",
+        "Amber fine",
+        "Lime",
+        "Lime fine",
+        "Strobe",
+        "Virtual color wheel",
+        "Color temperature",
+        "Gobo rotation",
+        "Control"
+      ]
+    },
+    {
+      "name": "14Ch",
+      "channels": 14,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer fine",
+        "Red",
+        "Red fine",
+        "Green",
+        "Green fine",
+        "Blue",
+        "Blue fine",
+        "Amber",
+        "Amber fine",
+        "Lime",
+        "Lime fine",
+        "Strobe",
+        "Gobo rotation"
+      ]
+    },
+    {
+      "name": "13Ch",
+      "channels": 13,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "Lime",
+        "Strobe",
+        "Virtual color wheel",
+        "Color temperature",
+        "Auto program",
+        "Auto speed",
+        "Control (hold 3 seconds, then release)",
+        "Gobo rotation"
+      ]
+    },
+    {
+      "name": "11Ch",
+      "channels": 11,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer fine",
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "Lime",
+        "Strobe",
+        "Virtual color wheel",
+        "Color temperature",
+        "Gobo rotation"
+      ]
+    },
+    {
+      "name": "8Ch",
+      "channels": 8,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "Lime",
+        "Strobe",
+        "Gobo rotation"
+      ]
+    },
+    {
+      "name": "6Ch",
+      "channels": 6,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "Lime",
+        "Gobo rotation"
+      ]
+    },
+    {
+      "name": "4Ch",
+      "channels": 4,
+      "channelNames": [
+        "Dimmer",
+        "Virtual color wheel",
+        "Color temperature",
+        "Gobo rotation"
+      ]
+    },
+    {
+      "name": "HSV",
+      "channels": 4,
+      "channelNames": [
+        "Hue",
+        "Saturation",
+        "Value",
+        "Gobo rotation"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://chauvetprofessional.com/wp-content/uploads/2015/01/Ovation_E-910FC_IP_UM_Rev13.pdf",
+      "https://chauvetprofessional.com/wp-content/uploads/2015/01/Ovation_E-910FC_IP_DMX_Charts_Rev6.pdf"
+    ],
+    "productPage": [
+      "https://chauvetprofessional.com/product/ovation-e-910fc-ip/"
+    ]
+  },
+  "source": "community"
+}

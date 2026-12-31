@@ -1,0 +1,120 @@
+{
+  "name": "Ovation P-56VW",
+  "brand": "Chauvet Professional",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "18Ch",
+      "channels": 18,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer fine",
+        "Red",
+        "Red fine",
+        "Orange",
+        "Orange fine",
+        "Green",
+        "Green fine",
+        "Royal blue",
+        "Royal blue fine",
+        "Blue",
+        "Blue fine",
+        "Lime",
+        "Lime fine",
+        "Strobe",
+        "Color temperature",
+        "Hue",
+        "Control"
+      ]
+    },
+    {
+      "name": "15Ch",
+      "channels": 15,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer fine",
+        "Red",
+        "Red fine",
+        "Orange",
+        "Orange fine",
+        "Green",
+        "Green fine",
+        "Royal blue",
+        "Royal blue fine",
+        "Blue",
+        "Blue fine",
+        "Lime",
+        "Lime fine",
+        "Strobe"
+      ]
+    },
+    {
+      "name": "11Ch",
+      "channels": 11,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Orange",
+        "Green",
+        "Royal blue",
+        "Blue",
+        "Lime",
+        "Strobe",
+        "Color temperature",
+        "Hue",
+        "Control"
+      ]
+    },
+    {
+      "name": "8Ch",
+      "channels": 8,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Orange",
+        "Green",
+        "Royal blue",
+        "Blue",
+        "Lime",
+        "Strobe"
+      ]
+    },
+    {
+      "name": "6Ch",
+      "channels": 6,
+      "channelNames": [
+        "Red",
+        "Orange",
+        "Green",
+        "Royal blue",
+        "Blue",
+        "Lime"
+      ]
+    },
+    {
+      "name": "5Ch",
+      "channels": 5,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer fine",
+        "Color temperature",
+        "Hue",
+        "Strobe"
+      ]
+    },
+    {
+      "name": "4Ch",
+      "channels": 4
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://chauvetprofessional.com/wp-content/uploads/2015/01/Ovation_P-56VW_UM_Rev7.pdf",
+      "https://chauvetprofessional.com/wp-content/uploads/2015/01/Ovation_P-56VW_DMX_Chart_rev6.pdf"
+    ],
+    "productPage": [
+      "https://chauvetprofessional.com/product/ovation-p-56vw/"
+    ]
+  },
+  "source": "community"
+}

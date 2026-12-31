@@ -1,0 +1,70 @@
+{
+  "name": "ÉPIX Line 10 IP",
+  "brand": "Chauvet Professional",
+  "category": "Pixel Bar",
+  "modes": [
+    {
+      "name": "Test Pattern",
+      "channels": 2,
+      "channelNames": [
+        "Dimmer",
+        "Test pattern"
+      ]
+    },
+    {
+      "name": "Effects Engine",
+      "channels": 18
+    },
+    {
+      "name": "Full Pixel Control",
+      "channels": 300
+    },
+    {
+      "name": "Groups of 5 Pixels",
+      "channels": 60
+    },
+    {
+      "name": "Groups of 10 Pixels",
+      "channels": 30
+    },
+    {
+      "name": "Groups of 25 Pixels",
+      "channels": 12,
+      "channelNames": [
+        "Red 1–25",
+        "Green 1–25",
+        "Blue 1–25",
+        "Red 26–50",
+        "Green 26–50",
+        "Blue 26–50",
+        "Red 51–75",
+        "Green 51–75",
+        "Blue 51–75",
+        "Red 76–100",
+        "Green 76–100",
+        "Blue 76–100"
+      ]
+    },
+    {
+      "name": "Groups of 50 Pixels",
+      "channels": 6,
+      "channelNames": [
+        "Red 1–50",
+        "Green 1–50",
+        "Blue 1–50",
+        "Red 51–100",
+        "Green 51–100",
+        "Blue 51–100"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://chauvetprofessional.com/wp-content/uploads/2025/11/EPIX_LINE_10_IP_UM_Rev2.pdf"
+    ],
+    "productPage": [
+      "https://chauvetprofessional.com/product/epix-line-10-ip/"
+    ]
+  },
+  "source": "community"
+}

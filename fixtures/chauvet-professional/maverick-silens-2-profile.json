@@ -1,0 +1,102 @@
+{
+  "name": "Maverick Silens 2 Profile",
+  "brand": "Chauvet Professional",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "41CH",
+      "channels": 41,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/tilt speed",
+        "Dimmer",
+        "Dimmer fine",
+        "Shutter/Strobe",
+        "Virtual strobe",
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "CTO",
+        "Color wheel",
+        "Hue adjustment",
+        "Red shift",
+        "Rotating gobo wheel",
+        "Gobo 1 rotation",
+        "Gobo wheel 1 indexing fine",
+        "Static gobo wheel",
+        "Animation wheel",
+        "Framing shutter rotation",
+        "Framing shutter 1 movement",
+        "Framing shutter 1 swiveling",
+        "Framing shutter 2",
+        "Framing shutter 2 swiveling",
+        "Framing shutter 3 movement",
+        "Framing shutter 3 swiveling",
+        "Framing shutter 4 movement",
+        "Framing shutter 4 swiveling",
+        "Focus",
+        "Focus fine",
+        "Auto focus",
+        "Zoom",
+        "Zoom fine",
+        "Prism",
+        "Prism rotation",
+        "Iris",
+        "Frost",
+        "Frost fine",
+        "Control"
+      ]
+    },
+    {
+      "name": "32CH",
+      "channels": 32,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Dimmer",
+        "Shutter/Strobe",
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "CTO",
+        "Color wheel",
+        "Rotating gobo wheel",
+        "Gobo 1 rotation",
+        "Static gobo wheel",
+        "Animation wheel",
+        "Framing shutter rotation",
+        "Framing shutter 1 movement",
+        "Framing shutter 1 swiveling",
+        "Framing shutter 2 movement",
+        "Framing shutter 2",
+        "Framing shutter 3 movement",
+        "Framing shutter 3 swiveling",
+        "Framing shutter 4 movement",
+        "Framing shutter 4 swiveling",
+        "Focus",
+        "Zoom",
+        "Prism",
+        "Prism rotation",
+        "Iris",
+        "Frost",
+        "Frost fine",
+        "Control"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://chauvetprofessional.com/wp-content/uploads/2020/02/Maverick-Silens-2-Profile_UM_Rev13.pdf",
+      "https://chauvetprofessional.com/wp-content/uploads/2020/02/Maverick_Silens_2_Profile_DMX_Chart_Rev4.pdf"
+    ],
+    "productPage": [
+      "https://chauvetprofessional.com/product/maverick-silens-2-profile/"
+    ]
+  },
+  "source": "community"
+}
