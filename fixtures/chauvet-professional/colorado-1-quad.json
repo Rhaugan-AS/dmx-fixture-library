@@ -1,0 +1,112 @@
+{
+  "name": "COLORado 1 Quad",
+  "brand": "Chauvet Professional",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "16BI",
+      "channels": 15,
+      "channelNames": [
+        "Dimmer",
+        "Fine Dimmer",
+        "Red",
+        "Fine Red",
+        "Green",
+        "Fine Green",
+        "Blue",
+        "Fine Blue",
+        "White",
+        "Fine White",
+        "Color Macro",
+        "Strobe",
+        "Programs",
+        "Auto Speed",
+        "Dimmer Speed"
+      ]
+    },
+    {
+      "name": "8BIT",
+      "channels": 10
+    },
+    {
+      "name": "SSP",
+      "channels": 7
+    },
+    {
+      "name": "AR2.S",
+      "channels": 6,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Strobe"
+      ]
+    },
+    {
+      "name": "AR2.D",
+      "channels": 5,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "White"
+      ]
+    },
+    {
+      "name": "ARC.2",
+      "channels": 4,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White"
+      ]
+    },
+    {
+      "name": "TR16",
+      "channels": 13,
+      "channelNames": [
+        "Dimmer",
+        "Fine Dimmer",
+        "Red",
+        "Fine Red",
+        "Green",
+        "Fine Green",
+        "Blue",
+        "Fine Blue",
+        "Color Macro",
+        "Special Strobe",
+        "Programs",
+        "Auto Speed",
+        "Dimmer Speed"
+      ]
+    },
+    {
+      "name": "TOUR",
+      "channels": 9
+    },
+    {
+      "name": "AR1.D",
+      "channels": 4,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://chauvetprofessional.com/wp-content/uploads/2018/01/COLORado_1_Quad_UM_Rev2.pdf",
+      "https://chauvetprofessional.com/wp-content/uploads/2018/10/COLORado_1_Quad_DMX_Chart_Rev1.pdf"
+    ],
+    "productPage": [
+      "https://chauvetprofessional.com/product/colorado-1-quad/"
+    ]
+  },
+  "source": "community"
+}

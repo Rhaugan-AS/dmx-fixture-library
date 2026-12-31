@@ -1,0 +1,34 @@
+{
+  "name": "Ovation ED-200WW",
+  "brand": "Chauvet Professional",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "STD.P",
+      "channels": 3,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer Fine",
+        "Strobe"
+      ]
+    },
+    {
+      "name": "DOS",
+      "channels": 2,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer Fine"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://chauvetprofessional.com/wp-content/uploads/2015/01/Ovation_ED-200WW_UM_Rev2.pdf",
+      "https://chauvetprofessional.com/wp-content/uploads/2018/04/Ovation_ED-200WW_DMX_Chart_Rev1_WO.pdf"
+    ],
+    "productPage": [
+      "https://chauvetprofessional.com/product/ovation-ed-200ww/"
+    ]
+  },
+  "source": "community"
+}

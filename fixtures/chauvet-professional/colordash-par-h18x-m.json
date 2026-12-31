@@ -1,0 +1,97 @@
+{
+  "name": "Colordash Par H18X M",
+  "brand": "Chauvet Professional",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "14Ch",
+      "channels": 14,
+      "channelNames": [
+        "Dimmer",
+        "Fine dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "White",
+        "U V",
+        "Strobe",
+        "Color macro",
+        "Color temperature",
+        "Automatic program",
+        "Program speed",
+        "Dimmer speed"
+      ]
+    },
+    {
+      "name": "13Ch",
+      "channels": 13,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "White",
+        "UV",
+        "Strobe",
+        "Color Macro",
+        "Color temperature",
+        "Automatic programs",
+        "Program speed",
+        "Dimmer mode"
+      ]
+    },
+    {
+      "name": "9Ch",
+      "channels": 9,
+      "channelNames": [
+        "Dimmer",
+        "Fine dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "White",
+        "UV",
+        "Strobe"
+      ]
+    },
+    {
+      "name": "8Ch",
+      "channels": 8,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "White",
+        "UV",
+        "Strobe"
+      ]
+    },
+    {
+      "name": "6Ch",
+      "channels": 6,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "White",
+        "UV"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://chauvetprofessional.com/wp-content/uploads/2026/06/COLORdash_Par_H18XM_UM_Rev2.pdf",
+      "https://chauvetprofessional.com/wp-content/uploads/2026/06/COLORdashParH18XM_DMX_Chart_Rev1.pdf"
+    ],
+    "productPage": [
+      "https://chauvetprofessional.com/product/colordash-par-h18x-m/"
+    ]
+  },
+  "source": "community"
+}

@@ -1,0 +1,131 @@
+{
+  "name": "STRIKE Saber",
+  "brand": "Chauvet Professional",
+  "category": "Strobe",
+  "modes": [
+    {
+      "name": "27Ch",
+      "channels": 27,
+      "channelNames": [
+        "Dimmer",
+        "Fine Dimmer",
+        "Dimmer 1",
+        "Fine Dimmer 1",
+        "Dimmer 2",
+        "Fine Dimmer 2",
+        "Dimmer 3",
+        "Fine Dimmer 3",
+        "Dimmer 4",
+        "Fine Dimmer 4",
+        "Dimmer 5",
+        "Fine Dimmer 5",
+        "Dimmer 6",
+        "Fine Dimmer 6",
+        "Dimmer 7",
+        "Fine Dimmer 7",
+        "Dimmer 8",
+        "Fine Dimmer 8",
+        "Dimmer 9",
+        "Fine Dimmer 9",
+        "Dimmer 10",
+        "Fine Dimmer 10",
+        "Strobe",
+        "Auto Programs",
+        "Auto Speed",
+        "Red Shift",
+        "Dimmer Speed Mode"
+      ]
+    },
+    {
+      "name": "20Ch",
+      "channels": 20,
+      "channelNames": [
+        "Dimmer 1",
+        "Fine Dimmer 1",
+        "Dimmer 2",
+        "Fine Dimmer 2",
+        "Dimmer 3",
+        "Fine Dimmer 3",
+        "Dimmer 4",
+        "Fine Dimmer 4",
+        "Dimmer 5",
+        "Fine Dimmer 5",
+        "Dimmer 6",
+        "Fine Dimmer 6",
+        "Dimmer 7",
+        "Fine Dimmer 7",
+        "Dimmer 8",
+        "Fine Dimmer 8",
+        "Dimmer 9",
+        "Fine Dimmer 9",
+        "Dimmer 10",
+        "Fine Dimmer 10"
+      ]
+    },
+    {
+      "name": "11Ch",
+      "channels": 11,
+      "channelNames": [
+        "Dimmer 1",
+        "Dimmer 2",
+        "Dimmer 3",
+        "Dimmer 4",
+        "Dimmer 5",
+        "Dimmer 6",
+        "Dimmer 7",
+        "Dimmer 8",
+        "Dimmer 9",
+        "Dimmer 10",
+        "Red Shift"
+      ]
+    },
+    {
+      "name": "10Ch",
+      "channels": 10,
+      "channelNames": [
+        "Dimmer 1",
+        "Dimmer 2",
+        "Dimmer 3",
+        "Dimmer 4",
+        "Dimmer 5",
+        "Dimmer 6",
+        "Dimmer 7",
+        "Dimmer 8",
+        "Dimmer 9",
+        "Dimmer 10"
+      ]
+    },
+    {
+      "name": "7Ch",
+      "channels": 7,
+      "channelNames": [
+        "Dimmer",
+        "Fine Dimmer",
+        "Strobe",
+        "Auto Programs",
+        "Auto Speed",
+        "Red Shift",
+        "Dimmer Speed Mode"
+      ]
+    },
+    {
+      "name": "3Ch",
+      "channels": 3,
+      "channelNames": [
+        "Dimmer",
+        "Strobe",
+        "Red Shift"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://chauvetprofessional.com/wp-content/uploads/2018/10/STRIKE_Saber_UM_Rev7.pdf",
+      "https://chauvetprofessional.com/wp-content/uploads/2018/10/STRIKE_Saber_DMX_Chart_Rev4.pdf"
+    ],
+    "productPage": [
+      "https://chauvetprofessional.com/product/strike-saber/"
+    ]
+  },
+  "source": "community"
+}

@@ -1,0 +1,64 @@
+{
+  "name": "Rogue R1X Spot",
+  "brand": "Chauvet Professional",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "19CH",
+      "channels": 19,
+      "channelNames": [
+        "Pan",
+        "Fine pan",
+        "Tilt",
+        "Fine tilt",
+        "Pan/tilt speed",
+        "Dimmer",
+        "Fine dimmer",
+        "Shutter",
+        "Color wheel",
+        "Rotating gobo wheel",
+        "Gobo 1 rotation",
+        "Static gobo wheel",
+        "Focus",
+        "Prism",
+        "Rotating prism",
+        "Iris",
+        "Movement macros",
+        "Movement macro speed",
+        "Control"
+      ]
+    },
+    {
+      "name": "16CH",
+      "channels": 16,
+      "channelNames": [
+        "Pan",
+        "Fine pan",
+        "Tilt",
+        "Fine tilt",
+        "Pan/tilt speed",
+        "Dimmer",
+        "Shutter",
+        "Color wheel",
+        "Rotating gobo wheel",
+        "Gobo 1 rotation",
+        "Static gobo wheel",
+        "Focus",
+        "Prism",
+        "Rotating prism",
+        "Iris",
+        "Control"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://chauvetprofessional.com/wp-content/uploads/2018/10/ROGUE_R1X_Spot_UM_Rev5.pdf",
+      "https://chauvetprofessional.com/wp-content/uploads/2018/10/Rogue_R1X_Spot_DMX_Chart_Rev2.pdf"
+    ],
+    "productPage": [
+      "https://chauvetprofessional.com/product/rogue-r1x-spot/"
+    ]
+  },
+  "source": "community"
+}

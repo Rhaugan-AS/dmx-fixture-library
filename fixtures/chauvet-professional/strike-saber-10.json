@@ -1,0 +1,165 @@
+{
+  "name": "STRIKE Saber 10",
+  "brand": "Chauvet Professional",
+  "category": "Strobe",
+  "modes": [
+    {
+      "name": "26 Ch2",
+      "channels": 26,
+      "channelNames": [
+        "Dimmer 1",
+        "Fine dimmer 1",
+        "Dimmer 2",
+        "Fine dimmer 2",
+        "Dimmer 3",
+        "Fine dimmer 3",
+        "Dimmer 4",
+        "Fine dimmer 4",
+        "Dimmer 5",
+        "Fine dimmer 5",
+        "Dimmer 6",
+        "Fine dimmer 6",
+        "Dimmer 7",
+        "Fine dimmer 7",
+        "Dimmer 8",
+        "Fine dimmer 8",
+        "Dimmer 9",
+        "Fine dimmer 9",
+        "Dimmer 10",
+        "Fine dimmer 10",
+        "Master dimmer",
+        "Fine master dimmer",
+        "Strobe",
+        "Auto programs",
+        "Auto speed",
+        "Control"
+      ]
+    },
+    {
+      "name": "26 Ch1",
+      "channels": 26,
+      "channelNames": [
+        "White 1",
+        "Amber 1",
+        "White 2",
+        "Amber 2",
+        "White 3",
+        "Amber 3",
+        "White 4",
+        "Amber 4",
+        "White 5",
+        "Amber 5",
+        "White 6",
+        "Amber 6",
+        "White 7",
+        "Amber 7",
+        "White 8",
+        "Amber 8",
+        "White 9",
+        "Amber 9",
+        "White 10",
+        "Amber 10",
+        "Master dimmer",
+        "Fine master dimmer",
+        "Strobe",
+        "Auto programs",
+        "Auto speed",
+        "Control"
+      ]
+    },
+    {
+      "name": "22 Ch",
+      "channels": 22,
+      "channelNames": [
+        "Dimmer 1",
+        "Fine dimmer 1",
+        "Dimmer 2",
+        "Fine dimmer 2",
+        "Dimmer 3",
+        "Fine dimmer 3",
+        "Dimmer 4",
+        "Fine dimmer 4",
+        "Dimmer 5",
+        "Fine dimmer 5",
+        "Dimmer 6",
+        "Fine dimmer 6",
+        "Dimmer 7",
+        "Fine dimmer 7",
+        "Dimmer 8",
+        "Fine dimmer 8",
+        "Dimmer 9",
+        "Fine dimmer 9",
+        "Dimmer 10",
+        "Fine dimmer 10",
+        "Master dimmer",
+        "Fine master dimmer"
+      ]
+    },
+    {
+      "name": "13 Ch",
+      "channels": 13,
+      "channelNames": [
+        "Dimmer 1",
+        "Dimmer 2",
+        "Dimmer 3",
+        "Dimmer 4",
+        "Dimmer 5",
+        "Dimmer 6",
+        "Dimmer 7",
+        "Dimmer 8",
+        "Dimmer 9",
+        "Dimmer 10",
+        "Master dimmer",
+        "Fine master dimmer",
+        "Control"
+      ]
+    },
+    {
+      "name": "10 Ch",
+      "channels": 10,
+      "channelNames": [
+        "Dimmer 1",
+        "Dimmer 2",
+        "Dimmer 3",
+        "Dimmer 4",
+        "Dimmer 5",
+        "Dimmer 6",
+        "Dimmer 7",
+        "Dimmer 8",
+        "Dimmer 9",
+        "Dimmer 10"
+      ]
+    },
+    {
+      "name": "6 Ch",
+      "channels": 6,
+      "channelNames": [
+        "Master dimmer",
+        "Fine master dimmer",
+        "Strobe",
+        "Auto programs",
+        "Auto speed",
+        "Control"
+      ]
+    },
+    {
+      "name": "3 Ch",
+      "channels": 3,
+      "channelNames": [
+        "Master dimmer",
+        "Strobe",
+        "Control"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://chauvetprofessional.com/wp-content/uploads/2025/07/STRIKE_Saber_10_UM_Rev2-1.pdf",
+      "https://chauvetprofessional.com/wp-content/uploads/2025/07/STRIKE_Saber_10_DMX_Chart_Rev2.pdf"
+    ],
+    "productPage": [
+      "https://chauvetprofessional.com/product/strike-saber-10/"
+    ]
+  },
+  "source": "community"
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Vesuvio II",
+  "brand": "Chauvet Professional",
+  "category": "Smoke",
+  "modes": [
+    {
+      "name": "15CH",
+      "channels": 15
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://chauvetprofessional.com/wp-content/uploads/2018/01/Vesuvio_II_UM_Rev4.pdf"
+    ],
+    "productPage": [
+      "https://chauvetprofessional.com/product/vesuvio-ii/"
+    ]
+  },
+  "source": "community"
+}

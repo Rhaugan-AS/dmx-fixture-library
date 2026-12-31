@@ -1,0 +1,110 @@
+{
+  "name": "Rogue R1X Wash",
+  "brand": "Chauvet Professional",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "21CH",
+      "channels": 21,
+      "channelNames": [
+        "Pan",
+        "Fine Pan",
+        "Tilt",
+        "Fine Tilt",
+        "Pan/Tilt Speed",
+        "Dimmer",
+        "Fine Dimmer",
+        "Strobe",
+        "Red",
+        "Fine Red",
+        "Green",
+        "Fine Green",
+        "Blue",
+        "Fine Blue",
+        "White",
+        "Fine White",
+        "Color",
+        "Zoom",
+        "Movement Macros",
+        "Movement Macro Speed",
+        "Control"
+      ]
+    },
+    {
+      "name": "19CH",
+      "channels": 19,
+      "channelNames": [
+        "Pan",
+        "Fine Pan",
+        "Tilt",
+        "Fine Tilt",
+        "Pan/Tilt Speed",
+        "Dimmer",
+        "Fine Dimmer",
+        "Strobe",
+        "Red",
+        "Fine Red",
+        "Green",
+        "Fine Green",
+        "Blue",
+        "Fine Blue",
+        "White",
+        "Fine White",
+        "Color",
+        "Zoom",
+        "Control"
+      ]
+    },
+    {
+      "name": "15CH",
+      "channels": 15,
+      "channelNames": [
+        "Pan",
+        "Fine Pan",
+        "Tilt",
+        "Fine Tilt",
+        "Pan/Tilt Speed",
+        "Dimmer",
+        "Fine Dimmer",
+        "Strobe",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Color",
+        "Zoom",
+        "Control"
+      ]
+    },
+    {
+      "name": "14CH",
+      "channels": 14,
+      "channelNames": [
+        "Pan",
+        "Fine Pan",
+        "Tilt",
+        "Fine Tilt",
+        "Pan/Tilt Speed",
+        "Dimmer",
+        "Strobe",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Color",
+        "Zoom",
+        "Control"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://chauvetprofessional.com/wp-content/uploads/2019/10/Rogue_R1X_Wash_UM_Rev7-2.pdf",
+      "https://chauvetprofessional.com/wp-content/uploads/2019/10/Rogue_R1X_Wash_DMX_Charts_Rev3.pdf"
+    ],
+    "productPage": [
+      "https://chauvetprofessional.com/product/rogue-r1x-wash/"
+    ]
+  },
+  "source": "community"
+}

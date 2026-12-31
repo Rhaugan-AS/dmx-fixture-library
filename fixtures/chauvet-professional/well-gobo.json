@@ -1,0 +1,46 @@
+{
+  "name": "WELL Gobo",
+  "brand": "Chauvet Professional",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "6Ch",
+      "channels": 6,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer fine",
+        "Strobe",
+        "Auto programs",
+        "Auto speed",
+        "Dimmer speed mode"
+      ]
+    },
+    {
+      "name": "3Ch",
+      "channels": 3,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer fine",
+        "Strobe"
+      ]
+    },
+    {
+      "name": "2Ch",
+      "channels": 2,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer fine"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://chauvetprofessional.com/wp-content/uploads/2020/06/WELL_Gobo_UM_Rev4.pdf",
+      "https://chauvetprofessional.com/wp-content/uploads/2020/06/WELL_Gobo_DMX_Chart_Rev2-1.pdf"
+    ],
+    "productPage": [
+      "https://chauvetprofessional.com/product/well-gobo/"
+    ]
+  },
+  "source": "community"
+}

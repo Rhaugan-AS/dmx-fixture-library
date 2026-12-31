@@ -1,0 +1,86 @@
+{
+  "name": "Maverick MK1 Hybrid",
+  "brand": "Chauvet Professional",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "30CH",
+      "channels": 30,
+      "channelNames": [
+        "Pan",
+        "Fine Pan",
+        "Tilt",
+        "Fine Tilt",
+        "Pan/Tilt Speed",
+        "Dimmer",
+        "Fine Dimmer",
+        "Shutter",
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "Color Wheel 1",
+        "Color Wheel 2",
+        "Color Wheel 3",
+        "Gobo Wheel 1",
+        "Gobo Wheel 2 [Gobo Designs]",
+        "Gobo Wheel 1 Rotation",
+        "Gobo Indexing 16-bit",
+        "Animation Wheel",
+        "Animation Wheel Rotation",
+        "Prism 1",
+        "Prism 1 Rotation",
+        "Prism 2",
+        "Prism 2 Rotation",
+        "Frost",
+        "Zoom",
+        "Focus",
+        "Fine Focus",
+        "Beam Mode",
+        "Control"
+      ]
+    },
+    {
+      "name": "27CH",
+      "channels": 27,
+      "channelNames": [
+        "Pan",
+        "Fine Pan",
+        "Tilt",
+        "Fine Tilt",
+        "Pan/Tilt Speed",
+        "Dimmer",
+        "Shutter",
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "Color Wheel 1",
+        "Color Wheel 2",
+        "Color Wheel 3",
+        "Gobo Wheel 1 [Gobo Designs]",
+        "Gobo Wheel 2",
+        "Gobo Wheel 1 Rotation",
+        "Animation Wheel",
+        "Animation Wheel Rotation",
+        "Prism 1",
+        "Prism 1 Rotation",
+        "Prism 2",
+        "Prism 2 Rotation",
+        "Frost",
+        "Zoom",
+        "Focus",
+        "Beam Mode",
+        "Control"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://chauvetprofessional.com/wp-content/uploads/2016/05/Maverick_MK1_Hybrid_UM_Rev7_WO.pdf",
+      "https://chauvetprofessional.com/wp-content/uploads/2016/10/Maverick_MK1_Hybrid_DMX-Chart.pdf"
+    ],
+    "productPage": [
+      "https://chauvetprofessional.com/product/maverick-mk1-hybrid/"
+    ]
+  },
+  "source": "community"
+}

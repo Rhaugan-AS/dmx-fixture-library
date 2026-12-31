@@ -1,0 +1,21 @@
+{
+  "name": "Vesuvio 4 IP",
+  "brand": "Chauvet Professional",
+  "category": "Smoke",
+  "modes": [
+    {
+      "name": "11 Ch",
+      "channels": 11
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://chauvetprofessional.com/wp-content/uploads/2025/11/Vesuvio_4_IP_UM_Rev6.pdf",
+      "https://chauvetprofessional.com/wp-content/uploads/2025/11/Vesuvio_4_IP_DMX_Chart_Rev1.pdf"
+    ],
+    "productPage": [
+      "https://chauvetprofessional.com/product/vesuvio-4-ip/"
+    ]
+  },
+  "source": "community"
+}

@@ -1,0 +1,24 @@
+{
+  "name": "Amhaze Stadium",
+  "brand": "Chauvet Professional",
+  "category": "Hazer",
+  "modes": [
+    {
+      "name": "2CH",
+      "channels": 2,
+      "channelNames": [
+        "Fan Speed",
+        "Haze Volume"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://chauvetprofessional.com/wp-content/uploads/2018/01/Amhaze_Stadium_UM_Rev7.pdf"
+    ],
+    "productPage": [
+      "https://chauvetprofessional.com/product/amhaze-stadium/"
+    ]
+  },
+  "source": "community"
+}

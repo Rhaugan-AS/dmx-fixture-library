@@ -1,0 +1,63 @@
+{
+  "name": "COLORdash Batten-Quad 12",
+  "brand": "Chauvet Professional",
+  "category": "Pixel Bar",
+  "modes": [
+    {
+      "name": "52 Ch",
+      "channels": 52
+    },
+    {
+      "name": "48 Ch",
+      "channels": 48
+    },
+    {
+      "name": "10 Ch",
+      "channels": 10,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "Strobe",
+        "Color Macro + White Balance",
+        "Auto Programs",
+        "Auto Speed",
+        "Dimmer Speed"
+      ]
+    },
+    {
+      "name": "6 Ch",
+      "channels": 6,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "Strobe"
+      ]
+    },
+    {
+      "name": "4 Ch",
+      "channels": 4,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Amber"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://chauvetprofessional.com/wp-content/uploads/2015/07/COLORdash_Batten-Quad_12_UM_Rev5_WO.pdf",
+      "https://chauvetprofessional.com/wp-content/uploads/2015/07/COLORdash_Batten-Quad_12_DMX_EN_Rev1_WO.pdf"
+    ],
+    "productPage": [
+      "https://chauvetprofessional.com/product/colordash-batten-quad-12/"
+    ]
+  },
+  "source": "community"
+}

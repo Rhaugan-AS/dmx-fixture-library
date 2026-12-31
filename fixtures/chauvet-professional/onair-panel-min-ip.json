@@ -1,0 +1,127 @@
+{
+  "name": "onAir Panel Min IP",
+  "brand": "Chauvet Professional",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "15Ch",
+      "channels": 15,
+      "channelNames": [
+        "Dimmer",
+        "Fine dimmer",
+        "Red",
+        "Fine red",
+        "Green",
+        "Fine green",
+        "Blue",
+        "Fine blue",
+        "White",
+        "Fine white",
+        "Strobe",
+        "Color temperature",
+        "Hue",
+        "Effect macros",
+        "Effect macro speed"
+      ]
+    },
+    {
+      "name": "11Ch",
+      "channels": 11,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Strobe",
+        "Color temperature",
+        "Hue",
+        "Effect macros",
+        "Effect macro speed",
+        "Control"
+      ]
+    },
+    {
+      "name": "10Ch",
+      "channels": 10,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Fine red",
+        "Green",
+        "Fine green",
+        "Blue",
+        "Fine blue",
+        "White",
+        "Fine white",
+        "Strobe"
+      ]
+    },
+    {
+      "name": "8Ch",
+      "channels": 8,
+      "channelNames": [
+        "Red",
+        "Fine red",
+        "Green",
+        "Fine green",
+        "Blue",
+        "Fine blue",
+        "White",
+        "Fine white"
+      ]
+    },
+    {
+      "name": "6Ch",
+      "channels": 6,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Strobe"
+      ]
+    },
+    {
+      "name": "5Ch",
+      "channels": 5,
+      "channelNames": [
+        "Dimmer",
+        "Fine dimmer",
+        "Color temperature",
+        "Hue",
+        "Strobe"
+      ]
+    },
+    {
+      "name": "4Ch",
+      "channels": 4,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White"
+      ]
+    },
+    {
+      "name": "3Ch",
+      "channels": 3,
+      "channelNames": [
+        "Dimmer",
+        "Color temperature",
+        "Hue"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://chauvetprofessional.com/wp-content/uploads/2021/12/onAir_Panel_Min_IP_UM_Rev3.pdf",
+      "https://chauvetprofessional.com/wp-content/uploads/2021/05/onAir_IP_Panel_Min_DMX_Chart_Rev2.pdf"
+    ],
+    "productPage": [
+      "https://chauvetprofessional.com/product/onair-panel-min-ip/"
+    ]
+  },
+  "source": "community"
+}

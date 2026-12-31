@@ -1,0 +1,96 @@
+{
+  "name": "COLORdash PAR H18 XIP",
+  "brand": "Chauvet Professional",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "6CH",
+      "channels": 6,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "White",
+        "UV"
+      ]
+    },
+    {
+      "name": "8CH",
+      "channels": 8,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "White",
+        "UV",
+        "Strobe"
+      ]
+    },
+    {
+      "name": "9CH",
+      "channels": 9,
+      "channelNames": [
+        "Dimmer",
+        "Fine dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "White",
+        "UV",
+        "Strobe"
+      ]
+    },
+    {
+      "name": "13CH",
+      "channels": 13,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "White",
+        "UV",
+        "Strobe",
+        "Color macro",
+        "Color temperature",
+        "Automatic program",
+        "Program speed",
+        "Dimmer mode"
+      ]
+    },
+    {
+      "name": "14CH",
+      "channels": 14,
+      "channelNames": [
+        "Dimmer",
+        "Fine dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "White",
+        "UV",
+        "Strobe",
+        "Color macro",
+        "Color temperature",
+        "Automatic program",
+        "Program speed",
+        "Dimmer mode"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://chauvetprofessional.com/wp-content/uploads/2025/09/COLORdash_Par-H18XIP_UM_Rev1.pdf"
+    ],
+    "productPage": [
+      "https://chauvetprofessional.com/product/colordash-par-h18-xip/"
+    ]
+  },
+  "source": "community"
+}

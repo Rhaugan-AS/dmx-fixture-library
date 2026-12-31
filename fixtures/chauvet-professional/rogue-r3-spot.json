@@ -1,0 +1,24 @@
+{
+  "name": "Rogue R3 Spot",
+  "brand": "Chauvet Professional",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "25CH",
+      "channels": 25
+    },
+    {
+      "name": "19CH",
+      "channels": 19
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://chauvetprofessional.com/wp-content/uploads/2018/10/Rogue-R3-Spot_DMX_Chart_Rev3.pdf"
+    ],
+    "productPage": [
+      "https://chauvetprofessional.com/product/rogue-r3-spot/"
+    ]
+  },
+  "source": "community"
+}

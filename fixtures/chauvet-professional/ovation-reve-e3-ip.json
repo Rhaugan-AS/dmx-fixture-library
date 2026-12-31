@@ -1,0 +1,146 @@
+{
+  "name": "Ovation Rêve E3 IP",
+  "brand": "Chauvet Professional",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "HSV",
+      "channels": 4,
+      "channelNames": [
+        "Hue",
+        "Saturation",
+        "Value",
+        "Gobo rotator"
+      ]
+    },
+    {
+      "name": "18Ch",
+      "channels": 18,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer fine",
+        "Red",
+        "Red fine",
+        "Green",
+        "Green fine",
+        "Blue",
+        "Blue fine",
+        "Amber",
+        "Amber fine",
+        "Mint",
+        "Mint fine",
+        "Strobe",
+        "Virtual color wheel",
+        "Color temperature",
+        "Hue",
+        "Control (hold for 3 seconds)",
+        "Gobo rotator"
+      ]
+    },
+    {
+      "name": "14Ch1",
+      "channels": 14,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "Mint",
+        "Strobe",
+        "Virtual color wheel",
+        "Color temperature",
+        "Hue",
+        "Auto programs",
+        "Auto speed",
+        "Control (hold for 3 seconds)",
+        "Gobo rotator"
+      ]
+    },
+    {
+      "name": "14Ch2",
+      "channels": 14,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer fine",
+        "Red",
+        "Red fine",
+        "Green",
+        "Green fine",
+        "Blue",
+        "Blue fine",
+        "Amber",
+        "Amber fine",
+        "Mint",
+        "Mint fine",
+        "Strobe",
+        "Gobo rotator"
+      ]
+    },
+    {
+      "name": "12Ch",
+      "channels": 12,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer fine",
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "Mint",
+        "Strobe",
+        "Virtual color wheel",
+        "Color temperature",
+        "Hue",
+        "Gobo rotator"
+      ]
+    },
+    {
+      "name": "8Ch",
+      "channels": 8,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "Mint",
+        "Strobe",
+        "Gobo rotator"
+      ]
+    },
+    {
+      "name": "6Ch",
+      "channels": 6,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "Mint",
+        "Gobo rotator"
+      ]
+    },
+    {
+      "name": "5Ch",
+      "channels": 5,
+      "channelNames": [
+        "Dimmer",
+        "Virtual color wheel",
+        "Color temperature",
+        "Hue",
+        "Gobo rotator"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://chauvetprofessional.com/wp-content/uploads/2022/08/Ovation-Reve-E-3-IP_UM_Rev9.pdf",
+      "https://chauvetprofessional.com/wp-content/uploads/2022/08/Ovation_Reve_E-3_IP_DMX_Chart_Rev1-1.pdf"
+    ],
+    "productPage": [
+      "https://chauvetprofessional.com/product/ovation-reve-e3-ip/"
+    ]
+  },
+  "source": "community"
+}

@@ -1,0 +1,73 @@
+{
+  "name": "WELL Pad",
+  "brand": "Chauvet Professional",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "10Ch",
+      "channels": 10,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "Strobe",
+        "Color Macro",
+        "Auto Program",
+        "Auto Speed",
+        "Dimmer Speed Mode"
+      ]
+    },
+    {
+      "name": "6Ch",
+      "channels": 6,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "Strobe"
+      ]
+    },
+    {
+      "name": "4Ch",
+      "channels": 4,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Amber"
+      ]
+    },
+    {
+      "name": "HSV",
+      "channels": 3,
+      "channelNames": [
+        "Hue",
+        "Saturation",
+        "Value"
+      ]
+    },
+    {
+      "name": "HSI",
+      "channels": 3,
+      "channelNames": [
+        "Hue",
+        "Saturation",
+        "Intensity"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://chauvetprofessional.com/wp-content/uploads/2018/10/WELL_Pad_UM_Rev1.pdf",
+      "https://chauvetprofessional.com/wp-content/uploads/2018/04/WELL_Pad_DMX_Chart_Rev1_WO.pdf"
+    ],
+    "productPage": [
+      "https://chauvetprofessional.com/product/well-pad/"
+    ]
+  },
+  "source": "community"
+}

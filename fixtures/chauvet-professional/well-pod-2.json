@@ -1,0 +1,60 @@
+{
+  "name": "WELL POD 2",
+  "brand": "Chauvet Professional",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "12Ch",
+      "channels": 12,
+      "channelNames": [
+        "Dimmer",
+        "Fine dimmer",
+        "Strobe",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Color macro",
+        "Color temperature",
+        "Auto programs",
+        "Auto speed",
+        "Control"
+      ]
+    },
+    {
+      "name": "8Ch",
+      "channels": 8,
+      "channelNames": [
+        "Dimmer",
+        "Fine dimmer",
+        "Strobe",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Control (hold for 3 seconds)"
+      ]
+    },
+    {
+      "name": "5Ch",
+      "channels": 5,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Control (hold for 3 seconds)"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://chauvetprofessional.com/wp-content/uploads/2024/12/WELL_POD_2_X6_UM_Rev2.pdf",
+      "https://chauvetprofessional.com/wp-content/uploads/2024/12/WELL-POD-2x6_DMX_Chart_Rev2.pdf"
+    ],
+    "productPage": [
+      "https://chauvetprofessional.com/product/well-pod-2/"
+    ]
+  },
+  "source": "community"
+}

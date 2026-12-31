@@ -1,0 +1,77 @@
+{
+  "name": "Maverick Force 2 SoloWash",
+  "brand": "Chauvet Professional",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "27CH",
+      "channels": 27,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/tilt speed",
+        "Dimmer",
+        "Dimmer fine",
+        "Strobe",
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "CTO",
+        "Color wheel",
+        "Gobo wheel",
+        "Gobo rotate",
+        "Gobo wheel indexing",
+        "Focus",
+        "Focus Fine",
+        "Zoom",
+        "Zoom fine",
+        "Prism",
+        "Prism rotate",
+        "Iris",
+        "Frost",
+        "CMY macro",
+        "CMY macro speed",
+        "Control"
+      ]
+    },
+    {
+      "name": "21CH",
+      "channels": 21,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/tilt speed",
+        "Dimmer",
+        "Strobe",
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "CTO",
+        "Color wheel",
+        "Gobo wheel",
+        "Gobo rotate",
+        "Focus",
+        "Zoom",
+        "Prism",
+        "Prism rotate",
+        "Iris",
+        "Frost",
+        "Control"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://chauvetprofessional.com/wp-content/uploads/2023/10/Maverick_Force_2_SoloWash_UM_Rev3.pdf",
+      "https://chauvetprofessional.com/wp-content/uploads/2023/10/Maverick_Force_2_SoloWash_DMX_Chart_Rev1.pdf"
+    ],
+    "productPage": [
+      "https://chauvetprofessional.com/product/maverick-force-2-solowash/"
+    ]
+  },
+  "source": "community"
+}

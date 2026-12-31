@@ -1,0 +1,57 @@
+{
+  "name": "COLORdash Accent 3",
+  "brand": "Chauvet Professional",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "HSIC",
+      "channels": 7,
+      "channelNames": [
+        "Intensity",
+        "Hue",
+        "Hue fine",
+        "Saturation",
+        "Color temperature",
+        "Strobe",
+        "Dimmer speed"
+      ]
+    },
+    {
+      "name": "Advanced",
+      "channels": 11,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer fine",
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "Strobe",
+        "Color macros",
+        "Auto programs",
+        "Auto speed adjustment",
+        "Dimmer speed"
+      ]
+    },
+    {
+      "name": "Basic",
+      "channels": 4,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Amber"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://chauvetprofessional.com/wp-content/uploads/2021/04/COLORdash_Accent_3_UM_Rev4.pdf",
+      "https://chauvetprofessional.com/wp-content/uploads/2020/12/COLORdash_Accent_3_DMX_Chart_Rev2.pdf"
+    ],
+    "productPage": [
+      "https://chauvetprofessional.com/product/colordash-accent-3/"
+    ]
+  },
+  "source": "community"
+}

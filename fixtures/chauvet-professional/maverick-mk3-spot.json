@@ -1,0 +1,99 @@
+{
+  "name": "Maverick MK3 Spot",
+  "brand": "Chauvet Professional",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "39CH",
+      "channels": 39,
+      "channelNames": [
+        "Pan",
+        "Fine Pan",
+        "Tilt",
+        "Fine Tilt",
+        "Pan/Tilt Speed",
+        "Dimmer",
+        "Fine Dimmer",
+        "Strobe",
+        "Virtual Strobe",
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "CTO",
+        "Color Wheel",
+        "Rotating Gobo Wheel 1",
+        "Gobo 1 Rotating",
+        "Fine Gobo Wheel 1",
+        "Static Gobo Wheel 2",
+        "Rotating Gobo Wheel 3",
+        "Gobo 3 Rotating",
+        "Fine Gobo Wheel 3 Index",
+        "Animation Wheel",
+        "Animation Wheel Rotating",
+        "Focus",
+        "Fine Focus",
+        "Auto Focus",
+        "Zoom",
+        "Fine Zoom",
+        "Prism",
+        "Prism Rotating",
+        "Prism 2",
+        "Prism Rotating 2",
+        "Iris",
+        "Frost 1",
+        "Frost 2",
+        "CRI Filter",
+        "CMY Macro",
+        "CMY Macro Speed",
+        "Control"
+      ]
+    },
+    {
+      "name": "31CH",
+      "channels": 31,
+      "channelNames": [
+        "Pan",
+        "Fine Pan",
+        "Tilt",
+        "Fine Tilt",
+        "Pan/Tilt Speed",
+        "Dimmer",
+        "Strobe",
+        "Virtual Strobe",
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "CTO",
+        "Color Wheel",
+        "Rotating Gobo Wheel 1",
+        "Gobo 1 Rotating",
+        "Static Gobo Wheel 2",
+        "Rotating Gobo Wheel 3",
+        "Gobo 3 Rotating",
+        "Animation Wheel",
+        "Animation Wheel Rotating",
+        "Focus",
+        "Zoom",
+        "Prism",
+        "Prism Rotating",
+        "Prism 2",
+        "Prism Rotating 2",
+        "Iris",
+        "Frost 1",
+        "Frost 2",
+        "CRI Filter",
+        "Control"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://chauvetprofessional.com/wp-content/uploads/2019/02/Maverick_MK3_Spot_UM_Rev7.pdf",
+      "https://chauvetprofessional.com/wp-content/uploads/2019/02/Maverick_MK3_Spot_DMX_Chart_Rev2.pdf"
+    ],
+    "productPage": [
+      "https://chauvetprofessional.com/product/maverick-mk3-spot/"
+    ]
+  },
+  "source": "community"
+}

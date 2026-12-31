@@ -1,0 +1,25 @@
+{
+  "name": "AmHaze ECO",
+  "brand": "Chauvet Professional",
+  "category": "Hazer",
+  "modes": [
+    {
+      "name": "3CH",
+      "channels": 3,
+      "channelNames": [
+        "Fan speed",
+        "Haze output",
+        "Remote clean function"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://chauvetprofessional.com/wp-content/uploads/2021/02/AmHaze_ECO_UM_Rev5.pdf"
+    ],
+    "productPage": [
+      "https://chauvetprofessional.com/product/amhaze-eco/"
+    ]
+  },
+  "source": "community"
+}

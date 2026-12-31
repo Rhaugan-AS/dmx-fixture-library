@@ -1,0 +1,102 @@
+{
+  "name": "ÉPIX D4 IP",
+  "brand": "Chauvet Professional",
+  "category": "Pixel Bar",
+  "modes": [
+    {
+      "name": "Test Pattern",
+      "channels": 2,
+      "channelNames": [
+        "Dimmer",
+        "Test pattern"
+      ]
+    },
+    {
+      "name": "Effects Engine",
+      "channels": 18
+    },
+    {
+      "name": "Full Pixel Control",
+      "channels": 300
+    },
+    {
+      "name": "Groups of 5 Pixels",
+      "channels": 60
+    },
+    {
+      "name": "Groups of 10 Pixels",
+      "channels": 30,
+      "channelNames": [
+        "Red 1–10",
+        "Green 1–10",
+        "Blue 1–10",
+        "Red 11–20",
+        "Green 11–20",
+        "Blue 11–20",
+        "Red 21–30",
+        "Green 21–30",
+        "Blue 21–30",
+        "Red 31–40",
+        "Green 31–40",
+        "Blue 31–40",
+        "Red 41–50",
+        "Green 41–50",
+        "Blue 41–50",
+        "Red 51–60",
+        "Green 51–60",
+        "Blue 51–60",
+        "Red 61–70",
+        "Green 61–70",
+        "Blue 61–70",
+        "Red 71–80",
+        "Green 71–80",
+        "Blue 71–80",
+        "Red 81–90",
+        "Green 81–90",
+        "Blue 81–90",
+        "Red 91–100",
+        "Green 91–100",
+        "Blue 91–100"
+      ]
+    },
+    {
+      "name": "Groups of 25 Pixels",
+      "channels": 12,
+      "channelNames": [
+        "Red 1–25",
+        "Green 1–25",
+        "Blue 1–25",
+        "Red 26–50",
+        "Green 26–50",
+        "Blue 26–50",
+        "Red 51–75",
+        "Green 51–75",
+        "Blue 51–75",
+        "Red 76–100",
+        "Green 76–100",
+        "Blue 76–100"
+      ]
+    },
+    {
+      "name": "Groups of 50 Pixels",
+      "channels": 6,
+      "channelNames": [
+        "Red 1–50",
+        "Green 1–50",
+        "Blue 1–50",
+        "Red 51–100",
+        "Green 51–100",
+        "Blue 51–100"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://chauvetprofessional.com/wp-content/uploads/2025/11/EPIX_D4_IP_UM_Rev5.pdf"
+    ],
+    "productPage": [
+      "https://chauvetprofessional.com/product/epix-d4-ip/"
+    ]
+  },
+  "source": "community"
+}

@@ -1,0 +1,178 @@
+{
+  "name": "Ovation CYC 3 FC",
+  "brand": "Chauvet Professional",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "33Ch",
+      "channels": 33,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer Fine",
+        "Red 1",
+        "Red Fine 1",
+        "Green 1",
+        "Green Fine 1",
+        "Blue 1",
+        "Blue Fine 1",
+        "Amber 1",
+        "Amber Fine 1",
+        "Lime 1",
+        "Lime Fine 1",
+        "Red 2",
+        "Red Fine 2",
+        "Green 2",
+        "Green Fine 2",
+        "Blue 2",
+        "Blue Fine 2",
+        "Amber 2",
+        "Amber Fine 2",
+        "Lime 2",
+        "Lime Fine 2",
+        "Red 3",
+        "Red Fine 3",
+        "Green 3",
+        "Green Fine 3",
+        "Blue 3",
+        "Blue Fine 3",
+        "Amber 3",
+        "Amber Fine 3",
+        "Lime 3",
+        "Lime Fine 3",
+        "Strobe"
+      ]
+    },
+    {
+      "name": "17Ch",
+      "channels": 17,
+      "channelNames": [
+        "Dimmer",
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "Amber 1",
+        "Lime 1",
+        "Red 2",
+        "Green 2",
+        "Blue 2",
+        "Amber 2",
+        "Lime 2",
+        "Red 3",
+        "Green 3",
+        "Blue 3",
+        "Amber 3",
+        "Lime 3",
+        "Strobe"
+      ]
+    },
+    {
+      "name": "13Ch",
+      "channels": 13,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer Fine",
+        "Red",
+        "Red Fine",
+        "Green",
+        "Green Fine",
+        "Blue",
+        "Blue Fine",
+        "Amber",
+        "Amber Fine",
+        "Lime",
+        "Lime Fine",
+        "Strobe"
+      ]
+    },
+    {
+      "name": "12Ch",
+      "channels": 12,
+      "channelNames": [
+        "Dimmer",
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "Amber 1",
+        "Lime 1",
+        "Strobe",
+        "Virtual Color Wheel",
+        "Color Temperature",
+        "Auto Program",
+        "Auto Speed",
+        "Control"
+      ]
+    },
+    {
+      "name": "10Ch",
+      "channels": 10,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer Fine",
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "Lime",
+        "Strobe",
+        "Virtual Color Wheel",
+        "Color Temperature"
+      ]
+    },
+    {
+      "name": "7Ch",
+      "channels": 7,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "Lime",
+        "Strobe"
+      ]
+    },
+    {
+      "name": "5Ch",
+      "channels": 5,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "Lime"
+      ]
+    },
+    {
+      "name": "3Ch",
+      "channels": 3,
+      "channelNames": [
+        "Dimmer",
+        "Virtual Color Wheel",
+        "Color Temperature"
+      ]
+    },
+    {
+      "name": "1Ch",
+      "channels": 1
+    },
+    {
+      "name": "HSV",
+      "channels": 3,
+      "channelNames": [
+        "Hue",
+        "Saturation",
+        "Value"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://chauvetprofessional.com/wp-content/uploads/2022/10/Ovation-CYC-3-FC_UM_Rev3.pdf",
+      "https://chauvetprofessional.com/wp-content/uploads/2022/10/Ovation-CYC-3-FC_DMX_Chart.pdf"
+    ],
+    "productPage": [
+      "https://chauvetprofessional.com/product/ovation-cyc-3-fc/"
+    ]
+  },
+  "source": "community"
+}

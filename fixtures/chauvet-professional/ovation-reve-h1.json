@@ -1,0 +1,180 @@
+{
+  "name": "Ovation Rêve H1",
+  "brand": "Chauvet Professional",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "M 4",
+      "channels": 5,
+      "channelNames": [
+        "Dimmer",
+        "Virtual Color Wheel",
+        "Color temperature",
+        "Hue",
+        "Control"
+      ]
+    },
+    {
+      "name": "M 5",
+      "channels": 7,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Cyan",
+        "Amber",
+        "Mint",
+        "Control"
+      ]
+    },
+    {
+      "name": "M 6",
+      "channels": 9,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "Cyan",
+        "Amber",
+        "Mint",
+        "Strobe",
+        "Control"
+      ]
+    },
+    {
+      "name": "M 7",
+      "channels": 13,
+      "channelNames": [
+        "Dimmer",
+        "Fine dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "Cyan",
+        "Amber",
+        "Mint",
+        "Strobe",
+        "Virtual Color Wheel",
+        "Color temperature",
+        "Hue",
+        "Control"
+      ]
+    },
+    {
+      "name": "M 8",
+      "channels": 14,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "Cyan",
+        "Amber",
+        "Mint",
+        "Strobe",
+        "Virtual Color Wheel",
+        "Color temperature",
+        "Hue",
+        "Automatic program",
+        "Automatic speed",
+        "Control"
+      ]
+    },
+    {
+      "name": "M 9",
+      "channels": 16,
+      "channelNames": [
+        "Dimmer",
+        "Fine dimmer",
+        "Red",
+        "Fine red",
+        "Green",
+        "Fine green",
+        "Blue",
+        "Fine blue",
+        "Cyan",
+        "Fine Cyan",
+        "Amber",
+        "Fine amber",
+        "Mint",
+        "Fine mint",
+        "Strobe",
+        "Control"
+      ]
+    },
+    {
+      "name": "M 10",
+      "channels": 19,
+      "channelNames": [
+        "Dimmer",
+        "Fine dimmer",
+        "Red",
+        "Fine red",
+        "Green",
+        "Fine green",
+        "Blue",
+        "Fine blue",
+        "Cyan",
+        "Fine Cyan",
+        "Amber",
+        "Fine amber",
+        "Mint",
+        "Fine mint",
+        "Strobe",
+        "Virtual Color Wheel",
+        "Color temperature",
+        "Hue",
+        "Control"
+      ]
+    },
+    {
+      "name": "M 11: HSV",
+      "channels": 4,
+      "channelNames": [
+        "Hue",
+        "Saturation",
+        "Value",
+        "Control"
+      ]
+    },
+    {
+      "name": "7CH",
+      "channels": 7,
+      "channelNames": [
+        "Dimmer",
+        "Fine dimmer",
+        "X coordinate",
+        "Fine X",
+        "Y coordinate",
+        "Fine Y",
+        "Control"
+      ]
+    },
+    {
+      "name": "10CH",
+      "channels": 10,
+      "channelNames": [
+        "Dimmer",
+        "Fine dimmer",
+        "X coordinate",
+        "Fine X",
+        "Y coordinate",
+        "Fine Y",
+        "Strobe",
+        "Automatic program",
+        "Automatic speed",
+        "Control"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://chauvetprofessional.com/wp-content/uploads/2026/12/Ovation_Reve_H1_DMX_Chart_Rev1.pdf"
+    ],
+    "productPage": [
+      "https://chauvetprofessional.com/product/ovation-reve-h1/"
+    ]
+  },
+  "source": "community"
+}

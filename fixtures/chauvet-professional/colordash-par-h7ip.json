@@ -1,0 +1,47 @@
+{
+  "name": "COLORdash Par H7IP",
+  "brand": "Chauvet Professional",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "13Ch",
+      "channels": 13
+    },
+    {
+      "name": "8Ch",
+      "channels": 8,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "White",
+        "Purple (UV)",
+        "Strobe"
+      ]
+    },
+    {
+      "name": "6Ch",
+      "channels": 6,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "White",
+        "Purple (UV)"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://chauvetprofessional.com/wp-content/uploads/2018/01/COLORdash_Par-H7_IP_UM_Rev3.pdf",
+      "https://chauvetprofessional.com/wp-content/uploads/2017/03/COLORdash_Par-H7_IP_DMX_Chart_Rev1.pdf"
+    ],
+    "productPage": [
+      "https://chauvetprofessional.com/product/colordash-par-h7ip/"
+    ]
+  },
+  "source": "community"
+}

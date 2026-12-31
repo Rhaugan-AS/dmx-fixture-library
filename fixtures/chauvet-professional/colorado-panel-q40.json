@@ -1,0 +1,108 @@
+{
+  "name": "COLORado Panel Q40",
+  "brand": "Chauvet Professional",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "23Ch",
+      "channels": 23,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer Fine",
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "White 1",
+        "Red 2",
+        "Green 2",
+        "Blue 2",
+        "White 2",
+        "Red 3",
+        "Green 3",
+        "Blue 3",
+        "White 3",
+        "Red 4",
+        "Green 4",
+        "Blue 4",
+        "White 4",
+        "Strobe",
+        "Color Macro",
+        "Auto Programs",
+        "Auto Program Speed",
+        "Dimmer Speed Mode"
+      ]
+    },
+    {
+      "name": "16Ch",
+      "channels": 16,
+      "channelNames": [
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "White 1",
+        "Red 2",
+        "Green 2",
+        "Blue 2",
+        "White 2",
+        "Red 3",
+        "Green 3",
+        "Blue 3",
+        "White 3",
+        "Red 4",
+        "Green 4",
+        "Blue 4",
+        "White 4"
+      ]
+    },
+    {
+      "name": "11Ch",
+      "channels": 11,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer Fine",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Strobe",
+        "Color Macro",
+        "Auto Programs",
+        "Auto Program Speed",
+        "Dimmer Speed Mode"
+      ]
+    },
+    {
+      "name": "7Ch",
+      "channels": 7,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer Fine",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Strobe"
+      ]
+    },
+    {
+      "name": "4Ch",
+      "channels": 4,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://chauvetprofessional.com/wp-content/uploads/2018/04/COLORado_Panel_Q40_UM_Rev8.pdf",
+      "https://chauvetprofessional.com/wp-content/uploads/2018/01/COLORado_Panel_Q40_DMX_Chart_Rev2.pdf"
+    ],
+    "productPage": [
+      "https://chauvetprofessional.com/product/colorado-panel-q40/"
+    ]
+  },
+  "source": "community"
+}

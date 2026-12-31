@@ -1,0 +1,56 @@
+{
+  "name": "Ovation GR-1 IP",
+  "brand": "Chauvet Professional",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "7 Ch",
+      "channels": 7,
+      "channelNames": [
+        "Dimmer",
+        "Fine Dimmer",
+        "Strobe",
+        "Auto Program",
+        "Auto Speed",
+        "Dimmer Speed",
+        "Gobo Rotator"
+      ]
+    },
+    {
+      "name": "4 Ch",
+      "channels": 4,
+      "channelNames": [
+        "Dimmer",
+        "Fine Dimmer",
+        "Strobe",
+        "Gobo Rotator"
+      ]
+    },
+    {
+      "name": "3 Ch",
+      "channels": 3,
+      "channelNames": [
+        "Dimmer",
+        "Fine Dimmer",
+        "Gobo Rotator"
+      ]
+    },
+    {
+      "name": "2 Ch",
+      "channels": 2,
+      "channelNames": [
+        "Dimmer",
+        "Gobo Rotator"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://chauvetprofessional.com/wp-content/uploads/2017/09/Ovation_E-260WW_IP_DMX_Rev3_EN.pdf"
+    ],
+    "productPage": [
+      "https://chauvetprofessional.com/product/ovation-gr-1-ip/"
+    ]
+  },
+  "source": "community"
+}

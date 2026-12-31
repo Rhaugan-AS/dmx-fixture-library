@@ -1,0 +1,74 @@
+{
+  "name": "Rogue Outcast 3 Spot",
+  "brand": "Chauvet Professional",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "20CH",
+      "channels": 20,
+      "channelNames": [
+        "Pan",
+        "Fine pan",
+        "Tilt",
+        "Fine tilt",
+        "Pan/tilt speed",
+        "Dimmer",
+        "Strobe",
+        "Virtual shaking",
+        "Color wheel 1",
+        "Color wheel 2",
+        "Gobo wheel 1",
+        "Gobo wheel 1 rotate",
+        "Gobo wheel 2",
+        "Focus",
+        "Zoom",
+        "Prism",
+        "Prism rotate",
+        "Iris",
+        "Frost",
+        "Control"
+      ]
+    },
+    {
+      "name": "25CH",
+      "channels": 25,
+      "channelNames": [
+        "Pan",
+        "Fine pan",
+        "Tilt",
+        "Fine tilt",
+        "Pan/tilt speed",
+        "Dimmer",
+        "Fine dimmer",
+        "Strobe",
+        "Virtual shaking",
+        "Color wheel 1",
+        "Color wheel 2",
+        "Gobo wheel 1",
+        "Gobo wheel 1 rotate",
+        "Fine gobo rotation",
+        "Gobo wheel 2",
+        "Focus",
+        "Fine focus",
+        "Auto focus",
+        "Zoom",
+        "Zoom fine",
+        "Prism",
+        "Prism rotate",
+        "Iris",
+        "Frost",
+        "Control"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://chauvetprofessional.com/wp-content/uploads/2026/10/Rogue_Outcast_3_Spot_UM_Rev4.pdf",
+      "https://chauvetprofessional.com/wp-content/uploads/2025/08/Rogue_Outcast_3_Spot_DMX_Chart_Rev2.pdf"
+    ],
+    "productPage": [
+      "https://chauvetprofessional.com/product/rogue-outcast-3-spot/"
+    ]
+  },
+  "source": "community"
+}

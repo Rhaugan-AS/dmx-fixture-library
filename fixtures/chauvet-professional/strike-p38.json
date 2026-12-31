@@ -1,0 +1,72 @@
+{
+  "name": "STRIKE P38",
+  "brand": "Chauvet Professional",
+  "category": "Blinder",
+  "modes": [
+    {
+      "name": "7 Ch",
+      "channels": 7,
+      "channelNames": [
+        "White",
+        "Fine White",
+        "Amber",
+        "Fine Amber",
+        "Strobe",
+        "Auto Program",
+        "Dimmer Speed"
+      ]
+    },
+    {
+      "name": "6 Ch",
+      "channels": 6,
+      "channelNames": [
+        "Dimmer",
+        "Fine Dimmer",
+        "Red Shift",
+        "Strobe",
+        "Auto Program",
+        "Dimmer Speed"
+      ]
+    },
+    {
+      "name": "5 Ch",
+      "channels": 5,
+      "channelNames": [
+        "Dimmer",
+        "Red Shift",
+        "Strobe",
+        "Auto Program",
+        "Dimmer Speed"
+      ]
+    },
+    {
+      "name": "4 Ch",
+      "channels": 4,
+      "channelNames": [
+        "Dimmer",
+        "Fine Dimmer",
+        "Red Shift",
+        "Dimmer Speed"
+      ]
+    },
+    {
+      "name": "3 Ch",
+      "channels": 3,
+      "channelNames": [
+        "Dimmer",
+        "Red Shift",
+        "Dimmer Speed"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://chauvetprofessional.com/wp-content/uploads/2018/10/STRIKE_P38_UM_Rev3.pdf",
+      "https://chauvetprofessional.com/wp-content/uploads/2018/10/STRIKE_P38_DMX_Chart_Rev3.pdf"
+    ],
+    "productPage": [
+      "https://chauvetprofessional.com/product/strike-p38/"
+    ]
+  },
+  "source": "community"
+}

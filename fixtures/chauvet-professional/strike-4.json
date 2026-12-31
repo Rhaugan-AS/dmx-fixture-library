@@ -1,0 +1,51 @@
+{
+  "name": "STRIKE 4",
+  "brand": "Chauvet Professional",
+  "category": "Blinder",
+  "modes": [
+    {
+      "name": "9 Ch",
+      "channels": 9,
+      "channelNames": [
+        "Dimmer H",
+        "Dimmer L",
+        "Strobe",
+        "White 1",
+        "White 2",
+        "White 3",
+        "White 4",
+        "Auto Programs",
+        "Dimmer Speed"
+      ]
+    },
+    {
+      "name": "4 Ch",
+      "channels": 4,
+      "channelNames": [
+        "White 1",
+        "White 2",
+        "White 3",
+        "White 4"
+      ]
+    },
+    {
+      "name": "3 Ch",
+      "channels": 3,
+      "channelNames": [
+        "Dimmer H",
+        "Dimmer L",
+        "Strobe"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://chauvetprofessional.com/wp-content/uploads/2016/05/Strike_4_UM_Rev2_WO.pdf",
+      "https://chauvetprofessional.com/wp-content/uploads/2015/07/Strike_4_DMX_EN_Rev1_WO.pdf"
+    ],
+    "productPage": [
+      "https://chauvetprofessional.com/product/strike-4/"
+    ]
+  },
+  "source": "community"
+}

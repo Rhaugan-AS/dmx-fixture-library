@@ -1,0 +1,50 @@
+{
+  "name": "COLORado Expo W",
+  "brand": "Chauvet Professional",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "1CH",
+      "channels": 1,
+      "channelNames": [
+        "Dimmer"
+      ]
+    },
+    {
+      "name": "2CH",
+      "channels": 2,
+      "channelNames": [
+        "Dimmer",
+        "Fine dimmer"
+      ]
+    },
+    {
+      "name": "3CH",
+      "channels": 3,
+      "channelNames": [
+        "Dimmer",
+        "Fine dimmer",
+        "Strobe"
+      ]
+    },
+    {
+      "name": "4CH",
+      "channels": 4,
+      "channelNames": [
+        "Dimmer",
+        "Fine dimmer",
+        "Strobe",
+        "Dimmer mode"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://chauvetprofessional.com/wp-content/uploads/2018/01/COLORado_EXPO_W_UM_Rev1.pdf"
+    ],
+    "productPage": [
+      "https://chauvetprofessional.com/product/colorado-expo-w/"
+    ]
+  },
+  "source": "community"
+}

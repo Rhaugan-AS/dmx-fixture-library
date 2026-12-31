@@ -1,0 +1,55 @@
+{
+  "name": "COLORado 2 Solo VW",
+  "brand": "Chauvet Professional",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "10Ch/10Ch Steady",
+      "channels": 10,
+      "channelNames": [
+        "Dimmer",
+        "Fine dimmer",
+        "Warm white",
+        "Fine warm white",
+        "Cool white",
+        "Fine cool white",
+        "Color temperature",
+        "Strobe",
+        "Zoom",
+        "Control"
+      ]
+    },
+    {
+      "name": "7Ch",
+      "channels": 7,
+      "channelNames": [
+        "Dimmer",
+        "Fine dimmer",
+        "Warm white",
+        "Fine warm white",
+        "Cool white",
+        "Fine cool white",
+        "Zoom"
+      ]
+    },
+    {
+      "name": "4Ch",
+      "channels": 4,
+      "channelNames": [
+        "Dimmer",
+        "Warm white",
+        "Cool white",
+        "Zoom"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://chauvetprofessional.com/wp-content/uploads/2022/04/COLORado_2_Solo_VW_UM_Rev1.pdf"
+    ],
+    "productPage": [
+      "https://chauvetprofessional.com/product/colorado-2-solo-vw/"
+    ]
+  },
+  "source": "community"
+}

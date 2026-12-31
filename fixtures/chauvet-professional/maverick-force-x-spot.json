@@ -1,0 +1,80 @@
+{
+  "name": "Maverick Force X Spot",
+  "brand": "Chauvet Professional",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "29 CH",
+      "channels": 29,
+      "channelNames": [
+        "Pan",
+        "Fine pan",
+        "Tilt",
+        "Fine tilt",
+        "Pan/tilt speed",
+        "Dimmer",
+        "Fine dimmer",
+        "Strobe",
+        "Virtual shaking",
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "Color wheel",
+        "Rotating gobo wheel",
+        "Gobo wheel 1 rotation",
+        "Fine Gobo wheel 1 rotation",
+        "Gobo wheel 2 (static)",
+        "Focus",
+        "Fine focus",
+        "Auto focus",
+        "Zoom",
+        "Fine zoom",
+        "Prism",
+        "Prism rotation",
+        "Iris",
+        "Frost",
+        "CMY macro",
+        "CMY macro speed",
+        "Control"
+      ]
+    },
+    {
+      "name": "22 CH",
+      "channels": 22,
+      "channelNames": [
+        "Pan",
+        "Fine pan",
+        "Tilt",
+        "Fine tilt",
+        "Pan/tilt speed",
+        "Dimmer",
+        "Strobe",
+        "Virtual shaking",
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "Color wheel",
+        "Rotating gobo wheel",
+        "Gobo wheel 1 rotation",
+        "Gobo wheel 2 (static)",
+        "Focus",
+        "Zoom",
+        "Prism",
+        "Prism rotation",
+        "Iris",
+        "Frost",
+        "Control"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://chauvetprofessional.com/wp-content/uploads/2025/07/Maverick_Force_X_Spot_UM_Rev5.pdf",
+      "https://chauvetprofessional.com/wp-content/uploads/2025/07/Maverick_Force_X_Spot_DMX_Chart_Rev1.pdf"
+    ],
+    "productPage": [
+      "https://chauvetprofessional.com/product/maverick-force-x-spot/"
+    ]
+  },
+  "source": "community"
+}

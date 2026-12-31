@@ -1,0 +1,55 @@
+{
+  "name": "COLORado 1QS",
+  "brand": "Chauvet Professional",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "STD.Y",
+      "channels": 15
+    },
+    {
+      "name": "TR16",
+      "channels": 15
+    },
+    {
+      "name": "TOUR",
+      "channels": 10
+    },
+    {
+      "name": "SSP",
+      "channels": 7,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Strobe",
+        "Dimmer Speed"
+      ]
+    },
+    {
+      "name": "HSIC",
+      "channels": 7,
+      "channelNames": [
+        "Dimmer",
+        "Hue",
+        "Fine hue",
+        "Saturation",
+        "Color Temperature",
+        "Strobe",
+        "Dimmer Speed"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://chauvetprofessional.com/wp-content/uploads/2019/07/COLORado_1QS_UM_Rev1.pdf",
+      "https://chauvetprofessional.com/wp-content/uploads/2019/07/COLORado_1QS_DMX_Chart_Rev1.pdf"
+    ],
+    "productPage": [
+      "https://chauvetprofessional.com/product/colorado-1qs/"
+    ]
+  },
+  "source": "community"
+}

@@ -1,0 +1,64 @@
+{
+  "name": "Rogue R2X Beam",
+  "brand": "Chauvet Professional",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "19CH",
+      "channels": 19,
+      "channelNames": [
+        "Pan",
+        "Fine Pan",
+        "Tilt",
+        "Fine Tilt",
+        "Pan/Tilt Speed",
+        "Dimmer",
+        "Fine Dimmer",
+        "Shutter",
+        "Color Wheel",
+        "Gobo Wheel",
+        "Prism 1",
+        "Prism 1 Rotation",
+        "Prism 2",
+        "Prism 2 Rotation",
+        "Focus",
+        "Frost",
+        "Auto Program",
+        "Auto Speed",
+        "Control"
+      ]
+    },
+    {
+      "name": "16CH",
+      "channels": 16,
+      "channelNames": [
+        "Pan",
+        "Fine Pan",
+        "Tilt",
+        "Fine Tilt",
+        "Pan/Tilt Speed",
+        "Dimmer",
+        "Shutter",
+        "Color Wheel",
+        "Gobo Wheel",
+        "Prism 1",
+        "Prism 1 Rotation",
+        "Prism 2",
+        "Prism 2 Rotation",
+        "Focus",
+        "Frost",
+        "Control"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://chauvetprofessional.com/wp-content/uploads/2018/09/Rogue_R2X_Beam_UM_Rev1.pdf",
+      "https://chauvetprofessional.com/wp-content/uploads/2018/10/Rogue_R2X_Beam_DMX_Charts_Rev2.pdf"
+    ],
+    "productPage": [
+      "https://chauvetprofessional.com/product/rogue-r2x-beam/"
+    ]
+  },
+  "source": "community"
+}

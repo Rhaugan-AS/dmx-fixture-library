@@ -1,0 +1,335 @@
+{
+  "name": "Ovation B-565FC",
+  "brand": "Chauvet Professional",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "2-Cell RGBAL FULL",
+      "channels": 31,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer fine",
+        "Red 1",
+        "Red fine 1",
+        "Green 1",
+        "Green fine 1",
+        "Blue 1",
+        "Blue fine 1",
+        "Amber 1",
+        "Amber fine 1",
+        "Lime 1",
+        "Lime fine 1",
+        "Virtual Color Wheel 1",
+        "Color Temperature 1",
+        "Strobe 1",
+        "Red 2",
+        "Red fine 2",
+        "Green 2",
+        "Green fine 2",
+        "Blue 2",
+        "Blue fine 2",
+        "Amber 2",
+        "Amber fine 2",
+        "Lime 2",
+        "Lime fine 2",
+        "Virtual Color Wheel 2",
+        "Color Temperature 2",
+        "Strobe 2",
+        "Strobe all",
+        "Color macros",
+        "Control"
+      ]
+    },
+    {
+      "name": "2-Cell RGBAL Fine",
+      "channels": 20,
+      "channelNames": [
+        "Red 1",
+        "Red fine 1",
+        "Green 1",
+        "Green fine 1",
+        "Blue 1",
+        "Blue fine 1",
+        "Amber 1",
+        "Amber fine 1",
+        "Lime 1",
+        "Lime fine 1",
+        "Red 2",
+        "Red fine 2",
+        "Green 2",
+        "Green fine 2",
+        "Blue 2",
+        "Blue fine 2",
+        "Amber 2",
+        "Amber fine 2",
+        "Lime 2",
+        "Lime fine 2"
+      ]
+    },
+    {
+      "name": "2-Cell RGBAL EXT",
+      "channels": 19,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer fine",
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "Amber 1",
+        "Lime 1",
+        "Virtual Color Wheel 1",
+        "Color Temperature 1",
+        "Strobe 1",
+        "Red 2",
+        "Green 2",
+        "Blue 2",
+        "Amber 2",
+        "Lime 2",
+        "Virtual Color Wheel 2",
+        "Color Temperature 2",
+        "Strobe 2",
+        "Strobe all"
+      ]
+    },
+    {
+      "name": "2-Cell RGBA EXT",
+      "channels": 17,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer fine",
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "Amber 1",
+        "Virtual Color Wheel 1",
+        "Color Temperature 1",
+        "Strobe 1",
+        "Red 2",
+        "Green 2",
+        "Blue 2",
+        "Amber 2",
+        "Virtual Color Wheel 2",
+        "Color Temperature 2",
+        "Strobe 2",
+        "Strobe all"
+      ]
+    },
+    {
+      "name": "2-Cell RGB EXT",
+      "channels": 15,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer fine",
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "Virtual Color Wheel 1",
+        "Color Temperature 1",
+        "Strobe 1",
+        "Red 2",
+        "Green 2",
+        "Blue 2",
+        "Virtual Color Wheel 2",
+        "Color Temperature 2",
+        "Strobe 2",
+        "Strobe all"
+      ]
+    },
+    {
+      "name": "2-Cell RGBAL",
+      "channels": 10,
+      "channelNames": [
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "Amber 1",
+        "Lime 1",
+        "Red 2",
+        "Green 2",
+        "Blue 2",
+        "Amber 2",
+        "Lime 2"
+      ]
+    },
+    {
+      "name": "2-Cell RGBA",
+      "channels": 8,
+      "channelNames": [
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "Amber 1",
+        "Red 2",
+        "Green 2",
+        "Blue 2",
+        "Amber 2"
+      ]
+    },
+    {
+      "name": "2-Cell RGB",
+      "channels": 6,
+      "channelNames": [
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "Red 2",
+        "Green 2",
+        "Blue 2"
+      ]
+    },
+    {
+      "name": "2-Cell HSV",
+      "channels": 6,
+      "channelNames": [
+        "Hue 1",
+        "Saturation 1",
+        "Value 1",
+        "Hue 2",
+        "Saturation 2",
+        "Value 2"
+      ]
+    },
+    {
+      "name": "1-Cell RGBAL FULL",
+      "channels": 17,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer fine",
+        "Red",
+        "Red fine",
+        "Green",
+        "Green fine",
+        "Blue",
+        "Blue fine",
+        "Amber",
+        "Amber fine",
+        "Lime",
+        "Lime fine",
+        "Virtual Color Wheel",
+        "Color Temperature",
+        "Strobe",
+        "Color macros",
+        "Control"
+      ]
+    },
+    {
+      "name": "1-Cell RGBAL Fine",
+      "channels": 10,
+      "channelNames": [
+        "Red",
+        "Red fine",
+        "Green",
+        "Green fine",
+        "Blue",
+        "Blue fine",
+        "Amber",
+        "Amber fine",
+        "Lime",
+        "Lime fine"
+      ]
+    },
+    {
+      "name": "1-Cell RGBAL EXT",
+      "channels": 10,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer fine",
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "Lime",
+        "Virtual Color Wheel",
+        "Color Temperature",
+        "Strobe"
+      ]
+    },
+    {
+      "name": "1-Cell RGBA EXT",
+      "channels": 9,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer fine",
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "Virtual Color Wheel",
+        "Color Temperature",
+        "Strobe"
+      ]
+    },
+    {
+      "name": "1-Cell RGB EXT",
+      "channels": 8,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer fine",
+        "Red",
+        "Green",
+        "Blue",
+        "Virtual Color Wheel",
+        "Color Temperature",
+        "Strobe"
+      ]
+    },
+    {
+      "name": "1-Cell RGBAL",
+      "channels": 5,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "Lime"
+      ]
+    },
+    {
+      "name": "1-Cell RGBA",
+      "channels": 4,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Amber"
+      ]
+    },
+    {
+      "name": "1-Cell RGB",
+      "channels": 3,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue"
+      ]
+    },
+    {
+      "name": "3CH",
+      "channels": 3,
+      "channelNames": [
+        "Dimmer",
+        "Virtual Color Wheel",
+        "Color Temperature"
+      ]
+    },
+    {
+      "name": "1-Cell HSV",
+      "channels": 3,
+      "channelNames": [
+        "Hue",
+        "Saturation",
+        "Value"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://chauvetprofessional.com/wp-content/uploads/2015/01/Ovation_B-565FC_UM_Rev7.pdf",
+      "https://chauvetprofessional.com/wp-content/uploads/2015/01/Ovation_B-565FC_DMX_Chart_Rev5.pdf"
+    ],
+    "productPage": [
+      "https://chauvetprofessional.com/product/ovation-b-565fc/"
+    ]
+  },
+  "source": "community"
+}

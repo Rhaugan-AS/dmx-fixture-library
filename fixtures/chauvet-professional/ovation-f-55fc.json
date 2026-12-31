@@ -1,0 +1,122 @@
+{
+  "name": "Ovation F-55FC",
+  "brand": "Chauvet Professional",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "16Ch",
+      "channels": 16,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer fine",
+        "Red",
+        "Red fine",
+        "Green",
+        "Green fine",
+        "Blue",
+        "Blue fine",
+        "Amber",
+        "Amber fine",
+        "Lime",
+        "Lime",
+        "Strobe",
+        "Virtual color wheel",
+        "Color temperature",
+        "Control"
+      ]
+    },
+    {
+      "name": "13Ch",
+      "channels": 13,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer fine",
+        "Red",
+        "Red fine",
+        "Green",
+        "Green fine",
+        "Blue",
+        "Blue fine",
+        "Amber",
+        "Amber fine",
+        "Lime",
+        "Lime",
+        "Strobe"
+      ]
+    },
+    {
+      "name": "12Ch",
+      "channels": 12,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "Lime",
+        "Strobe",
+        "Virtual color wheel",
+        "Color temperature",
+        "Auto programs",
+        "Auto speed",
+        "Control"
+      ]
+    },
+    {
+      "name": "10Ch",
+      "channels": 10
+    },
+    {
+      "name": "7Ch",
+      "channels": 7,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "Lime",
+        "Strobe"
+      ]
+    },
+    {
+      "name": "5Ch",
+      "channels": 5,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "Lime"
+      ]
+    },
+    {
+      "name": "3Ch",
+      "channels": 3,
+      "channelNames": [
+        "Dimmer",
+        "Virtual color wheel",
+        "Color temperature"
+      ]
+    },
+    {
+      "name": "HSV",
+      "channels": 3,
+      "channelNames": [
+        "Hue",
+        "Saturation",
+        "Value"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://chauvetprofessional.com/wp-content/uploads/2015/01/Ovation_F-55FC_UM_Rev7-1.pdf",
+      "https://chauvetprofessional.com/wp-content/uploads/2015/01/Ovation_F-55FC_DMX_Chart_Rev6.pdf"
+    ],
+    "productPage": [
+      "https://chauvetprofessional.com/product/ovation-f-55fc/"
+    ]
+  },
+  "source": "community"
+}

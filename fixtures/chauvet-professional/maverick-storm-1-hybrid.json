@@ -1,0 +1,25 @@
+{
+  "name": "Maverick Storm 1 Hybrid",
+  "brand": "Chauvet Professional",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "29CH",
+      "channels": 29
+    },
+    {
+      "name": "24CH",
+      "channels": 24
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://chauvetprofessional.com/wp-content/uploads/2023/04/Maverick_Storm_1_Hybrid_UM_Rev10.pdf",
+      "https://chauvetprofessional.com/wp-content/uploads/2023/04/Maverick_Storm_1_Hybrid_DMX_Chart_Rev1.pdf"
+    ],
+    "productPage": [
+      "https://chauvetprofessional.com/product/maverick-storm-1-hybrid/"
+    ]
+  },
+  "source": "community"
+}

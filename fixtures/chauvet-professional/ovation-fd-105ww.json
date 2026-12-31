@@ -1,0 +1,34 @@
+{
+  "name": "Ovation FD-105WW",
+  "brand": "Chauvet Professional",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "STD.P",
+      "channels": 3,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer Fine",
+        "Strobe"
+      ]
+    },
+    {
+      "name": "DOS",
+      "channels": 2,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer Fine"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://chauvetprofessional.com/wp-content/uploads/2015/01/Ovation_FD-105WW_UM_Rev4.pdf",
+      "https://chauvetprofessional.com/wp-content/uploads/2015/01/Ovation-FD-105WW_DMX_Chart_Rev2.pdf"
+    ],
+    "productPage": [
+      "https://chauvetprofessional.com/product/ovation-fd-105ww/"
+    ]
+  },
+  "source": "community"
+}

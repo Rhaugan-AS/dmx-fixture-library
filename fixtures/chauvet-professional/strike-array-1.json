@@ -1,0 +1,300 @@
+{
+  "name": "STRIKE Array 1",
+  "brand": "Chauvet Professional",
+  "category": "Blinder",
+  "modes": [
+    {
+      "name": "8P–46Ch",
+      "channels": 46,
+      "channelNames": [
+        "Dimmer",
+        "Fine dimmer",
+        "Master strobe",
+        "Automatic program",
+        "Program speed",
+        "White 1",
+        "Fine white 1",
+        "Amber 1",
+        "Fine amber 1",
+        "Strobe 1",
+        "White 2",
+        "Fine white 2",
+        "Amber 2",
+        "Fine amber 2",
+        "Strobe 2",
+        "White 3",
+        "Fine white 3",
+        "Amber 3",
+        "Fine amber 3",
+        "Strobe 3",
+        "White 4",
+        "Fine white 4",
+        "Amber 4",
+        "Fine amber 4",
+        "Strobe 4",
+        "White 5",
+        "Fine white 5",
+        "Amber 5",
+        "Fine amber 5",
+        "Strobe 5",
+        "White 6",
+        "Fine white 6",
+        "Amber 6",
+        "Fine amber 6",
+        "Strobe 6",
+        "White 7",
+        "Fine white 7",
+        "Amber 7",
+        "Fine amber 7",
+        "Strobe 7",
+        "White 8",
+        "Fine white 8",
+        "Amber 8",
+        "Fine amber 8",
+        "Strobe 8",
+        "Control"
+      ]
+    },
+    {
+      "name": "8P–43Ch",
+      "channels": 43,
+      "channelNames": [
+        "Dimmer",
+        "Fine dimmer",
+        "White 1",
+        "Fine white 1",
+        "Amber 1",
+        "Fine amber 1",
+        "Strobe 1",
+        "White 2",
+        "Fine white 2",
+        "Amber 2",
+        "Fine amber 2",
+        "Strobe 2",
+        "White 3",
+        "Fine white 3",
+        "Amber 3",
+        "Fine amber 3",
+        "Strobe 3",
+        "White 4",
+        "Fine white 4",
+        "Amber 4",
+        "Fine amber 4",
+        "Strobe 4",
+        "White 5",
+        "Fine white 5",
+        "Amber 5",
+        "Fine amber 5",
+        "Strobe 5",
+        "White 6",
+        "Fine white 6",
+        "Amber 6",
+        "Fine amber 6",
+        "Strobe 6",
+        "White 7",
+        "Fine white 7",
+        "Amber 7",
+        "Fine amber 7",
+        "Strobe 7",
+        "White 8",
+        "Fine white 8",
+        "Amber 8",
+        "Fine amber 8",
+        "Strobe 8",
+        "Control"
+      ]
+    },
+    {
+      "name": "8P–26Ch",
+      "channels": 26,
+      "channelNames": [
+        "Dimmer",
+        "White 1",
+        "Amber 1",
+        "Strobe 1",
+        "White 2",
+        "Amber 2",
+        "Strobe 2",
+        "White 3",
+        "Amber 3",
+        "Strobe 3",
+        "White 4",
+        "Amber 4",
+        "Strobe 4",
+        "White 5",
+        "Amber 5",
+        "Strobe 5",
+        "White 6",
+        "Amber 6",
+        "Strobe 6",
+        "White 7",
+        "Amber 7",
+        "Strobe 7",
+        "White 8",
+        "Amber 8",
+        "Strobe 8",
+        "Control"
+      ]
+    },
+    {
+      "name": "8P–9Ch",
+      "channels": 9,
+      "channelNames": [
+        "White 1",
+        "White 2",
+        "White 3",
+        "White 4",
+        "White 5",
+        "White 6",
+        "White 7",
+        "White 8",
+        "Control"
+      ]
+    },
+    {
+      "name": "8P–8Ch",
+      "channels": 8,
+      "channelNames": [
+        "White 1",
+        "White 2",
+        "White 3",
+        "White 4",
+        "White 5",
+        "White 6",
+        "White 7",
+        "White 8"
+      ]
+    },
+    {
+      "name": "4P–26Ch",
+      "channels": 26,
+      "channelNames": [
+        "Dimmer",
+        "Fine dimmer",
+        "Master strobe",
+        "Automatic program",
+        "Program speed",
+        "White 1",
+        "Fine white 1",
+        "Amber 1",
+        "Fine amber 1",
+        "Strobe 1",
+        "White 2",
+        "Fine white 2",
+        "Amber 2",
+        "Fine amber 2",
+        "Strobe 2",
+        "White 3",
+        "Fine white 3",
+        "Amber 3",
+        "Fine amber 3",
+        "Strobe 3",
+        "White 4",
+        "Fine white 4",
+        "Amber 4",
+        "Fine amber 4",
+        "Strobe 4",
+        "Control"
+      ]
+    },
+    {
+      "name": "4P–23Ch",
+      "channels": 23,
+      "channelNames": [
+        "Dimmer",
+        "Fine dimmer",
+        "White 1",
+        "Fine white 1",
+        "Amber 1",
+        "Fine amber 1",
+        "Strobe 1",
+        "White 2",
+        "Fine white 2",
+        "Amber 2",
+        "Fine amber 2",
+        "Strobe 2",
+        "White 3",
+        "Fine white 3",
+        "Amber 3",
+        "Fine amber 3",
+        "Strobe 3",
+        "White 4",
+        "Fine white 4",
+        "Amber 4",
+        "Fine amber 4",
+        "Strobe 4",
+        "Control"
+      ]
+    },
+    {
+      "name": "4P–14Ch",
+      "channels": 14,
+      "channelNames": [
+        "Dimmer",
+        "White 1",
+        "Amber 1",
+        "Strobe 1",
+        "White 2",
+        "Amber 2",
+        "Strobe 2",
+        "White 3",
+        "Amber 3",
+        "Strobe 3",
+        "White 4",
+        "Amber 4",
+        "Strobe 4",
+        "Control"
+      ]
+    },
+    {
+      "name": "4P–5Ch",
+      "channels": 5,
+      "channelNames": [
+        "White 1",
+        "White 2",
+        "White 3",
+        "White 4",
+        "Control"
+      ]
+    },
+    {
+      "name": "4P–4Ch",
+      "channels": 4,
+      "channelNames": [
+        "White 1",
+        "White 2",
+        "White 3",
+        "White 4"
+      ]
+    },
+    {
+      "name": "5 Ch",
+      "channels": 5,
+      "channelNames": [
+        "Dimmer",
+        "Master strobe",
+        "Automatic program",
+        "Program speed",
+        "Control"
+      ]
+    },
+    {
+      "name": "2 Ch",
+      "channels": 2,
+      "channelNames": [
+        "Dimmer",
+        "Control"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://chauvetprofessional.com/wp-content/uploads/2024/01/STRIKE_Array_1_UM_Rev7.pdf",
+      "https://chauvetprofessional.com/wp-content/uploads/2024/01/STRIKE_Array_1_DMX_Chart_Rev3.pdf"
+    ],
+    "productPage": [
+      "https://chauvetprofessional.com/product/strike-array-1/"
+    ]
+  },
+  "source": "community"
+}

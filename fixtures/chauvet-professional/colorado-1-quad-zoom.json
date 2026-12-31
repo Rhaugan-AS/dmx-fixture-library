@@ -1,0 +1,202 @@
+{
+  "name": "COLORado 1-Quad Zoom",
+  "brand": "Chauvet Professional",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "STD.Y",
+      "channels": 17,
+      "channelNames": [
+        "Dimmer",
+        "Fine Dimmer",
+        "Red",
+        "Fine Red",
+        "Green",
+        "Fine Green",
+        "Blue",
+        "Fine Blue",
+        "White",
+        "Fine White",
+        "Color Macro + White Balance",
+        "Strobe",
+        "Programs",
+        "Auto Speed",
+        "Dimmer Speed",
+        "Zoom",
+        "Zoom Control"
+      ]
+    },
+    {
+      "name": "FULL",
+      "channels": 25,
+      "channelNames": [
+        "Dimmer",
+        "Fine Dimmer",
+        "Red 1",
+        "Fine Red 1",
+        "Green 1",
+        "Fine Green 1",
+        "Blue 1",
+        "Fine Blue 1",
+        "White 1",
+        "Fine White 1",
+        "Red 2",
+        "Fine Red 2",
+        "Green 2",
+        "Fine Green 2",
+        "Blue 2",
+        "Fine Blue 2",
+        "White 2",
+        "Fine White 2",
+        "Color Macro + White Balance",
+        "Strobe",
+        "Programs",
+        "Auto Speed",
+        "Dimmer Speed",
+        "Zoom",
+        "Zoom Control"
+      ]
+    },
+    {
+      "name": "TR16",
+      "channels": 17,
+      "channelNames": [
+        "Dimmer",
+        "Fine Dimmer",
+        "Red",
+        "Fine Red",
+        "Green",
+        "Fine Green",
+        "Blue",
+        "Fine Blue",
+        "White",
+        "Fine White",
+        "Color Macro + White Balance",
+        "Strobe",
+        "Programs",
+        "Auto Speed",
+        "Dimmer Speed",
+        "Zoom",
+        "Zoom Control"
+      ]
+    },
+    {
+      "name": "TOUR",
+      "channels": 12,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Color Macro + White Balance",
+        "Strobe",
+        "Programs",
+        "Auto Speed",
+        "Dimmer Speed",
+        "Zoom",
+        "Zoom Control"
+      ]
+    },
+    {
+      "name": "C1Q",
+      "channels": 10,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "White",
+        "Strobe",
+        "Programs",
+        "Auto Speed",
+        "Dimmer Speed"
+      ]
+    },
+    {
+      "name": "AR2.Z",
+      "channels": 7,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Zoom",
+        "Zoom Control"
+      ]
+    },
+    {
+      "name": "AR2.S",
+      "channels": 6,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Strobe"
+      ]
+    },
+    {
+      "name": "AR2.D",
+      "channels": 5,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "White"
+      ]
+    },
+    {
+      "name": "ARC.2",
+      "channels": 4,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White"
+      ]
+    },
+    {
+      "name": "AR1.D",
+      "channels": 4,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue"
+      ]
+    },
+    {
+      "name": "ARC.1",
+      "channels": 3,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue"
+      ]
+    },
+    {
+      "name": "HSV",
+      "channels": 3,
+      "channelNames": [
+        "Hue",
+        "Saturation",
+        "Value"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://chauvetprofessional.com/wp-content/uploads/2018/01/Colorado_1_Quad_Zoom_NG_UM_Rev2.pdf",
+      "https://chauvetprofessional.com/wp-content/uploads/2016/08/Colorado-1-Quad-Zoom-DMX-Chart.pdf"
+    ],
+    "productPage": [
+      "https://chauvetprofessional.com/product/colorado-1-quad-zoom/"
+    ]
+  },
+  "source": "community"
+}

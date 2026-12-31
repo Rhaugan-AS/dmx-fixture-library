@@ -1,0 +1,134 @@
+{
+  "name": "Ovation H-55FC",
+  "brand": "Chauvet Professional",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "16Ch",
+      "channels": 16,
+      "channelNames": [
+        "Dimmer",
+        "Fine Dimmer",
+        "Red",
+        "Fine red",
+        "Green",
+        "Fine green",
+        "Blue",
+        "Fine blue",
+        "Amber",
+        "Fine amber",
+        "Lime",
+        "Fine lime",
+        "Strobe",
+        "Virtual Color Wheel",
+        "Color Temperature",
+        "Control"
+      ]
+    },
+    {
+      "name": "13Ch",
+      "channels": 13,
+      "channelNames": [
+        "Dimmer",
+        "Fine Dimmer",
+        "Red",
+        "Fine red",
+        "Green",
+        "Fine green",
+        "Blue",
+        "Fine blue",
+        "Amber",
+        "Fine amber",
+        "Lime",
+        "Fine lime",
+        "Strobe"
+      ]
+    },
+    {
+      "name": "12Ch",
+      "channels": 12,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "Lime",
+        "Strobe",
+        "Virtual Color Wheel",
+        "Color Temperature",
+        "Automatic Program",
+        "Program Speed",
+        "Control"
+      ]
+    },
+    {
+      "name": "10Ch",
+      "channels": 10,
+      "channelNames": [
+        "Dimmer",
+        "Fine dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "Lime",
+        "Strobe",
+        "Virtual Color Wheel",
+        "Color Temperature"
+      ]
+    },
+    {
+      "name": "7Ch",
+      "channels": 7,
+      "channelNames": [
+        "Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "Lime",
+        "Strobe"
+      ]
+    },
+    {
+      "name": "5Ch",
+      "channels": 5,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "Lime"
+      ]
+    },
+    {
+      "name": "3Ch",
+      "channels": 3,
+      "channelNames": [
+        "Dimmer",
+        "Virtual Color Wheel",
+        "Color Temperature"
+      ]
+    },
+    {
+      "name": "HSV",
+      "channels": 3,
+      "channelNames": [
+        "Hue",
+        "Saturation",
+        "Value"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://chauvetprofessional.com/wp-content/uploads/2020/08/Ovation_H-55FC_UM_Rev1.pdf",
+      "https://chauvetprofessional.com/wp-content/uploads/2020/08/Ovation_H-55FC_DMX_Chart_Rev2.pdf"
+    ],
+    "productPage": [
+      "https://chauvetprofessional.com/product/ovation-h-55fc/"
+    ]
+  },
+  "source": "community"
+}

@@ -1,0 +1,105 @@
+{
+  "name": "WELL PANEL",
+  "brand": "Chauvet Professional",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "21CH",
+      "channels": 21,
+      "channelNames": [
+        "Dimmer",
+        "Fine Dimmer",
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "White 1",
+        "Red 2",
+        "Green 2",
+        "Blue 2",
+        "White 2",
+        "Red 3",
+        "Green 3",
+        "Blue 3",
+        "White 3",
+        "Strobe",
+        "Color Macro",
+        "Color Temperature",
+        "Auto Programs",
+        "Auto Program Speed",
+        "Dimmer Speed Mode",
+        "Red Shift"
+      ]
+    },
+    {
+      "name": "13CH",
+      "channels": 13,
+      "channelNames": [
+        "Dimmer",
+        "Fine Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Strobe",
+        "Color Macro",
+        "Color Temperature",
+        "Auto Programs",
+        "Auto Program Speed",
+        "Dimmer Speed Mode",
+        "Red Shift"
+      ]
+    },
+    {
+      "name": "12CH",
+      "channels": 12,
+      "channelNames": [
+        "Red 1",
+        "Green 1",
+        "Blue 1",
+        "White 1",
+        "Red 2",
+        "Green 2",
+        "Blue 2",
+        "White 2",
+        "Red 3",
+        "Green 3",
+        "Blue 3",
+        "White 3"
+      ]
+    },
+    {
+      "name": "8CH",
+      "channels": 8,
+      "channelNames": [
+        "Dimmer",
+        "Fine Dimmer",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Strobe",
+        "Red Shift"
+      ]
+    },
+    {
+      "name": "4CH",
+      "channels": 4,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://chauvetprofessional.com/wp-content/uploads/2020/10/WELL_Panel_UM_Rev4.pdf",
+      "https://chauvetprofessional.com/wp-content/uploads/2020/10/WELL_PANEL_DMX_Chart_Rev1.pdf"
+    ],
+    "productPage": [
+      "https://chauvetprofessional.com/product/well-panel/"
+    ]
+  },
+  "source": "community"
+}

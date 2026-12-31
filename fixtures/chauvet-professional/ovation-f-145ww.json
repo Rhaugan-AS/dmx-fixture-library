@@ -1,0 +1,45 @@
+{
+  "name": "Ovation F-145WW",
+  "brand": "Chauvet Professional",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "6Ch: 16bit-Full",
+      "channels": 6,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer fine",
+        "Zoom",
+        "Strobe",
+        "Motor reset",
+        "Control"
+      ]
+    },
+    {
+      "name": "2Ch: 8bit Dim+Zoom",
+      "channels": 2,
+      "channelNames": [
+        "Dimmer",
+        "Zoom"
+      ]
+    },
+    {
+      "name": "2Ch: 16bit Dim",
+      "channels": 2,
+      "channelNames": [
+        "Dimmer",
+        "Zoom"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://chauvetprofessional.com/wp-content/uploads/2015/01/Ovation_F-145WW_UM_Rev7-1.pdf",
+      "https://chauvetprofessional.com/wp-content/uploads/2015/01/Ovation_F-145WW_DMX_Chart_Rev6.pdf"
+    ],
+    "productPage": [
+      "https://chauvetprofessional.com/product/ovation-f-145ww/"
+    ]
+  },
+  "source": "community"
+}
