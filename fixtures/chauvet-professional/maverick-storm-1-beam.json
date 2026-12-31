@@ -1,0 +1,68 @@
+{
+  "name": "Maverick Storm 1 Beam",
+  "brand": "Chauvet Professional",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "19CH",
+      "channels": 19,
+      "channelNames": [
+        "Pan",
+        "Fine pan",
+        "Tilt",
+        "Fine tilt",
+        "Pan/tilt speed",
+        "Dimmer",
+        "Strobe",
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "Color wheel",
+        "Gobo wheel",
+        "Prism 1",
+        "Prism 1 rotate",
+        "Prism 2",
+        "Prism 2 rotate",
+        "Frost",
+        "Focus",
+        "Control"
+      ]
+    },
+    {
+      "name": "21CH",
+      "channels": 21,
+      "channelNames": [
+        "Pan",
+        "Fine pan",
+        "Tilt",
+        "Fine tilt",
+        "Pan/tilt speed",
+        "Dimmer",
+        "Fine dimmer",
+        "Strobe",
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "Color wheel",
+        "Gobo wheel",
+        "Prism 1",
+        "Prism 1 rotate",
+        "Prism 2",
+        "Prism 2 rotate",
+        "Frost",
+        "Focus",
+        "Fine focus",
+        "Control"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://chauvetprofessional.com/wp-content/uploads/2023/04/Maverick_Storm_1_Beam_UM_Rev5.pdf"
+    ],
+    "productPage": [
+      "https://chauvetprofessional.com/product/maverick-storm-1-beam/"
+    ]
+  },
+  "source": "community"
+}
