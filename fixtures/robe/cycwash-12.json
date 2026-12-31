@@ -1,0 +1,51 @@
+{
+  "name": "CycWash 12",
+  "brand": "Robe",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "Standard 16 bit",
+      "channels": 16,
+      "channelNames": [
+        "Special functions",
+        "Red (Cyan) coarse",
+        "Red (Cyan) fine",
+        "Green (Magenta) coarse",
+        "Green (Magenta) fine",
+        "Blue (Yellow) coarse",
+        "Blue (Yellow) fine",
+        "White coarse (RGBW mode only)",
+        "White fine (RGBW mode only)",
+        "CT0",
+        "Virtual colour wheel",
+        "Zoom coarse",
+        "Zoom fine",
+        "Shutter/ Strobe",
+        "Dimmer coarse",
+        "Dimmer fine"
+      ]
+    },
+    {
+      "name": "Reduced 8 bit",
+      "channels": 10,
+      "channelNames": [
+        "Special functions",
+        "Red (Cyan) coarse",
+        "Green (Magenta) coarse",
+        "Blue (Yellow) coarse",
+        "White coarse (RGBW mode only)",
+        "CT0",
+        "Virtual colour wheel",
+        "Zoom coarse",
+        "Shutter/ Strobe",
+        "Dimmer coarse"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://www.robe.cz/res/downloads/dmx_charts/Robin_CycWash_12_DMX_Chart.pdf"
+    ]
+  },
+  "source": "community"
+}

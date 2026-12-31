@@ -1,0 +1,93 @@
+{
+  "name": "iBeam 250",
+  "brand": "Robe",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Standard 16-bit",
+      "channels": 22,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt speed , Pan/Tilt time",
+        "Power/Special functions",
+        "Virtual colour wheel",
+        "Red/Cyan",
+        "Red/Cyan fine",
+        "Green/Magenta",
+        "Green/Magenta fine",
+        "Blue/Yellow",
+        "Blue/ Yellow fine",
+        "White",
+        "White fine",
+        "CTC",
+        "Colour Mix control",
+        "Zoom",
+        "Zoom - fine",
+        "Shutter/ strobe",
+        "Dimmer intensity",
+        "Dimmer intensity - fine"
+      ]
+    },
+    {
+      "name": "Reduced 8-bit",
+      "channels": 16,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt speed , Pan/Tilt time",
+        "Power/Special functions",
+        "Virtual colour wheel",
+        "Red/Cyan",
+        "Green/Magenta",
+        "Blue/Yellow",
+        "White",
+        "CTC",
+        "Colour Mix control",
+        "Zoom",
+        "Shutter/ strobe",
+        "Dimmer intensity"
+      ]
+    },
+    {
+      "name": "Cpulse mode",
+      "channels": 24,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt speed , Pan/Tilt time",
+        "Power/Special functions",
+        "LED frequency selection",
+        "LED frequency fine adjusting",
+        "Virtual colour wheel",
+        "Red/Cyan",
+        "Red/Cyan fine",
+        "Green/Magenta",
+        "Green/Magenta fine",
+        "Blue/Yellow",
+        "Blue/ Yellow fine",
+        "White",
+        "White fine",
+        "CTC",
+        "Colour Mix control",
+        "Zoom",
+        "Zoom - fine",
+        "Shutter/ strobe",
+        "Dimmer intensity",
+        "Dimmer intensity - fine"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://www.robe.cz/res/downloads/dmx_charts/Robin_iBeam_250_DMX_charts.pdf"
+    ]
+  },
+  "source": "community"
+}

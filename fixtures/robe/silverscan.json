@@ -1,0 +1,83 @@
+{
+  "name": "SilverScan",
+  "brand": "Robe",
+  "category": "Scanner",
+  "modes": [
+    {
+      "name": "Standard 16 bit",
+      "channels": 32,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt speed , Pan/Tilt time",
+        "Power/Special functions",
+        "Colour wheel",
+        "Colour wheel - fine positioning",
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "Virtual colour wheel",
+        "Effect Speed",
+        "Colour wheel + CMY time",
+        "Stat. Gobo+Zoom+Focus+Frost+Iris+Prism",
+        "Static gobo wheel",
+        "Rotating gobo wheel",
+        "Rot. Gobo indexing/rotation",
+        "Rot. Gobo indexing/rotation - fine",
+        "Prism",
+        "Prism rotation",
+        "Frost",
+        "Iris",
+        "Iris - fine",
+        "Zoom",
+        "Zoom - fine",
+        "Focus",
+        "Focus - fine",
+        "Reserved",
+        "Shutter/ strobe",
+        "Dimmer intensity",
+        "Dimmer intensity - fine"
+      ]
+    },
+    {
+      "name": "Reduced 8 bit",
+      "channels": 26,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt speed , Pan/Tilt time",
+        "Power/Special functions",
+        "Colour wheel",
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "Virtual colour wheel",
+        "Effect Speed",
+        "Colour wheel + CMY time",
+        "Stat. Gobo+Zoom+Focus+Frost+Iris+Prism",
+        "Static gobo wheel",
+        "Rotating gobo wheel",
+        "Rot. Gobo indexing/rotation",
+        "Prism",
+        "Prism rotation",
+        "Frost",
+        "Iris",
+        "Zoom",
+        "Focus",
+        "Reserved",
+        "Shutter/ strobe",
+        "Dimmer intensity"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://www.robe.cz/res/downloads/dmx_charts/Robin_SilverScan_DMX_charts.pdf"
+    ]
+  },
+  "source": "community"
+}

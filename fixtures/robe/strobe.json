@@ -1,0 +1,72 @@
+{
+  "name": "Strobe",
+  "brand": "Robe",
+  "category": "Strobe",
+  "modes": [
+    {
+      "name": "Zone effects mode",
+      "channels": 8,
+      "channelNames": [
+        "Intensity-all zones",
+        "Intensity fine-all zones",
+        "Duration",
+        "Rate",
+        "Special effects",
+        "Special Functions",
+        "Zone Effects",
+        "Zone Effects Speed"
+      ]
+    },
+    {
+      "name": "Zone mode",
+      "channels": 20,
+      "channelNames": [
+        "Intensity-all zones",
+        "Intensity fine-all zones",
+        "Duration",
+        "Rate",
+        "Special effects",
+        "Special Functions",
+        "Zone Effects",
+        "Zone Effects Speed",
+        "Zone 1-intensity",
+        "Zone 2-intensity",
+        "Zone 3-intensity",
+        "Zone 4-intensity",
+        "Zone 5-intensity",
+        "Zone 6-intensity",
+        "Zone 7-intensity",
+        "Zone 8-intensity",
+        "Zone 9-intensity",
+        "Zone 10-intensity",
+        "Zone 11-intensity",
+        "Zone 12-intensity"
+      ]
+    },
+    {
+      "name": "Three channel mode",
+      "channels": 3,
+      "channelNames": [
+        "Intensity-all zones",
+        "Duration",
+        "Rate"
+      ]
+    },
+    {
+      "name": "Four channel mode",
+      "channels": 4,
+      "channelNames": [
+        "Intensity-all zones",
+        "Duration",
+        "Rate",
+        "Special effects"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://www.robe.cz/res/downloads/dmx_charts/Robin_Strobe_DMX_charts.pdf"
+    ]
+  },
+  "source": "community"
+}
