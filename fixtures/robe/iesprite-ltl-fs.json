@@ -1,0 +1,72 @@
+{
+  "name": "iEsprite LTL FS",
+  "brand": "Robe",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Standard 16 bit",
+      "channels": 53,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt speed , Pan/Tilt time",
+        "Power/Special functions",
+        "LED frequency selection",
+        "LED frequency fine adjusting",
+        "Max. light intensity indication and",
+        "Colour wheel 1",
+        "Colour wheel 1 - fine positioning",
+        "Colour wheel 2",
+        "Colour wheel 2 - fine positioning",
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "CTO",
+        "Green correction",
+        "Virtual colour wheel",
+        "Effects Speed",
+        "CMY+CTO+Colour wheels time",
+        "Static gobo wheel/ Framing",
+        "Effect wheel positioning",
+        "Effect wheel rotation",
+        "Effect wheel animations",
+        "Static gobo wheel",
+        "Rotating gobo wheel",
+        "Rotating gobo wheel - fine positioning",
+        "Rot. gobo indexing and rotation",
+        "Rot. gobo indexing/rotation - fine",
+        "Prism 1 (6-facet linear)",
+        "Prism 1 indexing/rotation",
+        "Prism 2 (6-facet circular)",
+        "Prism 2 rotation",
+        "Frost",
+        "Iris",
+        "Iris - fine",
+        "Zoom",
+        "Zoom - fine",
+        "Focus",
+        "Focus - fine",
+        "Framing shutters module rotation",
+        "Framing shutter 1- movement",
+        "Framing shutter 1- swivelling",
+        "Framing shutter 2- movement",
+        "Framing shutter 2- swivelling",
+        "Framing shutter 3 movement",
+        "Framing shutter 3- swivelling",
+        "Framing shutter 4 movement",
+        "Framing shutter 4- swivelling",
+        "Shutter/ strobe",
+        "Dimmer intensity",
+        "Dimmer intensity - fine"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://www.robe.cz/res/downloads/dmx_charts/Robin_iEsprite_LTL_WB_LTL_FS_DMX_charts.pdf"
+    ]
+  },
+  "source": "community"
+}

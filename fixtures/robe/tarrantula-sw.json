@@ -1,0 +1,36 @@
+{
+  "name": "Tarrantula SW",
+  "brand": "Robe",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Standard",
+      "channels": 17,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt speed , Pan/Tilt time",
+        "Power/Special functions",
+        "Virtual colour wheel",
+        "Warm White",
+        "Warm White fine",
+        "Cool White",
+        "Cool White fine",
+        "Zoom",
+        "Zoom - fine",
+        "Beam Shaper",
+        "Shutter/ strobe",
+        "Dimmer intensity",
+        "Dimmer intensity - fine"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://www.robe.cz/res/downloads/dmx_charts/Robin_Tarrantula_SW_DMX_charts.pdf"
+    ]
+  },
+  "source": "community"
+}
