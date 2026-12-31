@@ -1,0 +1,49 @@
+{
+  "name": "impression S500 Wash",
+  "brand": "GLP",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Normal",
+      "channels": 27,
+      "channelNames": [
+        "Pan coarse",
+        "Pan fine",
+        "Tilt coarse",
+        "Tilt Fine",
+        "Color Wheel",
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "CTC",
+        "Shutter",
+        "Intensity coarse",
+        "Intensity fine",
+        "Focus",
+        "Zoom",
+        "Framing Module Position (Index)",
+        "Framing Blade 1",
+        "Framing blade 1 (PI: Index / LR: Right",
+        "Framing blade 2 /",
+        "Framing blade 2 / (PI: Index / LR: Right",
+        "Framing blade 3 /",
+        "Framing blade 3 / (PI: Index / LR: Right",
+        "Framing blade 4 /",
+        "Framing blade 4 /",
+        "Iris",
+        "Control / Special",
+        "FX1 selection",
+        "FX1 adjustment"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://glp.de/files/products/impression-s500-wash-product-data/GLP_impression_S500_Wash_DMX_Channel_Index_EN_Rev20241209-02.pdf"
+    ],
+    "productPage": [
+      "https://glp.de/en/products/single-source-moving-lights/impression-s500-wash"
+    ]
+  },
+  "source": "community"
+}
