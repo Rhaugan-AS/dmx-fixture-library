@@ -1,0 +1,137 @@
+{
+  "name": "VDO Atomic Dot",
+  "brand": "Martin",
+  "category": "Strobe",
+  "modes": [
+    {
+      "name": "1 channel",
+      "channels": 1,
+      "channelNames": [
+        "Dimmer"
+      ]
+    },
+    {
+      "name": "3 channel",
+      "channels": 3,
+      "channelNames": [
+        "Beam flash intensity",
+        "Beam flash duration",
+        "Beam flash rate"
+      ]
+    },
+    {
+      "name": "4 channel",
+      "channels": 4,
+      "channelNames": [
+        "Beam flash intensity",
+        "Beam flash duration",
+        "Beam flash rate",
+        "Beam special effects"
+      ]
+    },
+    {
+      "name": "Basic",
+      "channels": 19,
+      "channelNames": [
+        "Beam flash intensity",
+        "Beam flash intensity fine",
+        "Beam flash duration",
+        "Beam flash rate",
+        "Beam special effects",
+        "Beam P3 Mode",
+        "Control / Settings",
+        "FX Select",
+        "FX speed / modifier",
+        "FX synchronization",
+        "Aura strobe",
+        "Aura dimmer",
+        "Aura dimmer fine",
+        "Aura CTC",
+        "Aura color presets",
+        "Aura P3 Mode",
+        "Aura Red",
+        "Aura Green",
+        "Aura Blue"
+      ]
+    },
+    {
+      "name": "Extended",
+      "channels": 64,
+      "channelNames": [
+        "Beam flash intensity",
+        "Beam flash intensity fine",
+        "Beam flash duration",
+        "Beam flash rate",
+        "Beam special effects",
+        "Beam P3 Mode",
+        "Control / Settings",
+        "FX Select",
+        "FX speed / modifier",
+        "FX synchronization",
+        "Aura strobe",
+        "Aura dimmer",
+        "Aura dimmer fine",
+        "Aura CTC",
+        "Aura color presets",
+        "Aura P3 Mode",
+        "Aura Red pixel 1",
+        "Aura Green pixel 1",
+        "Aura Blue pixel 1",
+        "Aura Red pixel 2",
+        "Aura Green pixel 2",
+        "Aura Blue pixel 2",
+        "Aura Red pixel 3",
+        "Aura Green pixel 3",
+        "Aura Blue pixel 3",
+        "Aura Red pixel 4",
+        "Aura Green pixel 4",
+        "Aura Blue pixel 4",
+        "Aura Red pixel 5",
+        "Aura Green pixel 5",
+        "Aura Blue pixel 5",
+        "Aura Red pixel 6",
+        "Aura Green pixel 6",
+        "Aura Blue pixel 6",
+        "Aura Red pixel 7",
+        "Aura Green pixel 7",
+        "Aura Blue pixel 7",
+        "Aura Red pixel 8",
+        "Aura Green pixel 8",
+        "Aura Blue pixel 8",
+        "Aura Red pixel 9",
+        "Aura Green pixel 9",
+        "Aura Blue pixel 9",
+        "Aura Red pixel 10",
+        "Aura Green pixel 10",
+        "Aura Blue pixel 10",
+        "Aura Red pixel 11",
+        "Aura Green pixel 11",
+        "Aura Blue pixel 11",
+        "Aura Red pixel 12",
+        "Aura Green pixel 12",
+        "Aura Blue pixel 12",
+        "Aura Red pixel 13",
+        "Aura Green pixel 13",
+        "Aura Blue pixel 13",
+        "Aura Red pixel 14",
+        "Aura Green pixel 14",
+        "Aura Blue pixel 14",
+        "Aura Red pixel 15",
+        "Aura Green pixel 15",
+        "Aura Blue pixel 15",
+        "Aura Red pixel 16",
+        "Aura Green pixel 16",
+        "Aura Blue pixel 16"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://www.martin.com/en/site_elements/vdo-atomic-dot-user-guide"
+    ],
+    "productPage": [
+      "https://www.martin.com/en/products/vdo-atomic-dot-cld"
+    ]
+  },
+  "source": "community"
+}
