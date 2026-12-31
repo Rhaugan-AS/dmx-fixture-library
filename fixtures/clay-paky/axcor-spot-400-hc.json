@@ -1,0 +1,51 @@
+{
+  "name": "Axcor Spot 400 HC",
+  "brand": "Clay Paky",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Standard",
+      "channels": 28,
+      "channelNames": [
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "CTO",
+        "Color wheel",
+        "Strobe",
+        "Dimmer",
+        "Dimmer fine",
+        "Iris",
+        "Rotating gobo 1 change",
+        "Gobo 1 rotation",
+        "Gobo 1 rotation fine",
+        "Rotating gobo 2 change",
+        "Gobo 2 rotation",
+        "Gobo 2 rotation fine",
+        "Prism insertion",
+        "Prism rotation",
+        "Animation disc insertion",
+        "Animation disc rotation",
+        "Frost",
+        "Focus",
+        "Zoom",
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Reset",
+        "Function"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://service.claypaky.it/servlet/checkDocumentsFile?Id=2992",
+      "https://service.claypaky.it/servlet/checkDocumentsFile?Id=2862"
+    ],
+    "productPage": [
+      "https://www.claypaky.it/en/products/axcor-spot400/"
+    ]
+  },
+  "source": "community"
+}

@@ -1,0 +1,66 @@
+{
+  "name": "Ultimo Hybrid",
+  "brand": "Clay Paky",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Standard",
+      "channels": 43,
+      "channelNames": [
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "CTO",
+        "Color function",
+        "Colour wheel",
+        "Strobe",
+        "Dimmer",
+        "Dimmer fine",
+        "Iris",
+        "Static gobo",
+        "Animation wheel insertion",
+        "Animation wheel rotation",
+        "Rotating gobo insertion",
+        "Gobo rotation",
+        "Gobo rotation fine",
+        "4 facet prism insertion",
+        "4 facet prism rotation",
+        "8 facet prism insertion",
+        "8 facet prism rotation",
+        "Frost",
+        "Zoom",
+        "Focus",
+        "Focus fine",
+        "Beam mode",
+        "Framing blade 1 movement",
+        "Framing blade 1 swivelling",
+        "Framing blade 2 movement",
+        "Framing blade 2 swivelling",
+        "Framing blade 3 movement",
+        "Framing blade 3 swivelling",
+        "Framing blade 4 movement",
+        "Framing blade 4 swivelling",
+        "Framing rotation",
+        "Framing macro",
+        "Framing macro speed",
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Function",
+        "Reset",
+        "Lamp control"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://service.claypaky.it/servlet/checkDocumentsFile?Id=4446",
+      "https://service.claypaky.it/servlet/checkDocumentsFile?Id=4531"
+    ],
+    "productPage": [
+      "https://www.claypaky.it/en/products/ultimo-hybrid/"
+    ]
+  },
+  "source": "community"
+}

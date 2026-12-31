@@ -1,0 +1,80 @@
+{
+  "name": "Alpha Spot HPE 700",
+  "brand": "Clay Paky",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Standard",
+      "channels": 25,
+      "channelNames": [
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "Uniform field lens",
+        "Colour wheel",
+        "Stop / strobe",
+        "Dimmer",
+        "Dimmer fine",
+        "Iris",
+        "Static gobo change",
+        "Rotating gobo change",
+        "Gobo rotation",
+        "Gobo fine",
+        "Prism insertion",
+        "Prism rotation",
+        "Frost",
+        "Focus",
+        "Zoom",
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Function",
+        "Reset",
+        "Lamp control"
+      ]
+    },
+    {
+      "name": "Vector",
+      "channels": 29,
+      "channelNames": [
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "Uniform field lens",
+        "Colour wheel",
+        "Stop / strobe",
+        "Dimmer",
+        "Dimmer fine",
+        "Iris",
+        "Static gobo change",
+        "Rotating gobo change",
+        "Gobo rotation",
+        "Gobo fine",
+        "Prism insertion",
+        "Prism rotation",
+        "Frost",
+        "Focus",
+        "Zoom",
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Function",
+        "Reset",
+        "Lamp control",
+        "Pan-tilt time",
+        "Colour time",
+        "Beam time",
+        "Gobo time"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://service.claypaky.it/servlet/checkDocumentsFile?Id=399",
+      "https://service.claypaky.it/servlet/checkDocumentsFile?Id=400"
+    ]
+  },
+  "source": "community"
+}

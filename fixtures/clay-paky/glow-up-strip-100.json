@@ -1,0 +1,46 @@
+{
+  "name": "Glow Up Strip 100",
+  "brand": "Clay Paky",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "Common",
+      "channels": 8,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Dimmer",
+        "Strobe",
+        "Macro color",
+        "Zoom"
+      ]
+    },
+    {
+      "name": "Single",
+      "channels": 12,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Dimmer",
+        "Strobe",
+        "Macro color",
+        "Zoom"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://service.claypaky.it/servlet/checkDocumentsFile?Id=1535",
+      "https://service.claypaky.it/servlet/checkDocumentsFile?Id=1536"
+    ]
+  },
+  "source": "community"
+}

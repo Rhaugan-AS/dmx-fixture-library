@@ -1,0 +1,123 @@
+{
+  "name": "Orkis Cyc",
+  "brand": "Clay Paky",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "Basic RGB",
+      "channels": 14,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "CTO",
+        "Macro colors",
+        "Strobe",
+        "Dimmer",
+        "Dimmer fine",
+        "Dummy",
+        "Fan Speed",
+        "Tint",
+        "Function",
+        "Reset",
+        "Frequency"
+      ]
+    },
+    {
+      "name": "Basic HSV",
+      "channels": 14,
+      "channelNames": [
+        "Hue",
+        "Hue fine",
+        "Saturation",
+        "CTO",
+        "Macro colors",
+        "Strobe",
+        "Dimmer",
+        "Dimmer fine",
+        "Dummy",
+        "Fan Speed",
+        "Tint",
+        "Function",
+        "Reset",
+        "Frequency"
+      ]
+    },
+    {
+      "name": "Extended RGB",
+      "channels": 27,
+      "channelNames": [
+        "Red",
+        "Red fine",
+        "PC Amber",
+        "PC Amber fine",
+        "PC Green",
+        "PC Green fine",
+        "Green",
+        "Green fine",
+        "Cyan",
+        "Cyan fine",
+        "Blu",
+        "Blu fine",
+        "CTO",
+        "Macro colors",
+        "Strobe",
+        "Dimmer",
+        "Dimmer fine",
+        "Red",
+        "Green",
+        "Blue",
+        "Dummy",
+        "Dummy",
+        "Fan Speed",
+        "Tint",
+        "Function",
+        "Reset",
+        "Frequency"
+      ]
+    },
+    {
+      "name": "Extended HSV",
+      "channels": 27,
+      "channelNames": [
+        "Red",
+        "Red fine",
+        "PC Amber",
+        "PC Amber fine",
+        "PC Green",
+        "PC Green fine",
+        "Green",
+        "Green fine",
+        "Cyan",
+        "Cyan fine",
+        "Blu",
+        "Blu fine",
+        "CTO",
+        "Macro Colors",
+        "Strobe",
+        "Dimmer",
+        "Dimmer fine",
+        "Hue",
+        "Hue fine",
+        "Saturation",
+        "Dummy",
+        "Dummy",
+        "Fan Speed",
+        "Tint",
+        "Function",
+        "Reset",
+        "Frequency"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://service.claypaky.it/servlet/checkDocumentsFile?Id=4243",
+      "https://service.claypaky.it/servlet/checkDocumentsFile?Id=4183"
+    ],
+    "productPage": [
+      "https://www.claypaky.it/en/products/orkis-cyc/"
+    ]
+  },
+  "source": "community"
+}

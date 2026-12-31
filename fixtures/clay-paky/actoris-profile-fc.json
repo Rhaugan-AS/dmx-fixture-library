@@ -1,0 +1,87 @@
+{
+  "name": "Actoris Profile FC",
+  "brand": "Clay Paky",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "Advanced",
+      "channels": 31,
+      "channelNames": [
+        "Red",
+        "Red fine",
+        "Green",
+        "Green fine",
+        "Blue",
+        "Blue fine",
+        "Amber",
+        "Amber fine",
+        "Lime",
+        "Lime fine",
+        "Royal blue",
+        "Royal blue fine",
+        "CTC",
+        "CRI",
+        "Plus/minus green",
+        "Virtual colors 1",
+        "Virtual colors 2",
+        "Virtual red",
+        "Virtual green",
+        "Virtual blue",
+        "Virtual amber",
+        "Virtual lime",
+        "Virtual royal blue",
+        "Crossfade",
+        "Color mode",
+        "Shutter",
+        "Dimmer",
+        "Dimmer fine",
+        "Function",
+        "Frequency",
+        "Digital filters"
+      ]
+    },
+    {
+      "name": "Standard",
+      "channels": 15,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "Lime",
+        "Royal blue",
+        "CTO",
+        "Plus/minus green",
+        "Virtual colors",
+        "Color crossfade",
+        "Shutter",
+        "Dimmer",
+        "Dimmer fine",
+        "Function",
+        "Frequency"
+      ]
+    },
+    {
+      "name": "Tuned White",
+      "channels": 6,
+      "channelNames": [
+        "CTO",
+        "CRI",
+        "Plus/minus green",
+        "Dimmer",
+        "Function",
+        "Frequency"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://service.claypaky.it/servlet/checkDocumentsFile?Id=4065",
+      "https://service.claypaky.it/servlet/checkDocumentsFile?Id=4190"
+    ],
+    "productPage": [
+      "https://www.claypaky.it/en/products/actoris-profile-fc/"
+    ]
+  },
+  "source": "community"
+}

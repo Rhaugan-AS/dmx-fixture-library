@@ -1,0 +1,49 @@
+{
+  "name": "Mini Xtylos",
+  "brand": "Clay Paky",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Standard",
+      "channels": 27,
+      "channelNames": [
+        "Red",
+        "Red fine",
+        "Green",
+        "Green fine",
+        "Blue",
+        "Blue fine",
+        "CTO",
+        "Show-setup",
+        "Dimmer",
+        "Dimmer fine",
+        "Stopper / strobe",
+        "Prisms wheel change",
+        "Prisms wheel rotation",
+        "Zoom",
+        "Smart fading",
+        "BAZ fading",
+        "Focus",
+        "Focus fine",
+        "Pan",
+        "Pan fine",
+        "Pan rotation",
+        "Tilt",
+        "Tilt fine",
+        "Function",
+        "Reset",
+        "Function 2",
+        "Frequency"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://service.claypaky.it/servlet/checkDocumentsFile?Id=3456"
+    ],
+    "productPage": [
+      "https://www.claypaky.it/en/products/mini-xtylos/"
+    ]
+  },
+  "source": "community"
+}

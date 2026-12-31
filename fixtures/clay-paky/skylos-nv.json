@@ -1,0 +1,43 @@
+{
+  "name": "Skylos NV",
+  "brand": "Clay Paky",
+  "category": "Effect",
+  "modes": [
+    {
+      "name": "Standard",
+      "channels": 20,
+      "channelNames": [
+        "Colour wheel",
+        "Stopper/strobe",
+        "Dimmer",
+        "Dimmer fine",
+        "2 prism change",
+        "2 prism rotation",
+        "Fixed prism",
+        "Frost",
+        "Zoom",
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Show-setup",
+        "Smart fading",
+        "BAZ fading",
+        "Function",
+        "Reset",
+        "Function 2",
+        "Frequency"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://service.claypaky.it/servlet/checkDocumentsFile?Id=4352",
+      "https://service.claypaky.it/servlet/checkDocumentsFile?Id=4178"
+    ],
+    "productPage": [
+      "https://www.claypaky.it/en/products/skylos/"
+    ]
+  },
+  "source": "community"
+}

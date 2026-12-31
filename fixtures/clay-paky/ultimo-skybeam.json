@@ -1,0 +1,47 @@
+{
+  "name": "Ultimo Skybeam",
+  "brand": "Clay Paky",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Standard",
+      "channels": 25,
+      "channelNames": [
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "CTO",
+        "Colour wheel 1",
+        "Colour wheel 2",
+        "Colour wheel 3",
+        "Strobe",
+        "Dimmer",
+        "Dimmer fine",
+        "Static gobo",
+        "8 facet prism insertion",
+        "8 facet prism rotation",
+        "24 facet prism insertion",
+        "24 facet prism rotation",
+        "Frost",
+        "Focus",
+        "Focus fine",
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Function",
+        "Reset",
+        "Lamp control"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://service.claypaky.it/servlet/checkDocumentsFile?Id=4897"
+    ],
+    "productPage": [
+      "https://www.claypaky.it/en/products/ultimo-skybeam/"
+    ]
+  },
+  "source": "community"
+}

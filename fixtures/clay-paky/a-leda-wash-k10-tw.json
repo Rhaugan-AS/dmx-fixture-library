@@ -1,0 +1,35 @@
+{
+  "name": "A.LEDA Wash K10 TW",
+  "brand": "Clay Paky",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Standard",
+      "channels": 15,
+      "channelNames": [
+        "Warm white",
+        "Warm white fine",
+        "Cool white",
+        "Cool white fine",
+        "CTO",
+        "Strobe",
+        "Dimmer",
+        "Dimmer fine",
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Function",
+        "Reset",
+        "Zoom"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://service.claypaky.it/servlet/checkDocumentsFile?Id=1594",
+      "https://service.claypaky.it/servlet/checkDocumentsFile?Id=1595"
+    ]
+  },
+  "source": "community"
+}

@@ -1,0 +1,90 @@
+{
+  "name": "Mythos 2",
+  "brand": "Clay Paky",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Standard",
+      "channels": 30,
+      "channelNames": [
+        "Cyan colour wheel",
+        "Magenta colour wheel",
+        "Yellow colour wheel",
+        "Colour 1",
+        "Colour 2",
+        "Colour 3",
+        "Stopper / strobe",
+        "Dimmer",
+        "Dimmer fine",
+        "Static gobo change",
+        "Animation disk insertion",
+        "Animation disk rotation",
+        "Rotating gobo select",
+        "Gobo rotation",
+        "Fine gobo rotation",
+        "Prisms insertion",
+        "Prisms rotation",
+        "Frost",
+        "Zoom",
+        "Focus",
+        "Focus fine",
+        "Beam mode",
+        "Pan",
+        "Fine pan",
+        "Tilt",
+        "Fine tilt",
+        "Function",
+        "Reset",
+        "Lamp control",
+        "Macro effects"
+      ]
+    },
+    {
+      "name": "Vector",
+      "channels": 34,
+      "channelNames": [
+        "Cyan colour wheel",
+        "Magenta colour wheel",
+        "Yellow colour wheel",
+        "Colour 1",
+        "Colour 2",
+        "Colour 3",
+        "Stopper / strobe",
+        "Dimmer",
+        "Dimmer fine",
+        "Static gobo change",
+        "Animation disk insertion",
+        "Animation disk rotation",
+        "Rotating gobo select",
+        "Gobo rotation",
+        "Fine gobo rotation",
+        "Prisms insertion",
+        "Prisms rotation",
+        "Frost",
+        "Zoom",
+        "Focus",
+        "Focus fine",
+        "Beam mode",
+        "Pan",
+        "Fine pan",
+        "Tilt",
+        "Fine tilt",
+        "Function",
+        "Reset",
+        "Lamp control",
+        "Macro effects",
+        "Pan-tilt time",
+        "Colour time",
+        "Beam time",
+        "Gobo time"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://service.claypaky.it/servlet/checkDocumentsFile?Id=2017",
+      "https://service.claypaky.it/servlet/checkDocumentsFile?Id=251"
+    ]
+  },
+  "source": "community"
+}

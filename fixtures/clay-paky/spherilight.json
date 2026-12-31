@@ -1,0 +1,71 @@
+{
+  "name": "Spherilight",
+  "brand": "Clay Paky",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Standard",
+      "channels": 21,
+      "channelNames": [
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "Colour",
+        "Stopper / strobe",
+        "Dimmer",
+        "Fine dimmer",
+        "Iris",
+        "Static gobo change",
+        "Rotating gobo change",
+        "Gobo rotation",
+        "Fine gobo rotation",
+        "Prism insertion",
+        "Prism rotation",
+        "Frost",
+        "Zoom",
+        "Focus",
+        "Fine focus",
+        "Function",
+        "Reset",
+        "Lamp control"
+      ]
+    },
+    {
+      "name": "Vector",
+      "channels": 24,
+      "channelNames": [
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "Colour",
+        "Stopper / strobe",
+        "Dimmer",
+        "Fine dimmer",
+        "Iris",
+        "Static gobo change",
+        "Rotating gobo change",
+        "Gobo rotation",
+        "Fine gobo rotation",
+        "Prism insertion",
+        "Prism rotation",
+        "Frost",
+        "Zoom",
+        "Focus",
+        "Fine focus",
+        "Function",
+        "Reset",
+        "Lamp control",
+        "Colour time",
+        "Beam time",
+        "Rotating gobo time"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://service.claypaky.it/servlet/checkDocumentsFile?Id=577",
+      "https://service.claypaky.it/servlet/checkDocumentsFile?Id=2073"
+    ]
+  },
+  "source": "community"
+}

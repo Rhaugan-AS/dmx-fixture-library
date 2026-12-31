@@ -1,0 +1,26 @@
+{
+  "name": "ReflectXion",
+  "brand": "Clay Paky",
+  "category": "Effect",
+  "modes": [
+    {
+      "name": "Standard",
+      "channels": 6,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Tilt rotation",
+        "Function"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://service.claypaky.it/servlet/checkDocumentsFile?Id=2680",
+      "https://service.claypaky.it/servlet/checkDocumentsFile?Id=2691"
+    ]
+  },
+  "source": "community"
+}

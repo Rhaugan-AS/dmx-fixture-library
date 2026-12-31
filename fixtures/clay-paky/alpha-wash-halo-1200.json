@@ -1,0 +1,81 @@
+{
+  "name": "Alpha Wash Halo 1200",
+  "brand": "Clay Paky",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Standard",
+      "channels": 15,
+      "channelNames": [
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "Stopper/strobe",
+        "Dimmer lamp",
+        "Frost",
+        "Ovalizer",
+        "Zoom",
+        "Pan",
+        "Tilt",
+        "Reset",
+        "Pan - tilt time",
+        "Colour time",
+        "Beam time",
+        "Beam shape time"
+      ]
+    },
+    {
+      "name": "16 bit",
+      "channels": 17,
+      "channelNames": [
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "Stopper/strobe",
+        "Dimmer lamp",
+        "Frost",
+        "Ovalizer",
+        "Zoom",
+        "Pan",
+        "Tilt",
+        "Reset",
+        "Pan fine",
+        "Tilt fine",
+        "Pan - tilt time",
+        "Colour time",
+        "Beam time",
+        "Beam shape time"
+      ]
+    },
+    {
+      "name": "Extended",
+      "channels": 17,
+      "channelNames": [
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "Stopper/strobe",
+        "Dimmer lamp",
+        "Frost",
+        "Ovalizer",
+        "Zoom",
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Reset",
+        "Pan - tilt time",
+        "Colour time",
+        "Beam time",
+        "Beam shape time"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://service.claypaky.it/servlet/checkDocumentsFile?Id=920",
+      "https://service.claypaky.it/servlet/checkDocumentsFile?Id=923"
+    ]
+  },
+  "source": "community"
+}

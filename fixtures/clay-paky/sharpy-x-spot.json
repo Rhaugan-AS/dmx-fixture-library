@@ -1,0 +1,52 @@
+{
+  "name": "Sharpy X Spot",
+  "brand": "Clay Paky",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Standard",
+      "channels": 32,
+      "channelNames": [
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "CTO",
+        "Color function",
+        "Color wheel",
+        "Strobe",
+        "Dimmer",
+        "Dimmer fine",
+        "Iris",
+        "Fixed gobo",
+        "Effect insertion",
+        "Effect rotation",
+        "Rotating gobo insertion",
+        "Gobo rotation",
+        "Gobo rotation fine",
+        "4 prism insertion",
+        "4 prism rotation",
+        "8 prism insertion",
+        "8 prism rotation",
+        "Frost",
+        "Zoom",
+        "Focus",
+        "Focus fine",
+        "Beam mode",
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Function",
+        "Reset",
+        "Lamp control"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://service.claypaky.it/servlet/checkDocumentsFile?Id=4006",
+      "https://service.claypaky.it/servlet/checkDocumentsFile?Id=4026"
+    ]
+  },
+  "source": "community"
+}

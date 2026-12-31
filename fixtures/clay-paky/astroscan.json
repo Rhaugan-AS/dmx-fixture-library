@@ -1,0 +1,49 @@
+{
+  "name": "Astroscan",
+  "brand": "Clay Paky",
+  "category": "Scanner",
+  "modes": [
+    {
+      "name": "9 channels",
+      "channels": 9,
+      "channelNames": [
+        "Iris",
+        "Color disc",
+        "Lamp control",
+        "Dimmer/stopper/strobe",
+        "Pan",
+        "Tilt",
+        "Gobo select",
+        "Gobo rotation",
+        "Mirror rotation"
+      ]
+    },
+    {
+      "name": "14 channels",
+      "channels": 14,
+      "channelNames": [
+        "Iris",
+        "Color disc",
+        "Lamp control",
+        "Dimmer/stopper/strobe",
+        "Pan",
+        "Tilt",
+        "Gobo select",
+        "Gobo rotation",
+        "Mirror rotation",
+        "Pan oscillator frequency",
+        "Pan oscillator amplitude",
+        "Tilt oscillator frequency",
+        "Tilt oscillator amplitude",
+        "Pan+tilt oscillator frequency"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://service.claypaky.it/servlet/checkDocumentsFile?Id=830",
+      "https://service.claypaky.it/servlet/checkDocumentsFile?Id=832"
+    ]
+  },
+  "source": "community"
+}

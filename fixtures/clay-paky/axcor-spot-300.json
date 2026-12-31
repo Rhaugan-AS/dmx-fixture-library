@@ -1,0 +1,43 @@
+{
+  "name": "Axcor Spot 300",
+  "brand": "Clay Paky",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Standard",
+      "channels": 23,
+      "channelNames": [
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "Colour wheel",
+        "Stopper / strobe",
+        "Dimmer",
+        "Dimmer fine",
+        "Iris",
+        "Static gobo change",
+        "Rotating gobo change",
+        "Gobo rotation",
+        "Gobo fine",
+        "Prism insertion",
+        "Prism rotation",
+        "Frost",
+        "Focus",
+        "Zoom",
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Reset",
+        "Function"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://service.claypaky.it/servlet/checkDocumentsFile?Id=2990",
+      "https://service.claypaky.it/servlet/checkDocumentsFile?Id=2171"
+    ]
+  },
+  "source": "community"
+}

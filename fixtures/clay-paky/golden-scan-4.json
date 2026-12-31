@@ -1,0 +1,47 @@
+{
+  "name": "Golden Scan 4",
+  "brand": "Clay Paky",
+  "category": "Scanner",
+  "modes": [
+    {
+      "name": "Standard",
+      "channels": 10,
+      "channelNames": [
+        "Iris",
+        "Colour change",
+        "CTC / prism / frost select",
+        "Dimmer / stopper / strobe",
+        "Pan",
+        "Tilt",
+        "Gobo change",
+        "Gobo rotation",
+        "Static gobo change",
+        "Reset"
+      ]
+    },
+    {
+      "name": "16 bit",
+      "channels": 12,
+      "channelNames": [
+        "Iris",
+        "Colour change",
+        "CTC / prism / frost select",
+        "Dimmer / stopper / strobe",
+        "Pan",
+        "Tilt",
+        "Gobo change",
+        "Gobo rotation",
+        "Static gobo change",
+        "Reset",
+        "Pan fine",
+        "Tilt fine"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://service.claypaky.it/servlet/checkDocumentsFile?Id=817"
+    ]
+  },
+  "source": "community"
+}

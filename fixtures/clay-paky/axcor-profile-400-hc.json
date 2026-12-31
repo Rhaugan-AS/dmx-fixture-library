@@ -1,0 +1,56 @@
+{
+  "name": "Axcor Profile 400 HC",
+  "brand": "Clay Paky",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Standard",
+      "channels": 36,
+      "channelNames": [
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "CTO",
+        "Color wheel",
+        "Strobe effect",
+        "Dimmer",
+        "Dimmer fine",
+        "Iris",
+        "Rotating gobo change",
+        "Gobo rotation",
+        "Fine gobo rotation",
+        "Prism insertion",
+        "Prism rotation",
+        "Animation wheel insertion",
+        "Animation wheel rotation",
+        "Frost",
+        "Focus",
+        "Zoom",
+        "Blade 1 movement",
+        "Blade 1 swivelling",
+        "Blade 2 movement",
+        "Blade 2 swivelling",
+        "Blade 3 movement",
+        "Blade 3 swivelling",
+        "Blade 4 movement",
+        "Blade 4 swivelling",
+        "Frame rotation",
+        "Frame macros",
+        "Frame macro speed",
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Reset",
+        "Function"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://service.claypaky.it/servlet/checkDocumentsFile?Id=1872",
+      "https://service.claypaky.it/servlet/checkDocumentsFile?Id=2605"
+    ]
+  },
+  "source": "community"
+}

@@ -1,0 +1,56 @@
+{
+  "name": "Axcor Beam 300",
+  "brand": "Clay Paky",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Standard",
+      "channels": 14,
+      "channelNames": [
+        "Colour wheel",
+        "Stopper / strobe",
+        "Dimmer",
+        "Dimmer fine",
+        "Static gobo change",
+        "Prism insertion",
+        "Prism rotation",
+        "Focus",
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Reset",
+        "Function"
+      ]
+    },
+    {
+      "name": "Sharpy",
+      "channels": 16,
+      "channelNames": [
+        "Colour wheel",
+        "Stopper / strobe",
+        "Dimmer",
+        "Static gobo change",
+        "Prism insertion",
+        "Prism rotation",
+        "Dimmer fine",
+        "Not used",
+        "Focus",
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Function",
+        "Reset",
+        "Not used"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://service.claypaky.it/servlet/checkDocumentsFile?Id=2988",
+      "https://service.claypaky.it/servlet/checkDocumentsFile?Id=1809"
+    ]
+  },
+  "source": "community"
+}

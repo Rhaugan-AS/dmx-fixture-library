@@ -1,0 +1,94 @@
+{
+  "name": "Actoris Fresnel",
+  "brand": "Clay Paky",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "Advanced",
+      "channels": 33,
+      "channelNames": [
+        "Red",
+        "Red fine",
+        "Green",
+        "Green fine",
+        "Blue",
+        "Blue fine",
+        "Amber",
+        "Amber fine",
+        "Lime",
+        "Lime fine",
+        "Royal blue",
+        "Royal blue fine",
+        "CTC",
+        "CRI",
+        "Plus/minus green",
+        "Virtual colors 1",
+        "Virtual colors 2",
+        "Virtual red",
+        "Virtual green",
+        "Virtual blue",
+        "Virtual amber",
+        "Virtual lime",
+        "Virtual royal blue",
+        "Crossfade",
+        "Color mode",
+        "Shutter",
+        "Dimmer",
+        "Dimmer fine",
+        "Zoom",
+        "Zoom fine",
+        "Function",
+        "Frequency",
+        "Digital filters"
+      ]
+    },
+    {
+      "name": "Standard",
+      "channels": 17,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "Amber",
+        "Lime",
+        "Royal blue",
+        "CTO",
+        "Plus/minus green",
+        "Virtual colors",
+        "Color crossfade",
+        "Shutter",
+        "Dimmer",
+        "Dimmer fine",
+        "Zoom",
+        "Zoom fine",
+        "Function",
+        "Frequency"
+      ]
+    },
+    {
+      "name": "Tuned White",
+      "channels": 9,
+      "channelNames": [
+        "CTO",
+        "CRI",
+        "Plus/minus green",
+        "Dimmer",
+        "Dimmer fine",
+        "Zoom",
+        "Zoom fine",
+        "Function",
+        "Frequency"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://service.claypaky.it/servlet/checkDocumentsFile?Id=4555",
+      "https://service.claypaky.it/servlet/checkDocumentsFile?Id=4677"
+    ],
+    "productPage": [
+      "https://www.claypaky.it/en/products/actoris-fresnel/"
+    ]
+  },
+  "source": "community"
+}

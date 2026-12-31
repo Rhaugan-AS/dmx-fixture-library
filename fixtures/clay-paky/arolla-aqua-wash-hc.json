@@ -1,0 +1,53 @@
+{
+  "name": "Arolla Aqua Wash HC",
+  "brand": "Clay Paky",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Standard",
+      "channels": 30,
+      "channelNames": [
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "CTO",
+        "Color wheel",
+        "Strobe",
+        "Dimmer",
+        "Dimmer fine",
+        "LED tint",
+        "Tint",
+        "LED CTC",
+        "Iris",
+        "Zoom & focus",
+        "Focus",
+        "Focus fine",
+        "Zoom",
+        "Zoom fine",
+        "Framing blade 1 movement",
+        "Framing blade 2 movement",
+        "Framing blade 3 movement",
+        "Framing blade 4 movement",
+        "Framing rotation",
+        "Framing macro",
+        "Framing macro speed",
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Reset",
+        "Function"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://service.claypaky.it/servlet/checkDocumentsFile?Id=4562",
+      "https://service.claypaky.it/servlet/checkDocumentsFile?Id=4591"
+    ],
+    "productPage": [
+      "https://www.claypaky.it/en/products/arolla-aqua-wash-hc/"
+    ]
+  },
+  "source": "community"
+}

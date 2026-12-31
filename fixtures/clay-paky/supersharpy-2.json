@@ -1,0 +1,77 @@
+{
+  "name": "SuperSharpy 2",
+  "brand": "Clay Paky",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Standard",
+      "channels": 24,
+      "channelNames": [
+        "Cyan colour wheel",
+        "Magenta colour wheel",
+        "Yellow colour wheel",
+        "Colour 1",
+        "Colour 2",
+        "Colour 3",
+        "Stopper / strobe",
+        "Dimmer",
+        "Dimmer fine",
+        "Static gobo change",
+        "Rotating gobo select",
+        "Gobo rotation",
+        "Fine gobo rotation",
+        "Prism insertion",
+        "Prism rotation",
+        "Frost",
+        "Focus",
+        "Pan",
+        "Fine pan",
+        "Tilt",
+        "Fine tilt",
+        "Function",
+        "Reset",
+        "Lamp control"
+      ]
+    },
+    {
+      "name": "Vector",
+      "channels": 28,
+      "channelNames": [
+        "Cyan colour wheel",
+        "Magenta colour wheel",
+        "Yellow colour wheel",
+        "Colour 1",
+        "Colour 2",
+        "Colour 3",
+        "Stopper / strobe",
+        "Dimmer",
+        "Dimmer fine",
+        "Static gobo change",
+        "Rotating gobo select",
+        "Gobo rotation",
+        "Fine gobo rotation",
+        "Prism insertion",
+        "Prism rotation",
+        "Frost",
+        "Focus",
+        "Pan",
+        "Fine pan",
+        "Tilt",
+        "Fine tilt",
+        "Function",
+        "Reset",
+        "Lamp control",
+        "Pan-tilt time",
+        "Colour time",
+        "Beam time",
+        "Gobo time"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://service.claypaky.it/servlet/checkDocumentsFile?Id=1932"
+    ]
+  },
+  "source": "community"
+}

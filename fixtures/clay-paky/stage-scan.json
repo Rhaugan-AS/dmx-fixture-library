@@ -1,0 +1,37 @@
+{
+  "name": "Stage Scan",
+  "brand": "Clay Paky",
+  "category": "Scanner",
+  "modes": [
+    {
+      "name": "Standard",
+      "channels": 17,
+      "channelNames": [
+        "Iris",
+        "Colour effects",
+        "Frost/fixed prism",
+        "Dimmer/stopper/strobe",
+        "Pan",
+        "Tilt",
+        "Multi step zoom",
+        "Focus",
+        "Rotating prism selection",
+        "Prism rotation",
+        "Fixed gobo selection",
+        "Rotating gobo selection",
+        "Gobo rotation",
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "Lamp control (*)"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://service.claypaky.it/servlet/checkDocumentsFile?Id=840",
+      "https://service.claypaky.it/servlet/checkDocumentsFile?Id=842"
+    ]
+  },
+  "source": "community"
+}

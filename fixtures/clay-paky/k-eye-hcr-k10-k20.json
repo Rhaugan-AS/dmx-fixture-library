@@ -1,0 +1,143 @@
+{
+  "name": "K-EYE HCR K10/K20",
+  "brand": "Clay Paky",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Basic RGB",
+      "channels": 19,
+      "channelNames": [
+        "Red/Cyan",
+        "Green/Magenta",
+        "Blue/Yellow",
+        "CTO",
+        "Macro color",
+        "Strobe",
+        "Dimmer",
+        "Dimmer fine",
+        "Crossfade",
+        "Path",
+        "Tint",
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Zoom",
+        "Function",
+        "Reset",
+        "Frequency"
+      ]
+    },
+    {
+      "name": "Basic HSV",
+      "channels": 19,
+      "channelNames": [
+        "Hue",
+        "Hue fine",
+        "Saturation",
+        "CTO",
+        "Macro color",
+        "Strobe",
+        "Dimmer",
+        "Dimmer fine",
+        "Crossfade",
+        "Path",
+        "Tint",
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Zoom",
+        "Function",
+        "Reset",
+        "Frequency"
+      ]
+    },
+    {
+      "name": "Extended RGB",
+      "channels": 32,
+      "channelNames": [
+        "Red",
+        "Red fine",
+        "PC Amber",
+        "PC Amber fine",
+        "PC Green",
+        "PC Green fine",
+        "Green",
+        "Green fine",
+        "Cyan",
+        "Cyan fine",
+        "Blu",
+        "Blu fine",
+        "CTO",
+        "Macro color",
+        "Strobe",
+        "Dimmer",
+        "Dimmer fine",
+        "Red/Cyan",
+        "Green/Magenta",
+        "Blue/Yellow",
+        "Crossfade",
+        "Path",
+        "Dummy",
+        "Tint",
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Zoom",
+        "Function",
+        "Reset",
+        "Frequency"
+      ]
+    },
+    {
+      "name": "Extended HSV",
+      "channels": 32,
+      "channelNames": [
+        "Red",
+        "Red fine",
+        "PC Amber",
+        "PC Amber fine",
+        "PC Green",
+        "PC Green fine",
+        "Green",
+        "Green fine",
+        "Cyan",
+        "Cyan fine",
+        "Blu",
+        "Blu fine",
+        "CTO",
+        "Macro color",
+        "Strobe",
+        "Dimmer",
+        "Dimmer fine",
+        "Hue",
+        "Hue fine",
+        "Saturation",
+        "Crossfade",
+        "Path",
+        "Dummy",
+        "Tint",
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Zoom",
+        "Function",
+        "Reset",
+        "Frequency"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://service.claypaky.it/servlet/checkDocumentsFile?Id=1954",
+      "https://service.claypaky.it/servlet/checkDocumentsFile?Id=1889"
+    ],
+    "productPage": [
+      "https://www.claypaky.it/en/products/k-eye-k20-hcr/"
+    ]
+  },
+  "source": "community"
+}

@@ -1,0 +1,59 @@
+{
+  "name": "Actoris ParLED",
+  "brand": "Clay Paky",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "Basic RGBW",
+      "channels": 13,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "CTO",
+        "Macro Colour",
+        "Strobe effect",
+        "Dimmer",
+        "Dimmer fine",
+        "Zoom",
+        "Color Crossfade",
+        "Function",
+        "Reset"
+      ]
+    },
+    {
+      "name": "Basic RGBW 16bit",
+      "channels": 17,
+      "channelNames": [
+        "Red",
+        "Red fine",
+        "Green",
+        "Green fine",
+        "Blue",
+        "Blue fine",
+        "White",
+        "White fine",
+        "CTO",
+        "Macro Colour",
+        "Strobe effect",
+        "Dimmer",
+        "Dimmer fine",
+        "Zoom",
+        "Color Crossfade",
+        "Function",
+        "Reset"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://service.claypaky.it/servlet/checkDocumentsFile?Id=3633",
+      "https://service.claypaky.it/servlet/checkDocumentsFile?Id=3654"
+    ],
+    "productPage": [
+      "https://www.claypaky.it/en/products/actoris-parled/"
+    ]
+  },
+  "source": "community"
+}

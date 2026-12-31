@@ -1,0 +1,74 @@
+{
+  "name": "Alpha Beam 700",
+  "brand": "Clay Paky",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Standard",
+      "channels": 22,
+      "channelNames": [
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "Colour wheel",
+        "Stop / strobe",
+        "Dimmer",
+        "Dimmer fine",
+        "Iris",
+        "Static gobo change",
+        "Rotating gobo change",
+        "Gobo rotation",
+        "Prism insertion",
+        "Prism rotation",
+        "Frost",
+        "Focus",
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Function",
+        "Reset",
+        "Lamp control"
+      ]
+    },
+    {
+      "name": "Vector",
+      "channels": 26,
+      "channelNames": [
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "Colour wheel",
+        "Stop / strobe",
+        "Dimmer",
+        "Dimmer fine",
+        "Iris",
+        "Static gobo change",
+        "Rotating gobo change",
+        "Gobo rotation",
+        "Prism insertion",
+        "Prism rotation",
+        "Frost",
+        "Focus",
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Function",
+        "Reset",
+        "Lamp control",
+        "Pan-tilt time",
+        "Colour time",
+        "Beam time",
+        "Gobo time"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://service.claypaky.it/servlet/checkDocumentsFile?Id=2031",
+      "https://service.claypaky.it/servlet/checkDocumentsFile?Id=431"
+    ]
+  },
+  "source": "community"
+}

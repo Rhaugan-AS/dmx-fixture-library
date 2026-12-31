@@ -1,0 +1,89 @@
+{
+  "name": "Alpha Wash 575 TH",
+  "brand": "Clay Paky",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Standard",
+      "channels": 18,
+      "channelNames": [
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "CTO",
+        "Colour wheel",
+        "Stopper/strobe",
+        "Dimmer",
+        "Linear frost",
+        "Ovalizer",
+        "Zoom",
+        "Pan",
+        "Tilt",
+        "Reset",
+        "Lamp on/off",
+        "Pan - tilt time",
+        "Colour time",
+        "Beam time",
+        "Beam shape time"
+      ]
+    },
+    {
+      "name": "16 bit",
+      "channels": 20,
+      "channelNames": [
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "CTO",
+        "Colour wheel",
+        "Stopper/strobe",
+        "Dimmer",
+        "Linear frost",
+        "Ovalizer",
+        "Zoom",
+        "Pan",
+        "Tilt",
+        "Reset",
+        "Lamp on/off",
+        "Pan fine",
+        "Tilt fine",
+        "Pan - tilt time",
+        "Colour time",
+        "Beam time",
+        "Beam shape time"
+      ]
+    },
+    {
+      "name": "Extended",
+      "channels": 20,
+      "channelNames": [
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "CTO",
+        "Colour wheel",
+        "Stopper/strobe",
+        "Dimmer",
+        "Linear frost",
+        "Ovalizer",
+        "Zoom",
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Reset",
+        "Lamp on/off",
+        "Pan - tilt time",
+        "Colour time",
+        "Beam time",
+        "Beam shape time"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://service.claypaky.it/servlet/checkDocumentsFile?Id=981"
+    ]
+  },
+  "source": "community"
+}

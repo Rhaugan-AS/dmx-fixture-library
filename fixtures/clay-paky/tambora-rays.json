@@ -1,0 +1,103 @@
+{
+  "name": "Tambora Rays",
+  "brand": "Clay Paky",
+  "category": "Strobe",
+  "modes": [
+    {
+      "name": "Basic",
+      "channels": 10,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "CTO",
+        "Strobe",
+        "Dimmer",
+        "Dimmer fine",
+        "Color Crossfade",
+        "Function"
+      ]
+    },
+    {
+      "name": "Standard",
+      "channels": 32,
+      "channelNames": [
+        "Red",
+        "Red fine",
+        "Green",
+        "Green fine",
+        "Blue",
+        "Blue fine",
+        "White",
+        "White fine",
+        "CTO",
+        "Strobe",
+        "Dimmer",
+        "Dimmer Fine",
+        "Color Crossfade",
+        "Function",
+        "Layer 2 Shape Selection",
+        "Layer 2 Shape Effect",
+        "Layer 2 Shape Indexing Speed",
+        "Layer 2 Shape Fade",
+        "Layer 2 Shape Strobe",
+        "Layer 2 Shape Dimmer",
+        "Layer 2 Shape Transition",
+        "Layer 1 Red",
+        "Layer 1 Red Fine",
+        "Layer 1 Green",
+        "Layer 1 Green Fine",
+        "Layer 1 Blue",
+        "Layer 1 Blue Fine",
+        "Layer 1 White",
+        "Layer 1 White Fine",
+        "Layer 1 CTO",
+        "Layer 1 Strobe",
+        "Layer 1 Dimmer"
+      ]
+    },
+    {
+      "name": "Advanced",
+      "channels": 26,
+      "channelNames": [
+        "Layer 1 Red",
+        "Layer 1 Green",
+        "Layer 1 Blue",
+        "Layer 1 White",
+        "Layer 1 CTO",
+        "Layer 1 Strobe",
+        "Layer 1 Dimmer",
+        "Master Strobe",
+        "Master Dimmer",
+        "Master Dimmer Fine",
+        "Layer 1 Color Crossfade",
+        "Function",
+        "Layer 2 Selection",
+        "Layer 2 Effect",
+        "Layer 2 Indexing/Speed",
+        "Layer 2 Fade",
+        "Layer 2 Strobe",
+        "Layer 2 Dimmer",
+        "Layer 2 Transition",
+        "Layer 2 Red",
+        "Layer 2 Green",
+        "Layer 2 Blue",
+        "Layer 2 White",
+        "Layer 2 CTO",
+        "Layer 3 Strobe",
+        "Layer 3 Dimmer"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://service.claypaky.it/servlet/checkDocumentsFile?Id=4464",
+      "https://service.claypaky.it/servlet/checkDocumentsFile?Id=4366"
+    ],
+    "productPage": [
+      "https://www.claypaky.it/en/products/tambora-rays/"
+    ]
+  },
+  "source": "community"
+}

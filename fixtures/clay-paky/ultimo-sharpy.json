@@ -1,0 +1,105 @@
+{
+  "name": "Ultimo Sharpy",
+  "brand": "Clay Paky",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Standard",
+      "channels": 27,
+      "channelNames": [
+        "Cyan",
+        "Cyan fine",
+        "Magenta",
+        "Magenta fine",
+        "Yellow",
+        "Yellow fine",
+        "Colour wheel",
+        "Stop/strobe",
+        "Dimmer",
+        "Dimmer fine",
+        "Static gobo wheel",
+        "Prism 1",
+        "Prism 1 rotation",
+        "Prism 2",
+        "Prism 2 rotation",
+        "Frost",
+        "Focus",
+        "Pan",
+        "Pan fine",
+        "Endless pan",
+        "Pan direction",
+        "Tilt",
+        "Tilt fine",
+        "P/t speed",
+        "Function",
+        "Reset",
+        "Lamp control"
+      ]
+    },
+    {
+      "name": "Sharpy",
+      "channels": 16,
+      "channelNames": [
+        "Colour wheel",
+        "Stop/strobe",
+        "Dimmer",
+        "Static gobo wheel",
+        "Prism insertion",
+        "Prism rotation",
+        "Reserved",
+        "Frost",
+        "Focus",
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Function",
+        "Reset",
+        "Lamp control"
+      ]
+    },
+    {
+      "name": "Sharpy Extended",
+      "channels": 27,
+      "channelNames": [
+        "Colour wheel",
+        "Stop/strobe",
+        "Dimmer",
+        "Static gobo wheel",
+        "Prism insertion",
+        "Prism rotation",
+        "Reserved",
+        "Frost",
+        "Focus",
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Function",
+        "Reset",
+        "Lamp control",
+        "Cyan",
+        "Cyan fine",
+        "Magenta",
+        "Magenta fine",
+        "Yellow",
+        "Yellow fine",
+        "Prism 2",
+        "Prism 2 rotation",
+        "Endless pan",
+        "Pan direction",
+        "P/t speed"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://service.claypaky.it/servlet/checkDocumentsFile?Id=4571",
+      "https://service.claypaky.it/servlet/checkDocumentsFile?Id=4662"
+    ],
+    "productPage": [
+      "https://www.claypaky.it/en/products/ultimo-sharpy/"
+    ]
+  },
+  "source": "community"
+}
