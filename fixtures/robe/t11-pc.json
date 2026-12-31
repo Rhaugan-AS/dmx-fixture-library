@@ -1,0 +1,181 @@
+{
+  "name": "T11 PC",
+  "brand": "Robe",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "16-bit CMY/RGB",
+      "channels": 18,
+      "channelNames": [
+        "Power/Special functions",
+        "LED frequency selection",
+        "LED frequency fine adjusting",
+        "Colour functions",
+        "CRI selection",
+        "Virtual colour wheel",
+        "Cyan/Red",
+        "Cyan/Red fine",
+        "Magenta/Green",
+        "Magenta/Green fine",
+        "Yellow/Blue",
+        "Yellow/Blue fine",
+        "CTC",
+        "Green correction",
+        "Colour mix control",
+        "Shutter/ strobe",
+        "Dimmer intensity",
+        "Dimmer intensity - fine"
+      ]
+    },
+    {
+      "name": "8-bit CMY/RGB",
+      "channels": 9,
+      "channelNames": [
+        "Power/Special functions",
+        "Colour functions",
+        "CRI selection",
+        "Cyan/Red",
+        "Magenta/Green",
+        "Yellow/Blue",
+        "CTC",
+        "Shutter/ strobe",
+        "Dimmer intensity"
+      ]
+    },
+    {
+      "name": "16-bit RGBAL",
+      "channels": 22,
+      "channelNames": [
+        "Power/Special functions",
+        "LED frequency selection",
+        "LED frequency fine adjusting",
+        "Colour functions",
+        "CRI selection",
+        "Virtual colour wheel",
+        "Red",
+        "Red fine",
+        "Green",
+        "Green fine",
+        "Blue",
+        "Blue fine",
+        "Amber",
+        "Amber fine",
+        "Lime",
+        "Lime fine",
+        "CTC",
+        "Green correction",
+        "Colour mix control",
+        "Shutter/ strobe",
+        "Dimmer intensity",
+        "Dimmer intensity - fine"
+      ]
+    },
+    {
+      "name": "White light+dimmer",
+      "channels": 5,
+      "channelNames": [
+        "CRI selection",
+        "CTC",
+        "Green correction",
+        "Dimmer intensity",
+        "Dimmer intensity - fine"
+      ]
+    },
+    {
+      "name": "Only Dimmer",
+      "channels": 1,
+      "channelNames": [
+        "Dimmer intensity"
+      ]
+    },
+    {
+      "name": "16-bit CMY/RGB + gobos+iris (for optional drop-in module)",
+      "channels": 24,
+      "channelNames": [
+        "Power/Special functions",
+        "LED frequency selection",
+        "LED frequency fine adjusting",
+        "Colour functions",
+        "CRI selection",
+        "Virtual colour wheel",
+        "Cyan/Red",
+        "Cyan/Red fine",
+        "Magenta/Green",
+        "Magenta/Green fine",
+        "Yellow/Blue",
+        "Yellow/Blue fine",
+        "CTC",
+        "Green correction",
+        "Colour mix control",
+        "Static gobo wheel (optional module)",
+        "Rotating gobo wheel (optional module)",
+        "Rot. gobo indexing and rotation",
+        "Rot. gobo indexing/rotation - fine",
+        "Iris (optional module)",
+        "Iris - fine (optional module)",
+        "Shutter/ strobe",
+        "Dimmer intensity",
+        "Dimmer intensity - fine"
+      ]
+    },
+    {
+      "name": "8-bit CMY/RGB +gobos+iris (for optional drop-in module)",
+      "channels": 13,
+      "channelNames": [
+        "Power/Special functions",
+        "Colour functions",
+        "CRI selection",
+        "Cyan/Red",
+        "Magenta/Green",
+        "Yellow/Blue",
+        "CTC",
+        "Static gobo wheel (optional module)",
+        "Rotating gobo wheel (optional module)",
+        "Rot. gobo indexing and rotation",
+        "Iris (optional module)",
+        "Shutter/ strobe",
+        "Dimmer intensity"
+      ]
+    },
+    {
+      "name": "16-bit RGBAL + gobos+iris (for optional drop-in module)",
+      "channels": 28,
+      "channelNames": [
+        "Power/Special functions",
+        "LED frequency selection",
+        "LED frequency fine adjusting",
+        "Colour functions",
+        "CRI selection",
+        "Virtual colour wheel",
+        "Red",
+        "Red fine",
+        "Green",
+        "Green fine",
+        "Blue",
+        "Blue fine",
+        "Amber",
+        "Amber fine",
+        "Lime",
+        "Lime fine",
+        "CTC",
+        "Green correction",
+        "Colour mix control",
+        "Static gobo wheel (optional module)",
+        "Rotating gobo wheel (optional module)",
+        "Rot. gobo indexing and rotation",
+        "Rot. gobo indexing/rotation - fine",
+        "Iris (optional module)",
+        "Iris - fine (optional module)",
+        "Shutter/ strobe",
+        "Dimmer intensity",
+        "Dimmer intensity - fine"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://www.robe.cz/res/downloads/dmx_charts/Robin_T11_Profile_PC_Fresnel_DMX_charts.pdf"
+    ]
+  },
+  "source": "community"
+}

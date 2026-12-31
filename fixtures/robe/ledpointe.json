@@ -1,0 +1,58 @@
+{
+  "name": "LEDPointe",
+  "brand": "Robe",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Standard",
+      "channels": 39,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan control",
+        "Pan/Tilt speed , Pan/Tilt time",
+        "Power/Special functions",
+        "LED frequency selection",
+        "LED frequency fine adjusting",
+        "Max. light intensity indication and",
+        "Colour wheel",
+        "Colour wheel - fine positioning",
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "Virtual CTO",
+        "Green correction",
+        "Virtual colour wheel",
+        "CMY and Colour wheel time",
+        "Zoom/Focus/Frost/Prism time",
+        "Static gobo wheel",
+        "Rotating gobo wheel",
+        "Rotating gobo wheel - fine positioning",
+        "Rot. Gobo indexing/rotation",
+        "Rot. Gobo indexing/rotation - fine",
+        "Prism wheel 1",
+        "Prism wheel 1 indexing/rotation",
+        "Prism wheel 2",
+        "Prism wheel 2 indexing/rotation",
+        "SpektraBeam (Beam effects)",
+        "SpektraBeam rotation and indexing",
+        "Frost",
+        "Zoom",
+        "Zoom - fine",
+        "Focus",
+        "Focus - fine",
+        "Shutter/ strobe",
+        "Dimmer intensity",
+        "Dimmer intensity - fine"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://www.robe.cz/res/downloads/dmx_charts/Robin_LEDPointe_DMX_charts.pdf"
+    ]
+  },
+  "source": "community"
+}

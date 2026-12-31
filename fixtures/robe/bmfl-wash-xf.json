@@ -1,0 +1,89 @@
+{
+  "name": "BMFL Wash XF",
+  "brand": "Robe",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "Standard 16 bit",
+      "channels": 34,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt speed , Pan/Tilt time",
+        "Power/Special functions",
+        "Colour wheel 1",
+        "Colour wheel 1 - fine positioning",
+        "Colour wheel 2",
+        "Colour wheel 2 - fine positioning",
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "CTO filter",
+        "CMY +CTO + CW1+CW2 macros",
+        "Effect Speed",
+        "CMY+CTO+Colour wheel time",
+        "Barndoors+Zoom+Frost time",
+        "Scrim positioning",
+        "Scrim indexing",
+        "Frost",
+        "Zoom",
+        "Zoom - fine",
+        "Edge colour correction",
+        "Barndoors rotation",
+        "Barndoor 1 - momement",
+        "Barndoor 2 - momement",
+        "Barndoor 3 - momement",
+        "Barndoor 4 - momement",
+        "Barndoors macros",
+        "Barndoors macro speed",
+        "Shutter/ strobe",
+        "Dimmer intensity",
+        "Dimmer intensity - fine"
+      ]
+    },
+    {
+      "name": "Reduced 8 bit",
+      "channels": 30,
+      "channelNames": [
+        "Pan",
+        "Pan Fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt speed , Pan/Tilt time",
+        "Power/Special functions",
+        "Colour wheel 1",
+        "Colour wheel 2",
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "CTO filter",
+        "CMY +CTO + CW1+CW2 macros",
+        "Effect Speed",
+        "CMY+CTO+Colour wheel time",
+        "Barndoors+Zoom+Frost time",
+        "Scrim positioning",
+        "Scrim indexing",
+        "Frost",
+        "Zoom",
+        "Edge colour correction",
+        "Barndoors rotation",
+        "Barndoor 1 - momement",
+        "Barndoor 2 - momement",
+        "Barndoor 3 - momement",
+        "Barndoor 4 - momement",
+        "Barndoors macros",
+        "Barndoors macro speed",
+        "Shutter/ strobe",
+        "Dimmer intensity"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://www.robe.cz/res/downloads/dmx_charts/Robin_BMFL_Wash_XF_DMX_charts.pdf"
+    ]
+  },
+  "source": "community"
+}

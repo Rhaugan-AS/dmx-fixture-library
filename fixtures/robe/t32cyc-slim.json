@@ -1,0 +1,91 @@
+{
+  "name": "T32CYC Slim",
+  "brand": "Robe",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "CMY/RGB",
+      "channels": 31,
+      "channelNames": [
+        "Power/Special functions",
+        "LED frequency selection",
+        "LED frequency fine adjusting",
+        "Colour functions",
+        "CRI selection",
+        "Virtual colour wheel -all zones",
+        "Cyan/Red-all zones",
+        "Cyan/Red fine-all zones",
+        "Magenta/Green-all zones",
+        "Magenta/Green fine-all zones",
+        "Yellow/Blue-all zones",
+        "Yellow/Blue fine-all zones",
+        "CTO-all zones",
+        "Green correction-all zones",
+        "Colour mix control",
+        "Colour mix control zones",
+        "Shutter/ strobe-all zones",
+        "Dimmer intensity-all zones",
+        "Dimmer intensity fine-all zones",
+        "Red zone 1",
+        "Green zone 1",
+        "Blue zone 1",
+        "Red zone 2",
+        "Green zone 2",
+        "Blue zone 2",
+        "Red zone 3",
+        "Green zone 3",
+        "Blue zone 3",
+        "Red zone 4",
+        "Green zone 4",
+        "Blue zone 4"
+      ]
+    },
+    {
+      "name": "RGBAL",
+      "channels": 35,
+      "channelNames": [
+        "Power/Special functions",
+        "LED frequency selection",
+        "LED frequency fine adjusting",
+        "Colour functions",
+        "CRI selection",
+        "Virtual colour wheel -all zones",
+        "Red-all zones",
+        "Red fine-all zones",
+        "Green-all zones",
+        "Green fine-all zones",
+        "Blue-all zones",
+        "Blue fine-all zones",
+        "Amber-all zones",
+        "Amber fine-all zones",
+        "Lime-all zones",
+        "Lime fine-all zones",
+        "CTO-all zones",
+        "Green correction-all zones",
+        "Colour mix control",
+        "Colour mix control zones",
+        "Shutter/ strobe-all zones",
+        "Dimmer intensity-all zones",
+        "Dimmer intensity fine-all zones",
+        "Red zone 1",
+        "Green zone 1",
+        "Blue zone 1",
+        "Red zone 2",
+        "Green zone 2",
+        "Blue zone 2",
+        "Red zone 3",
+        "Green zone 3",
+        "Blue zone 3",
+        "Red zone 4",
+        "Green zone 4",
+        "Blue zone 4"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://www.robe.cz/res/downloads/dmx_charts/Robin_T32CYC_Slim_DMX_charts.pdf"
+    ]
+  },
+  "source": "community"
+}
