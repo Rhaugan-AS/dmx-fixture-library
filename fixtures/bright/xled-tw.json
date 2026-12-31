@@ -1,0 +1,62 @@
+{
+  "name": "XLED TW",
+  "brand": "Bright",
+  "category": "Color Changer",
+  "modes": [
+    {
+      "name": "1 Channel",
+      "channels": 1,
+      "channelNames": [
+        "Dimmer"
+      ]
+    },
+    {
+      "name": "2 Channel",
+      "channels": 2,
+      "channelNames": [
+        "Dimmer",
+        "Color temperature"
+      ]
+    },
+    {
+      "name": "5 Channel",
+      "channels": 5,
+      "channelNames": [
+        "Dimmer",
+        "Dimmer fine",
+        "Color temperature",
+        "Strobe",
+        "Rise time"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      263,
+      287,
+      102
+    ],
+    "weight": 3.4,
+    "power": 98,
+    "dmxConnector": "5-pin",
+    "powerConnectors": [
+      "Neutrik Powercon in",
+      "Neutrik Powercon out"
+    ],
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        22,
+        22
+      ]
+    }
+  },
+  "links": {
+    "manual": [
+      "https://www.brightxline.com/support/XLED_TW/Bright_XLED_TW_manual_v2x1.pdf"
+    ]
+  },
+  "source": "community"
+}

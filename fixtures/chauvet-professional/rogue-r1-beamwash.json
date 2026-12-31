@@ -1,0 +1,137 @@
+{
+  "name": "Rogue R1 BeamWash",
+  "brand": "Chauvet Professional",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "21CH",
+      "channels": 21,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt speed",
+        "Dimmer",
+        "Dimmer fine",
+        "Strobe",
+        "Red",
+        "Red fine",
+        "Green",
+        "Green fine",
+        "Blue",
+        "Blue fine",
+        "White",
+        "White fine",
+        "Color",
+        "Zoom",
+        "Movement macro",
+        "Movement macro speed",
+        "Control"
+      ]
+    },
+    {
+      "name": "19CH",
+      "channels": 19,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt speed",
+        "Dimmer",
+        "Dimmer fine",
+        "Strobe",
+        "Red",
+        "Red fine",
+        "Green",
+        "Green fine",
+        "Blue",
+        "Blue fine",
+        "White",
+        "White fine",
+        "Color",
+        "Zoom",
+        "Control"
+      ]
+    },
+    {
+      "name": "15CH",
+      "channels": 15,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt speed",
+        "Dimmer",
+        "Dimmer fine",
+        "Strobe",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Color",
+        "Zoom",
+        "Control"
+      ]
+    },
+    {
+      "name": "14CH",
+      "channels": 14,
+      "channelNames": [
+        "Pan",
+        "Pan fine",
+        "Tilt",
+        "Tilt fine",
+        "Pan/Tilt speed",
+        "Dimmer",
+        "Strobe",
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Color",
+        "Zoom",
+        "Control"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      214,
+      369,
+      160
+    ],
+    "weight": 5.35,
+    "power": 297,
+    "dmxConnector": "5-pin",
+    "powerConnectors": [
+      "Neutrik powerCON in",
+      "Neutrik powerCON out"
+    ],
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        4,
+        37.8
+      ]
+    },
+    "panMax": 540,
+    "tiltMax": 230
+  },
+  "links": {
+    "manual": [
+      "https://chauvetprofessional.com/wp-content/uploads/2019/11/Rogue_R1_Beam_Wash_UM_Rev6.pdf"
+    ],
+    "other": [
+      "https://chauvetprofessional.com/wp-content/uploads/2019/11/Rogue_R1_Beam_Wash_DMX_Charts_Rev3.pdf"
+    ],
+    "productPage": [
+      "https://chauvetprofessional.com/product/rogue-r1-beamwash/"
+    ]
+  },
+  "source": "community"
+}

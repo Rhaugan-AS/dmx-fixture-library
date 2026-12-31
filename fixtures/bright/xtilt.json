@@ -1,0 +1,168 @@
+{
+  "name": "XTILT",
+  "brand": "Bright",
+  "category": "Moving Head",
+  "modes": [
+    {
+      "name": "6 Channel",
+      "channels": 6,
+      "channelNames": [
+        "Red",
+        "Green",
+        "Blue",
+        "White",
+        "Zoom",
+        "Tilt"
+      ]
+    },
+    {
+      "name": "17 Channel",
+      "channels": 17,
+      "channelNames": [
+        "Tilt",
+        "Tilt fine",
+        "Strobe",
+        "Dimmer",
+        "CTC",
+        "Zoom",
+        "Rise time",
+        "Tilt speed",
+        "Tilt blink",
+        "Fan speed",
+        "PWM frequency",
+        "Control",
+        "Red",
+        "Green",
+        "Blue",
+        "Dimmer",
+        "Dimmer fine"
+      ]
+    },
+    {
+      "name": "42 Channel Normal",
+      "channels": 42,
+      "channelNames": [
+        "Tilt",
+        "Tilt fine",
+        "Strobe",
+        "Dimmer",
+        "CTC",
+        "Zoom",
+        "Rise time",
+        "Tilt speed",
+        "Tilt blink",
+        "Fan speed",
+        "PWM frequency",
+        "Control",
+        "Cell 1 red",
+        "Cell 1 green",
+        "Cell 1 blue",
+        "Cell 1 dimmer",
+        "Cell 1 dimmer fine",
+        "Cell 2 red",
+        "Cell 2 green",
+        "Cell 2 blue",
+        "Cell 2 dimmer",
+        "Cell 2 dimmer fine",
+        "Cell 3 red",
+        "Cell 3 green",
+        "Cell 3 blue",
+        "Cell 3 dimmer",
+        "Cell 3 dimmer fine",
+        "Cell 4 red",
+        "Cell 4 green",
+        "Cell 4 blue",
+        "Cell 4 dimmer",
+        "Cell 4 dimmer fine",
+        "Cell 5 red",
+        "Cell 5 green",
+        "Cell 5 blue",
+        "Cell 5 dimmer",
+        "Cell 5 dimmer fine",
+        "Cell 6 red",
+        "Cell 6 green",
+        "Cell 6 blue",
+        "Cell 6 dimmer",
+        "Cell 6 dimmer fine"
+      ]
+    },
+    {
+      "name": "42 Channel Reverse",
+      "channels": 42,
+      "channelNames": [
+        "Tilt",
+        "Tilt fine",
+        "Strobe",
+        "Dimmer",
+        "CTC",
+        "Zoom",
+        "Rise time",
+        "Tilt speed",
+        "Tilt blink",
+        "Fan speed",
+        "PWM frequency",
+        "Control",
+        "Cell 6 red",
+        "Cell 6 green",
+        "Cell 6 blue",
+        "Cell 6 dimmer",
+        "Cell 6 dimmer fine",
+        "Cell 5 red",
+        "Cell 5 green",
+        "Cell 5 blue",
+        "Cell 5 dimmer",
+        "Cell 5 dimmer fine",
+        "Cell 4 red",
+        "Cell 4 green",
+        "Cell 4 blue",
+        "Cell 4 dimmer",
+        "Cell 4 dimmer fine",
+        "Cell 3 red",
+        "Cell 3 green",
+        "Cell 3 blue",
+        "Cell 3 dimmer",
+        "Cell 3 dimmer fine",
+        "Cell 2 red",
+        "Cell 2 green",
+        "Cell 2 blue",
+        "Cell 2 dimmer",
+        "Cell 2 dimmer fine",
+        "Cell 1 red",
+        "Cell 1 green",
+        "Cell 1 blue",
+        "Cell 1 dimmer",
+        "Cell 1 dimmer fine"
+      ]
+    }
+  ],
+  "physical": {
+    "dimensions": [
+      498,
+      306,
+      126
+    ],
+    "weight": 11.5,
+    "power": 300,
+    "dmxConnector": "5-pin",
+    "powerConnectors": [
+      "Neutrik Powercon True1 in",
+      "Neutrik Powercon True1 out"
+    ],
+    "bulb": {
+      "type": "LED"
+    },
+    "lens": {
+      "degrees": [
+        4,
+        38
+      ]
+    },
+    "tiltMax": 220
+  },
+  "links": {
+    "manual": [
+      "https://www.brightxline.com/support/XTILT/Bright_XTILT_manual.pdf"
+    ]
+  },
+  "source": "community"
+}
