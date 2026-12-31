@@ -1,0 +1,23 @@
+{
+  "name": "Shadow QS",
+  "brand": "Clay Paky",
+  "category": "Other",
+  "modes": [
+    {
+      "name": "Standard",
+      "channels": 4,
+      "channelNames": [
+        "Iris",
+        "Colour wheel",
+        "Dimmer/stopper/strobe",
+        "Colour temperature conversion"
+      ]
+    }
+  ],
+  "links": {
+    "manual": [
+      "https://service.claypaky.it/servlet/checkDocumentsFile?Id=1520"
+    ]
+  },
+  "source": "community"
+}
